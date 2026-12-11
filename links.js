@@ -10,6 +10,8 @@ export const REGION_INFO = {
   phx: { cl: "phoenix",      place: "Phoenix, AZ",       zil: "Phoenix,-AZ",       eb: "az--phoenix",       reddit: "phoenix" },
   phl: { cl: "philadelphia", place: "Philadelphia, PA",  zil: "Philadelphia,-PA",  eb: "pa--philadelphia",  reddit: "philadelphia" },
   dal: { cl: "dallas",       place: "Dallas, TX",        zil: "Dallas,-TX",        eb: "tx--dallas",        reddit: "Dallas" },
+  sa:  { cl: "sanantonio",   place: "San Antonio, TX",   zil: "San-Antonio,-TX",   eb: "tx--san-antonio",   reddit: "sanantonio" },
+  fw:  { cl: "dallas",       place: "Fort Worth, TX",    zil: "Fort-Worth,-TX",    eb: "tx--fort-worth",    reddit: "FortWorth" },
   sd:  { cl: "sandiego",     place: "San Diego, CA",     zil: "San-Diego,-CA",     eb: "ca--san-diego",     reddit: "sandiego" },
   sf:  { cl: "sfbay",        place: "San Francisco, CA", zil: "San-Francisco,-CA", eb: "ca--san-francisco", reddit: "bayarea" },
   sea: { cl: "seattle",      place: "Seattle, WA",       zil: "Seattle,-WA",       eb: "wa--seattle",       reddit: "Seattle" },

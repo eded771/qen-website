@@ -52,6 +52,7 @@
   .big small { display: block; font-size: 13px; font-weight: normal; opacity: .95; }
   .big.help { background: #1a7f37; }
   .big.ten { background: #0b4fb3; }
+  .intro { margin: 0 0 -10px; color: #555; font-size: 13px; }
 
   @media (max-width: 800px) {
     .page { grid-template-columns: 1fr; }
@@ -82,7 +83,6 @@
     <div class="adbox"><b>Advertise</b><br>Put your business here.<br><a href="info.html#ads">ad inquiries</a></div>
     <ul>
       <li><a href="ai.html">AI tools</a></li>
-      <li><a href="coin.html">QEN coin</a></li>
     </ul>
     <ul>
       <li><a href="info.html#help">help</a></li>
@@ -95,8 +95,22 @@
 
   <!-- center -->
   <div class="center">
+  <p class="intro">Plain, printable 10-item lists and free help numbers for your U.S. city.</p>
 
-  <!-- top: AI -->
+  <!-- top: everyday life -->
+  <div class="band">
+    <p class="band-title">Everyday life</p>
+    <div class="cats">
+{{LIFE_CATS}}    </div>
+    <aside class="right">
+      <h4>US cities</h4>
+      <ul>
+{{CITIES}}
+      </ul>
+    </aside>
+  </div>
+
+  <!-- bottom: AI -->
   <div class="band">
     <p class="band-title">AI</p>
     <div class="cats">
@@ -113,26 +127,13 @@
     </aside>
   </div>
 
-  <!-- bottom: everyday life -->
-  <div class="band">
-    <p class="band-title">Everyday life</p>
-    <div class="cats">
-{{LIFE_CATS}}    </div>
-    <aside class="right">
-      <h4>US cities</h4>
-      <ul>
-{{CITIES}}
-      </ul>
-    </aside>
-  </div>
-
   </div>
 
 </div>
 
 <footer>
   © 2026 QEN.US
-  <a href="info.html#help">help</a><a href="info.html#safety">safety</a><a href="info.html#terms">terms</a><a href="info.html#privacy">privacy</a><a href="info.html#contact">contact</a>
+  <a href="info.html#help">help</a><a href="info.html#safety">safety</a><a href="info.html#terms">terms</a><a href="info.html#privacy">privacy</a><a href="info.html#contact">contact</a><a href="coin.html">QEN coin</a>
 </footer>
 
 <script>

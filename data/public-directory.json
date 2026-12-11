@@ -260,6 +260,316 @@
      "checked": "2026-12-11"
     }
    ]
+  },
+  "hou": {
+   "name": "Houston, TX",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "Houston 311",
+     "phone": "311",
+     "what": "City of Houston non-emergency help and city services. Outside city limits call 713-837-0311.",
+     "hours": "24/7",
+     "url": "https://311.houstontx.gov/",
+     "source": "https://311.houstontx.gov/",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "aging",
+     "name": "Harris County Area Agency on Aging",
+     "phone": "832-393-4301",
+     "what": "Houston Health Department support for older adults and caregivers: meals, benefits and home care.",
+     "hours": "Mon-Fri",
+     "url": "https://www.houstonhealth.org/services/aging",
+     "source": "https://www.houstonhealth.org/services/aging",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "food",
+     "name": "Houston Food Bank",
+     "phone": "713-223-3700",
+     "what": "Free food pantries and nutrition help across Greater Houston.",
+     "hours": "Mon-Fri",
+     "url": "https://www.houstonfoodbank.org/find-help/",
+     "source": "https://www.houstonfoodbank.org/find-help/",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "abuse",
+     "name": "Texas Adult Protective Services (DFPS)",
+     "phone": "1-800-252-5400",
+     "what": "Report abuse, neglect or financial exploitation of an older adult or adult with disabilities.",
+     "hours": "24/7",
+     "url": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
+     "source": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "help",
+     "name": "2-1-1 Texas (Statewide Help Line)",
+     "phone": "1-877-541-7905",
+     "what": "Free local referrals for rent, utility bills, food and health care. You can also dial 211.",
+     "hours": "24/7",
+     "url": "https://www.211texas.org/",
+     "source": "https://www.211texas.org/",
+     "checked": "2026-12-11"
+    }
+   ]
+  },
+  "la": {
+   "name": "Los Angeles, CA",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "MyLA311 (City of Los Angeles)",
+     "phone": "311",
+     "what": "City of Los Angeles services and information.",
+     "hours": "Daily",
+     "url": "https://myla311.lacity.gov/s/",
+     "source": "https://myla311.lacity.gov/s/",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "aging",
+     "name": "LA County Aging & Disabilities Helpline",
+     "phone": "1-800-510-2020",
+     "what": "Help for older adults, caregivers and adults with disabilities across Los Angeles County.",
+     "hours": "Mon-Fri",
+     "url": "https://ad.lacounty.gov/",
+     "source": "https://ad.lacounty.gov/",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "abuse",
+     "name": "LA County Elder & Dependent Adult Abuse Hotline",
+     "phone": "1-877-477-3646",
+     "what": "Report suspected abuse, neglect or scams targeting older or dependent adults.",
+     "hours": "24/7",
+     "url": "https://ad.lacounty.gov/",
+     "source": "https://ad.lacounty.gov/",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "food",
+     "name": "Los Angeles Regional Food Bank",
+     "phone": "323-234-3030",
+     "what": "Help finding free local food pantries in LA County.",
+     "hours": "Mon-Fri",
+     "url": "https://www.lafoodbank.org/find-food/pantry-locator/",
+     "source": "https://www.lafoodbank.org/find-food/pantry-locator/",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "medicare",
+     "name": "HICAP - Free Medicare Counseling (California)",
+     "phone": "1-800-434-0222",
+     "what": "Free, unbiased Medicare counseling from the California Department of Aging.",
+     "hours": "Mon-Fri",
+     "url": "https://www.aging.ca.gov/Programs_and_Services/Medicare_Counseling/",
+     "source": "https://www.aging.ca.gov/Programs_and_Services/Medicare_Counseling/",
+     "checked": "2026-12-11"
+    }
+   ]
+  },
+  "chi": {
+   "name": "Chicago, IL",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "Chicago 311",
+     "phone": "311",
+     "what": "City of Chicago non-emergency services and senior well-being checks. Outside city call 312-744-5000.",
+     "hours": "24/7",
+     "url": "https://www.chicago.gov/city/en/depts/311.html",
+     "source": "https://www.chicago.gov/city/en/depts/311.html",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "aging",
+     "name": "Chicago DFSS Senior Services",
+     "phone": "312-744-4016",
+     "what": "Senior centers, home-delivered meals, caregiver support and benefits help in Chicago.",
+     "hours": "Mon-Fri 9am-5pm",
+     "url": "https://www.chicago.gov/city/en/depts/fss/provdrs/senior.html",
+     "source": "https://www.chicago.gov/city/en/depts/fss/provdrs/senior.html",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "aging",
+     "name": "Illinois Dept. on Aging Senior HelpLine",
+     "phone": "1-800-252-8966",
+     "what": "Statewide information and assistance for older adults and caregivers.",
+     "hours": "Mon-Fri 8:30am-5pm",
+     "url": "https://ilaging.illinois.gov/",
+     "source": "https://ilaging.illinois.gov/",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "abuse",
+     "name": "Illinois Adult Protective Services Hotline",
+     "phone": "1-866-800-1409",
+     "what": "Report abuse, neglect or financial exploitation of older adults.",
+     "hours": "24/7",
+     "url": "https://ilaging.illinois.gov/",
+     "source": "https://ilaging.illinois.gov/",
+     "checked": "2026-12-11"
+    }
+   ]
+  },
+  "phl": {
+   "name": "Philadelphia, PA",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "Philly311",
+     "phone": "311",
+     "what": "City of Philadelphia non-emergency help and city services. Outside city call 215-686-8686.",
+     "hours": "Mon-Fri",
+     "url": "https://www.phila.gov/departments/philly311/",
+     "source": "https://www.phila.gov/departments/philly311/",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "aging",
+     "name": "Philadelphia Corporation for Aging (PCA) Helpline",
+     "phone": "215-765-9040",
+     "what": "Meals, in-home care, caregiver help and 24/7 older adult abuse reports in Philadelphia.",
+     "hours": "Mon-Fri 8:30am-5pm (abuse 24/7)",
+     "url": "https://pcacares.org/",
+     "source": "https://pcacares.org/",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "abuse",
+     "name": "PA Statewide Elder Abuse Helpline",
+     "phone": "1-800-490-8505",
+     "what": "Pennsylvania Department of Aging 24/7 hotline to report suspected elder abuse.",
+     "hours": "24/7",
+     "url": "https://www.pa.gov/agencies/aging",
+     "source": "https://www.pa.gov/agencies/aging",
+     "checked": "2026-12-11"
+    }
+   ]
+  },
+  "sd": {
+   "name": "San Diego, CA",
+   "entries": [
+    {
+     "cat": "aging",
+     "name": "San Diego County Aging & Independence Services",
+     "phone": "1-800-339-4661",
+     "what": "Older adult services, caregiver support and 24/7 Adult Protective Services reporting.",
+     "hours": "Mon-Fri 8am-5pm (abuse 24/7)",
+     "url": "https://www.sandiegocounty.gov/content/sdc/hhsa/programs/ais.html",
+     "source": "https://www.sandiegocounty.gov/content/sdc/hhsa/programs/ais.html",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "help",
+     "name": "County of San Diego Information Line",
+     "phone": "858-694-3900",
+     "what": "San Diego County government services and referrals.",
+     "hours": "Mon-Fri",
+     "url": "https://www.sandiegocounty.gov/content/sdc/hhsa/programs/ais.html",
+     "source": "https://www.sandiegocounty.gov/content/sdc/hhsa/programs/ais.html",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "medicare",
+     "name": "HICAP - Free Medicare Counseling (California)",
+     "phone": "1-800-434-0222",
+     "what": "Free, unbiased Medicare counseling from the California Department of Aging.",
+     "hours": "Mon-Fri",
+     "url": "https://www.aging.ca.gov/Programs_and_Services/Medicare_Counseling/",
+     "source": "https://www.aging.ca.gov/Programs_and_Services/Medicare_Counseling/",
+     "checked": "2026-12-11"
+    }
+   ]
+  },
+  "dal": {
+   "name": "Dallas, TX",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "2-1-1 Texas (Dallas Area)",
+     "phone": "1-877-541-7905",
+     "what": "Free referrals for food, housing, utility bills and senior support. You can also dial 211.",
+     "hours": "24/7",
+     "url": "https://www.211texas.org/",
+     "source": "https://www.211texas.org/",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "abuse",
+     "name": "Texas Adult Protective Services (DFPS)",
+     "phone": "1-800-252-5400",
+     "what": "Report abuse, neglect or financial exploitation of an older adult.",
+     "hours": "24/7",
+     "url": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
+     "source": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
+     "checked": "2026-12-11"
+    }
+   ]
+  },
+  "sa": {
+   "name": "San Antonio, TX",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "2-1-1 Texas (San Antonio Area)",
+     "phone": "1-877-541-7905",
+     "what": "Free referrals for food, utility bills, housing and senior services. You can also dial 211.",
+     "hours": "24/7",
+     "url": "https://www.211texas.org/",
+     "source": "https://www.211texas.org/",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "abuse",
+     "name": "Texas Adult Protective Services (DFPS)",
+     "phone": "1-800-252-5400",
+     "what": "Report abuse, neglect or financial exploitation of an older adult.",
+     "hours": "24/7",
+     "url": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
+     "source": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
+     "checked": "2026-12-11"
+    }
+   ]
+  },
+  "fw": {
+   "name": "Fort Worth, TX",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "Tarrant County Human Services",
+     "phone": "817-607-8137",
+     "what": "Emergency rent, utility and basic needs assistance in Fort Worth / Tarrant County.",
+     "hours": "Mon-Fri",
+     "url": "https://www.tarrantcountytx.gov/en/human-services.html",
+     "source": "https://www.tarrantcountytx.gov/en/human-services.html",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "help",
+     "name": "2-1-1 Texas (Fort Worth Area)",
+     "phone": "1-877-541-7905",
+     "what": "Free referrals for food, housing, bills and senior help. You can also dial 211.",
+     "hours": "24/7",
+     "url": "https://www.211texas.org/",
+     "source": "https://www.211texas.org/",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "abuse",
+     "name": "Texas Adult Protective Services (DFPS)",
+     "phone": "1-800-252-5400",
+     "what": "Report abuse, neglect or financial exploitation of an older adult.",
+     "hours": "24/7",
+     "url": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
+     "source": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
+     "checked": "2026-12-11"
+    }
+   ]
   }
  }
 }

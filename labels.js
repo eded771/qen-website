@@ -208,15 +208,6 @@ export const GROUPS = {
    "lessons",
    "legal_tax"
   ]
- },
- "qen": {
-  "label": "QEN coin",
-  "band": "life",
-  "cats": [
-   "coin_info",
-   "coin_notice",
-   "coin_faq"
-  ]
  }
 };
 export const CATS = {
@@ -695,18 +686,6 @@ export const CATS = {
  "legal_tax": {
   "label": "legal & tax",
   "group": "services"
- },
- "coin_info": {
-  "label": "about QEN",
-  "group": "qen"
- },
- "coin_notice": {
-  "label": "notices",
-  "group": "qen"
- },
- "coin_faq": {
-  "label": "FAQ",
-  "group": "qen"
  }
 };
 export const REGIONS = {
@@ -716,8 +695,10 @@ export const REGIONS = {
  "hou": "Houston",
  "phx": "Phoenix",
  "phl": "Philadelphia",
- "dal": "Dallas",
+ "sa": "San Antonio",
  "sd": "San Diego",
+ "dal": "Dallas",
+ "fw": "Fort Worth",
  "sf": "SF Bay Area",
  "sea": "Seattle",
  "atl": "Atlanta",

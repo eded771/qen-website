@@ -263,6 +263,14 @@
      "label": "Auto Repair & Tires"
     },
     {
+     "slug": "barber-shops",
+     "label": "Barber Shops"
+    },
+    {
+     "slug": "beauty-salons",
+     "label": "Beauty Salons"
+    },
+    {
      "slug": "car-dealers",
      "label": "Car Dealers"
     },
@@ -297,6 +305,14 @@
     {
      "slug": "restaurants",
      "label": "Restaurants"
+    },
+    {
+     "slug": "tire-shops",
+     "label": "Tire Shops"
+    },
+    {
+     "slug": "used-cars",
+     "label": "Used Car Dealers"
     }
    ]
   },
@@ -623,6 +639,206 @@
     {
      "slug": "restaurants",
      "label": "Restaurants"
+    }
+   ]
+  },
+  {
+   "code": "dal",
+   "name": "Dallas, TX",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair"
+    },
+    {
+     "slug": "barber-shops",
+     "label": "Barber Shops"
+    },
+    {
+     "slug": "beauty-salons",
+     "label": "Beauty Salons"
+    },
+    {
+     "slug": "car-dealers",
+     "label": "Car Dealers"
+    },
+    {
+     "slug": "gas-stations",
+     "label": "Gas Stations"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery Stores"
+    },
+    {
+     "slug": "laundry-dry-cleaning",
+     "label": "Laundry & Dry Cleaning"
+    },
+    {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    },
+    {
+     "slug": "tire-shops",
+     "label": "Tire Shops"
+    },
+    {
+     "slug": "used-cars",
+     "label": "Used Car Dealers"
+    }
+   ]
+  },
+  {
+   "code": "sa",
+   "name": "San Antonio, TX",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair"
+    },
+    {
+     "slug": "barber-shops",
+     "label": "Barber Shops"
+    },
+    {
+     "slug": "beauty-salons",
+     "label": "Beauty Salons"
+    },
+    {
+     "slug": "car-dealers",
+     "label": "Car Dealers"
+    },
+    {
+     "slug": "gas-stations",
+     "label": "Gas Stations"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery Stores"
+    },
+    {
+     "slug": "laundry-dry-cleaning",
+     "label": "Laundry & Dry Cleaning"
+    },
+    {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    },
+    {
+     "slug": "tire-shops",
+     "label": "Tire Shops"
+    },
+    {
+     "slug": "used-cars",
+     "label": "Used Car Dealers"
+    }
+   ]
+  },
+  {
+   "code": "fw",
+   "name": "Fort Worth, TX",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair"
+    },
+    {
+     "slug": "barber-shops",
+     "label": "Barber Shops"
+    },
+    {
+     "slug": "beauty-salons",
+     "label": "Beauty Salons"
+    },
+    {
+     "slug": "car-dealers",
+     "label": "Car Dealers"
+    },
+    {
+     "slug": "gas-stations",
+     "label": "Gas Stations"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery Stores"
+    },
+    {
+     "slug": "laundry-dry-cleaning",
+     "label": "Laundry & Dry Cleaning"
+    },
+    {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    },
+    {
+     "slug": "tire-shops",
+     "label": "Tire Shops"
+    },
+    {
+     "slug": "used-cars",
+     "label": "Used Car Dealers"
+    }
+   ]
+  },
+  {
+   "code": "den",
+   "name": "Denver, CO",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair"
+    },
+    {
+     "slug": "laundry-dry-cleaning",
+     "label": "Laundry & Dry Cleaning"
+    },
+    {
+     "slug": "parking",
+     "label": "Parking Garages & Lots"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    },
+    {
+     "slug": "used-goods",
+     "label": "Used Goods Stores"
     }
    ]
   }

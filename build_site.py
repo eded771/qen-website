@@ -20,10 +20,9 @@ GROUPS = [
     ("jobs", "jobs", [("office","office / admin"),("restaurant","food & hospitality"),("it_dev","software / IT"),("sales","sales"),("driving","driving & delivery"),("construction","construction & trades"),("parttime","part-time"),("employment_agencies","employment agencies"),("jobs_etc","all jobs")]),
     ("for_sale", "for sale", [("electronics","electronics"),("cell_phones","cell phone stores"),("furniture","furniture"),("cars","cars & trucks"),("car_dealers","car dealers"),("used_cars","used car dealers"),("used_goods","used goods stores"),("pawn_gold","pawn & gold"),("clothing","clothing"),("baby","baby & kids"),("sports","sporting goods"),("free_stuff","free stuff"),("sale_etc","everything else")]),
     ("services", "services", [("moving","moving"),("cleaning","cleaning"),("repair","home repair"),("appliance_repair","appliance repair"),("auto_repair","auto repair"),("tire_shops","tire shops"),("car_wash","oil & car wash"),("towing","towing"),("beauty","beauty salons"),("hair_salons","hair salons"),("barber_shops","barber shops"),("nail_salons","nail salons"),("lessons","lessons & tutoring"),("legal_tax","legal & tax")]),
-    ("qen", "QEN coin", [("coin_info","about QEN"),("coin_notice","notices"),("coin_faq","FAQ")]),
   ]),
 ]
-REGIONS = [("nyc","New York"),("la","Los Angeles"),("chi","Chicago"),("hou","Houston"),("phx","Phoenix"),("phl","Philadelphia"),("dal","Dallas"),("sd","San Diego"),("sf","SF Bay Area"),("sea","Seattle"),("atl","Atlanta"),("mia","Miami"),("bos","Boston"),("dc","Washington, DC"),("den","Denver"),("lv","Las Vegas"),("oc","Orange County"),("ie","Inland Empire")]
+REGIONS = [("nyc","New York"),("la","Los Angeles"),("chi","Chicago"),("hou","Houston"),("phx","Phoenix"),("phl","Philadelphia"),("sa","San Antonio"),("sd","San Diego"),("dal","Dallas"),("fw","Fort Worth"),("sf","SF Bay Area"),("sea","Seattle"),("atl","Atlanta"),("mia","Miami"),("bos","Boston"),("dc","Washington, DC"),("den","Denver"),("lv","Las Vegas"),("oc","Orange County"),("ie","Inland Empire")]
 
 cats, groups = {}, {}
 for band, _, secs in GROUPS:
@@ -43,11 +42,7 @@ open("labels.js", "w").write(js)
 
 def sec(g, gl, items):
     lis = "\n".join(f'        <li><a href="links.html?cat={k}">{l}</a></li>' for k, l in items)
-    if g == "qen":
-        lis = lis.replace('href="links.html?cat=coin_info"', 'href="coin.html"')
-        lis = lis.replace('href="links.html?cat=coin_notice"', 'href="coin.html#notices"')
-        lis = lis.replace('href="links.html?cat=coin_faq"', 'href="id.html"')
-    head = "coin.html" if g == "qen" else f"links.html?group={g}"
+    head = f"links.html?group={g}"
     return f'''      <section class="cat">
         <h3><a href="{head}">{gl}</a></h3>
         <ul>

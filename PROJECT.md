@@ -18,12 +18,13 @@ Big plan (stages 1–14, brainstorm, research): the private Claude Doc plan (own
 | AdSense | ca-pub-1960831233821388 |
 | Amazon tag | sale4all0b20-20 |
 | Blog | qenus.blogspot.com — "QEN Guide: Free help, local deals, real people" (English only; no posts yet) |
-| Contact email | still a placeholder — owner to decide |
+| Contact email | eded771@gmail.com |
+| Blog | qenus.blogspot.com — "QEN Guide: Free help, local deals, real people" (English only; no posts yet) |
 
 ## Files
 | File | What it does |
 | --- | --- |
-| build_site.py | Generates labels.js and index.html from index_template.html (97 categories, 18 cities). Run: `python build_site.py` |
+| build_site.py | Generates labels.js and index.html from index_template.html (119 categories, 20 cities). Run: `python build_site.py` |
 | links.js | Link builders per category (Amazon, Craigslist, eBay, Fiverr…) |
 | links.html | Shows one category's links (`?cat=` or `?group=`) |
 | directory.html | **Free help phone book** — 10 cities, 10 sections, reads data/public-directory.json |
@@ -73,7 +74,7 @@ Flow: submit → Firestore (pending) + R2 (cover) → owner approves → export 
 ## Phone book data
 - Sections (in page order): help, aging, food, medicare, medicaid, legal, abuse, veterans, jobs, emergency.
 - Entry: `{cat, name, phone, what, hours, url, source, checked}`
-- Now: 7 national lines + NYC 11 entries. Other cities show national lines + "call 211".
+- Now: 7 national lines + NYC (17 entries), Houston (5), LA (5), Chicago (4), Philadelphia (3), San Diego (3), Fort Worth (3), Dallas (2), San Antonio (2). Phoenix shows national lines + "call 211".
 - City order after NYC: Houston, San Antonio, Dallas, Fort Worth → Los Angeles, San Diego → Chicago, Phoenix, Philadelphia.
 
 ## Test on your PC
@@ -91,8 +92,8 @@ git push
 ```
 
 ## To do
-- [ ] NYC: add Citymeals on Wheels (food), HEAP, SNAP, VITA, ombudsman, caregiver support, Senior Medicare Patrol → preview → sign-off
-- [ ] Home page: big "Free help phone book for seniors & families" button at the top
-- [ ] Then the other 9 cities
+- [x] NYC: add Citymeals on Wheels (food), HEAP, SNAP, VITA, ombudsman, caregiver support, Senior Medicare Patrol → preview → sign-off
+- [x] Home page: big "Free help phone book for seniors & families" button at the top
+- [ ] Finish remaining QEN 10 cities (Atlanta, Miami, Orange County, Inland Empire) and Phoenix phone book
 - [ ] Business sign-up form → approval → JSON export
-- [ ] Owner: contact email, AdSense check, affiliate sign-ups, first product and prices
+- [ ] Owner: AdSense check, affiliate sign-ups, first product and prices
