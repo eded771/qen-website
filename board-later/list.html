@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QEN.US - 목록</title>
+<link rel="stylesheet" href="board.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="crumb"><a class="logo" href="index.html">QEN.US</a> <span id="crumb"></span></div>
+    <div class="acct" id="acct"></div>
+  </div>
+
+  <form class="bar" id="filter">
+    <input id="q" type="search" placeholder="검색">
+    <select id="region"></select>
+    <button type="submit">검색</button>
+    <a class="post" id="postLink" href="post.html">게시글 올리기</a>
+  </form>
+
+  <h1 id="title"></h1>
+  <ul class="rows" id="rows"></ul>
+  <p class="empty hidden" id="empty"></p>
+  <p class="msg" id="msg"></p>
+</div>
+<footer>© 2026 QEN.US</footer>
+
+<script type="module">
+  import { recentPosts } from "./db.js";
+  import { GROUPS, CATS, REGIONS, UI } from "./labels.js";
+  import { $, params, accountBar, when, setMsg } from "./common.js";
+
+  accountBar();
+
+  const cat = params.get("cat") || "";
+  const group = params.get("group") || "";
+  const region = params.get("region") || "";
+  const q = (params.get("q") || "").trim();
+
+  // 제목과 위치 표시
+  let heading = UI.all;
+  if (CATS[cat]) heading = GROUPS[CATS[cat].group].label + " › " + CATS[cat].label;
+  else if (GROUPS[group]) heading = GROUPS[group].label;
+  if (REGIONS[region]) heading += " · " + REGIONS[region];
+  if (q) heading += " · \"" + q + "\" " + UI.searchResult;
+  $("title").textContent = heading;
+  $("crumb").textContent = "> " + heading;
+  document.title = "QEN.US - " + heading;
+
+  // 검색 막대
+  $("q").placeholder = UI.search;
+  $("q").value = q;
+  const opt0 = new Option(UI.allRegions, "");
+  $("region").add(opt0);
+  for (const [k, l] of Object.entries(REGIONS)) $("region").add(new Option(l, k, false, k === region));
+  $("postLink").textContent = UI.post;
+  if (CATS[cat]) $("postLink").href = "post.html?cat=" + encodeURIComponent(cat) + (region ? "&region=" + encodeURIComponent(region) : "");
+  $("filter").onsubmit = (ev) => {
+    ev.preventDefault();
+    const p = new URLSearchParams();
+    if (cat) p.set("cat", cat);
+    if (group) p.set("group", group);
+    if ($("region").value) p.set("region", $("region").value);
+    if ($("q").value.trim()) p.set("q", $("q").value.trim());
+    location.search = p.toString();
+  };
+
+  // 목록
+  $("empty").textContent = UI.loading;
+  $("empty").classList.remove("hidden");
+  try {
+    const all = await recentPosts();
+    const groupCats = GROUPS[group] ? GROUPS[group].cats : null;
+    const needle = q.toLowerCase();
+    const rows = all.filter(p =>
+      (!cat || p.cat === cat) &&
+      (!groupCats || groupCats.includes(p.cat)) &&
+      (!region || p.region === region) &&
+      (!needle || (p.title + " " + p.body).toLowerCase().includes(needle))
+    );
+    $("rows").textContent = "";
+    for (const p of rows) {
+      const li = document.createElement("li");
+      const d = document.createElement("span"); d.className = "date"; d.textContent = when(p.createdAt);
+      const a = document.createElement("a"); a.href = "view.html?id=" + encodeURIComponent(p.id); a.textContent = p.title;
+      const m = document.createElement("span"); m.className = "meta";
+      m.textContent = "(" + (REGIONS[p.region] || p.region) + (cat ? "" : " · " + (CATS[p.cat] ? CATS[p.cat].label : p.cat)) + ")";
+      li.append(d, a, m);
+      $("rows").append(li);
+    }
+    if (rows.length) $("empty").classList.add("hidden");
+    else $("empty").textContent = UI.noPosts;
+  } catch (e) {
+    $("empty").classList.add("hidden");
+    setMsg($("msg"), UI.error + (e.code || e.message));
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+/* QEN.US shared page styles */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; font-size: 14px; color: #222; background: #fff; }
+a { color: #00c; text-decoration: none; }
+a:visited { color: #551a8b; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1000px; margin: 0 auto; padding: 10px 14px; }
+.head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; border-bottom: 1px solid #ddd; padding-bottom: 6px; margin-bottom: 10px; }
+.crumb { font-size: 15px; }
+.crumb .logo { font-size: 22px; font-weight: bold; color: #551a8b; letter-spacing: -1px; }
+.acct { font-size: 13px; }
+.acct a { font-weight: bold; }
+.bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: #eee; border: 1px solid #ddd; padding: 6px 8px; margin-bottom: 10px; }
+.bar input, .bar select { padding: 4px 5px; border: 1px solid #999; font-size: 13px; }
+.bar input { flex: 1; min-width: 140px; }
+.bar button, .btn { padding: 4px 12px; border: 1px solid #999; background: #fff; font-size: 13px; cursor: pointer; }
+.bar .post { margin-left: auto; font-weight: bold; }
+h1 { font-size: 18px; margin: 4px 0 10px; }
+.rows { list-style: none; padding: 0; margin: 0; }
+.rows li { padding: 5px 0; border-bottom: 1px dotted #ddd; line-height: 1.4; }
+.rows .date { color: #555; display: inline-block; min-width: 62px; font-size: 13px; }
+.rows .meta { color: #777; font-size: 12px; margin-left: 4px; }
+.empty, .note { color: #666; padding: 10px 0; }
+.msg { padding: 8px 0; min-height: 18px; }
+.msg.err { color: #c00; }
+.msg.ok { color: #070; }
+form label { display: block; margin: 10px 0 4px; font-size: 13px; color: #555; }
+form input, form select, form textarea { width: 100%; max-width: 640px; padding: 6px; border: 1px solid #999; font-size: 14px; font-family: inherit; }
+form textarea { min-height: 200px; }
+form .btn { margin-top: 12px; font-weight: bold; padding: 6px 18px; }
+.count { font-size: 12px; color: #777; }
+.post-view h1 { margin-bottom: 4px; }
+.post-view .meta { color: #666; font-size: 12px; margin-bottom: 14px; }
+.post-view .body { white-space: pre-wrap; word-break: break-word; line-height: 1.6; max-width: 720px; }
+.post-view .contact { margin-top: 14px; padding: 8px; background: #f7f7f7; border: 1px solid #ddd; max-width: 720px; }
+.actions { margin-top: 16px; display: flex; gap: 14px; align-items: center; }
+footer { text-align: center; padding: 14px; border-top: 1px solid #ddd; color: #777; font-size: 12px; margin-top: 24px; }
+.hidden { display: none; }

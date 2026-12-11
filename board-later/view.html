@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QEN.US - 글 보기</title>
+<link rel="stylesheet" href="board.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="crumb"><a class="logo" href="index.html">QEN.US</a> <span id="crumb"></span></div>
+    <div class="acct" id="acct"></div>
+  </div>
+
+  <div class="post-view hidden" id="view">
+    <h1 id="title"></h1>
+    <div class="meta" id="meta"></div>
+    <div class="body" id="body"></div>
+    <div class="contact hidden" id="contact"></div>
+    <div class="actions">
+      <a id="back" href="list.html"></a>
+      <button class="btn hidden" id="del" type="button"></button>
+    </div>
+  </div>
+  <p class="msg" id="msg"></p>
+</div>
+<footer>© 2026 QEN.US</footer>
+
+<script type="module">
+  import { getPost, removePost } from "./db.js";
+  import { GROUPS, CATS, REGIONS, UI } from "./labels.js";
+  import { $, params, accountBar, when, setMsg } from "./common.js";
+
+  let post = null, me = null;
+  const showDelete = () => $("del").classList.toggle("hidden", !(post && me && post.uid === me.uid));
+
+  accountBar((user) => { me = user; showDelete(); });
+
+  try {
+    post = await getPost(params.get("id") || "_");
+    if (!post) {
+      setMsg($("msg"), UI.notFound);
+    } else {
+      const c = CATS[post.cat];
+      const crumb = c ? GROUPS[c.group].label + " › " + c.label : "";
+      $("crumb").textContent = "> " + crumb;
+      document.title = "QEN.US - " + post.title;
+      $("title").textContent = post.title;
+      $("meta").textContent = [when(post.createdAt), REGIONS[post.region] || post.region, crumb, UI.postedBy + ": " + post.name].filter(Boolean).join(" · ");
+      $("body").textContent = post.body;
+      if (post.contact) {
+        $("contact").textContent = UI.contact.replace(/\s*\(.*\)/, "") + ": " + post.contact;
+        $("contact").classList.remove("hidden");
+      }
+      $("back").textContent = UI.back;
+      $("back").href = "list.html?cat=" + encodeURIComponent(post.cat);
+      $("del").textContent = UI.delete;
+      $("view").classList.remove("hidden");
+      showDelete();
+    }
+  } catch (e) {
+    setMsg($("msg"), UI.error + (e.code || e.message));
+  }
+
+  $("del").onclick = async () => {
+    if (!confirm(UI.confirmDelete)) return;
+    try {
+      await removePost(post.id);
+      setMsg($("msg"), UI.deleted, true);
+      setTimeout(() => { location.href = "list.html?cat=" + encodeURIComponent(post.cat); }, 800);
+    } catch (e) { setMsg($("msg"), UI.error + (e.code || e.message)); }
+  };
+</script>
+</body>
+</html>

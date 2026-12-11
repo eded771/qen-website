@@ -1,238 +1,394 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>QEN.US - 메인</title>
+<title>QEN.US — AI tools and everyday links for your city</title>
+<meta name="description" content="AI tools, free prompts, and the best sites for housing, jobs, for-sale and services in your US city — all on one plain page.">
 <style>
   * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: Arial, "Malgun Gothic", sans-serif;
-    font-size: 14px;
-    color: #222;
-    background: #fff;
-  }
+  body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 14px; color: #222; background: #fff; }
   a { color: #00c; text-decoration: none; }
+  a:visited { color: #551a8b; }
   a:hover { text-decoration: underline; }
 
-  /* 상단 바 */
-  .topbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 8px 16px;
-    border-bottom: 1px solid #ccc;
-    background: #f7f7f7;
-  }
-  .topbar .brand { font-size: 22px; font-weight: bold; color: #551a8b; }
-  .coin-btn {
-    display: inline-block;
-    padding: 6px 18px;
-    background: #551a8b;
-    color: #fff;
-    border-radius: 4px;
-    font-weight: bold;
-  }
-  .coin-btn:hover { background: #3d1266; text-decoration: none; }
+  .page { display: grid; grid-template-columns: 170px 1fr; gap: 18px; max-width: 1180px; margin: 0 auto; padding: 10px 14px; }
+  .acct { grid-column: 1 / -1; text-align: right; font-size: 13px; color: #555; }
+  .acct a { font-weight: bold; }
+  .acct .sep { color: #aaa; margin: 0 6px; }
 
-  /* 3단 레이아웃 */
-  .wrap {
-    display: grid;
-    grid-template-columns: 180px 1fr 180px;
-    gap: 20px;
-    padding: 16px;
-    max-width: 1200px;
-    margin: 0 auto;
-  }
+  .logo { display: block; font-size: 30px; font-weight: bold; color: #551a8b !important; margin: 0 0 12px; letter-spacing: -1px; }
+  .logo:hover { text-decoration: none; }
+  .left .post { display: block; font-weight: bold; margin-bottom: 10px; }
+  .left input { width: 100%; padding: 4px 5px; border: 1px solid #999; font-size: 13px; margin-bottom: 12px; }
+  .left ul { list-style: none; padding: 0; margin: 0 0 12px; }
+  .left li { padding: 2px 0; }
+  .adbox { border: 1px dashed #bbb; padding: 6px; margin: 0 0 14px; font-size: 12px; color: #555; line-height: 1.5; }
+  .adbox b { color: #333; }
+  .cal { width: 100%; border-collapse: collapse; margin: 4px 0 14px; font-size: 12px; text-align: center; }
+  .cal th { font-weight: normal; color: #555; padding: 2px 0; }
+  .cal td { border: 1px solid #ddd; padding: 3px 0; }
+  .cal td.today { background: #eef; font-weight: bold; }
+  .cal caption { font-weight: bold; text-align: left; padding-bottom: 3px; }
 
-  /* 왼쪽 */
-  .left .post {
-    display: block;
-    margin-bottom: 12px;
-    font-weight: bold;
-  }
-  .left input {
-    width: 100%;
-    padding: 5px;
-    border: 1px solid #aaa;
-    margin-bottom: 12px;
-  }
-  .left ul, .right ul { list-style: none; padding: 0; margin: 0; }
-  .left li, .right li { padding: 2px 0; }
-  .left h4, .right h4 { margin: 14px 0 4px; font-size: 13px; color: #555; }
+  .center { display: flex; flex-direction: column; gap: 22px; }
+  .band { display: grid; grid-template-columns: 1fr 150px; gap: 18px; }
+  .band + .band { border-top: 1px solid #ddd; padding-top: 18px; }
+  .band-title { grid-column: 1 / -1; margin: 0 0 -6px; font-size: 13px; color: #777; letter-spacing: 1px; text-transform: uppercase; }
+  .cats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 16px; align-content: start; }
+  .cat h3 { margin: 0 0 4px; padding: 2px 4px; font-size: 14px; font-weight: bold; text-align: center; background: #eee; border: 1px solid #ddd; }
+  .cat h3 a { color: #00c; }
+  .cat ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 8px; }
+  .cat li { padding: 1px 0; break-inside: avoid; font-size: 13px; }
 
-  /* 가운데 카테고리 */
-  .cats {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 16px;
-  }
-  .cat h3 {
-    margin: 0 0 6px;
-    padding: 3px 6px;
-    font-size: 14px;
-    background: #eee;
-    border-bottom: 1px solid #ccc;
-    text-align: center;
-  }
-  .cat h3 a { color: #222; }
-  .cat ul {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    columns: 2;
-    column-gap: 10px;
-  }
-  .cat li { padding: 2px 0; break-inside: avoid; }
+  .right h4 { margin: 0 0 4px; font-size: 13px; color: #555; }
+  .right ul { list-style: none; padding: 0; margin: 0 0 12px; }
+  .right li { padding: 1px 0; font-size: 13px; }
+  .right li a.on { font-weight: bold; color: #222; }
 
-  footer {
-    text-align: center;
-    padding: 16px;
-    border-top: 1px solid #ccc;
-    color: #777;
-    font-size: 12px;
-  }
+  footer { text-align: center; padding: 14px; color: #777; font-size: 12px; border-top: 1px solid #ddd; margin-top: 20px; }
+  footer a { margin: 0 6px; }
 
-  /* 모바일 */
   @media (max-width: 800px) {
-    .wrap { grid-template-columns: 1fr; }
-    .cats { grid-template-columns: 1fr; }
+    .page { grid-template-columns: 1fr; }
+    .band { grid-template-columns: 1fr; }
+    .cats { grid-template-columns: 1fr 1fr; }
+    .left .cal, .left ul, .left .adbox { display: none; }
+    .logo { margin-bottom: 6px; }
   }
+  @media (max-width: 480px) { .cats { grid-template-columns: 1fr; } }
 </style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1960831233821388" crossorigin="anonymous"></script>
 </head>
 <body>
 
-<div class="topbar">
-  <a class="brand" href="index.html">QEN.US</a>
-  <a class="coin-btn" href="index.backup.html">코인</a>
-</div>
+<div class="page">
 
-<div class="wrap">
+  <div class="acct"><span id="regionNow"></span><span class="sep">|</span><span id="account"><a href="login.html">log in</a><span class="sep">|</span><a href="login.html#signup">sign up</a></span>
+  </div>
 
-  <!-- 왼쪽 -->
+  <!-- left -->
   <aside class="left">
-    <a class="post" href="#">게시글 올리기</a>
-    <input type="text" placeholder="검색">
-    <h4>내 계정</h4>
+    <a class="logo" href="index.html">QEN.US</a>
+    <a class="post" href="ai.html">AI tools directory</a>
+    <form action="links.html" method="get"><input type="search" name="q" placeholder="search QEN.US"></form>
+    <table class="cal" id="cal"></table>
+    <div class="adbox"><b>Advertise</b><br>Put your business here.<br><a href="info.html#ads">ad inquiries</a></div>
     <ul>
-      <li><a href="#">로그인</a></li>
-      <li><a href="#">즐겨찾기</a></li>
+      <li><a href="ai.html">AI tools</a></li>
+      <li><a href="index.backup.html">QEN coin</a></li>
     </ul>
-    <h4>안내</h4>
     <ul>
-      <li><a href="#">도움말</a></li>
-      <li><a href="#">안전 수칙</a></li>
-      <li><a href="#">이용약관</a></li>
-      <li><a href="#">개인정보처리방침</a></li>
-      <li><a href="#">문의하기</a></li>
-    </ul>
-  </aside>
-
-  <!-- 가운데 -->
-  <main class="cats">
-    <section class="cat">
-      <h3><a href="#">커뮤니티</a></h3>
-      <ul>
-        <li><a href="#">모임</a></li>
-        <li><a href="#">행사</a></li>
-        <li><a href="#">교회</a></li>
-        <li><a href="#">봉사</a></li>
-        <li><a href="#">분실물</a></li>
-        <li><a href="#">동네소식</a></li>
-        <li><a href="#">반려동물</a></li>
-        <li><a href="#">자유게시판</a></li>
-      </ul>
-    </section>
-
-    <section class="cat">
-      <h3><a href="#">주거</a></h3>
-      <ul>
-        <li><a href="#">렌트</a></li>
-        <li><a href="#">룸메이트</a></li>
-        <li><a href="#">매매</a></li>
-        <li><a href="#">상가</a></li>
-        <li><a href="#">단기임대</a></li>
-        <li><a href="#">주차/창고</a></li>
-      </ul>
-    </section>
-
-    <section class="cat">
-      <h3><a href="#">구인구직</a></h3>
-      <ul>
-        <li><a href="#">사무직</a></li>
-        <li><a href="#">요식업</a></li>
-        <li><a href="#">IT/개발</a></li>
-        <li><a href="#">판매/영업</a></li>
-        <li><a href="#">운전/배송</a></li>
-        <li><a href="#">건설</a></li>
-        <li><a href="#">파트타임</a></li>
-        <li><a href="#">기타</a></li>
-      </ul>
-    </section>
-
-    <section class="cat">
-      <h3><a href="#">사고팔기</a></h3>
-      <ul>
-        <li><a href="#">전자제품</a></li>
-        <li><a href="#">가구</a></li>
-        <li><a href="#">자동차</a></li>
-        <li><a href="#">의류</a></li>
-        <li><a href="#">유아용품</a></li>
-        <li><a href="#">스포츠</a></li>
-        <li><a href="#">무료나눔</a></li>
-        <li><a href="#">기타</a></li>
-      </ul>
-    </section>
-
-    <section class="cat">
-      <h3><a href="#">서비스</a></h3>
-      <ul>
-        <li><a href="#">이사</a></li>
-        <li><a href="#">청소</a></li>
-        <li><a href="#">수리</a></li>
-        <li><a href="#">레슨</a></li>
-        <li><a href="#">법률/세무</a></li>
-        <li><a href="#">미용</a></li>
-      </ul>
-    </section>
-
-    <section class="cat">
-      <h3><a href="index.backup.html">QEN 코인</a></h3>
-      <ul>
-        <li><a href="index.backup.html">코인 안내</a></li>
-        <li><a href="#">공지사항</a></li>
-        <li><a href="#">자주 묻는 질문</a></li>
-      </ul>
-    </section>
-  </main>
-
-  <!-- 오른쪽 -->
-  <aside class="right">
-    <h4>지역</h4>
-    <ul>
-      <li><a href="#">오렌지카운티</a></li>
-      <li><a href="#">LA</a></li>
-      <li><a href="#">샌디에이고</a></li>
-      <li><a href="#">인랜드엠파이어</a></li>
-      <li><a href="#">샌프란시스코</a></li>
-      <li><a href="#">뉴욕</a></li>
-      <li><a href="#">애틀랜타</a></li>
-      <li><a href="#">시애틀</a></li>
-    </ul>
-    <h4>해외</h4>
-    <ul>
-      <li><a href="#">서울</a></li>
-      <li><a href="#">부산</a></li>
-      <li><a href="#">토론토</a></li>
+      <li><a href="info.html#help">help</a></li>
+      <li><a href="info.html#safety">safety tips</a></li>
+      <li><a href="info.html#terms">terms of use</a></li>
+      <li><a href="info.html#privacy">privacy policy</a></li>
+      <li><a href="info.html#contact">contact</a></li>
     </ul>
   </aside>
+
+  <!-- center -->
+  <div class="center">
+
+  <!-- top: AI -->
+  <div class="band">
+    <p class="band-title">AI</p>
+    <div class="cats">
+      <section class="cat">
+        <h3><a href="links.html?group=ai_community">AI community</a></h3>
+        <ul>
+        <li><a href="links.html?cat=ai_meetups">AI meetups</a></li>
+        <li><a href="links.html?cat=ai_events">AI events</a></li>
+        <li><a href="links.html?cat=ai_qna">Q&A</a></li>
+        <li><a href="links.html?cat=ai_prompts">prompt sharing</a></li>
+        <li><a href="links.html?cat=ai_showcase">showcase</a></li>
+        <li><a href="links.html?cat=ai_beginners">beginners</a></li>
+        <li><a href="links.html?cat=ai_debate">discussion</a></li>
+        <li><a href="links.html?cat=ai_free">general</a></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h3><a href="links.html?group=ai_tools">AI tools</a></h3>
+        <ul>
+        <li><a href="links.html?cat=ai_chat">chat assistants</a></li>
+        <li><a href="links.html?cat=ai_writing">writing</a></li>
+        <li><a href="links.html?cat=ai_translate">translation</a></li>
+        <li><a href="links.html?cat=ai_image">images</a></li>
+        <li><a href="links.html?cat=ai_video">video</a></li>
+        <li><a href="links.html?cat=ai_audio">voice & music</a></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h3><a href="links.html?group=ai_jobs">AI jobs</a></h3>
+        <ul>
+        <li><a href="links.html?cat=ai_dev">AI engineering</a></li>
+        <li><a href="links.html?cat=ai_data">data labeling</a></li>
+        <li><a href="links.html?cat=ai_prompt_work">prompt work</a></li>
+        <li><a href="links.html?cat=ai_content">content creation</a></li>
+        <li><a href="links.html?cat=ai_side">side hustles</a></li>
+        <li><a href="links.html?cat=ai_freelance">freelance</a></li>
+        <li><a href="links.html?cat=ai_parttime">part-time</a></li>
+        <li><a href="links.html?cat=ai_jobs_etc">all AI jobs</a></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h3><a href="links.html?group=ai_market">AI marketplace</a></h3>
+        <ul>
+        <li><a href="links.html?cat=ai_sell_prompts">prompts</a></li>
+        <li><a href="links.html?cat=ai_sell_art">AI art</a></li>
+        <li><a href="links.html?cat=ai_sell_music">AI music</a></li>
+        <li><a href="links.html?cat=ai_sell_templates">templates</a></li>
+        <li><a href="links.html?cat=ai_sell_ebooks">ebooks</a></li>
+        <li><a href="links.html?cat=ai_sell_courses">courses</a></li>
+        <li><a href="links.html?cat=ai_sell_gpu">computers / GPUs</a></li>
+        <li><a href="links.html?cat=ai_market_etc">everything else</a></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h3><a href="links.html?group=ai_services">AI services</a></h3>
+        <ul>
+        <li><a href="links.html?cat=ai_lessons">AI lessons</a></li>
+        <li><a href="links.html?cat=ai_web">website building</a></li>
+        <li><a href="links.html?cat=ai_video_prod">video production</a></li>
+        <li><a href="links.html?cat=ai_automation">automation</a></li>
+        <li><a href="links.html?cat=ai_translation_svc">AI translation</a></li>
+        <li><a href="links.html?cat=ai_consult">AI consulting</a></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h3><a href="links.html?group=ai_news_group">AI news</a></h3>
+        <ul>
+        <li><a href="links.html?cat=ai_news">AI news</a></li>
+        <li><a href="links.html?cat=ai_products">new products</a></li>
+        <li><a href="links.html?cat=ai_notice">site notices</a></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h3><a href="links.html?group=learn_video">learn by video</a></h3>
+        <ul>
+        <li><a href="links.html?cat=tutor_ai">AI tutors</a></li>
+        <li><a href="links.html?cat=tutor_english">English</a></li>
+        <li><a href="links.html?cat=tutor_spanish">Spanish</a></li>
+        <li><a href="links.html?cat=tutor_other">other languages</a></li>
+        <li><a href="links.html?cat=tutor_join">become a tutor</a></li>
+        </ul>
+      </section>
+    </div>
+    <aside class="right">
+      <h4>AI shortcuts</h4>
+      <ul>
+        <li><a href="https://chatgpt.com" target="_blank" rel="noopener noreferrer">ChatGPT</a></li>
+        <li><a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">Gemini</a></li>
+        <li><a href="https://claude.ai" target="_blank" rel="noopener noreferrer">Claude</a></li>
+        <li><a href="https://www.perplexity.ai" target="_blank" rel="noopener noreferrer">Perplexity</a></li>
+        <li><a href="https://www.canva.com" target="_blank" rel="noopener noreferrer">Canva</a></li>
+        <li><a href="https://www.capcut.com" target="_blank" rel="noopener noreferrer">CapCut</a></li>
+        <li><a href="https://elevenlabs.io" target="_blank" rel="noopener noreferrer">ElevenLabs</a></li>
+        <li><a href="https://suno.com" target="_blank" rel="noopener noreferrer">Suno</a></li>
+      </ul>
+      <h4>tool directories</h4>
+      <ul>
+        <li><a href="https://theresanaiforthat.com" target="_blank" rel="noopener noreferrer">There's An AI For That</a></li>
+        <li><a href="https://www.futuretools.io" target="_blank" rel="noopener noreferrer">FutureTools</a></li>
+        <li><a href="https://www.futurepedia.io" target="_blank" rel="noopener noreferrer">Futurepedia</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  <!-- bottom: everyday life -->
+  <div class="band">
+    <p class="band-title">Everyday life</p>
+    <div class="cats">
+      <section class="cat">
+        <h3><a href="links.html?group=money">save & find money</a></h3>
+        <ul>
+        <li><a href="links.html?cat=unclaimed">unclaimed money</a></li>
+        <li><a href="links.html?cat=benefits">benefits finder</a></li>
+        <li><a href="links.html?cat=free_tax">free tax filing</a></li>
+        <li><a href="links.html?cat=eitc">EITC check</a></li>
+        <li><a href="links.html?cat=bill_help">help with bills</a></li>
+        <li><a href="links.html?cat=cut_bills">cut your bills</a></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h3><a href="links.html?group=under10">everything under $10</a></h3>
+        <ul>
+        <li><a href="links.html?cat=u10_amazon">Amazon under $10</a></li>
+        <li><a href="links.html?cat=u10_kitchen">kitchen & home</a></li>
+        <li><a href="links.html?cat=u10_beauty">beauty</a></li>
+        <li><a href="links.html?cat=u10_tech">phone & tech</a></li>
+        <li><a href="links.html?cat=u10_gifts">gifts</a></li>
+        <li><a href="links.html?cat=u10_local">local, under $10</a></li>
+        <li><a href="links.html?cat=u10_ebay">eBay under $10</a></li>
+        <li><a href="links.html?cat=u10_free">free stuff</a></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h3><a href="links.html?group=community">community</a></h3>
+        <ul>
+        <li><a href="links.html?cat=meetups">groups</a></li>
+        <li><a href="links.html?cat=events">events</a></li>
+        <li><a href="links.html?cat=church">churches</a></li>
+        <li><a href="links.html?cat=volunteer">volunteers</a></li>
+        <li><a href="links.html?cat=lost_found">lost & found</a></li>
+        <li><a href="links.html?cat=local_news">local news</a></li>
+        <li><a href="links.html?cat=pets">pets</a></li>
+        <li><a href="links.html?cat=free_board">general</a></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h3><a href="links.html?group=housing">housing</a></h3>
+        <ul>
+        <li><a href="links.html?cat=rent">apartments / rent</a></li>
+        <li><a href="links.html?cat=roommates">rooms & shares</a></li>
+        <li><a href="links.html?cat=real_estate">homes for sale</a></li>
+        <li><a href="links.html?cat=commercial">office & commercial</a></li>
+        <li><a href="links.html?cat=short_term">short-term rentals</a></li>
+        <li><a href="links.html?cat=parking_storage">parking & storage</a></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h3><a href="links.html?group=jobs">jobs</a></h3>
+        <ul>
+        <li><a href="links.html?cat=office">office / admin</a></li>
+        <li><a href="links.html?cat=restaurant">food & hospitality</a></li>
+        <li><a href="links.html?cat=it_dev">software / IT</a></li>
+        <li><a href="links.html?cat=sales">sales</a></li>
+        <li><a href="links.html?cat=driving">driving & delivery</a></li>
+        <li><a href="links.html?cat=construction">construction & trades</a></li>
+        <li><a href="links.html?cat=parttime">part-time</a></li>
+        <li><a href="links.html?cat=jobs_etc">all jobs</a></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h3><a href="links.html?group=for_sale">for sale</a></h3>
+        <ul>
+        <li><a href="links.html?cat=electronics">electronics</a></li>
+        <li><a href="links.html?cat=furniture">furniture</a></li>
+        <li><a href="links.html?cat=cars">cars & trucks</a></li>
+        <li><a href="links.html?cat=clothing">clothing</a></li>
+        <li><a href="links.html?cat=baby">baby & kids</a></li>
+        <li><a href="links.html?cat=sports">sporting goods</a></li>
+        <li><a href="links.html?cat=free_stuff">free stuff</a></li>
+        <li><a href="links.html?cat=sale_etc">everything else</a></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h3><a href="links.html?group=services">services</a></h3>
+        <ul>
+        <li><a href="links.html?cat=moving">moving</a></li>
+        <li><a href="links.html?cat=cleaning">cleaning</a></li>
+        <li><a href="links.html?cat=repair">home repair</a></li>
+        <li><a href="links.html?cat=lessons">lessons & tutoring</a></li>
+        <li><a href="links.html?cat=legal_tax">legal & tax</a></li>
+        <li><a href="links.html?cat=beauty">beauty</a></li>
+        </ul>
+      </section>
+      <section class="cat">
+        <h3><a href="links.html?group=qen">QEN coin</a></h3>
+        <ul>
+        <li><a href="index.backup.html">about QEN</a></li>
+        <li><a href="links.html?cat=coin_notice">notices</a></li>
+        <li><a href="links.html?cat=coin_faq">FAQ</a></li>
+        </ul>
+      </section>
+    </div>
+    <aside class="right">
+      <h4>US cities</h4>
+      <ul>
+        <li><a href="index.html?region=nyc" data-region="nyc">New York</a></li>
+        <li><a href="index.html?region=la" data-region="la">Los Angeles</a></li>
+        <li><a href="index.html?region=chi" data-region="chi">Chicago</a></li>
+        <li><a href="index.html?region=hou" data-region="hou">Houston</a></li>
+        <li><a href="index.html?region=phx" data-region="phx">Phoenix</a></li>
+        <li><a href="index.html?region=phl" data-region="phl">Philadelphia</a></li>
+        <li><a href="index.html?region=dal" data-region="dal">Dallas</a></li>
+        <li><a href="index.html?region=sd" data-region="sd">San Diego</a></li>
+        <li><a href="index.html?region=sf" data-region="sf">SF Bay Area</a></li>
+        <li><a href="index.html?region=sea" data-region="sea">Seattle</a></li>
+        <li><a href="index.html?region=atl" data-region="atl">Atlanta</a></li>
+        <li><a href="index.html?region=mia" data-region="mia">Miami</a></li>
+        <li><a href="index.html?region=bos" data-region="bos">Boston</a></li>
+        <li><a href="index.html?region=dc" data-region="dc">Washington, DC</a></li>
+        <li><a href="index.html?region=den" data-region="den">Denver</a></li>
+        <li><a href="index.html?region=lv" data-region="lv">Las Vegas</a></li>
+        <li><a href="index.html?region=oc" data-region="oc">Orange County</a></li>
+        <li><a href="index.html?region=ie" data-region="ie">Inland Empire</a></li>
+      </ul>
+    </aside>
+  </div>
+
+  </div>
 
 </div>
 
 <footer>
   © 2026 QEN.US
+  <a href="info.html#help">help</a><a href="info.html#safety">safety</a><a href="info.html#terms">terms</a><a href="info.html#privacy">privacy</a><a href="info.html#contact">contact</a>
 </footer>
 
+<script>
+  // event calendar: this week + 3 weeks
+  (function () {
+    const t = document.getElementById("cal");
+    const now = new Date();
+    const start = new Date(now); start.setDate(now.getDate() - now.getDay());
+    let html = "<caption>event calendar</caption><tr>" + ["S","M","T","W","T","F","S"].map(d => "<th>" + d + "</th>").join("") + "</tr>";
+    for (let w = 0; w < 4; w++) {
+      html += "<tr>";
+      for (let d = 0; d < 7; d++) {
+        const day = new Date(start); day.setDate(start.getDate() + w * 7 + d);
+        const isToday = day.toDateString() === now.toDateString();
+        html += '<td' + (isToday ? ' class="today"' : '') + '><a href="links.html?cat=events">' + day.getDate() + "</a></td>";
+      }
+      html += "</tr>";
+    }
+    t.innerHTML = html;
+  })();
+</script>
+
+<script type="module">
+  import { REGIONS } from "./labels.js";
+  import { linksFor, isExternal, getRegion, setRegion } from "./links.js";
+
+  // remember the city
+  const qp = new URLSearchParams(location.search);
+  if (qp.get("region")) { setRegion(qp.get("region")); history.replaceState(null, "", "index.html"); }
+  const region = getRegion();
+  document.getElementById("regionNow").textContent = "city: " + REGIONS[region];
+  document.querySelectorAll("[data-region]").forEach(a => a.classList.toggle("on", a.dataset.region === region));
+
+  // each menu word opens its best site directly, in a new tab
+  document.querySelectorAll('a[href^="links.html?cat="]').forEach(a => {
+    const cat = new URLSearchParams(a.getAttribute("href").split("?")[1]).get("cat");
+    const first = linksFor(cat, region)[0];
+    if (!first) return;
+    a.href = first.url;
+    if (isExternal(first.url)) { a.target = "_blank"; a.rel = "noopener noreferrer"; a.title = first.name + " — " + first.note; }
+  });
+</script>
+
+<script type="module">
+  import { auth } from "./auth.js";
+  import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+
+  const box = document.getElementById("account");
+  const loggedOut = box.innerHTML;
+  onAuthStateChanged(auth, (user) => {
+    if (user) {
+      box.innerHTML = "";
+      const who = document.createElement("span");
+      who.textContent = user.displayName || user.email;
+      const sep = document.createElement("span");
+      sep.className = "sep"; sep.textContent = "|";
+      const out = document.createElement("a");
+      out.href = "#"; out.textContent = "log out";
+      out.onclick = (ev) => { ev.preventDefault(); signOut(auth); };
+      box.append(who, sep, out);
+    } else {
+      box.innerHTML = loggedOut;
+    }
+  });
+</script>
 </body>
 </html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QEN.US - 게시글 올리기</title>
+<link rel="stylesheet" href="board.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="crumb"><a class="logo" href="index.html">QEN.US</a> <span id="crumb"></span></div>
+    <div class="acct" id="acct"></div>
+  </div>
+
+  <h1 id="title"></h1>
+  <p class="note hidden" id="needLogin"></p>
+
+  <form id="form" class="hidden">
+    <label for="cat" id="lCat"></label>
+    <select id="cat" required></select>
+    <label for="region" id="lRegion"></label>
+    <select id="region" required></select>
+    <label for="ptitle" id="lTitle"></label>
+    <input id="ptitle" type="text" maxlength="80" required>
+    <label for="body" id="lBody"></label>
+    <textarea id="body" maxlength="2000" required></textarea>
+    <div class="count"><span id="n">0</span> / 2000</div>
+    <label for="contact" id="lContact"></label>
+    <input id="contact" type="text" maxlength="100">
+    <button class="btn" type="submit" id="submit"></button>
+  </form>
+  <p class="msg" id="msg"></p>
+</div>
+<footer>© 2026 QEN.US</footer>
+
+<script type="module">
+  import { addPost } from "./db.js";
+  import { GROUPS, CATS, REGIONS, UI } from "./labels.js";
+  import { $, params, accountBar, setMsg } from "./common.js";
+
+  $("title").textContent = UI.post;
+  $("crumb").textContent = "> " + UI.post;
+  $("lCat").textContent = UI.category;
+  $("lRegion").textContent = UI.region;
+  $("lTitle").textContent = UI.title;
+  $("lBody").textContent = UI.body;
+  $("lContact").textContent = UI.contact;
+  $("submit").textContent = UI.submit;
+
+  // 카테고리 선택: 그룹별로 묶어서
+  $("cat").add(new Option(UI.choose, ""));
+  for (const [gk, g] of Object.entries(GROUPS)) {
+    const og = document.createElement("optgroup"); og.label = g.label;
+    for (const ck of g.cats) og.append(new Option(CATS[ck].label, ck));
+    $("cat").append(og);
+  }
+  $("region").add(new Option(UI.choose, ""));
+  for (const [k, l] of Object.entries(REGIONS)) $("region").add(new Option(l, k));
+  if (CATS[params.get("cat")]) $("cat").value = params.get("cat");
+  if (REGIONS[params.get("region")]) $("region").value = params.get("region");
+
+  $("body").oninput = () => { $("n").textContent = $("body").value.length; };
+
+  let me = null;
+  accountBar((user) => {
+    me = user;
+    $("form").classList.toggle("hidden", !user);
+    $("needLogin").classList.toggle("hidden", !!user);
+    if (!user) {
+      $("needLogin").textContent = "";
+      const a = document.createElement("a"); a.href = "login.html"; a.textContent = UI.login;
+      $("needLogin").append(UI.needLogin + " ", a);
+    }
+  });
+
+  $("form").onsubmit = async (ev) => {
+    ev.preventDefault();
+    const p = {
+      cat: $("cat").value,
+      region: $("region").value,
+      title: $("ptitle").value.trim(),
+      body: $("body").value.trim(),
+      contact: $("contact").value.trim()
+    };
+    if (!CATS[p.cat] || !REGIONS[p.region] || !p.title || !p.body) { setMsg($("msg"), UI.required); return; }
+    $("submit").disabled = true;
+    try {
+      const id = await addPost(me, p);
+      location.href = "view.html?id=" + encodeURIComponent(id);
+    } catch (e) {
+      setMsg($("msg"), UI.error + (e.code || e.message));
+      $("submit").disabled = false;
+    }
+  };
+</script>
+</body>
+</html>

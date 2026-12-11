@@ -1,0 +1,610 @@
+// QEN.US labels — menu names shown on screen. Keys stay the same; only the labels change.
+export const GROUPS = {
+ "ai_community": {
+  "label": "AI community",
+  "band": "ai",
+  "cats": [
+   "ai_meetups",
+   "ai_events",
+   "ai_qna",
+   "ai_prompts",
+   "ai_showcase",
+   "ai_beginners",
+   "ai_debate",
+   "ai_free"
+  ]
+ },
+ "ai_tools": {
+  "label": "AI tools",
+  "band": "ai",
+  "cats": [
+   "ai_chat",
+   "ai_writing",
+   "ai_translate",
+   "ai_image",
+   "ai_video",
+   "ai_audio"
+  ]
+ },
+ "ai_jobs": {
+  "label": "AI jobs",
+  "band": "ai",
+  "cats": [
+   "ai_dev",
+   "ai_data",
+   "ai_prompt_work",
+   "ai_content",
+   "ai_side",
+   "ai_freelance",
+   "ai_parttime",
+   "ai_jobs_etc"
+  ]
+ },
+ "ai_market": {
+  "label": "AI marketplace",
+  "band": "ai",
+  "cats": [
+   "ai_sell_prompts",
+   "ai_sell_art",
+   "ai_sell_music",
+   "ai_sell_templates",
+   "ai_sell_ebooks",
+   "ai_sell_courses",
+   "ai_sell_gpu",
+   "ai_market_etc"
+  ]
+ },
+ "ai_services": {
+  "label": "AI services",
+  "band": "ai",
+  "cats": [
+   "ai_lessons",
+   "ai_web",
+   "ai_video_prod",
+   "ai_automation",
+   "ai_translation_svc",
+   "ai_consult"
+  ]
+ },
+ "ai_news_group": {
+  "label": "AI news",
+  "band": "ai",
+  "cats": [
+   "ai_news",
+   "ai_products",
+   "ai_notice"
+  ]
+ },
+ "learn_video": {
+  "label": "learn by video",
+  "band": "ai",
+  "cats": [
+   "tutor_ai",
+   "tutor_english",
+   "tutor_spanish",
+   "tutor_other",
+   "tutor_join"
+  ]
+ },
+ "money": {
+  "label": "save & find money",
+  "band": "life",
+  "cats": [
+   "unclaimed",
+   "benefits",
+   "free_tax",
+   "eitc",
+   "bill_help",
+   "cut_bills"
+  ]
+ },
+ "under10": {
+  "label": "everything under $10",
+  "band": "life",
+  "cats": [
+   "u10_amazon",
+   "u10_kitchen",
+   "u10_beauty",
+   "u10_tech",
+   "u10_gifts",
+   "u10_local",
+   "u10_ebay",
+   "u10_free"
+  ]
+ },
+ "community": {
+  "label": "community",
+  "band": "life",
+  "cats": [
+   "meetups",
+   "events",
+   "church",
+   "volunteer",
+   "lost_found",
+   "local_news",
+   "pets",
+   "free_board"
+  ]
+ },
+ "housing": {
+  "label": "housing",
+  "band": "life",
+  "cats": [
+   "rent",
+   "roommates",
+   "real_estate",
+   "commercial",
+   "short_term",
+   "parking_storage"
+  ]
+ },
+ "jobs": {
+  "label": "jobs",
+  "band": "life",
+  "cats": [
+   "office",
+   "restaurant",
+   "it_dev",
+   "sales",
+   "driving",
+   "construction",
+   "parttime",
+   "jobs_etc"
+  ]
+ },
+ "for_sale": {
+  "label": "for sale",
+  "band": "life",
+  "cats": [
+   "electronics",
+   "furniture",
+   "cars",
+   "clothing",
+   "baby",
+   "sports",
+   "free_stuff",
+   "sale_etc"
+  ]
+ },
+ "services": {
+  "label": "services",
+  "band": "life",
+  "cats": [
+   "moving",
+   "cleaning",
+   "repair",
+   "lessons",
+   "legal_tax",
+   "beauty"
+  ]
+ },
+ "qen": {
+  "label": "QEN coin",
+  "band": "life",
+  "cats": [
+   "coin_info",
+   "coin_notice",
+   "coin_faq"
+  ]
+ }
+};
+export const CATS = {
+ "ai_meetups": {
+  "label": "AI meetups",
+  "group": "ai_community"
+ },
+ "ai_events": {
+  "label": "AI events",
+  "group": "ai_community"
+ },
+ "ai_qna": {
+  "label": "Q&A",
+  "group": "ai_community"
+ },
+ "ai_prompts": {
+  "label": "prompt sharing",
+  "group": "ai_community"
+ },
+ "ai_showcase": {
+  "label": "showcase",
+  "group": "ai_community"
+ },
+ "ai_beginners": {
+  "label": "beginners",
+  "group": "ai_community"
+ },
+ "ai_debate": {
+  "label": "discussion",
+  "group": "ai_community"
+ },
+ "ai_free": {
+  "label": "general",
+  "group": "ai_community"
+ },
+ "ai_chat": {
+  "label": "chat assistants",
+  "group": "ai_tools"
+ },
+ "ai_writing": {
+  "label": "writing",
+  "group": "ai_tools"
+ },
+ "ai_translate": {
+  "label": "translation",
+  "group": "ai_tools"
+ },
+ "ai_image": {
+  "label": "images",
+  "group": "ai_tools"
+ },
+ "ai_video": {
+  "label": "video",
+  "group": "ai_tools"
+ },
+ "ai_audio": {
+  "label": "voice & music",
+  "group": "ai_tools"
+ },
+ "ai_dev": {
+  "label": "AI engineering",
+  "group": "ai_jobs"
+ },
+ "ai_data": {
+  "label": "data labeling",
+  "group": "ai_jobs"
+ },
+ "ai_prompt_work": {
+  "label": "prompt work",
+  "group": "ai_jobs"
+ },
+ "ai_content": {
+  "label": "content creation",
+  "group": "ai_jobs"
+ },
+ "ai_side": {
+  "label": "side hustles",
+  "group": "ai_jobs"
+ },
+ "ai_freelance": {
+  "label": "freelance",
+  "group": "ai_jobs"
+ },
+ "ai_parttime": {
+  "label": "part-time",
+  "group": "ai_jobs"
+ },
+ "ai_jobs_etc": {
+  "label": "all AI jobs",
+  "group": "ai_jobs"
+ },
+ "ai_sell_prompts": {
+  "label": "prompts",
+  "group": "ai_market"
+ },
+ "ai_sell_art": {
+  "label": "AI art",
+  "group": "ai_market"
+ },
+ "ai_sell_music": {
+  "label": "AI music",
+  "group": "ai_market"
+ },
+ "ai_sell_templates": {
+  "label": "templates",
+  "group": "ai_market"
+ },
+ "ai_sell_ebooks": {
+  "label": "ebooks",
+  "group": "ai_market"
+ },
+ "ai_sell_courses": {
+  "label": "courses",
+  "group": "ai_market"
+ },
+ "ai_sell_gpu": {
+  "label": "computers / GPUs",
+  "group": "ai_market"
+ },
+ "ai_market_etc": {
+  "label": "everything else",
+  "group": "ai_market"
+ },
+ "ai_lessons": {
+  "label": "AI lessons",
+  "group": "ai_services"
+ },
+ "ai_web": {
+  "label": "website building",
+  "group": "ai_services"
+ },
+ "ai_video_prod": {
+  "label": "video production",
+  "group": "ai_services"
+ },
+ "ai_automation": {
+  "label": "automation",
+  "group": "ai_services"
+ },
+ "ai_translation_svc": {
+  "label": "AI translation",
+  "group": "ai_services"
+ },
+ "ai_consult": {
+  "label": "AI consulting",
+  "group": "ai_services"
+ },
+ "ai_news": {
+  "label": "AI news",
+  "group": "ai_news_group"
+ },
+ "ai_products": {
+  "label": "new products",
+  "group": "ai_news_group"
+ },
+ "ai_notice": {
+  "label": "site notices",
+  "group": "ai_news_group"
+ },
+ "tutor_ai": {
+  "label": "AI tutors",
+  "group": "learn_video"
+ },
+ "tutor_english": {
+  "label": "English",
+  "group": "learn_video"
+ },
+ "tutor_spanish": {
+  "label": "Spanish",
+  "group": "learn_video"
+ },
+ "tutor_other": {
+  "label": "other languages",
+  "group": "learn_video"
+ },
+ "tutor_join": {
+  "label": "become a tutor",
+  "group": "learn_video"
+ },
+ "unclaimed": {
+  "label": "unclaimed money",
+  "group": "money"
+ },
+ "benefits": {
+  "label": "benefits finder",
+  "group": "money"
+ },
+ "free_tax": {
+  "label": "free tax filing",
+  "group": "money"
+ },
+ "eitc": {
+  "label": "EITC check",
+  "group": "money"
+ },
+ "bill_help": {
+  "label": "help with bills",
+  "group": "money"
+ },
+ "cut_bills": {
+  "label": "cut your bills",
+  "group": "money"
+ },
+ "u10_amazon": {
+  "label": "Amazon under $10",
+  "group": "under10"
+ },
+ "u10_kitchen": {
+  "label": "kitchen & home",
+  "group": "under10"
+ },
+ "u10_beauty": {
+  "label": "beauty",
+  "group": "under10"
+ },
+ "u10_tech": {
+  "label": "phone & tech",
+  "group": "under10"
+ },
+ "u10_gifts": {
+  "label": "gifts",
+  "group": "under10"
+ },
+ "u10_local": {
+  "label": "local, under $10",
+  "group": "under10"
+ },
+ "u10_ebay": {
+  "label": "eBay under $10",
+  "group": "under10"
+ },
+ "u10_free": {
+  "label": "free stuff",
+  "group": "under10"
+ },
+ "meetups": {
+  "label": "groups",
+  "group": "community"
+ },
+ "events": {
+  "label": "events",
+  "group": "community"
+ },
+ "church": {
+  "label": "churches",
+  "group": "community"
+ },
+ "volunteer": {
+  "label": "volunteers",
+  "group": "community"
+ },
+ "lost_found": {
+  "label": "lost & found",
+  "group": "community"
+ },
+ "local_news": {
+  "label": "local news",
+  "group": "community"
+ },
+ "pets": {
+  "label": "pets",
+  "group": "community"
+ },
+ "free_board": {
+  "label": "general",
+  "group": "community"
+ },
+ "rent": {
+  "label": "apartments / rent",
+  "group": "housing"
+ },
+ "roommates": {
+  "label": "rooms & shares",
+  "group": "housing"
+ },
+ "real_estate": {
+  "label": "homes for sale",
+  "group": "housing"
+ },
+ "commercial": {
+  "label": "office & commercial",
+  "group": "housing"
+ },
+ "short_term": {
+  "label": "short-term rentals",
+  "group": "housing"
+ },
+ "parking_storage": {
+  "label": "parking & storage",
+  "group": "housing"
+ },
+ "office": {
+  "label": "office / admin",
+  "group": "jobs"
+ },
+ "restaurant": {
+  "label": "food & hospitality",
+  "group": "jobs"
+ },
+ "it_dev": {
+  "label": "software / IT",
+  "group": "jobs"
+ },
+ "sales": {
+  "label": "sales",
+  "group": "jobs"
+ },
+ "driving": {
+  "label": "driving & delivery",
+  "group": "jobs"
+ },
+ "construction": {
+  "label": "construction & trades",
+  "group": "jobs"
+ },
+ "parttime": {
+  "label": "part-time",
+  "group": "jobs"
+ },
+ "jobs_etc": {
+  "label": "all jobs",
+  "group": "jobs"
+ },
+ "electronics": {
+  "label": "electronics",
+  "group": "for_sale"
+ },
+ "furniture": {
+  "label": "furniture",
+  "group": "for_sale"
+ },
+ "cars": {
+  "label": "cars & trucks",
+  "group": "for_sale"
+ },
+ "clothing": {
+  "label": "clothing",
+  "group": "for_sale"
+ },
+ "baby": {
+  "label": "baby & kids",
+  "group": "for_sale"
+ },
+ "sports": {
+  "label": "sporting goods",
+  "group": "for_sale"
+ },
+ "free_stuff": {
+  "label": "free stuff",
+  "group": "for_sale"
+ },
+ "sale_etc": {
+  "label": "everything else",
+  "group": "for_sale"
+ },
+ "moving": {
+  "label": "moving",
+  "group": "services"
+ },
+ "cleaning": {
+  "label": "cleaning",
+  "group": "services"
+ },
+ "repair": {
+  "label": "home repair",
+  "group": "services"
+ },
+ "lessons": {
+  "label": "lessons & tutoring",
+  "group": "services"
+ },
+ "legal_tax": {
+  "label": "legal & tax",
+  "group": "services"
+ },
+ "beauty": {
+  "label": "beauty",
+  "group": "services"
+ },
+ "coin_info": {
+  "label": "about QEN",
+  "group": "qen"
+ },
+ "coin_notice": {
+  "label": "notices",
+  "group": "qen"
+ },
+ "coin_faq": {
+  "label": "FAQ",
+  "group": "qen"
+ }
+};
+export const REGIONS = {
+ "nyc": "New York",
+ "la": "Los Angeles",
+ "chi": "Chicago",
+ "hou": "Houston",
+ "phx": "Phoenix",
+ "phl": "Philadelphia",
+ "dal": "Dallas",
+ "sd": "San Diego",
+ "sf": "SF Bay Area",
+ "sea": "Seattle",
+ "atl": "Atlanta",
+ "mia": "Miami",
+ "bos": "Boston",
+ "dc": "Washington, DC",
+ "den": "Denver",
+ "lv": "Las Vegas",
+ "oc": "Orange County",
+ "ie": "Inland Empire"
+};
+export const UI = {
+ "site": "QEN.US",
+ "login": "log in",
+ "signup": "sign up",
+ "logout": "log out",
+ "sir": "",
+ "search": "search QEN.US",
+ "region": "city"
+};
+export const dateText = (d) => d.toLocaleDateString("en-US", { month: "short", day: "numeric" });

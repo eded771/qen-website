@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QEN.US — Learn AI and languages 1:1 over Zoom</title>
+<meta name="description" content="Book 1:1 video lessons over Zoom: learn AI for work and everyday life, or learn English, Spanish and other languages with a tutor.">
+<link rel="stylesheet" href="board.css">
+<style>
+  .sec { margin-bottom: 20px; max-width: 760px; }
+  .sec h2 { margin: 0 0 6px; padding: 2px 6px; font-size: 14px; background: #eee; border: 1px solid #ddd; }
+  .tutor { padding: 6px 0 8px; border-bottom: 1px dotted #ddd; line-height: 1.5; }
+  .tutor .name { font-weight: bold; }
+  .tutor .meta { color: #555; font-size: 13px; }
+  .tutor .book { font-weight: bold; }
+  .open { color: #666; font-size: 13px; padding: 6px 0; }
+  .gate { background: #fffbe6; border: 1px solid #e8d98a; padding: 6px 8px; max-width: 760px; margin: 0 0 14px; font-size: 14px; }
+  .members-only { display: none; }
+  body.member .members-only { display: inline; }
+  body.member li.members-only { display: list-item; }
+  body.member .guest-only { display: none; }
+  .lead { max-width: 760px; line-height: 1.55; margin: 0 0 14px; }
+  ol { max-width: 760px; line-height: 1.6; padding-left: 20px; }
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1960831233821388" crossorigin="anonymous"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="crumb"><a class="logo" href="index.html">QEN.US</a> &gt; learn by video</div>
+    <div class="acct"><span id="who"></span><a href="ai.html">AI tools</a> | <a href="info.html#help">help</a></div>
+  </div>
+
+  <h1>Learn 1:1 over Zoom</h1>
+  <p class="lead">Pick a tutor, book a time, and meet on Zoom. Tutors set their own prices and schedules; you pay the tutor through their booking link.</p>
+
+  <p class="gate guest-only">Anyone can browse tutors. To book a lesson or list yourself as a tutor, <a class="login-link" href="login.html">log in</a> or <a class="login-link signup" href="login.html#signup">sign up free</a>.</p>
+
+  <!-- To add a tutor: put the booking link inside <span class="members-only"> so only members see it. -->
+  <!-- To add a tutor: copy one <div class="tutor"> block into the right section and fill it in. -->
+
+  <section class="sec" id="ai">
+    <h2>AI tutors</h2>
+    <div class="tutor">
+      <span class="name">QEN.US founder</span> — AI for work and everyday life, automation for beginners<br>
+      <span class="meta">30 or 60 min · Zoom · price on booking page</span><br>
+      <span class="book members-only">Booking opens soon</span>
+      <span class="book guest-only"><a class="login-link" href="login.html">Log in to book</a></span>
+    </div>
+  </section>
+
+  <section class="sec" id="english">
+    <h2>English</h2>
+    <p class="open">No QEN.US tutors yet. Meanwhile: <a href="https://www.italki.com/en/teachers/english" target="_blank" rel="noopener noreferrer">italki English tutors</a> · <a href="https://preply.com/en/online/english-tutors" target="_blank" rel="noopener noreferrer">Preply English tutors</a></p>
+  </section>
+
+  <section class="sec" id="spanish">
+    <h2>Spanish</h2>
+    <p class="open">No QEN.US tutors yet. Meanwhile: <a href="https://www.italki.com/en/teachers/spanish" target="_blank" rel="noopener noreferrer">italki Spanish tutors</a> · <a href="https://preply.com/en/online/spanish-tutors" target="_blank" rel="noopener noreferrer">Preply Spanish tutors</a></p>
+  </section>
+
+  <section class="sec" id="other">
+    <h2>Other languages</h2>
+    <p class="open">No QEN.US tutors yet. Meanwhile: <a href="https://www.italki.com/" target="_blank" rel="noopener noreferrer">italki</a> · <a href="https://preply.com/" target="_blank" rel="noopener noreferrer">Preply</a></p>
+  </section>
+
+  <section class="sec" id="join">
+    <h2>Become a tutor</h2>
+    <ol>
+      <li>You teach AI skills or a language, 1:1 over Zoom.</li>
+      <li>You have a booking link (for example Calendly) where students pick a time and pay you.</li>
+      <li class="guest-only"><a class="login-link" href="login.html#signup">Sign up free</a> to see how to apply.</li>
+      <li class="members-only">Send us your name, what you teach, lesson length, price and booking link via <a href="info.html#contact">contact</a>.</li>
+      <li class="members-only">We list you here as plain text with your booking link. Listing fee: monthly, details on request.</li>
+    </ol>
+  </section>
+
+  <p class="note">Lessons, payments and refunds are between the tutor and the student. QEN.US lists tutors and is not a party to the lesson or the payment. Some outside links may be affiliate links.</p>
+</div>
+<footer>© 2026 QEN.US · <a href="info.html">help & terms</a></footer>
+<script type="module">
+  import { auth } from "./auth.js";
+  import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+  // send guests to log in, then bring them back here
+  const back = encodeURIComponent("tutors.html" + location.hash);
+  document.querySelectorAll(".login-link").forEach(a => {
+    a.href = "login.html?next=" + back + (a.classList.contains("signup") || a.href.endsWith("#signup") ? "#signup" : "");
+  });
+  onAuthStateChanged(auth, (user) => {
+    document.body.classList.toggle("member", !!user);
+    const who = document.getElementById("who");
+    if (user) {
+      who.innerHTML = "";
+      who.append((user.displayName || user.email) + " | ");
+      const out = document.createElement("a"); out.href = "#"; out.textContent = "log out";
+      out.onclick = (e) => { e.preventDefault(); signOut(auth); };
+      who.append(out, " | ");
+    } else { who.textContent = ""; }
+  });
+</script>
+</body>
+</html>

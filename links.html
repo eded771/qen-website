@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QEN.US — links</title>
+<link rel="stylesheet" href="board.css">
+<style>
+  .sec { margin-bottom: 18px; max-width: 760px; }
+  .sec h2 { margin: 0 0 4px; padding: 2px 6px; font-size: 14px; background: #eee; border: 1px solid #ddd; }
+  .sec ul { list-style: none; padding: 0; margin: 0; }
+  .sec li { padding: 3px 0; font-size: 14px; line-height: 1.45; }
+  .sec li span { color: #555; font-size: 13px; }
+  .sec li .dom { color: #888; font-size: 12px; }
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1960831233821388" crossorigin="anonymous"></script>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="crumb"><a class="logo" href="index.html">QEN.US</a> <span id="crumb"></span></div>
+    <div class="acct">city: <select id="region"></select></div>
+  </div>
+  <h1 id="title"></h1>
+  <div id="list"></div>
+  <p class="note" id="note"></p>
+</div>
+<footer>© 2026 QEN.US · <a href="info.html">help</a></footer>
+
+<script type="module">
+  import { GROUPS, CATS, REGIONS } from "./labels.js";
+  import { linksFor, isExternal, getRegion, setRegion } from "./links.js";
+
+  const params = new URLSearchParams(location.search);
+  if (params.get("region")) setRegion(params.get("region"));
+  const region = getRegion();
+  const cat = params.get("cat"), group = params.get("group");
+  const q = (params.get("q") || "").trim().toLowerCase();
+
+  const sel = document.getElementById("region");
+  for (const [k, l] of Object.entries(REGIONS)) sel.add(new Option(l, k, false, k === region));
+  sel.onchange = () => { setRegion(sel.value); location.reload(); };
+
+  let cats = [], heading = "";
+  if (CATS[cat]) { cats = [cat]; heading = GROUPS[CATS[cat].group].label + " › " + CATS[cat].label; }
+  else if (GROUPS[group]) { cats = GROUPS[group].cats; heading = GROUPS[group].label; }
+  else if (q) {
+    cats = Object.keys(CATS).filter(c =>
+      (GROUPS[CATS[c].group].label + " " + CATS[c].label).toLowerCase().includes(q) ||
+      linksFor(c, region).some(l => (l.name + " " + l.note).toLowerCase().includes(q)));
+    heading = cats.length + " results for \"" + params.get("q").trim() + "\"";
+  }
+  else { location.replace("index.html"); }
+
+  document.getElementById("title").textContent = heading + " · " + REGIONS[region];
+  document.getElementById("crumb").textContent = "> " + heading;
+  document.title = "QEN.US — " + heading;
+
+  if (q && !cats.length) {
+    const p = document.createElement("p"); p.className = "note";
+    const a = document.createElement("a"); a.href = "https://www.google.com/search?q=" + encodeURIComponent(params.get("q") + " " + REGIONS[region]);
+    a.target = "_blank"; a.rel = "noopener noreferrer"; a.textContent = "search Google instead";
+    p.append("Nothing on QEN.US matches. ", a);
+    document.getElementById("list").append(p);
+  }
+  let affiliate = false;
+  const box = document.getElementById("list");
+  for (const c of cats) {
+    const sec = document.createElement("section"); sec.className = "sec";
+    const h = document.createElement("h2"); h.textContent = CATS[c].label;
+    const ul = document.createElement("ul");
+    for (const l of linksFor(c, region)) {
+      const li = document.createElement("li");
+      const a = document.createElement("a"); a.href = l.url; a.textContent = l.name;
+      if (isExternal(l.url)) { a.target = "_blank"; a.rel = "noopener noreferrer"; }
+      const s = document.createElement("span"); s.textContent = " — " + l.note + " ";
+      li.append(a, s);
+      if (isExternal(l.url)) { const d = document.createElement("span"); d.className = "dom"; d.textContent = new URL(l.url).hostname.replace(/^www\./, ""); li.append(d); }
+      if (l.url.includes("amazon.com")) affiliate = true;
+      ul.append(li);
+    }
+    sec.append(h, ul); box.append(sec);
+  }
+  document.getElementById("note").textContent =
+    "Outside sites open in a new tab. QEN.US is not affiliated with them unless noted." +
+    (affiliate ? " Amazon links are affiliate links: QEN.US may earn a commission at no extra cost to you." : "");
+</script>
+</body>
+</html>

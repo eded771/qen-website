@@ -1,0 +1,32 @@
+rules_version = '2';
+// QEN.US Firestore 보안 규칙 — Firebase 콘솔 > Firestore Database > 규칙(Rules)에 그대로 붙여 넣고 '게시'를 누르세요.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    match /posts/{postId} {
+      // 누구나 읽기
+      allow read: if true;
+
+      // 로그인한 회원만 글쓰기, 정해진 칸과 글자 수만 허용
+      allow create: if request.auth != null
+        && request.resource.data.keys().hasOnly(['cat','region','title','body','contact','uid','name','createdAt'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.cat in ['ai_meetups', 'ai_events', 'ai_qna', 'ai_prompts', 'ai_showcase', 'ai_beginners', 'ai_debate', 'ai_free', 'ai_chat', 'ai_writing', 'ai_translate', 'ai_image', 'ai_video', 'ai_audio', 'ai_dev', 'ai_data', 'ai_prompt_work', 'ai_content', 'ai_side', 'ai_freelance', 'ai_parttime', 'ai_jobs_etc', 'ai_sell_prompts', 'ai_sell_art', 'ai_sell_music', 'ai_sell_templates', 'ai_sell_ebooks', 'ai_sell_courses', 'ai_sell_gpu', 'ai_market_etc', 'ai_lessons', 'ai_web', 'ai_video_prod', 'ai_automation', 'ai_translation_svc', 'ai_consult', 'ai_news', 'ai_products', 'ai_notice', 'meetups', 'events', 'church', 'volunteer', 'lost_found', 'local_news', 'pets', 'free_board', 'rent', 'roommates', 'real_estate', 'commercial', 'short_term', 'parking_storage', 'office', 'restaurant', 'it_dev', 'sales', 'driving', 'construction', 'parttime', 'jobs_etc', 'electronics', 'furniture', 'cars', 'clothing', 'baby', 'sports', 'free_stuff', 'sale_etc', 'moving', 'cleaning', 'repair', 'lessons', 'legal_tax', 'beauty', 'coin_info', 'coin_notice', 'coin_faq']
+        && request.resource.data.region in ['oc', 'la', 'sd', 'ie', 'sf', 'ny', 'atl', 'sea', 'seoul', 'busan', 'toronto']
+        && request.resource.data.title is string && request.resource.data.title.size() > 0 && request.resource.data.title.size() <= 80
+        && request.resource.data.body is string && request.resource.data.body.size() > 0 && request.resource.data.body.size() <= 2000
+        && request.resource.data.contact is string && request.resource.data.contact.size() <= 100
+        && request.resource.data.name is string && request.resource.data.name.size() <= 60
+        && request.resource.data.createdAt == request.time;
+
+      // 고치기는 막고, 삭제는 글쓴이만
+      allow update: if false;
+      allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
+    }
+
+    // 그 밖의 모든 것은 막기
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

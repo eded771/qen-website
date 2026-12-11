@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QEN.US — Free help phone book for seniors and families</title>
+<meta name="claude:search" content="A large-print phone book page listing free public help lines for older adults and families in the 10 largest U.S. cities. Pick a city to see green Call buttons for senior help, free meals, Medicare counseling, legal aid, abuse and scam reporting, veterans and jobs, each with its source and check date. Similar to a community resource directory or 211 guide.">
+<meta name="description" content="Free public help numbers in the 10 largest U.S. cities: senior help, free meals, Medicare counseling, legal aid, scam help, veterans and jobs. Tap to call.">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Arial, sans-serif; font-size: 18px; line-height: 1.5; color: #111; background: #fff; }
+  a { color: #0645ad; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 12px 16px 40px; }
+  .top { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; border-bottom: 2px solid #ddd; padding-bottom: 8px; }
+  .logo { font-size: 26px; font-weight: bold; color: #551a8b; text-decoration: none; }
+  h1 { font-size: 26px; margin: 14px 0 6px; }
+  .lead { margin: 0 0 14px; }
+  .pick { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 10px 0 18px; }
+  .pick select { font-size: 20px; padding: 8px 10px; border: 2px solid #555; border-radius: 6px; }
+  .tools button { font-size: 17px; padding: 8px 14px; border: 2px solid #555; background: #fff; border-radius: 6px; cursor: pointer; }
+  .emerg { background: #fff3f3; border: 2px solid #c00; border-radius: 8px; padding: 10px 14px; margin-bottom: 18px; }
+  h2 { font-size: 22px; margin: 24px 0 8px; padding-bottom: 4px; border-bottom: 1px solid #ccc; }
+  .card { border: 1px solid #bbb; border-radius: 8px; padding: 12px 14px; margin: 10px 0; }
+  .name { font-size: 20px; font-weight: bold; }
+  .what { margin: 4px 0; }
+  .hours { color: #333; font-size: 16px; }
+  .phone { font-size: 26px; font-weight: bold; letter-spacing: .5px; margin-top: 6px; }
+  .call { display: inline-block; margin-top: 8px; font-size: 22px; font-weight: bold; color: #fff; background: #0a6b2e; padding: 10px 18px; border-radius: 8px; text-decoration: none; }
+  .web { margin-left: 12px; font-size: 16px; }
+  .src { font-size: 13px; color: #555; margin-top: 6px; }
+  .note { background: #f4f4f4; border-radius: 8px; padding: 10px 14px; margin-top: 22px; font-size: 16px; }
+  footer { text-align: center; color: #555; font-size: 14px; margin-top: 30px; }
+  @media print { .pick, .tools, .web, footer, .top a.back { display: none; } .call { color: #000; background: none; padding: 0; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="logo" href="index.html">QEN.US</a>
+    <a class="back" href="index.html">back to home</a>
+  </div>
+
+  <h1>Free help phone book</h1>
+  <p class="lead">Public and nonprofit help lines for older adults and families. All free to call. Pick your city, then tap a green button to call.</p>
+
+  <div class="pick">
+    <label for="city"><b>Your city:</b></label>
+    <select id="city"></select>
+    <span class="tools">
+      <button id="share" type="button">Send this to family</button>
+      <button id="print" type="button">Print this page</button>
+    </span>
+  </div>
+
+  <div class="emerg"><b>Emergency? Call 911.</b> In emotional crisis? Call or text <b>988</b>.</div>
+
+  <div id="list">Loading…</div>
+
+  <div class="note">
+    <b>Stay safe:</b> These offices will never ask you for gift cards, wire transfers or your Medicare number over a surprise call. If someone does, hang up and call the number on this page yourself.<br>
+    Numbers were checked on each office's own website on the date shown. If a number is wrong, <a href="info.html#contact">tell us</a>.
+  </div>
+
+  <footer>© 2026 QEN.US · <a href="info.html">help &amp; terms</a></footer>
+</div>
+
+<script>
+const CITIES = [
+  ["nyc", "New York, NY"], ["la", "Los Angeles, CA"], ["chi", "Chicago, IL"], ["hou", "Houston, TX"],
+  ["phx", "Phoenix, AZ"], ["phl", "Philadelphia, PA"], ["sa", "San Antonio, TX"], ["sd", "San Diego, CA"],
+  ["dal", "Dallas, TX"], ["fw", "Fort Worth, TX"]
+];
+const ORDER = ["help", "aging", "food", "medicare", "medicaid", "legal", "abuse", "veterans", "jobs", "emergency"];
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const tel = (p) => "tel:" + String(p).replace(/[^0-9+]/g, "");
+
+let DATA = null;
+
+function card(e) {
+  return `<div class="card">
+    <div class="name">${esc(e.name)}</div>
+    <div class="what">${esc(e.what)}</div>
+    <div class="hours">${esc(e.hours)}</div>
+    <div class="phone">${esc(e.phone)}</div>
+    <a class="call" href="${tel(e.phone)}">Tap to call</a>
+    ${e.url ? `<a class="web" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">website</a>` : ""}
+    <div class="src">Checked ${esc(e.checked)} · <a href="${esc(e.source)}" target="_blank" rel="noopener noreferrer">source</a></div>
+  </div>`;
+}
+
+function render(code) {
+  const city = DATA.cities[code];
+  const local = city ? city.entries : [];
+  const all = local.concat(DATA.national);
+  let html = "";
+  if (!city) {
+    html += `<p><b>We are still checking local numbers for this city.</b> Meanwhile, call <b>211</b> for local help, or use the national lines below.</p>`;
+  }
+  for (const cat of ORDER) {
+    const rows = all.filter(e => e.cat === cat);
+    if (!rows.length) continue;
+    html += `<h2>${esc(DATA.categories[cat])}</h2>` + rows.map(card).join("");
+  }
+  $("list").innerHTML = html;
+  document.title = "Free help phone book — " + (CITIES.find(c => c[0] === code) || ["", ""])[1] + " — QEN.US";
+}
+
+function start() {
+  const sel = $("city");
+  sel.innerHTML = CITIES.map(([k, n]) => `<option value="${k}">${n}</option>`).join("");
+  let saved = "nyc";
+  try { saved = new URLSearchParams(location.search).get("city") || localStorage.getItem("qen_region") || "nyc"; } catch (e) {}
+  if (!CITIES.some(c => c[0] === saved)) saved = "nyc";
+  sel.value = saved;
+  sel.onchange = () => {
+    try { localStorage.setItem("qen_region", sel.value); } catch (e) {}
+    history.replaceState(null, "", "?city=" + sel.value);
+    render(sel.value);
+  };
+  render(saved);
+}
+
+$("print").onclick = () => window.print();
+$("share").onclick = async () => {
+  const url = location.origin + location.pathname + "?city=" + $("city").value;
+  const text = "Free help phone numbers for seniors and families: " + url;
+  if (navigator.share) { try { await navigator.share({ title: "QEN.US help phone book", text, url }); return; } catch (e) {} }
+  location.href = "sms:?&body=" + encodeURIComponent(text);
+};
+
+fetch("data/public-directory.json")
+  .then(r => r.json())
+  .then(d => { DATA = d; start(); })
+  .catch(() => { $("list").textContent = "Could not load the phone book. Please refresh the page."; });
+</script>
+</body>
+</html>
