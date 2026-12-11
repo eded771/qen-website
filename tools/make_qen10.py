@@ -23,7 +23,8 @@ CONFIG.json says which fields to use, for example (NYC, DCWP licenses):
 Output:
   data/qen10/<city>/<type>.json   {label, source, checked, areas{zip}, zips{zip: [[name, phone], ...]}}
   data/lists.json                  catalog used by ten.html
-Rules (PROJECT.md): public government data only, phone required, no license claims.
+Rules (PROJECT.md): public government data only, no license claims.
+If the data has no phone numbers, set "phone_required": false and "address_field"; ten.html then links each name to Google Maps.
 Existing "featured" entries in an output file are kept.
 """
 import json, os, re, sys
@@ -43,7 +44,12 @@ def clean_name(n):
         return None
     if n.isupper():  # "K.M.D. HOME REPAIR LLC" -> "K.M.D. Home Repair LLC"
         keep = {"LLC", "NYC", "USA", "HVAC", "II", "III", "IV", "CPM"}
-        n = re.sub(r"[A-Za-z']+", lambda m: m.group(0) if len(m.group(0)) == 1 or m.group(0) in keep else m.group(0).capitalize(), n)
+        def fix(m):
+            w = m.group(0)
+            if m.start() > 0 and n[m.start() - 1].isdigit():
+                return w.lower()                      # 54TH -> 54th
+            return w if len(w) == 1 or w in keep else w.capitalize()
+        n = re.sub(r"[A-Za-z']+", fix, n)
     return n
 
 def main(cfg_path, rec_path):
@@ -64,13 +70,18 @@ def main(cfg_path, rec_path):
         z = str(r.get(cfg["zip_field"], ""))[:5]
         if not re.fullmatch(r"\d{5}", z):
             continue
-        phone = clean_phone(r.get(cfg["phone_field"]))
-        name = next((clean_name(r.get(f)) for f in cfg["name_fields"] if r.get(f)), None)
-        if not phone or not name or (z, phone) in seen[slug]:
+        if cfg.get("zip_prefixes") and not z.startswith(tuple(cfg["zip_prefixes"])):
             continue
-        seen[slug].add((z, phone))
+        need_phone = cfg.get("phone_required", True)
+        phone = clean_phone(r.get(cfg.get("phone_field"))) if cfg.get("phone_field") else None
+        name = next((clean_name(r.get(f)) for f in cfg["name_fields"] if r.get(f)), None)
+        addr = clean_name(r.get(cfg["address_field"])) if cfg.get("address_field") else ""
+        key = (z, phone or (name or "").lower() + "|" + (addr or "").lower())
+        if not name or (need_phone and not phone) or key in seen[slug]:
+            continue
+        seen[slug].add(key)
         if len(buckets[slug][z]) < cfg.get("keep_per_zip", 20):
-            buckets[slug][z].append([name, phone])
+            buckets[slug][z].append([name, phone or ""] + ([addr] if addr else []))
         if cfg.get("area_field") and r.get(cfg["area_field"]):
             areas[slug].setdefault(z, r[cfg["area_field"]])
 
@@ -83,6 +94,7 @@ def main(cfg_path, rec_path):
         if os.path.exists(path):
             featured = json.load(open(path, encoding="utf-8")).get("featured", {})
         data = {"label": label, "source": cfg["source"], "checked": cfg["checked"],
+                "cityName": cfg["city_name"], "hasPhones": cfg.get("phone_required", True),
                 "areas": dict(sorted(areas[slug].items())),
                 "zips": dict(sorted(buckets[slug].items())), "featured": featured}
         json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

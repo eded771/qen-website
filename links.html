@@ -67,7 +67,7 @@
     document.getElementById("list").append(p);
   }
   // QEN 10: our own short lists from public government data, shown first when the city has them.
-  const QEN10 = { repair: ["home-repair"], electronics: ["electronics", "appliance-repair"], cars: ["used-cars"] };
+  const QEN10 = { repair: ["home-repair"], electronics: ["electronics", "appliance-repair"], cars: ["used-cars", "auto-repair", "oil-change-car-wash"], beauty: ["beauty-salons", "barber-shops", "nail-salons"], parking_storage: ["parking", "self-storage"] };
   let ready = {};
   try {
     const cat10 = await fetch("data/lists.json", { cache: "no-cache" }).then(r => r.json());

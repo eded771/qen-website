@@ -78,14 +78,22 @@ async function showLocal(city,type,zip){
   $("#z").onchange=e=>{q.set("zip",e.target.value);location.search=q.toString()};
   const all=d.zips[zip], feat=(d.featured&&d.featured[zip])||[];
   const shift=all.length?new Date().getMonth()%all.length:0;          // monthly rotation, fair to everyone
-  const rot=all.slice(shift).concat(all.slice(0,shift)).filter(r=>!feat.some(f=>f[1]===r[1]));
-  const list=feat.slice(0,5).map(r=>[...r,true]).concat(rot).slice(0,10);
-  const rows=list.map((r,i)=>`<li class="${i<5?"b":""}"><span class="r">${i+1}.</span><span class="n">${esc(r[0])}${r[2]===true?' <span class="d">Featured</span>':""}</span><span class="x"><a href="tel:+1${String(r[1]).replace(/\D/g,"").slice(-10)}">${fmt(r[1])}</a></span></li>`).join("");
+  const rot=all.slice(shift).concat(all.slice(0,shift)).filter(r=>!feat.some(f=>f[0]===r[0]&&f[1]===r[1]));
+  const list=feat.slice(0,5).map(r=>[r[0],r[1],r[2]||"",true]).concat(rot).slice(0,10);
+  // r = [name, phone, address?]. Phone -> tap to call. No phone -> name opens Google Maps.
+  const map=r=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(`${r[0]}, ${r[2]||""}, ${d.cityName||""}`);
+  const rows=list.map((r,i)=>{
+    const feat=r[3]===true||r[2]===true?' <span class="d">Featured</span>':"";
+    const addr=typeof r[2]==="string"&&r[2]?`<br><span class="d">${esc(r[2])}</span>`:"";
+    const name=r[1]?esc(r[0]):`<a href="${map(r)}" target="_blank" rel="noopener">${esc(r[0])} &#128205;</a>`;
+    const right=r[1]?`<a href="tel:+1${String(r[1]).replace(/\D/g,"").slice(-10)}">${fmt(r[1])}</a>`:`<a href="${map(r)}" target="_blank" rel="noopener">Map &#8599;</a>`;
+    return `<li class="${i<5?"b":""}"><span class="r">${i+1}.</span><span class="n">${name}${feat}${addr}</span><span class="x">${right}</span></li>`;
+  }).join("");
   const area=d.areas&&d.areas[zip]?` (${d.areas[zip]})`:"";
   const title=`QEN 10 · ${d.label} · ZIP ${zip}${area}`;
   document.title=`${title} — QEN.US`;
   const extra=`<div class="extra">&#9733; Want your business in bold? <a href="info.html#contact">Get featured &#8599;</a></div>`;
-  const note=`Listed from ${esc(d.source)} (checked ${esc(d.checked)}). We don't check licenses or quality. Always get 3 quotes. Never pay in full upfront. &middot; qen.us`;
+  const note=`${d.hasPhones===false?"Tap a name to open it on Google Maps for phone and hours. ":""}Listed from ${esc(d.source)} (checked ${esc(d.checked)}). We don't check licenses or quality. Always get 3 quotes. Never pay in full upfront. &middot; qen.us`;
   $("#out").innerHTML=sheet(title,rows,extra,note);
 }
 

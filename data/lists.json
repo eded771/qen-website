@@ -59,6 +59,52 @@
      "label": "Used Goods Stores"
     }
    ]
+  },
+  {
+   "code": "la",
+   "name": "Los Angeles, CA",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair"
+    },
+    {
+     "slug": "barber-shops",
+     "label": "Barber Shops"
+    },
+    {
+     "slug": "beauty-salons",
+     "label": "Beauty Salons"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery Stores"
+    },
+    {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "oil-change-car-wash",
+     "label": "Oil Change & Car Wash"
+    },
+    {
+     "slug": "parking",
+     "label": "Parking Garages & Lots"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    },
+    {
+     "slug": "used-cars",
+     "label": "Used Car Dealers"
+    }
+   ]
   }
  ]
 }

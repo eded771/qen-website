@@ -1,0 +1,77 @@
+{
+ "city": "la",
+ "city_name": "Los Angeles, CA",
+ "source": "City of Los Angeles Open Data - Listing of Active Businesses",
+ "checked": "2026-12",
+ "name_fields": [
+  "business_name"
+ ],
+ "phone_field": null,
+ "phone_required": false,
+ "address_field": "street_address",
+ "zip_field": "zip_code",
+ "type_field": "category",
+ "types": {
+  "restaurants": [
+   "restaurants",
+   "Restaurants"
+  ],
+  "quick-eats": [
+   "quick-eats",
+   "Quick Eats & Takeout"
+  ],
+  "grocery": [
+   "grocery",
+   "Grocery Stores"
+  ],
+  "beauty-salons": [
+   "beauty-salons",
+   "Beauty Salons"
+  ],
+  "barber-shops": [
+   "barber-shops",
+   "Barber Shops"
+  ],
+  "nail-salons": [
+   "nail-salons",
+   "Nail Salons"
+  ],
+  "auto-repair": [
+   "auto-repair",
+   "Auto Repair"
+  ],
+  "oil-change-car-wash": [
+   "oil-change-car-wash",
+   "Oil Change & Car Wash"
+  ],
+  "used-cars": [
+   "used-cars",
+   "Used Car Dealers"
+  ],
+  "parking": [
+   "parking",
+   "Parking Garages & Lots"
+  ]
+ },
+ "keep_per_zip": 12,
+ "zip_prefixes": [
+  "900",
+  "901",
+  "902",
+  "903",
+  "904",
+  "905",
+  "906",
+  "907",
+  "908",
+  "910",
+  "911",
+  "912",
+  "913",
+  "914",
+  "915",
+  "916",
+  "917",
+  "918"
+ ]
+}
