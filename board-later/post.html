@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>QEN.US - 게시글 올리기</title>
+<title>QEN.US - Create Post</title>
 <link rel="stylesheet" href="board.css">
 </head>
 <body>
@@ -48,7 +48,7 @@
   $("lContact").textContent = UI.contact;
   $("submit").textContent = UI.submit;
 
-  // 카테고리 선택: 그룹별로 묶어서
+  // Category options grouped by section
   $("cat").add(new Option(UI.choose, ""));
   for (const [gk, g] of Object.entries(GROUPS)) {
     const og = document.createElement("optgroup"); og.label = g.label;

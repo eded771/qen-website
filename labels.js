@@ -19,6 +19,7 @@ export const GROUPS = {
   "band": "ai",
   "cats": [
    "ai_chat",
+   "ai_apps",
    "ai_writing",
    "ai_translate",
    "ai_image",
@@ -126,6 +127,20 @@ export const GROUPS = {
    "free_board"
   ]
  },
+ "local_food": {
+  "label": "food & neighborhood",
+  "band": "life",
+  "cats": [
+   "restaurants",
+   "quick_eats",
+   "grocery",
+   "bakeries",
+   "pharmacies",
+   "gas_stations",
+   "laundry",
+   "medical_supplies"
+  ]
+ },
  "housing": {
   "label": "housing",
   "band": "life",
@@ -135,6 +150,8 @@ export const GROUPS = {
    "real_estate",
    "commercial",
    "short_term",
+   "parking",
+   "self_storage",
    "parking_storage"
   ]
  },
@@ -149,6 +166,7 @@ export const GROUPS = {
    "driving",
    "construction",
    "parttime",
+   "employment_agencies",
    "jobs_etc"
   ]
  },
@@ -157,8 +175,13 @@ export const GROUPS = {
   "band": "life",
   "cats": [
    "electronics",
+   "cell_phones",
    "furniture",
    "cars",
+   "car_dealers",
+   "used_cars",
+   "used_goods",
+   "pawn_gold",
    "clothing",
    "baby",
    "sports",
@@ -173,9 +196,17 @@ export const GROUPS = {
    "moving",
    "cleaning",
    "repair",
+   "appliance_repair",
+   "auto_repair",
+   "tire_shops",
+   "car_wash",
+   "towing",
+   "beauty",
+   "hair_salons",
+   "barber_shops",
+   "nail_salons",
    "lessons",
-   "legal_tax",
-   "beauty"
+   "legal_tax"
   ]
  },
  "qen": {
@@ -223,6 +254,10 @@ export const CATS = {
  },
  "ai_chat": {
   "label": "chat assistants",
+  "group": "ai_tools"
+ },
+ "ai_apps": {
+  "label": "AI phone apps",
   "group": "ai_tools"
  },
  "ai_writing": {
@@ -453,6 +488,38 @@ export const CATS = {
   "label": "general",
   "group": "community"
  },
+ "restaurants": {
+  "label": "restaurants",
+  "group": "local_food"
+ },
+ "quick_eats": {
+  "label": "quick eats",
+  "group": "local_food"
+ },
+ "grocery": {
+  "label": "grocery stores",
+  "group": "local_food"
+ },
+ "bakeries": {
+  "label": "bakeries",
+  "group": "local_food"
+ },
+ "pharmacies": {
+  "label": "pharmacies",
+  "group": "local_food"
+ },
+ "gas_stations": {
+  "label": "gas stations",
+  "group": "local_food"
+ },
+ "laundry": {
+  "label": "laundry & cleaners",
+  "group": "local_food"
+ },
+ "medical_supplies": {
+  "label": "medical supplies",
+  "group": "local_food"
+ },
  "rent": {
   "label": "apartments / rent",
   "group": "housing"
@@ -471,6 +538,14 @@ export const CATS = {
  },
  "short_term": {
   "label": "short-term rentals",
+  "group": "housing"
+ },
+ "parking": {
+  "label": "parking",
+  "group": "housing"
+ },
+ "self_storage": {
+  "label": "self-storage",
   "group": "housing"
  },
  "parking_storage": {
@@ -505,6 +580,10 @@ export const CATS = {
   "label": "part-time",
   "group": "jobs"
  },
+ "employment_agencies": {
+  "label": "employment agencies",
+  "group": "jobs"
+ },
  "jobs_etc": {
   "label": "all jobs",
   "group": "jobs"
@@ -513,12 +592,32 @@ export const CATS = {
   "label": "electronics",
   "group": "for_sale"
  },
+ "cell_phones": {
+  "label": "cell phone stores",
+  "group": "for_sale"
+ },
  "furniture": {
   "label": "furniture",
   "group": "for_sale"
  },
  "cars": {
   "label": "cars & trucks",
+  "group": "for_sale"
+ },
+ "car_dealers": {
+  "label": "car dealers",
+  "group": "for_sale"
+ },
+ "used_cars": {
+  "label": "used car dealers",
+  "group": "for_sale"
+ },
+ "used_goods": {
+  "label": "used goods stores",
+  "group": "for_sale"
+ },
+ "pawn_gold": {
+  "label": "pawn & gold",
   "group": "for_sale"
  },
  "clothing": {
@@ -553,16 +652,48 @@ export const CATS = {
   "label": "home repair",
   "group": "services"
  },
+ "appliance_repair": {
+  "label": "appliance repair",
+  "group": "services"
+ },
+ "auto_repair": {
+  "label": "auto repair",
+  "group": "services"
+ },
+ "tire_shops": {
+  "label": "tire shops",
+  "group": "services"
+ },
+ "car_wash": {
+  "label": "oil & car wash",
+  "group": "services"
+ },
+ "towing": {
+  "label": "towing",
+  "group": "services"
+ },
+ "beauty": {
+  "label": "beauty salons",
+  "group": "services"
+ },
+ "hair_salons": {
+  "label": "hair salons",
+  "group": "services"
+ },
+ "barber_shops": {
+  "label": "barber shops",
+  "group": "services"
+ },
+ "nail_salons": {
+  "label": "nail salons",
+  "group": "services"
+ },
  "lessons": {
   "label": "lessons & tutoring",
   "group": "services"
  },
  "legal_tax": {
   "label": "legal & tax",
-  "group": "services"
- },
- "beauty": {
-  "label": "beauty",
   "group": "services"
  },
  "coin_info": {

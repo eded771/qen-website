@@ -1,4 +1,4 @@
-// 게시판 페이지 공통: 위쪽 계정 줄, 주소 읽기, 날짜
+// Shared board helpers: top account bar, URL query params, date formatting
 import { auth } from "./auth.js";
 import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
 import { UI, dateText } from "./labels.js";
@@ -6,7 +6,7 @@ import { UI, dateText } from "./labels.js";
 export const $ = (id) => document.getElementById(id);
 export const params = new URLSearchParams(location.search);
 
-// 위쪽 오른쪽 계정 링크. cb(user)로 로그인 상태를 알려 준다.
+// Top-right account links; passes user state to cb(user).
 export function accountBar(cb) {
   const box = $("acct");
   onAuthStateChanged(auth, (user) => {

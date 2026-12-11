@@ -166,9 +166,74 @@
   document.getElementById("regionNow").textContent = "city: " + REGIONS[region];
   document.querySelectorAll("[data-region]").forEach(a => a.classList.toggle("on", a.dataset.region === region));
 
-  // each menu word opens its best site directly, in a new tab
+  // each menu word opens its 10-item list directly when available, otherwise its best site
+  const TOP10_MAP = {
+    ai_chat: "ai-websites",
+    ai_apps: "ai-phone-apps",
+    ai_web: "ai-web-builders"
+  };
+  const QEN10_MAP = {
+    restaurants: ["restaurants"],
+    quick_eats: ["quick-eats"],
+    grocery: ["grocery"],
+    bakeries: ["bakeries"],
+    pharmacies: ["pharmacies"],
+    gas_stations: ["gas-stations"],
+    laundry: ["laundry-dry-cleaning", "dry-cleaners"],
+    medical_supplies: ["medical-supplies"],
+    parking: ["parking"],
+    self_storage: ["self-storage"],
+    parking_storage: ["parking", "self-storage"],
+    employment_agencies: ["employment-agencies"],
+    repair: ["home-repair"],
+    appliance_repair: ["appliance-repair"],
+    electronics: ["electronics", "appliance-repair", "cell-phone-stores"],
+    cell_phones: ["cell-phone-stores"],
+    used_goods: ["used-goods"],
+    pawn_gold: ["pawn-gold"],
+    cars: ["used-cars", "car-dealers", "auto-repair"],
+    car_dealers: ["car-dealers"],
+    used_cars: ["used-cars"],
+    auto_repair: ["auto-repair"],
+    tire_shops: ["tire-shops"],
+    car_wash: ["oil-change-car-wash"],
+    towing: ["towing"],
+    beauty: ["beauty-salons", "hair-salons", "barber-shops", "nail-salons"],
+    hair_salons: ["hair-salons"],
+    barber_shops: ["barber-shops"],
+    nail_salons: ["nail-salons"]
+  };
+
+  let topReady = new Set();
+  let cityTypes = new Set();
+  let guideReady = new Set();
+  try {
+    const lists = await fetch("data/lists.json", { cache: "no-cache" }).then(r => r.json());
+    for (const t of lists.top || []) topReady.add(t.slug);
+    for (const g of lists.guides || []) guideReady.add(g);
+    const cityEntry = (lists.cities || []).find(c => c.code === region);
+    if (cityEntry) for (const t of cityEntry.types || []) cityTypes.add(t.slug);
+  } catch (e) {}
+
   document.querySelectorAll('a[href^="links.html?cat="]').forEach(a => {
     const cat = new URLSearchParams(a.getAttribute("href").split("?")[1]).get("cat");
+    const topSlug = TOP10_MAP[cat];
+    if (topSlug && topReady.has(topSlug)) {
+      a.href = "ten.html?top=" + encodeURIComponent(topSlug);
+      a.title = "Top 10 list";
+      return;
+    }
+    const localSlug = (QEN10_MAP[cat] || []).find(slug => cityTypes.has(slug));
+    if (localSlug) {
+      a.href = "ten.html?city=" + encodeURIComponent(region) + "&type=" + encodeURIComponent(localSlug);
+      a.title = "QEN 10 in " + REGIONS[region];
+      return;
+    }
+    if (guideReady.has(cat)) {
+      a.href = "ten.html?guide=" + encodeURIComponent(cat) + "&city=" + encodeURIComponent(region);
+      a.title = "QEN 10 · " + REGIONS[region];
+      return;
+    }
     const first = linksFor(cat, region)[0];
     if (!first) return;
     a.href = first.url;

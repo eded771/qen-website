@@ -4,7 +4,7 @@ import json
 GROUPS = [
   ("ai", "AI", [
     ("ai_community", "AI community", [("ai_meetups","AI meetups"),("ai_events","AI events"),("ai_qna","Q&A"),("ai_prompts","prompt sharing"),("ai_showcase","showcase"),("ai_beginners","beginners"),("ai_debate","discussion"),("ai_free","general")]),
-    ("ai_tools", "AI tools", [("ai_chat","chat assistants"),("ai_writing","writing"),("ai_translate","translation"),("ai_image","images"),("ai_video","video"),("ai_audio","voice & music")]),
+    ("ai_tools", "AI tools", [("ai_chat","chat assistants"),("ai_apps","AI phone apps"),("ai_writing","writing"),("ai_translate","translation"),("ai_image","images"),("ai_video","video"),("ai_audio","voice & music")]),
     ("ai_jobs", "AI jobs", [("ai_dev","AI engineering"),("ai_data","data labeling"),("ai_prompt_work","prompt work"),("ai_content","content creation"),("ai_side","side hustles"),("ai_freelance","freelance"),("ai_parttime","part-time"),("ai_jobs_etc","all AI jobs")]),
     ("ai_market", "AI marketplace", [("ai_sell_prompts","prompts"),("ai_sell_art","AI art"),("ai_sell_music","AI music"),("ai_sell_templates","templates"),("ai_sell_ebooks","ebooks"),("ai_sell_courses","courses"),("ai_sell_gpu","computers / GPUs"),("ai_market_etc","everything else")]),
     ("ai_services", "AI services", [("ai_lessons","AI lessons"),("ai_web","website building"),("ai_video_prod","video production"),("ai_automation","automation"),("ai_translation_svc","AI translation"),("ai_consult","AI consulting")]),
@@ -15,10 +15,11 @@ GROUPS = [
     ("money", "save & find money", [("unclaimed","unclaimed money"),("benefits","benefits finder"),("free_tax","free tax filing"),("eitc","EITC check"),("bill_help","help with bills"),("cut_bills","cut your bills")]),
     ("under10", "everything under $10", [("u10_amazon","Amazon under $10"),("u10_kitchen","kitchen & home"),("u10_beauty","beauty"),("u10_tech","phone & tech"),("u10_gifts","gifts"),("u10_local","local, under $10"),("u10_ebay","eBay under $10"),("u10_free","free stuff")]),
     ("community", "community", [("meetups","groups"),("events","events"),("church","churches"),("volunteer","volunteers"),("lost_found","lost & found"),("local_news","local news"),("pets","pets"),("free_board","general")]),
-    ("housing", "housing", [("rent","apartments / rent"),("roommates","rooms & shares"),("real_estate","homes for sale"),("commercial","office & commercial"),("short_term","short-term rentals"),("parking_storage","parking & storage")]),
-    ("jobs", "jobs", [("office","office / admin"),("restaurant","food & hospitality"),("it_dev","software / IT"),("sales","sales"),("driving","driving & delivery"),("construction","construction & trades"),("parttime","part-time"),("jobs_etc","all jobs")]),
-    ("for_sale", "for sale", [("electronics","electronics"),("furniture","furniture"),("cars","cars & trucks"),("clothing","clothing"),("baby","baby & kids"),("sports","sporting goods"),("free_stuff","free stuff"),("sale_etc","everything else")]),
-    ("services", "services", [("moving","moving"),("cleaning","cleaning"),("repair","home repair"),("lessons","lessons & tutoring"),("legal_tax","legal & tax"),("beauty","beauty")]),
+    ("local_food", "food & neighborhood", [("restaurants","restaurants"),("quick_eats","quick eats"),("grocery","grocery stores"),("bakeries","bakeries"),("pharmacies","pharmacies"),("gas_stations","gas stations"),("laundry","laundry & cleaners"),("medical_supplies","medical supplies")]),
+    ("housing", "housing", [("rent","apartments / rent"),("roommates","rooms & shares"),("real_estate","homes for sale"),("commercial","office & commercial"),("short_term","short-term rentals"),("parking","parking"),("self_storage","self-storage"),("parking_storage","parking & storage")]),
+    ("jobs", "jobs", [("office","office / admin"),("restaurant","food & hospitality"),("it_dev","software / IT"),("sales","sales"),("driving","driving & delivery"),("construction","construction & trades"),("parttime","part-time"),("employment_agencies","employment agencies"),("jobs_etc","all jobs")]),
+    ("for_sale", "for sale", [("electronics","electronics"),("cell_phones","cell phone stores"),("furniture","furniture"),("cars","cars & trucks"),("car_dealers","car dealers"),("used_cars","used car dealers"),("used_goods","used goods stores"),("pawn_gold","pawn & gold"),("clothing","clothing"),("baby","baby & kids"),("sports","sporting goods"),("free_stuff","free stuff"),("sale_etc","everything else")]),
+    ("services", "services", [("moving","moving"),("cleaning","cleaning"),("repair","home repair"),("appliance_repair","appliance repair"),("auto_repair","auto repair"),("tire_shops","tire shops"),("car_wash","oil & car wash"),("towing","towing"),("beauty","beauty salons"),("hair_salons","hair salons"),("barber_shops","barber shops"),("nail_salons","nail salons"),("lessons","lessons & tutoring"),("legal_tax","legal & tax")]),
     ("qen", "QEN coin", [("coin_info","about QEN"),("coin_notice","notices"),("coin_faq","FAQ")]),
   ]),
 ]
@@ -44,6 +45,8 @@ def sec(g, gl, items):
     lis = "\n".join(f'        <li><a href="links.html?cat={k}">{l}</a></li>' for k, l in items)
     if g == "qen":
         lis = lis.replace('href="links.html?cat=coin_info"', 'href="coin.html"')
+        lis = lis.replace('href="links.html?cat=coin_notice"', 'href="coin.html#notices"')
+        lis = lis.replace('href="links.html?cat=coin_faq"', 'href="id.html"')
     head = "coin.html" if g == "qen" else f"links.html?group={g}"
     return f'''      <section class="cat">
         <h3><a href="{head}">{gl}</a></h3>

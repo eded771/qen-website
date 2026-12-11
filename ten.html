@@ -73,7 +73,7 @@ async function showTop(slug){
 async function showLocal(city,type,zip){
   const d=await getJSON(`data/qen10/${encodeURIComponent(city)}/${encodeURIComponent(type)}.json`);
   const zips=Object.keys(d.zips).sort();
-  if(!zip||!d.zips[zip]) zip=zips[0];
+  if(!zip||!d.zips[zip]) zip=zips.find(z=>d.zips[z].length>=10)||zips.reduce((a,b)=>d.zips[b].length>d.zips[a].length?b:a,zips[0]);
   $("#bar").innerHTML=`<label for="z"><b>ZIP</b></label><select id="z">${zips.map(z=>`<option${z===zip?" selected":""}>${z}</option>`).join("")}</select>${printBtn}`;
   $("#z").onchange=e=>{q.set("zip",e.target.value);location.search=q.toString()};
   const all=d.zips[zip], feat=(d.featured&&d.featured[zip])||[];
@@ -97,6 +97,61 @@ async function showLocal(city,type,zip){
   $("#out").innerHTML=sheet(title,rows,extra,note);
 }
 
+// Guide 10: verified 10-item directory/resource sheets (localized by city when available).
+const CITY_META={
+  nyc:{name:"New York, NY",cl:"newyork",zil:"New-York,-NY",eb:"ny--new-york",reddit:"nyc"},
+  la:{name:"Los Angeles, CA",cl:"losangeles",zil:"Los-Angeles,-CA",eb:"ca--los-angeles",reddit:"LosAngeles"},
+  chi:{name:"Chicago, IL",cl:"chicago",zil:"Chicago,-IL",eb:"il--chicago",reddit:"chicago"},
+  hou:{name:"Houston, TX",cl:"houston",zil:"Houston,-TX",eb:"tx--houston",reddit:"houston"},
+  phx:{name:"Phoenix, AZ",cl:"phoenix",zil:"Phoenix,-AZ",eb:"az--phoenix",reddit:"phoenix"},
+  phl:{name:"Philadelphia, PA",cl:"philadelphia",zil:"Philadelphia,-PA",eb:"pa--philadelphia",reddit:"philadelphia"},
+  dal:{name:"Dallas, TX",cl:"dallas",zil:"Dallas,-TX",eb:"tx--dallas",reddit:"Dallas"},
+  sd:{name:"San Diego, CA",cl:"sandiego",zil:"San-Diego,-CA",eb:"ca--san-diego",reddit:"sandiego"},
+  sf:{name:"San Francisco, CA",cl:"sfbay",zil:"San-Francisco,-CA",eb:"ca--san-francisco",reddit:"bayarea"},
+  sea:{name:"Seattle, WA",cl:"seattle",zil:"Seattle,-WA",eb:"wa--seattle",reddit:"Seattle"},
+  atl:{name:"Atlanta, GA",cl:"atlanta",zil:"Atlanta,-GA",eb:"ga--atlanta",reddit:"Atlanta"},
+  mia:{name:"Miami, FL",cl:"miami",zil:"Miami,-FL",eb:"fl--miami",reddit:"Miami"},
+  bos:{name:"Boston, MA",cl:"boston",zil:"Boston,-MA",eb:"ma--boston",reddit:"boston"},
+  dc:{name:"Washington, DC",cl:"washingtondc",zil:"Washington,-DC",eb:"dc--washington",reddit:"washingtondc"},
+  den:{name:"Denver, CO",cl:"denver",zil:"Denver,-CO",eb:"co--denver",reddit:"Denver"},
+  lv:{name:"Las Vegas, NV",cl:"lasvegas",zil:"Las-Vegas,-NV",eb:"nv--las-vegas",reddit:"vegas"},
+  oc:{name:"Orange County, CA",cl:"orangecounty",zil:"Orange-County,-CA",eb:"ca--irvine",reddit:"orangecounty"},
+  ie:{name:"Riverside, CA",cl:"inlandempire",zil:"Riverside,-CA",eb:"ca--riverside",reddit:"InlandEmpire"}
+};
+const fillUrl=(u,m)=>u
+  .replace(/\{cl\}/g,m.cl)
+  .replace(/\{zil\}/g,m.zil)
+  .replace(/\{eb\}/g,m.eb)
+  .replace(/\{reddit\}/g,m.reddit)
+  .replace(/\{place\}/g,encodeURIComponent(m.name));
+
+async function showGuide(slug,city){
+  const d=await getJSON(`data/guides/${encodeURIComponent(slug)}.json`);
+  const m=CITY_META[city]||CITY_META.nyc;
+  const cityItems=(d.cityItems&&d.cityItems[city])||[];
+  const merged=[], seen=new Set();
+  for(const item of cityItems.concat(d.items||[])){
+    const u=fillUrl(item[1],m);
+    if(seen.has(u)) continue;
+    seen.add(u);
+    merged.push([item[0],u,item[2]||"",item[3]||""]);
+    if(merged.length>=10) break;
+  }
+  const title=d.band==="ai"?`QEN 10 · AI · ${d.title}`:`QEN 10 · ${d.title} · ${m.name}`;
+  document.title=`${title} — QEN.US`;
+  $("#bar").innerHTML=printBtn;
+  let hasAmz=false;
+  const rows=merged.map((t,i)=>{
+    if(t[1].includes("amazon.com")) hasAmz=true;
+    const desc=t[2]?`<br><span class="d">${esc(t[2])}</span>`:"";
+    const right=t[3]?`<a href="tel:${esc(t[3].replace(/[^0-9+]/g,""))}">${esc(t[3])}</a>`:`<a href="${esc(t[1])}" target="_blank" rel="noopener noreferrer">Open &#8599;</a>`;
+    return `<li class="${i<5?"b":""}"><span class="r">${i+1}.</span><span class="n"><a href="${esc(t[1])}" target="_blank" rel="noopener noreferrer">${esc(t[0])} &#8599;</a>${desc}</span><span class="x">${right}</span></li>`;
+  }).join("");
+  const extra=`<div class="extra">&#9733; Want your business or service featured here? <a href="info.html#contact">Get featured &#8599;</a></div>`;
+  const note=`${esc(d.source||"Verified public and major sites")} (checked ${esc(d.checked||"2026-12")}). Outside sites open in a new tab.${hasAmz?" Amazon links are affiliate links: QEN.US may earn a commission at no extra cost to you.":""} &middot; qen.us`;
+  $("#out").innerHTML=sheet(title,rows,extra,note);
+}
+
 // Menu of every list.
 async function showMenu(){
   const c=await getJSON("data/lists.json");
@@ -111,6 +166,7 @@ async function showMenu(){
   try{
     if(q.get("top")) await showTop(q.get("top"));
     else if(q.get("city")&&q.get("type")) await showLocal(q.get("city"),q.get("type"),q.get("zip"));
+    else if(q.get("guide")) await showGuide(q.get("guide"),q.get("city")||"nyc");
     else await showMenu();
   }catch(e){ $("#out").innerHTML=`<p class="empty">This list isn't ready yet. <a href="ten.html">See all lists</a>.</p>`; }
 })();

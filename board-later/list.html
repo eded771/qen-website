@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>QEN.US - 목록</title>
+<title>QEN.US - Listings</title>
 <link rel="stylesheet" href="board.css">
 </head>
 <body>
@@ -14,10 +14,10 @@
   </div>
 
   <form class="bar" id="filter">
-    <input id="q" type="search" placeholder="검색">
+    <input id="q" type="search" placeholder="Search">
     <select id="region"></select>
-    <button type="submit">검색</button>
-    <a class="post" id="postLink" href="post.html">게시글 올리기</a>
+    <button type="submit">Search</button>
+    <a class="post" id="postLink" href="post.html">Create post</a>
   </form>
 
   <h1 id="title"></h1>
@@ -39,7 +39,7 @@
   const region = params.get("region") || "";
   const q = (params.get("q") || "").trim();
 
-  // 제목과 위치 표시
+  // Page title and breadcrumb
   let heading = UI.all;
   if (CATS[cat]) heading = GROUPS[CATS[cat].group].label + " › " + CATS[cat].label;
   else if (GROUPS[group]) heading = GROUPS[group].label;
@@ -49,7 +49,7 @@
   $("crumb").textContent = "> " + heading;
   document.title = "QEN.US - " + heading;
 
-  // 검색 막대
+  // Search bar
   $("q").placeholder = UI.search;
   $("q").value = q;
   const opt0 = new Option(UI.allRegions, "");
@@ -67,7 +67,7 @@
     location.search = p.toString();
   };
 
-  // 목록
+  // Listings
   $("empty").textContent = UI.loading;
   $("empty").classList.remove("hidden");
   try {

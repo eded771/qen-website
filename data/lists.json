@@ -23,6 +23,30 @@
      "label": "Appliance & Electronics Repair"
     },
     {
+     "slug": "auto-repair",
+     "label": "Auto Repair"
+    },
+    {
+     "slug": "bakeries",
+     "label": "Bakeries"
+    },
+    {
+     "slug": "barber-shops",
+     "label": "Barber Shops"
+    },
+    {
+     "slug": "beauty-salons",
+     "label": "Beauty Salons"
+    },
+    {
+     "slug": "car-dealers",
+     "label": "Car Dealers"
+    },
+    {
+     "slug": "cell-phone-stores",
+     "label": "Cell Phone Stores"
+    },
+    {
      "slug": "electronics",
      "label": "Electronics Stores"
     },
@@ -31,20 +55,64 @@
      "label": "Employment Agencies"
     },
     {
+     "slug": "gas-stations",
+     "label": "Gas Stations"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery Stores"
+    },
+    {
+     "slug": "hair-salons",
+     "label": "Hair Salons"
+    },
+    {
      "slug": "home-repair",
      "label": "Home Repair"
+    },
+    {
+     "slug": "laundry-dry-cleaning",
+     "label": "Laundry & Dry Cleaning"
     },
     {
      "slug": "medical-supplies",
      "label": "Medical & Mobility Supplies"
     },
     {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "oil-change-car-wash",
+     "label": "Oil Change & Car Wash"
+    },
+    {
      "slug": "parking",
      "label": "Parking Garages & Lots"
     },
     {
+     "slug": "pawn-gold",
+     "label": "Pawn Shops & Gold Buyers"
+    },
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    },
+    {
      "slug": "self-storage",
      "label": "Self-Storage"
+    },
+    {
+     "slug": "tire-shops",
+     "label": "Tire Shops"
     },
     {
      "slug": "towing",
@@ -558,5 +626,94 @@
     }
    ]
   }
+ ],
+ "guides": [
+  "ai_audio",
+  "ai_automation",
+  "ai_beginners",
+  "ai_consult",
+  "ai_content",
+  "ai_data",
+  "ai_debate",
+  "ai_dev",
+  "ai_events",
+  "ai_free",
+  "ai_freelance",
+  "ai_image",
+  "ai_jobs_etc",
+  "ai_lessons",
+  "ai_market_etc",
+  "ai_meetups",
+  "ai_news",
+  "ai_notice",
+  "ai_parttime",
+  "ai_products",
+  "ai_prompt_work",
+  "ai_prompts",
+  "ai_qna",
+  "ai_sell_art",
+  "ai_sell_courses",
+  "ai_sell_ebooks",
+  "ai_sell_gpu",
+  "ai_sell_music",
+  "ai_sell_prompts",
+  "ai_sell_templates",
+  "ai_showcase",
+  "ai_side",
+  "ai_translate",
+  "ai_translation_svc",
+  "ai_video",
+  "ai_video_prod",
+  "ai_writing",
+  "baby",
+  "benefits",
+  "bill_help",
+  "church",
+  "cleaning",
+  "clothing",
+  "commercial",
+  "construction",
+  "cut_bills",
+  "driving",
+  "eitc",
+  "events",
+  "free_board",
+  "free_stuff",
+  "free_tax",
+  "furniture",
+  "it_dev",
+  "jobs_etc",
+  "legal_tax",
+  "lessons",
+  "local_news",
+  "lost_found",
+  "meetups",
+  "moving",
+  "office",
+  "parttime",
+  "pets",
+  "real_estate",
+  "rent",
+  "restaurant",
+  "roommates",
+  "sale_etc",
+  "sales",
+  "short_term",
+  "sports",
+  "tutor_ai",
+  "tutor_english",
+  "tutor_join",
+  "tutor_other",
+  "tutor_spanish",
+  "u10_amazon",
+  "u10_beauty",
+  "u10_ebay",
+  "u10_free",
+  "u10_gifts",
+  "u10_kitchen",
+  "u10_local",
+  "u10_tech",
+  "unclaimed",
+  "volunteer"
  ]
 }

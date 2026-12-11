@@ -117,6 +117,7 @@
         <h3><a href="links.html?group=ai_tools">AI tools</a></h3>
         <ul>
         <li><a href="links.html?cat=ai_chat">chat assistants</a></li>
+        <li><a href="links.html?cat=ai_apps">AI phone apps</a></li>
         <li><a href="links.html?cat=ai_writing">writing</a></li>
         <li><a href="links.html?cat=ai_translate">translation</a></li>
         <li><a href="links.html?cat=ai_image">images</a></li>
@@ -243,6 +244,19 @@
         </ul>
       </section>
       <section class="cat">
+        <h3><a href="links.html?group=local_food">food & neighborhood</a></h3>
+        <ul>
+        <li><a href="links.html?cat=restaurants">restaurants</a></li>
+        <li><a href="links.html?cat=quick_eats">quick eats</a></li>
+        <li><a href="links.html?cat=grocery">grocery stores</a></li>
+        <li><a href="links.html?cat=bakeries">bakeries</a></li>
+        <li><a href="links.html?cat=pharmacies">pharmacies</a></li>
+        <li><a href="links.html?cat=gas_stations">gas stations</a></li>
+        <li><a href="links.html?cat=laundry">laundry & cleaners</a></li>
+        <li><a href="links.html?cat=medical_supplies">medical supplies</a></li>
+        </ul>
+      </section>
+      <section class="cat">
         <h3><a href="links.html?group=housing">housing</a></h3>
         <ul>
         <li><a href="links.html?cat=rent">apartments / rent</a></li>
@@ -250,6 +264,8 @@
         <li><a href="links.html?cat=real_estate">homes for sale</a></li>
         <li><a href="links.html?cat=commercial">office & commercial</a></li>
         <li><a href="links.html?cat=short_term">short-term rentals</a></li>
+        <li><a href="links.html?cat=parking">parking</a></li>
+        <li><a href="links.html?cat=self_storage">self-storage</a></li>
         <li><a href="links.html?cat=parking_storage">parking & storage</a></li>
         </ul>
       </section>
@@ -263,6 +279,7 @@
         <li><a href="links.html?cat=driving">driving & delivery</a></li>
         <li><a href="links.html?cat=construction">construction & trades</a></li>
         <li><a href="links.html?cat=parttime">part-time</a></li>
+        <li><a href="links.html?cat=employment_agencies">employment agencies</a></li>
         <li><a href="links.html?cat=jobs_etc">all jobs</a></li>
         </ul>
       </section>
@@ -270,8 +287,13 @@
         <h3><a href="links.html?group=for_sale">for sale</a></h3>
         <ul>
         <li><a href="links.html?cat=electronics">electronics</a></li>
+        <li><a href="links.html?cat=cell_phones">cell phone stores</a></li>
         <li><a href="links.html?cat=furniture">furniture</a></li>
         <li><a href="links.html?cat=cars">cars & trucks</a></li>
+        <li><a href="links.html?cat=car_dealers">car dealers</a></li>
+        <li><a href="links.html?cat=used_cars">used car dealers</a></li>
+        <li><a href="links.html?cat=used_goods">used goods stores</a></li>
+        <li><a href="links.html?cat=pawn_gold">pawn & gold</a></li>
         <li><a href="links.html?cat=clothing">clothing</a></li>
         <li><a href="links.html?cat=baby">baby & kids</a></li>
         <li><a href="links.html?cat=sports">sporting goods</a></li>
@@ -285,17 +307,25 @@
         <li><a href="links.html?cat=moving">moving</a></li>
         <li><a href="links.html?cat=cleaning">cleaning</a></li>
         <li><a href="links.html?cat=repair">home repair</a></li>
+        <li><a href="links.html?cat=appliance_repair">appliance repair</a></li>
+        <li><a href="links.html?cat=auto_repair">auto repair</a></li>
+        <li><a href="links.html?cat=tire_shops">tire shops</a></li>
+        <li><a href="links.html?cat=car_wash">oil & car wash</a></li>
+        <li><a href="links.html?cat=towing">towing</a></li>
+        <li><a href="links.html?cat=beauty">beauty salons</a></li>
+        <li><a href="links.html?cat=hair_salons">hair salons</a></li>
+        <li><a href="links.html?cat=barber_shops">barber shops</a></li>
+        <li><a href="links.html?cat=nail_salons">nail salons</a></li>
         <li><a href="links.html?cat=lessons">lessons & tutoring</a></li>
         <li><a href="links.html?cat=legal_tax">legal & tax</a></li>
-        <li><a href="links.html?cat=beauty">beauty</a></li>
         </ul>
       </section>
       <section class="cat">
         <h3><a href="coin.html">QEN coin</a></h3>
         <ul>
         <li><a href="coin.html">about QEN</a></li>
-        <li><a href="links.html?cat=coin_notice">notices</a></li>
-        <li><a href="links.html?cat=coin_faq">FAQ</a></li>
+        <li><a href="coin.html#notices">notices</a></li>
+        <li><a href="id.html">FAQ</a></li>
         </ul>
       </section>
     </div>
@@ -364,9 +394,74 @@
   document.getElementById("regionNow").textContent = "city: " + REGIONS[region];
   document.querySelectorAll("[data-region]").forEach(a => a.classList.toggle("on", a.dataset.region === region));
 
-  // each menu word opens its best site directly, in a new tab
+  // each menu word opens its 10-item list directly when available, otherwise its best site
+  const TOP10_MAP = {
+    ai_chat: "ai-websites",
+    ai_apps: "ai-phone-apps",
+    ai_web: "ai-web-builders"
+  };
+  const QEN10_MAP = {
+    restaurants: ["restaurants"],
+    quick_eats: ["quick-eats"],
+    grocery: ["grocery"],
+    bakeries: ["bakeries"],
+    pharmacies: ["pharmacies"],
+    gas_stations: ["gas-stations"],
+    laundry: ["laundry-dry-cleaning", "dry-cleaners"],
+    medical_supplies: ["medical-supplies"],
+    parking: ["parking"],
+    self_storage: ["self-storage"],
+    parking_storage: ["parking", "self-storage"],
+    employment_agencies: ["employment-agencies"],
+    repair: ["home-repair"],
+    appliance_repair: ["appliance-repair"],
+    electronics: ["electronics", "appliance-repair", "cell-phone-stores"],
+    cell_phones: ["cell-phone-stores"],
+    used_goods: ["used-goods"],
+    pawn_gold: ["pawn-gold"],
+    cars: ["used-cars", "car-dealers", "auto-repair"],
+    car_dealers: ["car-dealers"],
+    used_cars: ["used-cars"],
+    auto_repair: ["auto-repair"],
+    tire_shops: ["tire-shops"],
+    car_wash: ["oil-change-car-wash"],
+    towing: ["towing"],
+    beauty: ["beauty-salons", "hair-salons", "barber-shops", "nail-salons"],
+    hair_salons: ["hair-salons"],
+    barber_shops: ["barber-shops"],
+    nail_salons: ["nail-salons"]
+  };
+
+  let topReady = new Set();
+  let cityTypes = new Set();
+  let guideReady = new Set();
+  try {
+    const lists = await fetch("data/lists.json", { cache: "no-cache" }).then(r => r.json());
+    for (const t of lists.top || []) topReady.add(t.slug);
+    for (const g of lists.guides || []) guideReady.add(g);
+    const cityEntry = (lists.cities || []).find(c => c.code === region);
+    if (cityEntry) for (const t of cityEntry.types || []) cityTypes.add(t.slug);
+  } catch (e) {}
+
   document.querySelectorAll('a[href^="links.html?cat="]').forEach(a => {
     const cat = new URLSearchParams(a.getAttribute("href").split("?")[1]).get("cat");
+    const topSlug = TOP10_MAP[cat];
+    if (topSlug && topReady.has(topSlug)) {
+      a.href = "ten.html?top=" + encodeURIComponent(topSlug);
+      a.title = "Top 10 list";
+      return;
+    }
+    const localSlug = (QEN10_MAP[cat] || []).find(slug => cityTypes.has(slug));
+    if (localSlug) {
+      a.href = "ten.html?city=" + encodeURIComponent(region) + "&type=" + encodeURIComponent(localSlug);
+      a.title = "QEN 10 in " + REGIONS[region];
+      return;
+    }
+    if (guideReady.has(cat)) {
+      a.href = "ten.html?guide=" + encodeURIComponent(cat) + "&city=" + encodeURIComponent(region);
+      a.title = "QEN 10 · " + REGIONS[region];
+      return;
+    }
     const first = linksFor(cat, region)[0];
     if (!first) return;
     a.href = first.url;

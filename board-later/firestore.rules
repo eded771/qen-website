@@ -1,13 +1,13 @@
 rules_version = '2';
-// QEN.US Firestore 보안 규칙 — Firebase 콘솔 > Firestore Database > 규칙(Rules)에 그대로 붙여 넣고 '게시'를 누르세요.
+// QEN.US Firestore Security Rules — Paste directly into Firebase Console > Firestore Database > Rules and click 'Publish'.
 service cloud.firestore {
   match /databases/{database}/documents {
 
     match /posts/{postId} {
-      // 누구나 읽기
+      // Anyone can read
       allow read: if true;
 
-      // 로그인한 회원만 글쓰기, 정해진 칸과 글자 수만 허용
+      // Only signed-in users can create posts, limited to allowed fields and character counts
       allow create: if request.auth != null
         && request.resource.data.keys().hasOnly(['cat','region','title','body','contact','uid','name','createdAt'])
         && request.resource.data.uid == request.auth.uid
@@ -19,12 +19,12 @@ service cloud.firestore {
         && request.resource.data.name is string && request.resource.data.name.size() <= 60
         && request.resource.data.createdAt == request.time;
 
-      // 고치기는 막고, 삭제는 글쓴이만
+      // Block updates, and allow only the author to delete
       allow update: if false;
       allow delete: if request.auth != null && resource.data.uid == request.auth.uid;
     }
 
-    // 그 밖의 모든 것은 막기
+    // Deny all other access
     match /{document=**} {
       allow read, write: if false;
     }

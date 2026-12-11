@@ -1,4 +1,4 @@
-// QEN.US 게시판 데이터베이스 (Firestore, 프로젝트 qent-39136)
+// QEN.US board database (Firestore, project qent-39136)
 import { app, auth } from "./auth.js";
 import {
   getFirestore, collection, addDoc, getDoc, getDocs, deleteDoc, doc,
@@ -9,7 +9,7 @@ export { auth };
 export const db = getFirestore(app);
 
 const posts = collection(db, "posts");
-const RECENT = 300; // 최근 글 300개를 불러와 화면에서 거른다 (색인 설정 불필요)
+const RECENT = 300; // Load latest 300 posts and filter client-side (no composite index needed)
 
 export async function recentPosts() {
   const snap = await getDocs(query(posts, orderBy("createdAt", "desc"), limit(RECENT)));
