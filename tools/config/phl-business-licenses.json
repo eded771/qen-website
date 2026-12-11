@@ -1,0 +1,48 @@
+{
+ "city": "phl",
+ "city_name": "Philadelphia, PA",
+ "source": "City of Philadelphia - L&I Business Licenses (OpenDataPhilly)",
+ "checked": "2026-12",
+ "name_fields": [
+  "business_name"
+ ],
+ "phone_field": null,
+ "phone_required": false,
+ "address_field": "street_address",
+ "zip_field": "zip_code",
+ "type_field": "category",
+ "zip_prefixes": [
+  "191"
+ ],
+ "types": {
+  "restaurants": [
+   "restaurants",
+   "Restaurants"
+  ],
+  "grocery": [
+   "grocery",
+   "Grocery & Food Stores"
+  ],
+  "auto-repair": [
+   "auto-repair",
+   "Auto Repair & Gas Stations"
+  ],
+  "towing": [
+   "towing",
+   "Towing"
+  ],
+  "parking": [
+   "parking",
+   "Parking Garages & Lots"
+  ],
+  "tire-shops": [
+   "tire-shops",
+   "Tire Shops"
+  ],
+  "pawn-gold": [
+   "pawn-gold",
+   "Pawn Shops & Gold Buyers"
+  ]
+ },
+ "keep_per_zip": 12
+}

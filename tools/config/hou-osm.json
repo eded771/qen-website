@@ -1,0 +1,61 @@
+{
+ "city": "hou",
+ "city_name": "Houston, TX",
+ "source": "OpenStreetMap contributors (ODbL)",
+ "sourceUrl": "https://www.openstreetmap.org/copyright",
+ "checked": "2026-12",
+ "name_fields": [
+  "business_name"
+ ],
+ "phone_field": "phone",
+ "phone_required": false,
+ "address_field": "street_address",
+ "zip_field": "zip_code",
+ "type_field": "category",
+ "zip_prefixes": [
+  "77"
+ ],
+ "types": {
+  "restaurants": [
+   "restaurants",
+   "Restaurants"
+  ],
+  "quick-eats": [
+   "quick-eats",
+   "Quick Eats & Takeout"
+  ],
+  "grocery": [
+   "grocery",
+   "Grocery Stores"
+  ],
+  "pharmacies": [
+   "pharmacies",
+   "Pharmacies"
+  ],
+  "gas-stations": [
+   "gas-stations",
+   "Gas Stations"
+  ],
+  "auto-repair": [
+   "auto-repair",
+   "Auto Repair & Tires"
+  ],
+  "hair-salons": [
+   "hair-salons",
+   "Hair Salons"
+  ],
+  "nail-salons": [
+   "nail-salons",
+   "Nail Salons"
+  ],
+  "laundry-dry-cleaning": [
+   "laundry-dry-cleaning",
+   "Laundry & Dry Cleaning"
+  ],
+  "car-dealers": [
+   "car-dealers",
+   "Car Dealers"
+  ]
+ },
+ "keep_per_zip": 12
+}

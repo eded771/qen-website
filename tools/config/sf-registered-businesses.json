@@ -1,0 +1,65 @@
+{
+ "city": "sf",
+ "city_name": "San Francisco, CA",
+ "source": "DataSF - Registered Business Locations (SF Treasurer & Tax Collector)",
+ "sourceUrl": "https://data.sfgov.org/d/g8m3-pdis",
+ "checked": "2026-12",
+ "name_fields": [
+  "business_name"
+ ],
+ "phone_field": "phone",
+ "phone_required": false,
+ "address_field": "street_address",
+ "zip_field": "zip_code",
+ "type_field": "category",
+ "zip_prefixes": [
+  "941"
+ ],
+ "types": {
+  "auto-repair": [
+   "auto-repair",
+   "Auto Repair & Tires"
+  ],
+  "barber-shops": [
+   "barber-shops",
+   "Barber Shops"
+  ],
+  "beauty-salons": [
+   "beauty-salons",
+   "Beauty Salons"
+  ],
+  "car-dealers": [
+   "car-dealers",
+   "Car Dealers"
+  ],
+  "gas-stations": [
+   "gas-stations",
+   "Gas Stations"
+  ],
+  "grocery": [
+   "grocery",
+   "Grocery Stores"
+  ],
+  "laundry-dry-cleaning": [
+   "laundry-dry-cleaning",
+   "Laundry & Dry Cleaning"
+  ],
+  "nail-salons": [
+   "nail-salons",
+   "Nail Salons"
+  ],
+  "pharmacies": [
+   "pharmacies",
+   "Pharmacies"
+  ],
+  "quick-eats": [
+   "quick-eats",
+   "Quick Eats & Takeout"
+  ],
+  "restaurants": [
+   "restaurants",
+   "Restaurants"
+  ]
+ },
+ "keep_per_zip": 12
+}

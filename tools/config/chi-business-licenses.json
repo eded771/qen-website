@@ -1,0 +1,62 @@
+{
+ "city": "chi",
+ "city_name": "Chicago, IL",
+ "source": "City of Chicago Data Portal - Business Licenses (Current Active)",
+ "checked": "2026-12",
+ "name_fields": [
+  "business_name"
+ ],
+ "phone_field": null,
+ "phone_required": false,
+ "address_field": "street_address",
+ "zip_field": "zip_code",
+ "type_field": "category",
+ "zip_prefixes": [
+  "606",
+  "607",
+  "608"
+ ],
+ "types": {
+  "restaurants": [
+   "restaurants",
+   "Restaurants"
+  ],
+  "quick-eats": [
+   "quick-eats",
+   "Quick Eats & Takeout"
+  ],
+  "grocery": [
+   "grocery",
+   "Grocery Stores"
+  ],
+  "hair-salons": [
+   "hair-salons",
+   "Hair Salons"
+  ],
+  "nail-salons": [
+   "nail-salons",
+   "Nail Salons"
+  ],
+  "auto-repair": [
+   "auto-repair",
+   "Auto Repair"
+  ],
+  "gas-stations": [
+   "gas-stations",
+   "Gas Stations"
+  ],
+  "parking": [
+   "parking",
+   "Parking Garages & Lots"
+  ],
+  "dry-cleaners": [
+   "dry-cleaners",
+   "Dry Cleaners"
+  ],
+  "cell-phone-stores": [
+   "cell-phone-stores",
+   "Cell Phone Stores"
+  ]
+ },
+ "keep_per_zip": 12
+}

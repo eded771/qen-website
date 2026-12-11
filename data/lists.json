@@ -105,6 +105,458 @@
      "label": "Used Car Dealers"
     }
    ]
+  },
+  {
+   "code": "chi",
+   "name": "Chicago, IL",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair"
+    },
+    {
+     "slug": "cell-phone-stores",
+     "label": "Cell Phone Stores"
+    },
+    {
+     "slug": "dry-cleaners",
+     "label": "Dry Cleaners"
+    },
+    {
+     "slug": "gas-stations",
+     "label": "Gas Stations"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery Stores"
+    },
+    {
+     "slug": "hair-salons",
+     "label": "Hair Salons"
+    },
+    {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "parking",
+     "label": "Parking Garages & Lots"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    }
+   ]
+  },
+  {
+   "code": "phl",
+   "name": "Philadelphia, PA",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair & Gas Stations"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery & Food Stores"
+    },
+    {
+     "slug": "parking",
+     "label": "Parking Garages & Lots"
+    },
+    {
+     "slug": "pawn-gold",
+     "label": "Pawn Shops & Gold Buyers"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    },
+    {
+     "slug": "tire-shops",
+     "label": "Tire Shops"
+    },
+    {
+     "slug": "towing",
+     "label": "Towing"
+    }
+   ]
+  },
+  {
+   "code": "hou",
+   "name": "Houston, TX",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair & Tires"
+    },
+    {
+     "slug": "car-dealers",
+     "label": "Car Dealers"
+    },
+    {
+     "slug": "gas-stations",
+     "label": "Gas Stations"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery Stores"
+    },
+    {
+     "slug": "hair-salons",
+     "label": "Hair Salons"
+    },
+    {
+     "slug": "laundry-dry-cleaning",
+     "label": "Laundry & Dry Cleaning"
+    },
+    {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    }
+   ]
+  },
+  {
+   "code": "phx",
+   "name": "Phoenix, AZ",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair & Tires"
+    },
+    {
+     "slug": "car-dealers",
+     "label": "Car Dealers"
+    },
+    {
+     "slug": "gas-stations",
+     "label": "Gas Stations"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery Stores"
+    },
+    {
+     "slug": "hair-salons",
+     "label": "Hair Salons"
+    },
+    {
+     "slug": "laundry-dry-cleaning",
+     "label": "Laundry & Dry Cleaning"
+    },
+    {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    }
+   ]
+  },
+  {
+   "code": "sf",
+   "name": "San Francisco, CA",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair & Tires"
+    },
+    {
+     "slug": "barber-shops",
+     "label": "Barber Shops"
+    },
+    {
+     "slug": "beauty-salons",
+     "label": "Beauty Salons"
+    },
+    {
+     "slug": "car-dealers",
+     "label": "Car Dealers"
+    },
+    {
+     "slug": "gas-stations",
+     "label": "Gas Stations"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery Stores"
+    },
+    {
+     "slug": "laundry-dry-cleaning",
+     "label": "Laundry & Dry Cleaning"
+    },
+    {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    }
+   ]
+  },
+  {
+   "code": "sea",
+   "name": "Seattle, WA",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair & Tires"
+    },
+    {
+     "slug": "barber-shops",
+     "label": "Barber Shops"
+    },
+    {
+     "slug": "beauty-salons",
+     "label": "Beauty Salons"
+    },
+    {
+     "slug": "car-dealers",
+     "label": "Car Dealers"
+    },
+    {
+     "slug": "gas-stations",
+     "label": "Gas Stations"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery Stores"
+    },
+    {
+     "slug": "laundry-dry-cleaning",
+     "label": "Laundry & Dry Cleaning"
+    },
+    {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    }
+   ]
+  },
+  {
+   "code": "sd",
+   "name": "San Diego, CA",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair & Tires"
+    },
+    {
+     "slug": "barber-shops",
+     "label": "Barber Shops"
+    },
+    {
+     "slug": "beauty-salons",
+     "label": "Beauty Salons"
+    },
+    {
+     "slug": "car-dealers",
+     "label": "Car Dealers"
+    },
+    {
+     "slug": "gas-stations",
+     "label": "Gas Stations"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery Stores"
+    },
+    {
+     "slug": "laundry-dry-cleaning",
+     "label": "Laundry & Dry Cleaning"
+    },
+    {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    }
+   ]
+  },
+  {
+   "code": "dc",
+   "name": "Washington, DC",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair & Tires"
+    },
+    {
+     "slug": "bakeries",
+     "label": "Bakeries"
+    },
+    {
+     "slug": "barber-shops",
+     "label": "Barber Shops"
+    },
+    {
+     "slug": "beauty-salons",
+     "label": "Beauty Salons"
+    },
+    {
+     "slug": "car-dealers",
+     "label": "Car Dealers"
+    },
+    {
+     "slug": "gas-stations",
+     "label": "Gas Stations"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery Stores"
+    },
+    {
+     "slug": "laundry-dry-cleaning",
+     "label": "Laundry & Dry Cleaning"
+    },
+    {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "parking",
+     "label": "Parking Garages & Lots"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    },
+    {
+     "slug": "towing",
+     "label": "Towing"
+    }
+   ]
+  },
+  {
+   "code": "lv",
+   "name": "Las Vegas, NV",
+   "types": [
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair & Tires"
+    },
+    {
+     "slug": "beauty-salons",
+     "label": "Beauty Salons"
+    },
+    {
+     "slug": "car-dealers",
+     "label": "Car Dealers"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery Stores"
+    },
+    {
+     "slug": "laundry-dry-cleaning",
+     "label": "Laundry & Dry Cleaning"
+    },
+    {
+     "slug": "oil-change-car-wash",
+     "label": "Oil Change & Car Wash"
+    },
+    {
+     "slug": "parking",
+     "label": "Parking Garages & Lots"
+    },
+    {
+     "slug": "pawn-gold",
+     "label": "Pawn Shops & Gold Buyers"
+    },
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    },
+    {
+     "slug": "self-storage",
+     "label": "Self-Storage"
+    },
+    {
+     "slug": "towing",
+     "label": "Towing"
+    }
+   ]
+  },
+  {
+   "code": "bos",
+   "name": "Boston, MA",
+   "types": [
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Takeout"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    }
+   ]
   }
  ]
 }

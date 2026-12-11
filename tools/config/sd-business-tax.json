@@ -1,0 +1,67 @@
+{
+ "city": "sd",
+ "city_name": "San Diego, CA",
+ "source": "City of San Diego Open Data - Active Business Tax Certificates",
+ "sourceUrl": "https://data.sandiego.gov/datasets/business-listings/",
+ "checked": "2026-12",
+ "name_fields": [
+  "business_name"
+ ],
+ "phone_field": "phone",
+ "phone_required": false,
+ "address_field": "street_address",
+ "zip_field": "zip_code",
+ "type_field": "category",
+ "zip_prefixes": [
+  "919",
+  "920",
+  "921"
+ ],
+ "types": {
+  "auto-repair": [
+   "auto-repair",
+   "Auto Repair & Tires"
+  ],
+  "barber-shops": [
+   "barber-shops",
+   "Barber Shops"
+  ],
+  "beauty-salons": [
+   "beauty-salons",
+   "Beauty Salons"
+  ],
+  "car-dealers": [
+   "car-dealers",
+   "Car Dealers"
+  ],
+  "gas-stations": [
+   "gas-stations",
+   "Gas Stations"
+  ],
+  "grocery": [
+   "grocery",
+   "Grocery Stores"
+  ],
+  "laundry-dry-cleaning": [
+   "laundry-dry-cleaning",
+   "Laundry & Dry Cleaning"
+  ],
+  "nail-salons": [
+   "nail-salons",
+   "Nail Salons"
+  ],
+  "pharmacies": [
+   "pharmacies",
+   "Pharmacies"
+  ],
+  "quick-eats": [
+   "quick-eats",
+   "Quick Eats & Takeout"
+  ],
+  "restaurants": [
+   "restaurants",
+   "Restaurants"
+  ]
+ },
+ "keep_per_zip": 12
+}

@@ -1,0 +1,73 @@
+{
+ "city": "dc",
+ "city_name": "Washington, DC",
+ "source": "DC Open Data - Basic Business Licenses (DLCP)",
+ "sourceUrl": "https://opendata.dc.gov/datasets/DCGIS::basic-business-licenses",
+ "checked": "2026-12",
+ "name_fields": [
+  "business_name"
+ ],
+ "phone_field": "phone",
+ "phone_required": false,
+ "address_field": "street_address",
+ "zip_field": "zip_code",
+ "type_field": "category",
+ "zip_prefixes": [
+  "200"
+ ],
+ "types": {
+  "auto-repair": [
+   "auto-repair",
+   "Auto Repair & Tires"
+  ],
+  "bakeries": [
+   "bakeries",
+   "Bakeries"
+  ],
+  "barber-shops": [
+   "barber-shops",
+   "Barber Shops"
+  ],
+  "beauty-salons": [
+   "beauty-salons",
+   "Beauty Salons"
+  ],
+  "car-dealers": [
+   "car-dealers",
+   "Car Dealers"
+  ],
+  "gas-stations": [
+   "gas-stations",
+   "Gas Stations"
+  ],
+  "grocery": [
+   "grocery",
+   "Grocery Stores"
+  ],
+  "laundry-dry-cleaning": [
+   "laundry-dry-cleaning",
+   "Laundry & Dry Cleaning"
+  ],
+  "nail-salons": [
+   "nail-salons",
+   "Nail Salons"
+  ],
+  "parking": [
+   "parking",
+   "Parking Garages & Lots"
+  ],
+  "quick-eats": [
+   "quick-eats",
+   "Quick Eats & Takeout"
+  ],
+  "restaurants": [
+   "restaurants",
+   "Restaurants"
+  ],
+  "towing": [
+   "towing",
+   "Towing"
+  ]
+ },
+ "keep_per_zip": 12
+}

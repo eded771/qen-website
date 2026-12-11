@@ -93,7 +93,7 @@ async function showLocal(city,type,zip){
   const title=`QEN 10 · ${d.label} · ZIP ${zip}${area}`;
   document.title=`${title} — QEN.US`;
   const extra=`<div class="extra">&#9733; Want your business in bold? <a href="info.html#contact">Get featured &#8599;</a></div>`;
-  const note=`${d.hasPhones===false?"Tap a name to open it on Google Maps for phone and hours. ":""}Listed from ${esc(d.source)} (checked ${esc(d.checked)}). We don't check licenses or quality. Always get 3 quotes. Never pay in full upfront. &middot; qen.us`;
+  const note=`${d.hasPhones===false?"Tap a name to open it on Google Maps for phone and hours. ":""}Listed from ${d.sourceUrl?`<a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)}</a>`:esc(d.source)} (checked ${esc(d.checked)}). We don't check licenses or quality. Always get 3 quotes. Never pay in full upfront. &middot; qen.us`;
   $("#out").innerHTML=sheet(title,rows,extra,note);
 }
 

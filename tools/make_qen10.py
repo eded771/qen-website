@@ -24,6 +24,7 @@ Output:
   data/qen10/<city>/<type>.json   {label, source, checked, areas{zip}, zips{zip: [[name, phone], ...]}}
   data/lists.json                  catalog used by ten.html
 Rules (PROJECT.md): public government data only, no license claims.
+Optional "local_area_codes": [..] drops out-of-area numbers (head offices). Numbers with 555 are dropped.
 If the data has no phone numbers, set "phone_required": false and "address_field"; ten.html then links each name to Google Maps.
 Existing "featured" entries in an output file are kept.
 """
@@ -36,14 +37,16 @@ def clean_phone(p):
     d = re.sub(r"\D", "", str(p or ""))
     if len(d) == 11 and d.startswith("1"):
         d = d[1:]
-    return d if len(d) == 10 and d[0] not in "01" else None
+    if len(d) != 10 or d[0] in "01" or d[3:6] == "555":   # 555 = placeholder numbers
+        return None
+    return d
 
 def clean_name(n):
     n = re.sub(r"\s+", " ", str(n or "")).strip()
     if not n:
         return None
     if n.isupper():  # "K.M.D. HOME REPAIR LLC" -> "K.M.D. Home Repair LLC"
-        keep = {"LLC", "NYC", "USA", "HVAC", "II", "III", "IV", "CPM"}
+        keep = {"LLC", "NYC", "USA", "HVAC", "II", "III", "IV", "CPM", "NW", "NE", "SW", "SE", "DC"}
         def fix(m):
             w = m.group(0)
             if m.start() > 0 and n[m.start() - 1].isdigit():
@@ -74,6 +77,8 @@ def main(cfg_path, rec_path):
             continue
         need_phone = cfg.get("phone_required", True)
         phone = clean_phone(r.get(cfg.get("phone_field"))) if cfg.get("phone_field") else None
+        if phone and cfg.get("local_area_codes") and phone[:3] not in cfg["local_area_codes"]:
+            phone = None   # out-of-area number is usually a head office, not the store
         name = next((clean_name(r.get(f)) for f in cfg["name_fields"] if r.get(f)), None)
         addr = clean_name(r.get(cfg["address_field"])) if cfg.get("address_field") else ""
         key = (z, phone or (name or "").lower() + "|" + (addr or "").lower())
@@ -95,6 +100,7 @@ def main(cfg_path, rec_path):
             featured = json.load(open(path, encoding="utf-8")).get("featured", {})
         data = {"label": label, "source": cfg["source"], "checked": cfg["checked"],
                 "cityName": cfg["city_name"], "hasPhones": cfg.get("phone_required", True),
+                "sourceUrl": cfg.get("sourceUrl", ""),
                 "areas": dict(sorted(areas[slug].items())),
                 "zips": dict(sorted(buckets[slug].items())), "featured": featured}
         json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

@@ -1,0 +1,40 @@
+{
+ "city": "bos",
+ "city_name": "Boston, MA",
+ "source": "Analyze Boston - Active Food Establishment Licenses",
+ "sourceUrl": "https://data.boston.gov/dataset/active-food-establishment-licenses",
+ "checked": "2026-12",
+ "name_fields": [
+  "business_name"
+ ],
+ "phone_field": "phone",
+ "phone_required": false,
+ "address_field": "street_address",
+ "zip_field": "zip_code",
+ "type_field": "category",
+ "zip_prefixes": [
+  "021",
+  "022"
+ ],
+ "types": {
+  "quick-eats": [
+   "quick-eats",
+   "Quick Eats & Takeout"
+  ],
+  "restaurants": [
+   "restaurants",
+   "Restaurants"
+  ]
+ },
+ "keep_per_zip": 12,
+ "local_area_codes": [
+  "617",
+  "857",
+  "781",
+  "339",
+  "978",
+  "351",
+  "508",
+  "774"
+ ]
+}

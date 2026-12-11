@@ -1,0 +1,77 @@
+{
+ "city": "lv",
+ "city_name": "Las Vegas, NV",
+ "source": "City of Las Vegas Open Data - Business Licenses",
+ "sourceUrl": "https://opendataportal-lasvegas.opendata.arcgis.com/maps/f6b923ee5eb9450baf6adebaf0f307ed_0",
+ "checked": "2026-12",
+ "name_fields": [
+  "business_name"
+ ],
+ "phone_field": "phone",
+ "phone_required": false,
+ "address_field": "street_address",
+ "zip_field": "zip_code",
+ "type_field": "category",
+ "zip_prefixes": [
+  "891"
+ ],
+ "types": {
+  "auto-repair": [
+   "auto-repair",
+   "Auto Repair & Tires"
+  ],
+  "beauty-salons": [
+   "beauty-salons",
+   "Beauty Salons"
+  ],
+  "car-dealers": [
+   "car-dealers",
+   "Car Dealers"
+  ],
+  "grocery": [
+   "grocery",
+   "Grocery Stores"
+  ],
+  "laundry-dry-cleaning": [
+   "laundry-dry-cleaning",
+   "Laundry & Dry Cleaning"
+  ],
+  "oil-change-car-wash": [
+   "oil-change-car-wash",
+   "Oil Change & Car Wash"
+  ],
+  "parking": [
+   "parking",
+   "Parking Garages & Lots"
+  ],
+  "pawn-gold": [
+   "pawn-gold",
+   "Pawn Shops & Gold Buyers"
+  ],
+  "pharmacies": [
+   "pharmacies",
+   "Pharmacies"
+  ],
+  "quick-eats": [
+   "quick-eats",
+   "Quick Eats & Takeout"
+  ],
+  "restaurants": [
+   "restaurants",
+   "Restaurants"
+  ],
+  "self-storage": [
+   "self-storage",
+   "Self-Storage"
+  ],
+  "towing": [
+   "towing",
+   "Towing"
+  ]
+ },
+ "keep_per_zip": 12,
+ "local_area_codes": [
+  "702",
+  "725"
+ ]
+}
