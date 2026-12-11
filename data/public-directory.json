@@ -1,43 +1,265 @@
 {
-  "updated": "2026-12-10",
-  "note": "Public and nonprofit phone numbers only, each checked on the source page listed. Re-check every 3 months.",
-  "categories": {
-    "emergency": "Emergency and crisis",
-    "help": "City help line",
-    "aging": "Help for older adults and caregivers",
-    "food": "Free food and meals",
-    "legal": "Free legal help",
-    "abuse": "Report abuse, neglect or scams",
-    "medicare": "Free Medicare counseling",
-    "medicaid": "Medicaid",
-    "veterans": "Veterans",
-    "jobs": "Jobs and free training"
+ "updated": "2026-12-11",
+ "note": "Public and nonprofit phone numbers only, each checked on the source page listed. Re-check every 3 months.",
+ "categories": {
+  "emergency": "Emergency and crisis",
+  "help": "City help line",
+  "aging": "Help for older adults and caregivers",
+  "food": "Free food and meals",
+  "legal": "Free legal help",
+  "abuse": "Report abuse, neglect or scams",
+  "medicare": "Free Medicare counseling",
+  "medicaid": "Medicaid",
+  "veterans": "Veterans",
+  "jobs": "Jobs and free training"
+ },
+ "national": [
+  {
+   "cat": "emergency",
+   "name": "Emergency",
+   "phone": "911",
+   "what": "Police, fire or ambulance. Call if someone is in danger right now.",
+   "hours": "24/7",
+   "url": "https://www.911.gov/",
+   "source": "https://www.justice.gov/elderjustice/support",
+   "checked": "2026-12-10"
   },
-  "national": [
-    { "cat": "emergency", "name": "Emergency", "phone": "911", "what": "Police, fire or ambulance. Call if someone is in danger right now.", "hours": "24/7", "url": "https://www.911.gov/", "source": "https://www.justice.gov/elderjustice/support", "checked": "2026-12-10" },
-    { "cat": "emergency", "name": "988 Suicide & Crisis Lifeline", "phone": "988", "what": "Call or text if you or someone you know is in emotional crisis. Veterans press 1.", "hours": "24/7", "url": "https://988lifeline.org/", "source": "https://988lifeline.org/", "checked": "2026-12-10" },
-    { "cat": "abuse", "name": "National Elder Fraud Hotline (U.S. Dept. of Justice)", "phone": "1-833-372-8311", "what": "Help if an older adult was targeted by a scam or fraud. English and Spanish.", "hours": "Mon-Fri 10am-6pm ET", "url": "https://www.justice.gov/elderjustice/support", "source": "https://www.justice.gov/elderjustice/support", "checked": "2026-12-10" },
-    { "cat": "aging", "name": "Eldercare Locator", "phone": "1-800-677-1116", "what": "Finds local services for older adults and caregivers anywhere in the U.S.", "hours": "Mon-Fri 8am-9pm ET", "url": "https://eldercare.acl.gov/", "source": "https://eldercare.acl.gov/Public/About/Contact_Info/Index.aspx", "checked": "2026-12-10" },
-    { "cat": "medicare", "name": "1-800-MEDICARE", "phone": "1-800-633-4227", "what": "Official Medicare help. If someone calls asking for your Medicare number, hang up and call this number.", "hours": "24/7", "url": "https://www.medicare.gov/", "source": "https://portal.311.nyc.gov/article/?kanumber=KA-01674", "checked": "2026-12-10" },
-    { "cat": "medicare", "name": "Social Security", "phone": "1-800-772-1213", "what": "Social Security benefits and signing up for Medicare.", "hours": "Mon-Fri", "url": "https://www.ssa.gov/", "source": "https://aging.ny.gov/system/files/documents/2025/09/2025-hiicap-guide-for-counselors.pdf", "checked": "2026-12-10" },
-    { "cat": "veterans", "name": "VA Caregiver Support Line", "phone": "1-855-260-3274", "what": "Help and benefits for people caring for a Veteran, including the family caregiver program.", "hours": "Mon-Fri", "url": "https://www.caregiver.va.gov/", "source": "https://www.caregiver.va.gov/support/support_benefits.asp", "checked": "2026-12-10" }
-  ],
-  "cities": {
-    "nyc": {
-      "name": "New York, NY",
-      "entries": [
-        { "cat": "help", "name": "NYC 311", "phone": "311", "what": "City services and information. Also connects you to senior meals and job centers.", "hours": "24/7", "url": "https://portal.311.nyc.gov/", "source": "https://www.nyc.gov/site/foodpolicy/programs/meals-for-seniors.page", "checked": "2026-12-10" },
-        { "cat": "aging", "name": "Aging Connect (NYC Aging)", "phone": "212-244-6469", "what": "Help for older adults and caregivers: home-delivered meals, older adult centers, home care, Medicare help. 240+ languages by phone.", "hours": "Mon-Fri 8:30am-5:30pm; other times call 311", "url": "https://www.nyc.gov/site/dfta/services/find-help.page", "source": "https://www.nyc.gov/site/dfta/services/find-help.page", "checked": "2026-12-10" },
-        { "cat": "food", "name": "Food Bank For New York City", "phone": "212-894-8060", "what": "Help finding food pantries, soup kitchens and SNAP help citywide. English and Spanish.", "hours": "Mon-Fri 9am-4:30pm", "url": "https://www.foodbanknyc.org/", "source": "https://www.nyc.gov/assets/hra/downloads/pdf/services/program_integrity/Find-A-Partner-Orgs-Accepting-Referrals-Citywide.pdf", "checked": "2026-12-10" },
-        { "cat": "legal", "name": "The Legal Aid Society", "phone": "212-577-3300", "what": "Free legal help for New Yorkers who cannot afford a lawyer.", "hours": "Call for hours", "url": "https://legalaidnyc.org/", "source": "https://legalaidnyc.org/get-help/consumer-debt-taxes/what-you-need-to-know-about-medicaid-and-fair-hearings/", "checked": "2026-12-10" },
-        { "cat": "abuse", "name": "NYC Adult Protective Services", "phone": "718-557-1399", "what": "Report an adult who may be abused, neglected or exploited. Anyone can refer. Emergency: call 911.", "hours": "Mon-Fri 9am-5pm", "url": "https://www.nyc.gov/site/hra/help/adult-protective-services.page", "source": "https://portal.311.nyc.gov/article/?kanumber=KA-03113", "checked": "2026-12-10" },
-        { "cat": "medicare", "name": "HIICAP - free Medicare counseling (NY State)", "phone": "1-800-701-0501", "what": "Free, unbiased help with Medicare and health insurance choices.", "hours": "Mon-Fri 8:30am-5pm", "url": "https://aging.ny.gov/programs/medicare-and-health-insurance", "source": "https://aging.ny.gov/programs/medicare-and-health-insurance", "checked": "2026-12-10" },
-        { "cat": "medicaid", "name": "NYC HRA Medicaid Helpline", "phone": "1-888-692-6116", "what": "Medicaid questions for New York City residents, including long-term care.", "hours": "Mon-Fri 8am-5pm", "url": "https://www.nyc.gov/site/hra/help/health-assistance.page", "source": "https://portal.311.nyc.gov/article/?kanumber=KA-02861", "checked": "2026-12-10" },
-        { "cat": "medicaid", "name": "New York State Medicaid Helpline", "phone": "1-800-541-2831", "what": "General New York Medicaid questions.", "hours": "Mon-Fri 8am-8pm, Sat 9am-1pm", "url": "https://www.health.ny.gov/health_care/medicaid/", "source": "https://healthweb-back.health.ny.gov/health_care/medicaid/index.htm", "checked": "2026-12-10" },
-        { "cat": "veterans", "name": "Manhattan VA Medical Center (VA NY Harbor)", "phone": "212-686-7500", "what": "VA health care in Manhattan.", "hours": "Call for hours", "url": "https://www.va.gov/new-york-harbor-health-care/", "source": "https://www.va.gov/new-york-harbor-health-care/operating-status/", "checked": "2026-12-10" },
-        { "cat": "veterans", "name": "Brooklyn VA Medical Center (VA NY Harbor)", "phone": "718-836-6600", "what": "VA health care in Brooklyn and St. Albans.", "hours": "Call for hours", "url": "https://www.va.gov/new-york-harbor-health-care/", "source": "https://www.va.gov/new-york-harbor-health-care/operating-status/", "checked": "2026-12-10" },
-        { "cat": "jobs", "name": "Workforce1 Career Centers", "phone": "311", "what": "Free job help, interview prep and free training for adults 18+. Call 311 and say 'Workforce1'.", "hours": "Mon-Fri", "url": "https://www.nyc.gov/site/sbs/careers/virtual-wf1cc.page", "source": "https://www.nyc.gov/ur/employment/programs/workforce1", "checked": "2026-12-10" }
-      ]
-    }
+  {
+   "cat": "emergency",
+   "name": "988 Suicide & Crisis Lifeline",
+   "phone": "988",
+   "what": "Call or text if you or someone you know is in emotional crisis. Veterans press 1.",
+   "hours": "24/7",
+   "url": "https://988lifeline.org/",
+   "source": "https://988lifeline.org/",
+   "checked": "2026-12-10"
+  },
+  {
+   "cat": "abuse",
+   "name": "National Elder Fraud Hotline (U.S. Dept. of Justice)",
+   "phone": "1-833-372-8311",
+   "what": "Help if an older adult was targeted by a scam or fraud. English and Spanish.",
+   "hours": "Mon-Fri 10am-6pm ET",
+   "url": "https://www.justice.gov/elderjustice/support",
+   "source": "https://www.justice.gov/elderjustice/support",
+   "checked": "2026-12-10"
+  },
+  {
+   "cat": "aging",
+   "name": "Eldercare Locator",
+   "phone": "1-800-677-1116",
+   "what": "Finds local services for older adults and caregivers anywhere in the U.S.",
+   "hours": "Mon-Fri 8am-9pm ET",
+   "url": "https://eldercare.acl.gov/",
+   "source": "https://eldercare.acl.gov/Public/About/Contact_Info/Index.aspx",
+   "checked": "2026-12-10"
+  },
+  {
+   "cat": "medicare",
+   "name": "1-800-MEDICARE",
+   "phone": "1-800-633-4227",
+   "what": "Official Medicare help. If someone calls asking for your Medicare number, hang up and call this number.",
+   "hours": "24/7",
+   "url": "https://www.medicare.gov/",
+   "source": "https://portal.311.nyc.gov/article/?kanumber=KA-01674",
+   "checked": "2026-12-10"
+  },
+  {
+   "cat": "medicare",
+   "name": "Social Security",
+   "phone": "1-800-772-1213",
+   "what": "Social Security benefits and signing up for Medicare.",
+   "hours": "Mon-Fri",
+   "url": "https://www.ssa.gov/",
+   "source": "https://aging.ny.gov/system/files/documents/2025/09/2025-hiicap-guide-for-counselors.pdf",
+   "checked": "2026-12-10"
+  },
+  {
+   "cat": "veterans",
+   "name": "VA Caregiver Support Line",
+   "phone": "1-855-260-3274",
+   "what": "Help and benefits for people caring for a Veteran, including the family caregiver program.",
+   "hours": "Mon-Fri",
+   "url": "https://www.caregiver.va.gov/",
+   "source": "https://www.caregiver.va.gov/support/support_benefits.asp",
+   "checked": "2026-12-10"
   }
+ ],
+ "cities": {
+  "nyc": {
+   "name": "New York, NY",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "NYC 311",
+     "phone": "311",
+     "what": "City services and information. Also connects you to senior meals and job centers.",
+     "hours": "24/7",
+     "url": "https://portal.311.nyc.gov/",
+     "source": "https://www.nyc.gov/site/foodpolicy/programs/meals-for-seniors.page",
+     "checked": "2026-12-10"
+    },
+    {
+     "cat": "aging",
+     "name": "Aging Connect (NYC Aging)",
+     "phone": "212-244-6469",
+     "what": "Help for older adults and caregivers: home-delivered meals, older adult centers, home care, Medicare help. 240+ languages by phone.",
+     "hours": "Mon-Fri 8:30am-5:30pm; other times call 311",
+     "url": "https://www.nyc.gov/site/dfta/services/find-help.page",
+     "source": "https://www.nyc.gov/site/dfta/services/find-help.page",
+     "checked": "2026-12-10"
+    },
+    {
+     "cat": "food",
+     "name": "Food Bank For New York City",
+     "phone": "212-894-8060",
+     "what": "Help finding food pantries, soup kitchens and SNAP help citywide. English and Spanish.",
+     "hours": "Mon-Fri 9am-4:30pm",
+     "url": "https://www.foodbanknyc.org/",
+     "source": "https://www.nyc.gov/assets/hra/downloads/pdf/services/program_integrity/Find-A-Partner-Orgs-Accepting-Referrals-Citywide.pdf",
+     "checked": "2026-12-10"
+    },
+    {
+     "cat": "legal",
+     "name": "The Legal Aid Society",
+     "phone": "212-577-3300",
+     "what": "Free legal help for New Yorkers who cannot afford a lawyer.",
+     "hours": "Call for hours",
+     "url": "https://legalaidnyc.org/",
+     "source": "https://legalaidnyc.org/get-help/consumer-debt-taxes/what-you-need-to-know-about-medicaid-and-fair-hearings/",
+     "checked": "2026-12-10"
+    },
+    {
+     "cat": "abuse",
+     "name": "NYC Adult Protective Services",
+     "phone": "718-557-1399",
+     "what": "Report an adult who may be abused, neglected or exploited. Anyone can refer. Emergency: call 911. Follow the phone menu for Adult Protective Services.",
+     "hours": "Mon-Fri 9am-5pm",
+     "url": "https://www.nyc.gov/site/hra/help/adult-protective-services.page",
+     "source": "https://portal.311.nyc.gov/article/?kanumber=KA-03113",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "medicare",
+     "name": "HIICAP - free Medicare counseling (NY State)",
+     "phone": "1-800-701-0501",
+     "what": "Free, unbiased help with Medicare and health insurance choices.",
+     "hours": "Mon-Fri 8:30am-5pm",
+     "url": "https://aging.ny.gov/programs/medicare-and-health-insurance",
+     "source": "https://aging.ny.gov/programs/medicare-and-health-insurance",
+     "checked": "2026-12-10"
+    },
+    {
+     "cat": "medicaid",
+     "name": "NYC HRA Medicaid Helpline",
+     "phone": "1-888-692-6116",
+     "what": "Medicaid questions for New York City residents, including long-term care.",
+     "hours": "Mon-Fri 8am-5pm",
+     "url": "https://www.nyc.gov/site/hra/help/health-assistance.page",
+     "source": "https://portal.311.nyc.gov/article/?kanumber=KA-02861",
+     "checked": "2026-12-10"
+    },
+    {
+     "cat": "medicaid",
+     "name": "New York State Medicaid Helpline",
+     "phone": "1-800-541-2831",
+     "what": "General New York Medicaid questions.",
+     "hours": "Mon-Fri 8am-8pm, Sat 9am-1pm",
+     "url": "https://www.health.ny.gov/health_care/medicaid/",
+     "source": "https://healthweb-back.health.ny.gov/health_care/medicaid/index.htm",
+     "checked": "2026-12-10"
+    },
+    {
+     "cat": "veterans",
+     "name": "Manhattan VA Medical Center (VA NY Harbor)",
+     "phone": "212-686-7500",
+     "what": "VA health care in Manhattan.",
+     "hours": "Call for hours",
+     "url": "https://www.va.gov/new-york-harbor-health-care/",
+     "source": "https://www.va.gov/new-york-harbor-health-care/operating-status/",
+     "checked": "2026-12-10"
+    },
+    {
+     "cat": "veterans",
+     "name": "Brooklyn VA Medical Center (VA NY Harbor)",
+     "phone": "718-836-6600",
+     "what": "VA health care in Brooklyn and St. Albans.",
+     "hours": "Call for hours",
+     "url": "https://www.va.gov/new-york-harbor-health-care/",
+     "source": "https://www.va.gov/new-york-harbor-health-care/operating-status/",
+     "checked": "2026-12-10"
+    },
+    {
+     "cat": "jobs",
+     "name": "Workforce1 Career Centers",
+     "phone": "311",
+     "what": "Free job help, interview prep and free training for adults 18+. Call 311 and say 'Workforce1'.",
+     "hours": "Mon-Fri",
+     "url": "https://www.nyc.gov/site/sbs/careers/virtual-wf1cc.page",
+     "source": "https://www.nyc.gov/ur/employment/programs/workforce1",
+     "checked": "2026-12-10"
+    },
+    {
+     "cat": "aging",
+     "name": "NY Connects (long-term care help)",
+     "phone": "1-800-342-9871",
+     "what": "Free help finding long-term care and home support, for any age and income.",
+     "hours": "",
+     "url": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+     "source": "https://www.nyc.gov/site/dfta/services/ny-connects.page",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "aging",
+     "name": "Long Term Care Ombudsman (NY State)",
+     "phone": "1-855-582-6769",
+     "what": "Free, confidential help with problems in a nursing home or assisted living.",
+     "hours": "",
+     "url": "https://ltcombudsman.ny.gov",
+     "source": "https://www.health.ny.gov/facilities/nursing/docs/ombudsman_directory.pdf",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "food",
+     "name": "Citymeals on Wheels",
+     "phone": "212-687-1234",
+     "what": "Weekend, holiday and emergency meals for homebound adults 60+. To sign up for home-delivered meals, call 311 or Aging Connect 212-244-6469.",
+     "hours": "",
+     "url": "https://www.citymeals.org/get-meals",
+     "source": "https://www.citymeals.org/contact",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "help",
+     "name": "DSS One Number (SNAP food help, HEAP heating help)",
+     "phone": "718-557-1399",
+     "what": "Help with SNAP food benefits, HEAP heating and utility help, and other HRA benefits. Follow the phone menu.",
+     "hours": "M-F 8-5 (automated line 24/7)",
+     "url": "https://www.nyc.gov/site/hra/help/energy-assistance.page",
+     "source": "https://www.nyc.gov/site/hra/help/energy-assistance.page",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "help",
+     "name": "NYC Free Tax Prep",
+     "phone": "311",
+     "what": "Free tax filing with IRS-certified volunteers. Ask 311 for \"tax preparation.\" Outside NYC: IRS VITA locator 1-800-906-9887.",
+     "hours": "",
+     "url": "https://www.nyc.gov/taxprep",
+     "source": "https://www.nyc.gov/site/dca/talk-money/file-your-taxes-faqs.page",
+     "checked": "2026-12-11"
+    },
+    {
+     "cat": "medicare",
+     "name": "Senior Medicare Patrol (NY State)",
+     "phone": "1-800-333-4374",
+     "what": "Report Medicare fraud, billing errors, or scam calls about Medicare.",
+     "hours": "",
+     "url": "https://www.nysenior.org/senior-medicare-patrol",
+     "source": "https://elderjustice.nycourts.gov/resources/Directory/statewide.html",
+     "checked": "2026-12-11"
+    }
+   ]
+  }
+ }
 }

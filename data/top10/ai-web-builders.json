@@ -1,0 +1,58 @@
+{
+ "title": "Top 10 AI for Building Websites (best rated)",
+ "source": "Arena WebDev leaderboard (Dec 10, 2026)",
+ "sourceUrl": "https://arena.ai/leaderboard/code/webdev",
+ "note": "People compare two AIs building the same web app and vote without knowing which is which.",
+ "items": [
+  [
+   "Claude Opus 5.5",
+   "https://claude.ai",
+   "Anthropic"
+  ],
+  [
+   "Claude Fable 5.2",
+   "https://claude.ai",
+   "Anthropic"
+  ],
+  [
+   "GPT-6.2 Astra",
+   "https://chatgpt.com",
+   "OpenAI"
+  ],
+  [
+   "Claude Sonnet 5.5",
+   "https://claude.ai",
+   "Anthropic"
+  ],
+  [
+   "GPT-6 Astra",
+   "https://chatgpt.com",
+   "OpenAI"
+  ],
+  [
+   "Gemini 4 Neon",
+   "https://gemini.google.com",
+   "Google"
+  ],
+  [
+   "Gemini 4 Carbon",
+   "https://gemini.google.com",
+   "Google"
+  ],
+  [
+   "GPT-6.2 Sol",
+   "https://chatgpt.com",
+   "OpenAI"
+  ],
+  [
+   "GPT-6.1 Sol",
+   "https://chatgpt.com",
+   "OpenAI"
+  ],
+  [
+   "Claude Fable 5.1",
+   "https://claude.ai",
+   "Anthropic"
+  ]
+ ]
+}
