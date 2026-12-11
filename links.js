@@ -160,8 +160,8 @@ export const LINKS = {
   legal_tax: [["Yelp", "tax accountants", YELP("tax accountant")], ["Avvo", "find a lawyer", FIX("https://www.avvo.com/")], ["IRS Free File", "free tax filing (IRS)", FIX("https://www.irs.gov/filing/free-file-do-your-federal-taxes-for-free")]],
   beauty:    [["Yelp", "hair salons", YELP("hair salon")], ["Google", "search hair salons", GG("hair salon")]],
 
-  coin_info:   [["QEN coin", "about the coin", FIX("index.backup.html")]],
-  coin_notice: [["QEN coin", "notices", FIX("index.backup.html")]],
+  coin_info:   [["QEN coin", "about the coin", FIX("coin.html")]],
+  coin_notice: [["QEN coin", "notices", FIX("coin.html")]],
   coin_faq:    [["QEN coin guide", "FAQ", FIX("id.html")]]
 };
 

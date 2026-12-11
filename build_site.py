@@ -43,9 +43,10 @@ open("labels.js", "w").write(js)
 def sec(g, gl, items):
     lis = "\n".join(f'        <li><a href="links.html?cat={k}">{l}</a></li>' for k, l in items)
     if g == "qen":
-        lis = lis.replace('href="links.html?cat=coin_info"', 'href="index.backup.html"')
+        lis = lis.replace('href="links.html?cat=coin_info"', 'href="coin.html"')
+    head = "coin.html" if g == "qen" else f"links.html?group={g}"
     return f'''      <section class="cat">
-        <h3><a href="links.html?group={g}">{gl}</a></h3>
+        <h3><a href="{head}">{gl}</a></h3>
         <ul>
 {lis}
         </ul>
