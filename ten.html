@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QEN 10 — QEN.US</title>
+<meta name="description" content="Short, printable lists of 10: free help numbers, local businesses by ZIP, and Top 10 rankings.">
+<style>
+  body{font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.45;margin:0;color:#111;background:#fff}
+  .wrap{max-width:720px;margin:0 auto;padding:16px}
+  .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+  .top a{color:#0b4fb3;text-decoration:none;font-weight:bold}
+  .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+  select,input,button{font-size:18px;padding:8px 12px}
+  button{background:#1a7f37;color:#fff;border:0;border-radius:6px;cursor:pointer}
+  .sheet{border:1px solid #ccc;border-radius:8px;padding:14px 16px}
+  h1{font-size:22px;margin:0 0 8px}
+  ol{margin:0;padding:0;list-style:none}
+  li{display:flex;gap:10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted #ddd}
+  li .r{width:2em;text-align:right;flex:none}
+  li .n a{color:inherit}
+  li .x{margin-left:auto;text-align:right;white-space:nowrap}
+  li .x a{color:inherit;text-decoration:none}
+  li .d{color:#555;font-size:16px}
+  li.b{font-weight:bold;color:#0b4fb3;font-size:19px}
+  li.b .r::before{content:"\2605 "}
+  li.b .d{font-weight:normal}
+  .extra{margin-top:8px;padding:6px 8px;border:1px dashed #bbb;border-radius:6px;font-size:15px}
+  .extra a,.note a{color:#0b4fb3}
+  .note{font-size:14px;color:#444;margin-top:8px}
+  .menu h2{font-size:20px;margin:18px 0 6px}
+  .menu a{display:block;padding:8px 0;color:#0b4fb3;font-size:19px}
+  .empty{color:#555}
+  @media print{
+    .top,.bar,.extra{display:none}
+    body{font-size:12pt}
+    .wrap{padding:0}
+    .sheet{border:0;padding:0;max-height:5in;overflow:hidden}
+    li.b{font-size:13pt;color:#000}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a href="index.html">QEN.US</a><a href="ten.html">All lists</a></div>
+  <div class="bar" id="bar"></div>
+  <div id="out"></div>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const q=new URLSearchParams(location.search);
+const fmt=p=>{p=String(p).replace(/\D/g,"").slice(-10);return p.length===10?`(${p.slice(0,3)}) ${p.slice(3,6)}-${p.slice(6)}`:p};
+const getJSON=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
+const printBtn='<button onclick="window.print()">&#128424; Print (half page)</button>';
+
+function sheet(title,rows,extra,note){
+  return `<div class="sheet"><h1>${esc(title)}</h1><ol>${rows||'<li class="empty">Nothing here yet.</li>'}</ol>${extra||""}<p class="note">${note}</p></div>`;
+}
+
+// Top 10: copied as published from a named public ranking.
+async function showTop(slug){
+  const d=await getJSON(`data/top10/${encodeURIComponent(slug)}.json`);
+  document.title=`${d.title} — QEN.US`;
+  $("#bar").innerHTML=printBtn;
+  const rows=d.items.slice(0,10).map((t,i)=>`<li class="${i<5?"b":""}"><span class="r">${i+1}.</span><span class="n"><a href="${esc(t[1])}" target="_blank" rel="noopener">${esc(t[0])} &#8599;</a></span><span class="x d">${esc(t[2]||"")}</span></li>`).join("");
+  const extra=`<div class="extra">Sponsored: <a href="info.html#contact">Your ad here &#8599;</a></div>`;
+  const note=`Ranking from <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)} &#8599;</a>. Shown as published; we don't rank or test these. ${esc(d.note||"")} &middot; qen.us`;
+  $("#out").innerHTML=sheet(d.title,rows,extra,note);
+}
+
+// QEN 10: local businesses by ZIP from public government data.
+async function showLocal(city,type,zip){
+  const d=await getJSON(`data/qen10/${encodeURIComponent(city)}/${encodeURIComponent(type)}.json`);
+  const zips=Object.keys(d.zips).sort();
+  if(!zip||!d.zips[zip]) zip=zips[0];
+  $("#bar").innerHTML=`<label for="z"><b>ZIP</b></label><select id="z">${zips.map(z=>`<option${z===zip?" selected":""}>${z}</option>`).join("")}</select>${printBtn}`;
+  $("#z").onchange=e=>{q.set("zip",e.target.value);location.search=q.toString()};
+  const all=d.zips[zip], feat=(d.featured&&d.featured[zip])||[];
+  const shift=all.length?new Date().getMonth()%all.length:0;          // monthly rotation, fair to everyone
+  const rot=all.slice(shift).concat(all.slice(0,shift)).filter(r=>!feat.some(f=>f[1]===r[1]));
+  const list=feat.slice(0,5).map(r=>[...r,true]).concat(rot).slice(0,10);
+  const rows=list.map((r,i)=>`<li class="${i<5?"b":""}"><span class="r">${i+1}.</span><span class="n">${esc(r[0])}${r[2]===true?' <span class="d">Featured</span>':""}</span><span class="x"><a href="tel:+1${String(r[1]).replace(/\D/g,"").slice(-10)}">${fmt(r[1])}</a></span></li>`).join("");
+  const area=d.areas&&d.areas[zip]?` (${d.areas[zip]})`:"";
+  const title=`QEN 10 · ${d.label} · ZIP ${zip}${area}`;
+  document.title=`${title} — QEN.US`;
+  const extra=`<div class="extra">&#9733; Want your business in bold? <a href="info.html#contact">Get featured &#8599;</a></div>`;
+  const note=`Listed from ${esc(d.source)} (checked ${esc(d.checked)}). We don't check licenses or quality. Always get 3 quotes. Never pay in full upfront. &middot; qen.us`;
+  $("#out").innerHTML=sheet(title,rows,extra,note);
+}
+
+// Menu of every list.
+async function showMenu(){
+  const c=await getJSON("data/lists.json");
+  document.title="QEN 10 — all lists — QEN.US";
+  let h=`<div class="menu"><h1>QEN 10 — short lists you can print</h1>`;
+  if(c.top&&c.top.length) h+=`<h2>Top 10</h2>`+c.top.map(t=>`<a href="ten.html?top=${esc(t.slug)}">${esc(t.title)}</a>`).join("");
+  for(const city of c.cities||[]) h+=`<h2>${esc(city.name)}</h2>`+city.types.map(t=>`<a href="ten.html?city=${esc(city.code)}&type=${esc(t.slug)}">${esc(t.label)} (by ZIP)</a>`).join("");
+  $("#out").innerHTML=h+"</div>";
+}
+
+(async()=>{
+  try{
+    if(q.get("top")) await showTop(q.get("top"));
+    else if(q.get("city")&&q.get("type")) await showLocal(q.get("city"),q.get("type"),q.get("zip"));
+    else await showMenu();
+  }catch(e){ $("#out").innerHTML=`<p class="empty">This list isn't ready yet. <a href="ten.html">See all lists</a>.</p>`; }
+})();
+</script>
+</body>
+</html>

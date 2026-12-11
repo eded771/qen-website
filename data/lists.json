@@ -1,0 +1,56 @@
+{
+ "top": [
+  {
+   "slug": "ai-websites",
+   "title": "Top 10 AI Websites (most visited)"
+  }
+ ],
+ "cities": [
+  {
+   "code": "nyc",
+   "name": "New York City",
+   "types": [
+    {
+     "slug": "appliance-repair",
+     "label": "Appliance & Electronics Repair"
+    },
+    {
+     "slug": "electronics",
+     "label": "Electronics Stores"
+    },
+    {
+     "slug": "employment-agencies",
+     "label": "Employment Agencies"
+    },
+    {
+     "slug": "home-repair",
+     "label": "Home Repair"
+    },
+    {
+     "slug": "medical-supplies",
+     "label": "Medical & Mobility Supplies"
+    },
+    {
+     "slug": "parking",
+     "label": "Parking Garages & Lots"
+    },
+    {
+     "slug": "self-storage",
+     "label": "Self-Storage"
+    },
+    {
+     "slug": "towing",
+     "label": "Towing"
+    },
+    {
+     "slug": "used-cars",
+     "label": "Used Car Dealers"
+    },
+    {
+     "slug": "used-goods",
+     "label": "Used Goods Stores"
+    }
+   ]
+  }
+ ]
+}

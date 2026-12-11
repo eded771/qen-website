@@ -12,6 +12,9 @@
   .sec li { padding: 3px 0; font-size: 14px; line-height: 1.45; }
   .sec li span { color: #555; font-size: 13px; }
   .sec li .dom { color: #888; font-size: 12px; }
+  .q10 { border: 2px solid #1a7f37; border-radius: 8px; padding: 8px 10px; margin: 6px 0; font-size: 15px; background: #f3fbf5; }
+  .q10 a { display: block; margin-top: 6px; font-size: 17px; font-weight: bold; color: #0b4fb3; }
+  .more { font-size: 13px; color: #555; margin: 6px 0 2px; }
 </style>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1960831233821388" crossorigin="anonymous"></script>
 </head>
@@ -63,11 +66,33 @@
     p.append("Nothing on QEN.US matches. ", a);
     document.getElementById("list").append(p);
   }
+  // QEN 10: our own short lists from public government data, shown first when the city has them.
+  const QEN10 = { repair: ["home-repair"], electronics: ["electronics", "appliance-repair"], cars: ["used-cars"] };
+  let ready = {};
+  try {
+    const cat10 = await fetch("data/lists.json", { cache: "no-cache" }).then(r => r.json());
+    const city = (cat10.cities || []).find(x => x.code === region);
+    if (city) for (const t of city.types) ready[t.slug] = t.label;
+  } catch (e) {}
+
   let affiliate = false;
   const box = document.getElementById("list");
   for (const c of cats) {
     const sec = document.createElement("section"); sec.className = "sec";
     const h = document.createElement("h2"); h.textContent = CATS[c].label;
+    const mine = (QEN10[c] || []).filter(t => ready[t]);
+    if (mine.length) {
+      const q10 = document.createElement("div"); q10.className = "q10";
+      q10.innerHTML = "<b>QEN 10 near you</b> — 10 local businesses by ZIP, tap to call:";
+      for (const t of mine) {
+        const a = document.createElement("a");
+        a.href = `ten.html?city=${region}&type=${t}`; a.textContent = `${ready[t]} (${REGIONS[region]}) →`;
+        q10.append(a);
+      }
+      sec.append(h, q10);
+      const more = document.createElement("div"); more.className = "more"; more.textContent = "More options:";
+      sec.append(more);
+    } else sec.append(h);
     const ul = document.createElement("ul");
     for (const l of linksFor(c, region)) {
       const li = document.createElement("li");
@@ -79,7 +104,7 @@
       if (l.url.includes("amazon.com")) affiliate = true;
       ul.append(li);
     }
-    sec.append(h, ul); box.append(sec);
+    sec.append(ul); box.append(sec);
   }
   document.getElementById("note").textContent =
     "Outside sites open in a new tab. QEN.US is not affiliated with them unless noted." +

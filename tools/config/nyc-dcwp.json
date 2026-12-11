@@ -1,0 +1,57 @@
+{
+ "city": "nyc",
+ "city_name": "New York City",
+ "source": "NYC Open Data - Legally Operating Businesses (DCWP)",
+ "checked": "2026-12",
+ "name_fields": [
+  "dba_trade_name",
+  "business_name"
+ ],
+ "phone_field": "contact_phone",
+ "zip_field": "address_zip",
+ "area_field": "address_borough",
+ "type_field": "business_category",
+ "types": {
+  "Home Improvement Contractor": [
+   "home-repair",
+   "Home Repair"
+  ],
+  "Electronic & Home Appliance Service Dealer": [
+   "appliance-repair",
+   "Appliance & Electronics Repair"
+  ],
+  "Dealer In Products For The Disabled": [
+   "medical-supplies",
+   "Medical & Mobility Supplies"
+  ],
+  "Secondhand Dealer - General": [
+   "used-goods",
+   "Used Goods Stores"
+  ],
+  "Secondhand Dealer - Auto": [
+   "used-cars",
+   "Used Car Dealers"
+  ],
+  "Electronics Store": [
+   "electronics",
+   "Electronics Stores"
+  ],
+  "Garage & Parking Lot": [
+   "parking",
+   "Parking Garages & Lots"
+  ],
+  "Self-Storage Facility": [
+   "self-storage",
+   "Self-Storage"
+  ],
+  "Tow Truck Company": [
+   "towing",
+   "Towing"
+  ],
+  "Employment Agency": [
+   "employment-agencies",
+   "Employment Agencies"
+  ]
+ },
+ "keep_per_zip": 12
+}

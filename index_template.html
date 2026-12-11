@@ -48,6 +48,10 @@
 
   footer { text-align: center; padding: 14px; color: #777; font-size: 12px; border-top: 1px solid #ddd; margin-top: 20px; }
   footer a { margin: 0 6px; }
+  .big { display: block; margin: 0 0 8px; padding: 10px 12px; border-radius: 8px; color: #fff; font-size: 18px; font-weight: bold; text-decoration: none; line-height: 1.2; }
+  .big small { display: block; font-size: 13px; font-weight: normal; opacity: .95; }
+  .big.help { background: #1a7f37; }
+  .big.ten { background: #0b4fb3; }
 
   @media (max-width: 800px) {
     .page { grid-template-columns: 1fr; }
@@ -70,6 +74,8 @@
   <!-- left -->
   <aside class="left">
     <a class="logo" href="index.html">QEN.US</a>
+    <a class="big help" href="directory.html">Free Help Phone Book<small>for seniors &amp; families</small></a>
+    <a class="big ten" href="ten.html">QEN 10<small>short lists you can print</small></a>
     <a class="post" href="ai.html">AI tools directory</a>
     <form action="links.html" method="get"><input type="search" name="q" placeholder="search QEN.US"></form>
     <table class="cal" id="cal"></table>
