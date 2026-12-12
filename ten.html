@@ -16,10 +16,11 @@
   .sheet{border:1px solid #ccc;border-radius:8px;padding:14px 16px}
   h1{font-size:22px;margin:0 0 8px}
   ol{margin:0;padding:0;list-style:none}
-  li{display:flex;gap:10px;align-items:baseline;padding:4px 0;border-bottom:1px dotted #ddd}
+  li{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px dotted #ddd}
   li .r{width:2em;text-align:right;flex:none}
+  li .n{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
   li .n a{color:inherit}
-  li .x{margin-left:auto;text-align:right;white-space:nowrap}
+  li .x{margin-left:auto;text-align:right;white-space:nowrap;flex:none}
   li .x a{color:inherit;text-decoration:none}
   li .d{color:#555;font-size:16px}
   li.b{font-weight:bold;color:#0b4fb3;font-size:19px}
@@ -41,11 +42,12 @@
 
   a.tap-call {
     display: inline-block;
-    padding: 6px 12px;
+    padding: 4px 10px;
     background: #eef6ff;
     border: 1.5px solid #1a73e8;
     border-radius: 8px;
     color: #0b57d0;
+    font-size: 16px;
     font-weight: 700;
     text-decoration: none;
     white-space: nowrap;
@@ -53,6 +55,13 @@
   a.tap-call:hover, a.tap-call:active {
     background: #1a73e8;
     color: #ffffff;
+  }
+  @media (max-width: 560px) {
+    .wrap { padding: 12px; }
+    .sheet { padding: 12px; }
+    li { flex-wrap: wrap; padding: 8px 0; gap: 4px 8px; }
+    li .n { flex: 1 1 calc(100% - 2.6em); }
+    li .x { flex: 1 1 100%; margin-left: 2.2em; text-align: left; margin-top: 2px; }
   }
 
 </style>
@@ -67,7 +76,8 @@
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const q=new URLSearchParams(location.search);
-const fmt=p=>{p=String(p).replace(/\D/g,"").slice(-10);return p.length===10?`(${p.slice(0,3)}) ${p.slice(3,6)}-${p.slice(6)}`:p};
+const fmt=p=>{const d=String(p||"").replace(/\D/g,"");const n=d.length===11&&d.startsWith("1")?d.slice(1):d;return n.length===10?`(${n.slice(0,3)}) ${n.slice(3,6)}-${n.slice(6)}`:String(p||"")};
+const telHref=p=>{const d=String(p||"").replace(/\D/g,"");if(!d)return "";if(d.length<=5)return "tel:"+d;if(d.length===10)return "tel:+1"+d;if(d.length===11&&d.startsWith("1"))return "tel:+"+d;return "tel:"+d};
 const getJSON=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
 const printBtn='<button onclick="window.print()">&#128424; Print (half page)</button>';
 
@@ -103,7 +113,8 @@ async function showLocal(city,type,zip){
     const feat=r[3]===true||r[2]===true?' <span class="d">Featured</span>':"";
     const addr=typeof r[2]==="string"&&r[2]?`<br><span class="d">${esc(r[2])}</span>`:"";
     const name=r[1]?esc(r[0]):`<a href="${map(r)}" target="_blank" rel="noopener">${esc(r[0])} &#128205;</a>`;
-    const right=r[1]?`<a class="tap-call" href="tel:+1${String(r[1]).replace(/\D/g,"").slice(-10)}" title="Tap to call">&#128222; ${fmt(r[1])}</a>`:`<a href="${map(r)}" target="_blank" rel="noopener">Map &#8599;</a>`;
+    const phoneHref=r[1]?telHref(r[1]):"";
+    const right=phoneHref?`<a class="tap-call" href="${phoneHref}" title="Tap to call">&#128222; ${esc(fmt(r[1]))}</a>`:`<a href="${map(r)}" target="_blank" rel="noopener">Map &#8599;</a>`;
     return `<li class="${i<5?"b":""}"><span class="r">${i+1}.</span><span class="n">${name}${feat}${addr}</span><span class="x">${right}</span></li>`;
   }).join("");
   const area=d.areas&&d.areas[zip]?` (${d.areas[zip]})`:"";
@@ -163,7 +174,7 @@ async function showGuide(slug,city){
   const rows=merged.map((t,i)=>{
     if(t[1].includes("amazon.com")) hasAmz=true;
     const desc=t[2]?`<br><span class="d">${esc(t[2])}</span>`:"";
-    const right=t[3]?`<a href="tel:${esc(t[3].replace(/[^0-9+]/g,""))}">${esc(t[3])}</a>`:`<a href="${esc(t[1])}" target="_blank" rel="noopener noreferrer">Open &#8599;</a>`;
+    const right=t[3]?`<a class="tap-call" href="${telHref(t[3])}" title="Tap to call">&#128222; ${esc(fmt(t[3]))}</a>`:`<a href="${esc(t[1])}" target="_blank" rel="noopener noreferrer">Open &#8599;</a>`;
     return `<li class="${i<5?"b":""}"><span class="r">${i+1}.</span><span class="n"><a href="${esc(t[1])}" target="_blank" rel="noopener noreferrer">${esc(t[0])} &#8599;</a>${desc}</span><span class="x">${right}</span></li>`;
   }).join("");
   const extra=`<div class="extra">&#9733; Want your business or service featured here? <a href="info.html#contact">Get featured &#8599;</a></div>`;

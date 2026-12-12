@@ -24,8 +24,8 @@
   .name { font-size: 20px; font-weight: bold; }
   .what { margin: 4px 0; }
   .hours { color: #333; font-size: 16px; }
-  .phone { font-size: 26px; font-weight: bold; letter-spacing: .5px; margin-top: 6px; }
-  .call { display: inline-block; margin-top: 8px; font-size: 22px; font-weight: bold; color: #fff; background: #0a6b2e; padding: 10px 18px; border-radius: 8px; text-decoration: none; }
+  .phone { font-size: 21px; font-weight: bold; letter-spacing: .3px; margin-top: 6px; }
+  .call { display: inline-block; margin-top: 8px; font-size: 18px; font-weight: bold; color: #fff; background: #0a6b2e; padding: 8px 16px; border-radius: 8px; text-decoration: none; }
   .web { margin-left: 12px; font-size: 16px; }
   .src { font-size: 13px; color: #555; margin-top: 6px; }
   .note { background: #f4f4f4; border-radius: 8px; padding: 10px 14px; margin-top: 22px; font-size: 16px; }
@@ -68,12 +68,19 @@
 const CITIES = [
   ["nyc", "New York, NY"], ["la", "Los Angeles, CA"], ["chi", "Chicago, IL"], ["hou", "Houston, TX"],
   ["phx", "Phoenix, AZ"], ["phl", "Philadelphia, PA"], ["sa", "San Antonio, TX"], ["sd", "San Diego, CA"],
-  ["dal", "Dallas, TX"], ["fw", "Fort Worth, TX"]
+  ["dal", "Dallas, TX"], ["fw", "Fort Worth, TX"], ["oc", "Orange County, CA"], ["sf", "SF Bay Area, CA"],
+  ["sea", "Seattle, WA"], ["atl", "Atlanta, GA"], ["mia", "Miami, FL"], ["bos", "Boston, MA"],
+  ["dc", "Washington, DC"], ["den", "Denver, CO"], ["lv", "Las Vegas, NV"], ["ie", "Inland Empire, CA"]
 ];
 const ORDER = ["help", "aging", "food", "medicare", "medicaid", "legal", "abuse", "veterans", "jobs", "emergency"];
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const tel = (p) => "tel:" + String(p).replace(/[^0-9+]/g, "");
+const tel = (p) => {
+  const d = String(p || "").replace(/\D/g, "");
+  if (d.length === 10) return "tel:+1" + d;
+  if (d.length === 11 && d.startsWith("1")) return "tel:+" + d;
+  return "tel:" + d;
+};
 
 let DATA = null;
 
