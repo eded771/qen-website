@@ -865,6 +865,10 @@
     {
      "slug": "pharmacies",
      "label": "Pharmacies"
+    },
+    {
+     "slug": "towing",
+     "label": "Towing"
     }
    ]
   },
