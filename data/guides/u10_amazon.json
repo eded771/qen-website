@@ -1,1 +1,58 @@
-{"title":"Amazon Deals Under $10","band":"life","source":"Amazon & national under-$10 retailers (affiliate links included)","items":[["Amazon Deals Under $10","https://www.amazon.com/s?k=deals&rh=p_36%3A1-1000&tag=sale4all0b20-20","Everyday Amazon bargains $10 and under"],["Amazon Best Sellers Under $10","https://www.amazon.com/s?k=best+sellers&rh=p_36%3A1-1000&tag=sale4all0b20-20","Top-selling items under $10"],["Amazon Kitchen Gadgets Under $10","https://www.amazon.com/s?k=kitchen+gadgets&rh=p_36%3A1-1000&tag=sale4all0b20-20","Cooking & prep tools under $10"],["Amazon Home Organization Under $10","https://www.amazon.com/s?k=home+organization&rh=p_36%3A1-1000&tag=sale4all0b20-20","Storage bins, hooks & organizers"],["Amazon Electronics Under $10","https://www.amazon.com/s?k=tech+accessories&rh=p_36%3A1-1000&tag=sale4all0b20-20","Cables, adapters & holders"],["Five Below","https://www.fivebelow.com/","Most items $5 and under"],["Dollar Tree","https://www.dollartree.com/","Dollar store essentials online"],["Target Clearance","https://www.target.com/c/clearance/-/N-5q0ga","Target clearance deals"],["Walmart Under $10","https://www.walmart.com/cp/under-10/6428916","Everyday items under $10"],["eBay Under $10 Buy It Now","https://www.ebay.com/sch/i.html?_nkw=deals&_udhi=10&LH_BIN=1","Fixed-price deals under $10"]],"checked":"2026-12"}
+{
+ "title": "Amazon Deals Under $10",
+ "band": "life",
+ "source": "Amazon & national under-$10 retailers (affiliate links included)",
+ "items": [
+  [
+   "Amazon Deals Under $10",
+   "https://www.amazon.com/s?k=deals&rh=p_36%3A1-1000&tag=sale4all0b20-20",
+   "Everyday Amazon bargains $10 and under"
+  ],
+  [
+   "Amazon Best Sellers Under $10",
+   "https://www.amazon.com/s?k=best+sellers&rh=p_36%3A1-1000&tag=sale4all0b20-20",
+   "Top-selling items under $10"
+  ],
+  [
+   "Amazon Kitchen Gadgets Under $10",
+   "https://www.amazon.com/s?k=kitchen+gadgets&rh=p_36%3A1-1000&tag=sale4all0b20-20",
+   "Cooking & prep tools under $10"
+  ],
+  [
+   "Amazon Home Organization Under $10",
+   "https://www.amazon.com/s?k=home+organization&rh=p_36%3A1-1000&tag=sale4all0b20-20",
+   "Storage bins, hooks & organizers"
+  ],
+  [
+   "Amazon Electronics Under $10",
+   "https://www.amazon.com/s?k=tech+accessories&rh=p_36%3A1-1000&tag=sale4all0b20-20",
+   "Cables, adapters & holders"
+  ],
+  [
+   "Five Below",
+   "https://www.fivebelow.com/",
+   "Most items $5 and under"
+  ],
+  [
+   "Dollar Tree",
+   "https://www.dollartree.com/",
+   "Dollar store essentials online"
+  ],
+  [
+   "Target Clearance",
+   "https://www.target.com/c/clearance/-/N-5q0ga",
+   "Target clearance deals"
+  ],
+  [
+   "Walmart Under $10",
+   "https://www.walmart.com/cp/under-10/6428916",
+   "Everyday items under $10"
+  ],
+  [
+   "eBay Under $10 Buy It Now",
+   "https://www.ebay.com/sch/i.html?_nkw=deals&_udhi=10&LH_BIN=1",
+   "Fixed-price deals under $10"
+  ]
+ ],
+ "checked": "2026-12"
+}

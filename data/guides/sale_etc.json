@@ -1,1 +1,58 @@
-{"title":"Everything Else For Sale","band":"life","source":"Local & national buy/sell marketplaces","items":[["Craigslist For Sale","https://{cl}.craigslist.org/search/sss","All local for-sale categories"],["OfferUp","https://offerup.com/","Local buy & sell app"],["eBay","https://www.ebay.com/","Auctions & Buy It Now nationwide"],["Facebook Marketplace","https://www.facebook.com/marketplace/","Local neighborhood classifieds"],["Mercari","https://www.mercari.com/","Shippable secondhand marketplace"],["Amazon","https://www.amazon.com/s?k=deals&tag=sale4all0b20-20","New items & everyday essentials"],["EstateSales.NET","https://www.estatesales.net/","Local estate & tag sales"],["Nextdoor For Sale","https://nextdoor.com/for_sale_and_free/","Buy from nearby neighbors"],["Bonanza","https://www.bonanza.com/","Independent online sellers"],["FTC Online Shopping Safety","https://consumer.ftc.gov/articles/online-shopping","Tips to avoid payment scams"]],"checked":"2026-12"}
+{
+ "title": "Everything Else For Sale",
+ "band": "life",
+ "source": "Local & national buy/sell marketplaces",
+ "items": [
+  [
+   "Craigslist For Sale",
+   "https://{cl}.craigslist.org/search/sss",
+   "All local for-sale categories"
+  ],
+  [
+   "OfferUp",
+   "https://offerup.com/",
+   "Local buy & sell app"
+  ],
+  [
+   "eBay",
+   "https://www.ebay.com/",
+   "Auctions & Buy It Now nationwide"
+  ],
+  [
+   "Facebook Marketplace",
+   "https://www.facebook.com/marketplace/",
+   "Local neighborhood classifieds"
+  ],
+  [
+   "Mercari",
+   "https://www.mercari.com/",
+   "Shippable secondhand marketplace"
+  ],
+  [
+   "Amazon",
+   "https://www.amazon.com/s?k=deals&tag=sale4all0b20-20",
+   "New items & everyday essentials"
+  ],
+  [
+   "EstateSales.NET",
+   "https://www.estatesales.net/",
+   "Local estate & tag sales"
+  ],
+  [
+   "Nextdoor For Sale",
+   "https://nextdoor.com/for_sale_and_free/",
+   "Buy from nearby neighbors"
+  ],
+  [
+   "Bonanza",
+   "https://www.bonanza.com/",
+   "Independent online sellers"
+  ],
+  [
+   "FTC Online Shopping Safety",
+   "https://consumer.ftc.gov/articles/online-shopping",
+   "Tips to avoid payment scams"
+  ]
+ ],
+ "checked": "2026-12"
+}

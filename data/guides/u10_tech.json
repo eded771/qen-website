@@ -1,1 +1,58 @@
-{"title":"Phone & Tech Under $10","band":"life","source":"Major electronics & accessory retailers","items":[["Amazon Phone Accessories Under $10","https://www.amazon.com/s?k=phone+accessories&rh=p_36%3A1-1000&tag=sale4all0b20-20","Cases, stands & mounts under $10"],["Amazon USB-C Cables Under $10","https://www.amazon.com/s?k=usb+c+cable&rh=p_36%3A1-1000&tag=sale4all0b20-20","Braided charging cords under $10"],["Amazon Screen Protectors Under $10","https://www.amazon.com/s?k=screen+protector&rh=p_36%3A1-1000&tag=sale4all0b20-20","Tempered glass packs under $10"],["Monoprice Cables & Adapters","https://www.monoprice.com/","Low-cost HDMI, USB & audio cables"],["Five Below Tech","https://www.fivebelow.com/categories/tech","Earbuds, cables & chargers $5+"],["eBay Tech Accessories Under $10","https://www.ebay.com/sch/i.html?_nkw=phone+charger+cable&_udhi=10&LH_BIN=1","Chargers & adapters $10 or less"],["Micro Center Accessories","https://www.microcenter.com/","In-store & online PC cables & parts"],["Walmart Tech Under $10","https://www.walmart.com/browse/electronics/3944","Everyday tech accessories"],["Target Tech Accessories","https://www.target.com/c/electronics/-/N-5xtg6","Phone cords & adapters"],["Craigslist Cheap Electronics","https://{cl}.craigslist.org/search/ela?max_price=10","Local electronics $10 and under"]],"checked":"2026-12"}
+{
+ "title": "Phone & Tech Under $10",
+ "band": "life",
+ "source": "Major electronics & accessory retailers",
+ "items": [
+  [
+   "Amazon Phone Accessories Under $10",
+   "https://www.amazon.com/s?k=phone+accessories&rh=p_36%3A1-1000&tag=sale4all0b20-20",
+   "Cases, stands & mounts under $10"
+  ],
+  [
+   "Amazon USB-C Cables Under $10",
+   "https://www.amazon.com/s?k=usb+c+cable&rh=p_36%3A1-1000&tag=sale4all0b20-20",
+   "Braided charging cords under $10"
+  ],
+  [
+   "Amazon Screen Protectors Under $10",
+   "https://www.amazon.com/s?k=screen+protector&rh=p_36%3A1-1000&tag=sale4all0b20-20",
+   "Tempered glass packs under $10"
+  ],
+  [
+   "Monoprice Cables & Adapters",
+   "https://www.monoprice.com/",
+   "Low-cost HDMI, USB & audio cables"
+  ],
+  [
+   "Five Below Tech",
+   "https://www.fivebelow.com/categories/tech",
+   "Earbuds, cables & chargers $5+"
+  ],
+  [
+   "eBay Tech Accessories Under $10",
+   "https://www.ebay.com/sch/i.html?_nkw=phone+charger+cable&_udhi=10&LH_BIN=1",
+   "Chargers & adapters $10 or less"
+  ],
+  [
+   "Micro Center Accessories",
+   "https://www.microcenter.com/",
+   "In-store & online PC cables & parts"
+  ],
+  [
+   "Walmart Tech Under $10",
+   "https://www.walmart.com/browse/electronics/3944",
+   "Everyday tech accessories"
+  ],
+  [
+   "Target Tech Accessories",
+   "https://www.target.com/c/electronics/-/N-5xtg6",
+   "Phone cords & adapters"
+  ],
+  [
+   "Craigslist Cheap Electronics",
+   "https://{cl}.craigslist.org/search/ela?max_price=10",
+   "Local electronics $10 and under"
+  ]
+ ],
+ "checked": "2026-12"
+}

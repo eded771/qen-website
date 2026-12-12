@@ -1,1 +1,73 @@
-{"title":"Driving, Delivery & CDL Jobs","band":"life","source":"Driving, transit & delivery job portals","cityItems":{"nyc":[["MTA Careers (Bus & Train Operators)","https://new.mta.info/careers","Official NYC subway & bus careers"],["NYC TLC Driver Licensing","https://www.nyc.gov/site/tlc/drivers/get-a-tlc-drivers-license.page","Official NYC taxi/FHV license info","311"]]},"items":[["Indeed Driving & Delivery","https://www.indeed.com/jobs?q=delivery+driver&l={place}","Van, courier & truck driving jobs"],["Craigslist Transportation","https://{cl}.craigslist.org/search/trp","Local delivery, moving & CDL jobs"],["UPS Jobs","https://www.jobs-ups.com/","Package delivery & warehouse careers"],["FedEx Careers","https://careers.fedex.com/","Courier, express & freight drivers"],["USPS Careers","https://about.usps.com/careers/","Official postal carrier jobs"],["Amazon Flex","https://flex.amazon.com/","Flexible local parcel delivery"],["Uber Driver","https://www.uber.com/us/en/drive/","Rideshare & Uber Eats delivery"],["DoorDash Dasher","https://dasher.doordash.com/","Local food & grocery delivery"],["Instacart Shopper","https://shoppers.instacart.com/","Grocery shopping & delivery"],["CDLjobs.com","https://www.cdljobs.com/","Commercial truck driving jobs"]],"checked":"2026-12"}
+{
+ "title": "Driving, Delivery & CDL Jobs",
+ "band": "life",
+ "source": "Driving, transit & delivery job portals",
+ "cityItems": {
+  "nyc": [
+   [
+    "MTA Careers (Bus & Train Operators)",
+    "https://new.mta.info/careers",
+    "Official NYC subway & bus careers"
+   ],
+   [
+    "NYC TLC Driver Licensing",
+    "https://www.nyc.gov/site/tlc/drivers/get-a-tlc-drivers-license.page",
+    "Official NYC taxi/FHV license info",
+    "311"
+   ]
+  ]
+ },
+ "items": [
+  [
+   "Indeed Driving & Delivery",
+   "https://www.indeed.com/jobs?q=delivery+driver&l={place}",
+   "Van, courier & truck driving jobs"
+  ],
+  [
+   "Craigslist Transportation",
+   "https://{cl}.craigslist.org/search/trp",
+   "Local delivery, moving & CDL jobs"
+  ],
+  [
+   "UPS Jobs",
+   "https://www.jobs-ups.com/",
+   "Package delivery & warehouse careers"
+  ],
+  [
+   "FedEx Careers",
+   "https://careers.fedex.com/",
+   "Courier, express & freight drivers"
+  ],
+  [
+   "USPS Careers",
+   "https://about.usps.com/careers/",
+   "Official postal carrier jobs"
+  ],
+  [
+   "Amazon Flex",
+   "https://flex.amazon.com/?tag=sale4all0b20-20",
+   "Flexible local parcel delivery"
+  ],
+  [
+   "Uber Driver",
+   "https://www.uber.com/us/en/drive/",
+   "Rideshare & Uber Eats delivery"
+  ],
+  [
+   "DoorDash Dasher",
+   "https://dasher.doordash.com/",
+   "Local food & grocery delivery"
+  ],
+  [
+   "Instacart Shopper",
+   "https://shoppers.instacart.com/",
+   "Grocery shopping & delivery"
+  ],
+  [
+   "CDLjobs.com",
+   "https://www.cdljobs.com/",
+   "Commercial truck driving jobs"
+  ]
+ ],
+ "checked": "2026-12"
+}

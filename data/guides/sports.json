@@ -1,1 +1,58 @@
-{"title":"Sporting Goods & Fitness","band":"life","source":"Used & new sports, bike & fitness stores","items":[["OfferUp Sporting Goods","https://offerup.com/search?q=sports","Bikes, weights & golf gear nearby"],["Craigslist Sporting Goods","https://{cl}.craigslist.org/search/sga","Local sports & exercise equipment"],["Play It Again Sports","https://www.playitagainsports.com/","Buy & sell used sports gear"],["SidelineSwap","https://sidelineswap.com/","Used & new sports gear marketplace"],["Amazon Sports & Outdoors","https://www.amazon.com/s?k=sports+equipment&tag=sale4all0b20-20","Home fitness & outdoor gear"],["REI Re/Supply (Used Gear)","https://www.rei.com/used","Used camping & outdoor gear"],["REI Co-op","https://www.rei.com/","Outdoor, hiking & bike gear"],["DICK'S Sporting Goods","https://www.dickssportinggoods.com/","Team sports & fitness equipment"],["eBay Sporting Goods","https://www.ebay.com/sch/i.html?_nkw=sports+equipment","Bikes, weights & collectibles"],["Bicycle Blue Book","https://www.bicyclebluebook.com/","Used bike values & listings"]],"checked":"2026-12"}
+{
+ "title": "Sporting Goods & Fitness",
+ "band": "life",
+ "source": "Used & new sports, bike & fitness stores",
+ "items": [
+  [
+   "OfferUp Sporting Goods",
+   "https://offerup.com/search?q=sports",
+   "Bikes, weights & golf gear nearby"
+  ],
+  [
+   "Craigslist Sporting Goods",
+   "https://{cl}.craigslist.org/search/sga",
+   "Local sports & exercise equipment"
+  ],
+  [
+   "Play It Again Sports",
+   "https://www.playitagainsports.com/",
+   "Buy & sell used sports gear"
+  ],
+  [
+   "SidelineSwap",
+   "https://sidelineswap.com/",
+   "Used & new sports gear marketplace"
+  ],
+  [
+   "Amazon Sports & Outdoors",
+   "https://www.amazon.com/s?k=sports+equipment&tag=sale4all0b20-20",
+   "Home fitness & outdoor gear"
+  ],
+  [
+   "REI Re/Supply (Used Gear)",
+   "https://www.rei.com/used",
+   "Used camping & outdoor gear"
+  ],
+  [
+   "REI Co-op",
+   "https://www.rei.com/",
+   "Outdoor, hiking & bike gear"
+  ],
+  [
+   "DICK'S Sporting Goods",
+   "https://www.dickssportinggoods.com/",
+   "Team sports & fitness equipment"
+  ],
+  [
+   "eBay Sporting Goods",
+   "https://www.ebay.com/sch/i.html?_nkw=sports+equipment",
+   "Bikes, weights & collectibles"
+  ],
+  [
+   "Bicycle Blue Book",
+   "https://www.bicyclebluebook.com/",
+   "Used bike values & listings"
+  ]
+ ],
+ "checked": "2026-12"
+}

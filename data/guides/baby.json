@@ -1,1 +1,58 @@
-{"title":"Baby & Kids Gear","band":"life","source":"Family resale, safety & new baby essentials","items":[["OfferUp Baby & Kids","https://offerup.com/search?q=baby","Strollers, cribs & gear nearby"],["Craigslist Baby & Kid Stuff","https://{cl}.craigslist.org/search/baa","Local baby gear & kids items"],["Amazon Baby Essentials","https://www.amazon.com/s?k=baby+essentials&tag=sale4all0b20-20","Diapers, wipes, monitors & gear"],["GoodBuy Gear","https://goodbuygear.com/","Inspected secondhand strollers & cribs"],["Rebelstork","https://www.rebelstork.com/","Open-box & overstock baby gear"],["Buy Nothing Project","https://buynothingproject.org/","Free outgrown baby clothes & toys locally"],["Once Upon A Child","https://www.onceuponachild.com/","Buy & sell gently used kids items"],["Target Baby","https://www.target.com/c/baby/-/N-5xtly","Car seats, formula & essentials"],["CPSC Recalls (Baby Safety)","https://www.cpsc.gov/Recalls","Check used cribs & strollers for safety recalls"],["WIC Baby Formula Info","https://www.fns.usda.gov/wic","Nutrition assistance for families"]],"checked":"2026-12"}
+{
+ "title": "Baby & Kids Gear",
+ "band": "life",
+ "source": "Family resale, safety & new baby essentials",
+ "items": [
+  [
+   "OfferUp Baby & Kids",
+   "https://offerup.com/search?q=baby",
+   "Strollers, cribs & gear nearby"
+  ],
+  [
+   "Craigslist Baby & Kid Stuff",
+   "https://{cl}.craigslist.org/search/baa",
+   "Local baby gear & kids items"
+  ],
+  [
+   "Amazon Baby Essentials",
+   "https://www.amazon.com/s?k=baby+essentials&tag=sale4all0b20-20",
+   "Diapers, wipes, monitors & gear"
+  ],
+  [
+   "GoodBuy Gear",
+   "https://goodbuygear.com/",
+   "Inspected secondhand strollers & cribs"
+  ],
+  [
+   "Rebelstork",
+   "https://www.rebelstork.com/",
+   "Open-box & overstock baby gear"
+  ],
+  [
+   "Buy Nothing Project",
+   "https://buynothingproject.org/",
+   "Free outgrown baby clothes & toys locally"
+  ],
+  [
+   "Once Upon A Child",
+   "https://www.onceuponachild.com/",
+   "Buy & sell gently used kids items"
+  ],
+  [
+   "Target Baby",
+   "https://www.target.com/c/baby/-/N-5xtly",
+   "Car seats, formula & essentials"
+  ],
+  [
+   "CPSC Recalls (Baby Safety)",
+   "https://www.cpsc.gov/Recalls",
+   "Check used cribs & strollers for safety recalls"
+  ],
+  [
+   "WIC Baby Formula Info",
+   "https://www.fns.usda.gov/wic",
+   "Nutrition assistance for families"
+  ]
+ ],
+ "checked": "2026-12"
+}

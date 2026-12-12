@@ -1,1 +1,58 @@
-{"title":"eBooks & Self-Publishing","band":"ai","source":"Major ebook & self-publishing platforms","items":[["Amazon AI & Tech Books","https://www.amazon.com/s?k=artificial+intelligence+books&tag=sale4all0b20-20","Top books on AI & productivity"],["Amazon KDP (Kindle Direct)","https://kdp.amazon.com/","Self-publish Kindle & paperback books"],["Apple Books for Authors","https://authors.apple.com/","Publish ebooks to Apple Books"],["Kobo Writing Life","https://www.kobo.com/us/en/p/writinglife","Global ebook publishing"],["Barnes & Noble Press","https://press.barnesandnoble.com/","Publish ebooks & print books"],["Draft2Digital","https://www.draft2digital.com/","Distribute ebooks to major stores"],["Gumroad eBooks","https://gumroad.com/discover?query=ebook","Sell PDF guides directly"],["Leanpub","https://leanpub.com/","Self-publish technical & coding books"],["IngramSpark","https://www.ingramspark.com/","Print & library distribution"],["Project Gutenberg","https://www.gutenberg.org/","Free classic public-domain ebooks"]],"checked":"2026-12"}
+{
+ "title": "eBooks & Self-Publishing",
+ "band": "ai",
+ "source": "Major ebook & self-publishing platforms",
+ "items": [
+  [
+   "Amazon AI & Tech Books",
+   "https://www.amazon.com/s?k=artificial+intelligence+books&tag=sale4all0b20-20",
+   "Top books on AI & productivity"
+  ],
+  [
+   "Amazon KDP (Kindle Direct)",
+   "https://kdp.amazon.com/?tag=sale4all0b20-20",
+   "Self-publish Kindle & paperback books"
+  ],
+  [
+   "Apple Books for Authors",
+   "https://authors.apple.com/",
+   "Publish ebooks to Apple Books"
+  ],
+  [
+   "Kobo Writing Life",
+   "https://www.kobo.com/us/en/p/writinglife",
+   "Global ebook publishing"
+  ],
+  [
+   "Barnes & Noble Press",
+   "https://press.barnesandnoble.com/",
+   "Publish ebooks & print books"
+  ],
+  [
+   "Draft2Digital",
+   "https://www.draft2digital.com/",
+   "Distribute ebooks to major stores"
+  ],
+  [
+   "Gumroad eBooks",
+   "https://gumroad.com/discover?query=ebook",
+   "Sell PDF guides directly"
+  ],
+  [
+   "Leanpub",
+   "https://leanpub.com/",
+   "Self-publish technical & coding books"
+  ],
+  [
+   "IngramSpark",
+   "https://www.ingramspark.com/",
+   "Print & library distribution"
+  ],
+  [
+   "Project Gutenberg",
+   "https://www.gutenberg.org/",
+   "Free classic public-domain ebooks"
+  ]
+ ],
+ "checked": "2026-12"
+}
