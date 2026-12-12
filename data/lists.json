@@ -903,6 +903,32 @@
      "label": "Electronics & Cell Phones"
     }
    ]
+  },
+  {
+   "code": "ie",
+   "name": "Inland Empire, CA",
+   "types": [
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "dentists",
+     "label": "Dentists"
+    },
+    {
+     "slug": "clinics",
+     "label": "Medical Clinics & Urgent Care"
+    },
+    {
+     "slug": "optometrists",
+     "label": "Optometrists & Eye Care"
+    },
+    {
+     "slug": "home-health",
+     "label": "Home Health & Senior Care"
+    }
+   ]
   }
  ],
  "guides": [
