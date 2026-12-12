@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "note": "Public and nonprofit phone numbers only, each checked on the source page listed. Re-check every 3 months.",
  "categories": {
   "emergency": "Emergency and crisis",
@@ -568,6 +568,71 @@
      "url": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
      "source": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
      "checked": "2026-12-11"
+    }
+   ]
+  },
+  "oc": {
+   "name": "Orange County, CA",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "2-1-1 Orange County (OC211)",
+     "phone": "211",
+     "what": "24/7 free local help for housing, utility bills, food, health care, and community services across Orange County.",
+     "hours": "24/7",
+     "url": "https://www.211oc.org/",
+     "source": "https://www.211oc.org/",
+     "checked": "2026-12-12"
+    },
+    {
+     "cat": "aging",
+     "name": "Orange County Office on Aging — Information & Assistance",
+     "phone": "1-800-510-2020",
+     "what": "Official Orange County agency connecting older adults and family caregivers to home-delivered meals, transportation, and in-home care.",
+     "hours": "Mon-Fri 8am-5pm PT",
+     "url": "https://www.officeonaging.ocgov.com/",
+     "source": "https://www.officeonaging.ocgov.com/",
+     "checked": "2026-12-12"
+    },
+    {
+     "cat": "abuse",
+     "name": "Orange County Adult Protective Services (APS) Hotline",
+     "phone": "1-800-451-5155",
+     "what": "24-hour county hotline to report suspected abuse, neglect, or financial exploitation of older or dependent adults.",
+     "hours": "24/7",
+     "url": "https://www.ssa.ocgov.com/",
+     "source": "https://www.ssa.ocgov.com/",
+     "checked": "2026-12-12"
+    },
+    {
+     "cat": "medicare",
+     "name": "California HICAP Free Medicare Counseling (Orange County)",
+     "phone": "1-800-434-0222",
+     "what": "Free, unbiased Medicare counseling supported by the California Department of Aging. No insurance sales.",
+     "hours": "Mon-Fri 8am-5pm PT",
+     "url": "https://aging.ca.gov/Programs_and_Services/Medicare_Counseling/",
+     "source": "https://aging.ca.gov/Programs_and_Services/Medicare_Counseling/",
+     "checked": "2026-12-12"
+    },
+    {
+     "cat": "legal",
+     "name": "Community Legal Aid SoCal (Orange County)",
+     "phone": "1-800-834-5001",
+     "what": "Free civil legal aid for low-income seniors and families in Orange County (housing, benefits, consumer protection).",
+     "hours": "Mon-Fri 9am-5pm PT",
+     "url": "https://www.communitylegalsocal.org/",
+     "source": "https://www.communitylegalsocal.org/",
+     "checked": "2026-12-12"
+    },
+    {
+     "cat": "veterans",
+     "name": "Orange County Veterans Service Office (OC VSO)",
+     "phone": "1-714-480-6555",
+     "what": "Official Orange County office helping veterans and surviving spouses file VA disability, pension, and health benefit claims.",
+     "hours": "Mon-Fri 8am-5pm PT",
+     "url": "https://www.veterans.ocgov.com/",
+     "source": "https://www.veterans.ocgov.com/",
+     "checked": "2026-12-12"
     }
    ]
   }
