@@ -1,0 +1,44 @@
+---
+name: qen-website-maintenance
+description: QEN.US(eded771/qen-website) 포털의 운영 규칙, 빌드 파이프라인, 시니어 우선 UI 원칙 및 블로그(qenus.blogspot.com) 연동 기준을 정의하는 스킬 문서
+---
+
+# QEN.US 웹사이트 운영 및 수정 가이드 (`SKILL.md`)
+
+## 1. 프로젝트 핵심 원칙 및 설정 (`PROJECT.md` 기준)
+- **로컬 경로:** `C:\Users\eded7\qen-website`
+- **저장소:** `https://github.com/eded771/qen-website` (GitHub Pages 호스팅, 페이지당 100KB 이하 유지)
+- **타깃 및 핵심 가치:** 미국 대상 영문 전용 사이트(**공개 영역에 한국어 절대 금지**). 시니어와 보호자(Seniors & caregivers) 최우선 — 큰 글씨, 탭하여 바로 전화 걸기("Tap to call") 버튼 필수.
+- **연결 블로그:** `qenus.blogspot.com` ("QEN Guide: Free help, local deals, real people", 영문 전용)
+- **수익화:** Google AdSense (`ca-pub-1960831233821388`), Amazon Associates (`sale4all0b20-20`)
+
+---
+
+## 2. 파일 구조 및 수정 원칙
+
+### 수정 대상 원본 파일
+- **`index_template.html`:** 메인 홈페이지 원본 레이아웃. 상·하단 메뉴 및 버튼 배치 시 이 파일을 수정합니다.
+- **`build_site.py`:** `index_template.html`을 기반으로 119개 카테고리, 20개 도시 데이터를 결합해 `labels.js`와 `index.html`을 자동 생성하는 스크립트.
+- **`links.js` / `links.html`:** 카테고리별 외부 링크 빌더(Amazon, Craigslist, eBay, Fiverr 등) 및 카테고리 링크 뷰어.
+- **`directory.html` & `data/public-directory.json`:** 10개 도시, 10개 섹션 무료 도움 전화번호부.
+- **`PROJECT.md`:** 모든 AI 작업자가 가장 먼저 읽어야 하는 마스터 규칙 문서.
+
+### 자동 생성 및 주의 파일 (직접 수정 금지)
+- **`index.html` / `labels.js`:** `build_site.py` 실행으로 덮어씌워지는 산출물이므로 직접 편집하지 않습니다.
+- **`CNAME` / `ads.txt` / `.well-known/`:** 도메인·애드센스·토큰 인증 파일이므로 임의 수정·삭제를 금지합니다.
+
+---
+
+## 3. 절대 준수 작업 규칙
+1. **데이터 출처 엄수:** 전화번호·주소는 반드시 정부(.gov)나 해당 기관·비영리단체 공식 사이트에서만 가져오며, 모든 항목에 `source`(URL)와 `checked`(날짜)를 기록합니다. (Google, Yelp 등 상업 디렉터리 스크래핑 금지)
+2. **가벼운 링크 중심 구조:** 동영상은 유튜브 텍스트 링크(`▶ Watch video ↗`)만 사용하고 직접 임베드하지 않습니다.
+3. **개인정보 보호:** 회원의 전화번호·이메일은 Firestore에만 보관하고 공개 JSON 파일에 절대 넣지 않습니다.
+4. **작업 브랜치 및 승인:** `main` 브랜치에 바로 푸시하지 않고 작업 브랜치에서 미리보기를 먼저 확인한 뒤 승인 후 반영합니다.
+
+---
+
+## 4. 로컬 테스트 및 배포 명령어
+
+### 로컬 미리보기 서버 실행 (`file://` 직접 열기 금지)
+```powershell
+py -m http.server 8000 --directory C:\Users\eded7\qen-website

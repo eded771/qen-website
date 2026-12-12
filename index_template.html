@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -12,15 +12,16 @@
   a:visited { color: #551a8b; }
   a:hover { text-decoration: underline; }
 
-  .page { display: grid; grid-template-columns: 170px 1fr; gap: 18px; max-width: 1180px; margin: 0 auto; padding: 10px 14px; }
+  .page { display: grid; grid-template-columns: 185px 1fr; gap: 18px; max-width: 1180px; margin: 0 auto; padding: 10px 14px; }
   .acct { grid-column: 1 / -1; text-align: right; font-size: 13px; color: #555; }
   .acct a { font-weight: bold; }
   .acct .sep { color: #aaa; margin: 0 6px; }
 
   .logo { display: block; font-size: 30px; font-weight: bold; color: #551a8b !important; margin: 0 0 12px; letter-spacing: -1px; }
   .logo:hover { text-decoration: none; }
-  .left .post { display: block; font-weight: bold; margin-bottom: 10px; }
-  .left input { width: 100%; padding: 4px 5px; border: 1px solid #999; font-size: 13px; margin-bottom: 12px; }
+  .left .post { display: block; font-weight: bold; margin-bottom: 8px; }
+  .left .hub-link { display: block; font-weight: bold; color: #0b4fb3 !important; margin-bottom: 8px; }
+  .left input { width: 100%; padding: 5px 6px; border: 1px solid #999; font-size: 13px; margin: 4px 0 12px; }
   .left ul { list-style: none; padding: 0; margin: 0 0 12px; }
   .left li { padding: 2px 0; }
   .adbox { border: 1px dashed #bbb; padding: 6px; margin: 0 0 14px; font-size: 12px; color: #555; line-height: 1.5; }
@@ -31,8 +32,8 @@
   .cal td.today { background: #eef; font-weight: bold; }
   .cal caption { font-weight: bold; text-align: left; padding-bottom: 3px; }
 
-  .center { display: flex; flex-direction: column; gap: 22px; }
-  .band { display: grid; grid-template-columns: 1fr 150px; gap: 18px; }
+  .center { display: flex; flex-direction: column; gap: 18px; }
+  .band { display: grid; grid-template-columns: 1fr 155px; gap: 18px; }
   .band + .band { border-top: 1px solid #ddd; padding-top: 18px; }
   .band-title { grid-column: 1 / -1; margin: 0 0 -6px; font-size: 13px; color: #777; letter-spacing: 1px; text-transform: uppercase; }
   .cats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px 16px; align-content: start; }
@@ -48,11 +49,27 @@
 
   footer { text-align: center; padding: 14px; color: #777; font-size: 12px; border-top: 1px solid #ddd; margin-top: 20px; }
   footer a { margin: 0 6px; }
-  .big { display: block; margin: 0 0 8px; padding: 10px 12px; border-radius: 8px; color: #fff; font-size: 18px; font-weight: bold; text-decoration: none; line-height: 1.2; }
-  .big small { display: block; font-size: 13px; font-weight: normal; opacity: .95; }
+  .big, .big:visited { display: block; margin: 0 0 8px; padding: 10px 12px; border-radius: 8px; color: #fff !important; font-size: 18px; font-weight: bold; text-decoration: none; line-height: 1.2; }
+  .big small { display: block; font-size: 13px; font-weight: normal; color: #fff; opacity: .95; }
   .big.help { background: #1a7f37; }
   .big.ten { background: #0b4fb3; }
-  .intro { margin: 0 0 -10px; color: #555; font-size: 13px; }
+  .intro { margin: 0; color: #444; font-size: 14px; }
+
+  /* Quick value bar & 1-click AI prompt box */
+  .value-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; background: #f6f8fa; border: 1px solid #ddd; border-radius: 6px; padding: 8px 10px; font-size: 13px; }
+  .value-bar b { color: #222; margin-right: 4px; }
+  .value-bar a { background: #fff; border: 1px solid #ccc; border-radius: 4px; padding: 3px 8px; font-weight: bold; color: #00c !important; }
+  .value-bar a:hover { background: #eef4ff; text-decoration: none; }
+
+  .prompt-box { background: #f8f9ff; border: 1px solid #cfd8f3; border-radius: 6px; padding: 10px 12px; font-size: 13px; }
+  .prompt-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .prompt-text { background: #fff; border: 1px solid #ddd; padding: 7px 9px; border-radius: 4px; font-family: monospace; font-size: 12.5px; color: #222; }
+  .copy-btn { background: #0b4fb3; color: #fff; border: none; border-radius: 4px; padding: 4px 10px; font-size: 12.5px; font-weight: bold; cursor: pointer; }
+  .copy-btn:hover { background: #083b88; }
+
+  /* Saved drawer modal */
+  .saved-box { display: none; position: fixed; top: 36px; right: 16px; width: 300px; max-width: 90vw; background: #fff; border: 2px solid #0b4fb3; border-radius: 8px; padding: 12px; box-shadow: 0 4px 16px rgba(0,0,0,.18); z-index: 99; font-size: 13px; }
+  .saved-box h4 { margin: 0 0 8px; display: flex; justify-content: space-between; }
 
   @media (max-width: 800px) {
     .page { grid-template-columns: 1fr; }
@@ -69,20 +86,24 @@
 
 <div class="page">
 
-  <div class="acct"><span id="regionNow"></span><span class="sep">|</span><span id="account"><a href="login.html">log in</a><span class="sep">|</span><a href="login.html#signup">sign up</a></span>
+  <div class="acct"><span id="regionNow"></span><span class="sep">|</span><a href="#" id="savedToggle">Saved (<span id="savedCount">0</span>)</a><span class="sep">|</span><span id="account"><a href="login.html">log in</a><span class="sep">|</span><a href="login.html#signup">sign up</a></span>
   </div>
 
   <!-- left -->
   <aside class="left">
     <a class="logo" href="index.html">QEN.US</a>
-    <a class="big help" href="directory.html">Free Help Phone Book<small>for seniors &amp; families</small></a>
-    <a class="big ten" href="ten.html">QEN 10<small>short lists you can print</small></a>
+    <a class="big help" id="btnHelp" href="directory.html">Free Help Phone Book<small>for seniors &amp; families</small></a>
+    <a class="big ten" id="btnTen" href="ten.html">QEN 10<small>short lists you can print</small></a>
     <a class="post" href="ai.html">AI tools directory</a>
+    <a class="hub-link" href="https://qenus.blogspot.com" target="_blank" rel="noopener noreferrer">QEN Guide (Blog) ↗</a>
+    <a class="hub-link" href="https://litt.ly/sale4all" target="_blank" rel="noopener noreferrer">Follow &amp; Videos ↗</a>
     <form action="links.html" method="get"><input type="search" name="q" placeholder="search QEN.US"></form>
     <table class="cal" id="cal"></table>
     <div class="adbox"><b>Advertise</b><br>Put your business here.<br><a href="info.html#ads">ad inquiries</a></div>
     <ul>
       <li><a href="ai.html">AI tools</a></li>
+      <li><a href="https://qenus.blogspot.com" target="_blank" rel="noopener noreferrer">QEN Guide blog ↗</a></li>
+      <li><a href="https://litt.ly/sale4all" target="_blank" rel="noopener noreferrer">social &amp; short videos ↗</a></li>
     </ul>
     <ul>
       <li><a href="info.html#help">help</a></li>
@@ -95,45 +116,72 @@
 
   <!-- center -->
   <div class="center">
-  <p class="intro">Plain, printable 10-item lists and free help numbers for your U.S. city.</p>
+    <div>
+      <p class="intro">Plain, printable 10-item lists and free help numbers for your U.S. city.</p>
+      <div class="value-bar" style="margin-top:8px;">
+        <b>Start here:</b>
+        <a href="directory.html">Senior &amp; Family 211 Help</a>
+        <a href="https://qenus.blogspot.com" target="_blank" rel="noopener noreferrer">Unclaimed Money Guide ↗</a>
+        <a href="https://qenus.blogspot.com" target="_blank" rel="noopener noreferrer">Best Under $10 Picks ↗</a>
+        <a href="https://litt.ly/sale4all" target="_blank" rel="noopener noreferrer">60-Sec Video Tips ↗</a>
+      </div>
+    </div>
 
-  <!-- top: everyday life -->
-  <div class="band">
-    <p class="band-title">Everyday life</p>
-    <div class="cats">
-{{LIFE_CATS}}    </div>
-    <aside class="right">
-      <h4>US cities</h4>
-      <ul>
-{{CITIES}}
-      </ul>
-    </aside>
-  </div>
+    <!-- top: everyday life -->
+    <div class="band">
+      <p class="band-title">Everyday life</p>
+      <div class="cats">
+{{LIFE_CATS}}      </div>
+      <aside class="right">
+        <h4>US cities</h4>
+        <ul>
+{{CITIES}}        </ul>
+      </aside>
+    </div>
 
-  <!-- bottom: AI -->
-  <div class="band">
-    <p class="band-title">AI</p>
-    <div class="cats">
-{{AI_CATS}}    </div>
-    <aside class="right">
-      <h4>AI shortcuts</h4>
-      <ul>
-{{AI_RIGHT}}
-      </ul>
-      <h4>tool directories</h4>
-      <ul>
-{{DIRS}}
-      </ul>
-    </aside>
-  </div>
+    <!-- bottom: AI -->
+    <div class="band">
+      <p class="band-title">AI</p>
+      <div class="cats">
+{{AI_CATS}}      </div>
+      <aside class="right">
+        <h4>AI shortcuts</h4>
+        <ul>
+{{AI_RIGHT}}        </ul>
+        <h4>tool directories</h4>
+        <ul>
+{{DIRS}}        </ul>
+      </aside>
+    </div>
+
+    <!-- 1-click AI prompt for everyday users -->
+    <div class="prompt-box">
+      <div class="prompt-head">
+        <b>Today's 1-Click AI Prompt (copy &amp; paste into ChatGPT, Gemini, or Claude)</b>
+        <div>
+          <button type="button" class="copy-btn" id="copyPromptBtn">Copy Prompt</button>
+          <a href="https://qenus.blogspot.com" target="_blank" rel="noopener noreferrer" style="margin-left:8px;font-weight:bold;">More guides on Blog ↗</a>
+        </div>
+      </div>
+      <div class="prompt-text" id="dailyPrompt">Explain this medical bill or doctor's note in plain, simple English, list any questions I should ask, and highlight anything urgent: [paste text here]</div>
+    </div>
 
   </div>
 
 </div>
 
+<!-- Saved quick drawer -->
+<div class="saved-box" id="savedBox">
+  <h4><span>My Saved Links</span><a href="#" id="savedClose">✕</a></h4>
+  <div id="savedList" style="color:#555;line-height:1.5;">No saved links yet. Click "Save current city" below to keep quick shortcuts in your browser.</div>
+  <div style="margin-top:8px;border-top:1px solid #eee;padding-top:6px;">
+    <button type="button" class="copy-btn" id="saveCityBtn">Save Current City Shortcut</button>
+  </div>
+</div>
+
 <footer>
   © 2026 QEN.US
-  <a href="info.html#help">help</a><a href="info.html#safety">safety</a><a href="info.html#terms">terms</a><a href="info.html#privacy">privacy</a><a href="info.html#contact">contact</a><a href="coin.html">QEN coin</a>
+  <a href="info.html#help">help</a><a href="info.html#safety">safety</a><a href="info.html#terms">terms</a><a href="info.html#privacy">privacy</a><a href="info.html#contact">contact</a><a href="https://qenus.blogspot.com" target="_blank" rel="noopener noreferrer">blog</a><a href="https://litt.ly/sale4all" target="_blank" rel="noopener noreferrer">social</a><a href="coin.html">QEN coin</a>
 </footer>
 
 <script>
@@ -154,18 +202,62 @@
     }
     t.innerHTML = html;
   })();
+
+  // 1-click prompt copy
+  document.getElementById("copyPromptBtn").addEventListener("click", function () {
+    const txt = document.getElementById("dailyPrompt").textContent;
+    navigator.clipboard.writeText(txt).then(() => {
+      this.textContent = "Copied!";
+      setTimeout(() => { this.textContent = "Copy Prompt"; }, 1800);
+    });
+  });
 </script>
 
 <script type="module">
   import { REGIONS } from "./labels.js";
   import { linksFor, isExternal, getRegion, setRegion } from "./links.js";
-
   // remember the city
   const qp = new URLSearchParams(location.search);
   if (qp.get("region")) { setRegion(qp.get("region")); history.replaceState(null, "", "index.html"); }
   const region = getRegion();
-  document.getElementById("regionNow").textContent = "city: " + REGIONS[region];
+  const cityName = REGIONS[region] || "Your City";
+  document.getElementById("regionNow").textContent = "city: " + cityName;
   document.querySelectorAll("[data-region]").forEach(a => a.classList.toggle("on", a.dataset.region === region));
+
+  // personalize main buttons with selected city
+  const btnTen = document.getElementById("btnTen");
+  if (btnTen) btnTen.innerHTML = "QEN 10<small>" + cityName + " printable lists</small>";
+
+  // browser-local Saved drawer (no login required)
+  const KEY = "qen_saved_v1";
+  const loadSaved = () => { try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch { return []; } };
+  const renderSaved = () => {
+    const items = loadSaved();
+    document.getElementById("savedCount").textContent = items.length;
+    const box = document.getElementById("savedList");
+    if (!items.length) {
+      box.textContent = "No saved shortcuts yet. Save your city or favorite guide for 1-click return.";
+      return;
+    }
+    box.innerHTML = items.map((it, i) => '<div style="margin-bottom:4px;"><a href="' + it.url + '">' + it.title + '</a> <a href="#" data-del="' + i + '" style="color:#999;font-size:11px;">[remove]</a></div>').join("");
+    box.querySelectorAll("[data-del]").forEach(a => a.onclick = (e) => {
+      e.preventDefault();
+      const next = loadSaved(); next.splice(Number(a.dataset.del), 1);
+      localStorage.setItem(KEY, JSON.stringify(next)); renderSaved();
+    });
+  };
+  renderSaved();
+  document.getElementById("savedToggle").onclick = (e) => { e.preventDefault(); const b = document.getElementById("savedBox"); b.style.display = b.style.display === "block" ? "none" : "block"; };
+  document.getElementById("savedClose").onclick = (e) => { e.preventDefault(); document.getElementById("savedBox").style.display = "none"; };
+  document.getElementById("saveCityBtn").onclick = () => {
+    const items = loadSaved();
+    const url = "index.html?region=" + encodeURIComponent(region);
+    if (!items.some(x => x.url === url)) {
+      items.push({ title: cityName + " — QEN Home", url });
+      localStorage.setItem(KEY, JSON.stringify(items));
+      renderSaved();
+    }
+  };
 
   // each menu word opens its 10-item list directly when available, otherwise its best site
   const TOP10_MAP = {
@@ -238,7 +330,7 @@
     const first = linksFor(cat, region)[0];
     if (!first) return;
     a.href = first.url;
-    if (isExternal(first.url)) { a.target = "_blank"; a.rel = "noopener noreferrer"; a.title = first.name + " — " + first.note; }
+    if (isExternal(first.url)) { a.target = "_blank"; a.rel = "noopener noreferrer"; a.title = first.name + " - " + first.note; }
   });
 </script>
 
