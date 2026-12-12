@@ -38,6 +38,23 @@
     .sheet{border:0;padding:0;max-height:5in;overflow:hidden}
     li.b{font-size:13pt;color:#000}
   }
+
+  a.tap-call {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #eef6ff;
+    border: 1.5px solid #1a73e8;
+    border-radius: 8px;
+    color: #0b57d0;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  a.tap-call:hover, a.tap-call:active {
+    background: #1a73e8;
+    color: #ffffff;
+  }
+
 </style>
 </head>
 <body>
@@ -86,7 +103,7 @@ async function showLocal(city,type,zip){
     const feat=r[3]===true||r[2]===true?' <span class="d">Featured</span>':"";
     const addr=typeof r[2]==="string"&&r[2]?`<br><span class="d">${esc(r[2])}</span>`:"";
     const name=r[1]?esc(r[0]):`<a href="${map(r)}" target="_blank" rel="noopener">${esc(r[0])} &#128205;</a>`;
-    const right=r[1]?`<a href="tel:+1${String(r[1]).replace(/\D/g,"").slice(-10)}">${fmt(r[1])}</a>`:`<a href="${map(r)}" target="_blank" rel="noopener">Map &#8599;</a>`;
+    const right=r[1]?`<a class="tap-call" href="tel:+1${String(r[1]).replace(/\D/g,"").slice(-10)}" title="Tap to call">&#128222; ${fmt(r[1])}</a>`:`<a href="${map(r)}" target="_blank" rel="noopener">Map &#8599;</a>`;
     return `<li class="${i<5?"b":""}"><span class="r">${i+1}.</span><span class="n">${name}${feat}${addr}</span><span class="x">${right}</span></li>`;
   }).join("");
   const area=d.areas&&d.areas[zip]?` (${d.areas[zip]})`:"";
