@@ -917,6 +917,10 @@
     {
      "slug": "tire-shops",
      "label": "Tire Shops"
+    },
+    {
+     "slug": "towing",
+     "label": "Towing"
     }
    ]
   },
