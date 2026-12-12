@@ -847,56 +847,16 @@
    "name": "Orange County, CA",
    "types": [
     {
-     "slug": "auto-repair",
-     "label": "Auto Repair"
-    },
-    {
-     "slug": "bakeries",
-     "label": "Bakeries"
-    },
-    {
-     "slug": "barber-shops",
-     "label": "Barber Shops"
-    },
-    {
-     "slug": "car-dealers",
-     "label": "Car Dealers"
-    },
-    {
      "slug": "dentists",
      "label": "Dentists"
-    },
-    {
-     "slug": "electronics",
-     "label": "Electronics & Cell Phones"
-    },
-    {
-     "slug": "gas-stations",
-     "label": "Gas Stations"
-    },
-    {
-     "slug": "grocery",
-     "label": "Grocery & Supermarkets"
-    },
-    {
-     "slug": "hair-salons",
-     "label": "Hair Salons"
     },
     {
      "slug": "home-health",
      "label": "Home Health & Senior Care"
     },
     {
-     "slug": "dry-cleaners",
-     "label": "Laundry & Dry Cleaning"
-    },
-    {
      "slug": "clinics",
      "label": "Medical Clinics & Urgent Care"
-    },
-    {
-     "slug": "nail-salons",
-     "label": "Nail Salons"
     },
     {
      "slug": "optometrists",
@@ -905,22 +865,6 @@
     {
      "slug": "pharmacies",
      "label": "Pharmacies"
-    },
-    {
-     "slug": "quick-eats",
-     "label": "Quick Eats & Cafes"
-    },
-    {
-     "slug": "restaurants",
-     "label": "Restaurants"
-    },
-    {
-     "slug": "tire-shops",
-     "label": "Tire Shops"
-    },
-    {
-     "slug": "towing",
-     "label": "Towing"
     }
    ]
   },
