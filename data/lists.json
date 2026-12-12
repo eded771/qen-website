@@ -929,6 +929,58 @@
      "label": "Home Health & Senior Care"
     }
    ]
+  },
+  {
+   "code": "atl",
+   "name": "Atlanta, GA",
+   "types": [
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "dentists",
+     "label": "Dentists"
+    },
+    {
+     "slug": "clinics",
+     "label": "Medical Clinics & Urgent Care"
+    },
+    {
+     "slug": "optometrists",
+     "label": "Optometrists & Eye Care"
+    },
+    {
+     "slug": "home-health",
+     "label": "Home Health & Senior Care"
+    }
+   ]
+  },
+  {
+   "code": "mia",
+   "name": "Miami, FL",
+   "types": [
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "dentists",
+     "label": "Dentists"
+    },
+    {
+     "slug": "clinics",
+     "label": "Medical Clinics & Urgent Care"
+    },
+    {
+     "slug": "optometrists",
+     "label": "Optometrists & Eye Care"
+    },
+    {
+     "slug": "home-health",
+     "label": "Home Health & Senior Care"
+    }
+   ]
   }
  ],
  "guides": [
