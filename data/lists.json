@@ -841,6 +841,68 @@
      "label": "Used Goods Stores"
     }
    ]
+  },
+  {
+   "code": "oc",
+   "name": "Orange County, CA",
+   "types": [
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Cafes"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery & Supermarkets"
+    },
+    {
+     "slug": "bakeries",
+     "label": "Bakeries"
+    },
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "gas-stations",
+     "label": "Gas Stations"
+    },
+    {
+     "slug": "auto-repair",
+     "label": "Auto Repair"
+    },
+    {
+     "slug": "tire-shops",
+     "label": "Tire Shops"
+    },
+    {
+     "slug": "car-dealers",
+     "label": "Car Dealers"
+    },
+    {
+     "slug": "hair-salons",
+     "label": "Hair Salons"
+    },
+    {
+     "slug": "barber-shops",
+     "label": "Barber Shops"
+    },
+    {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "dry-cleaners",
+     "label": "Laundry & Dry Cleaning"
+    },
+    {
+     "slug": "electronics",
+     "label": "Electronics & Cell Phones"
+    }
+   ]
   }
  ],
  "guides": [
