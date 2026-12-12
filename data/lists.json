@@ -847,60 +847,76 @@
    "name": "Orange County, CA",
    "types": [
     {
-     "slug": "restaurants",
-     "label": "Restaurants"
-    },
-    {
-     "slug": "quick-eats",
-     "label": "Quick Eats & Cafes"
-    },
-    {
-     "slug": "grocery",
-     "label": "Grocery & Supermarkets"
+     "slug": "auto-repair",
+     "label": "Auto Repair"
     },
     {
      "slug": "bakeries",
      "label": "Bakeries"
     },
     {
-     "slug": "pharmacies",
-     "label": "Pharmacies"
-    },
-    {
-     "slug": "gas-stations",
-     "label": "Gas Stations"
-    },
-    {
-     "slug": "auto-repair",
-     "label": "Auto Repair"
-    },
-    {
-     "slug": "tire-shops",
-     "label": "Tire Shops"
+     "slug": "barber-shops",
+     "label": "Barber Shops"
     },
     {
      "slug": "car-dealers",
      "label": "Car Dealers"
     },
     {
+     "slug": "dentists",
+     "label": "Dentists"
+    },
+    {
+     "slug": "electronics",
+     "label": "Electronics & Cell Phones"
+    },
+    {
+     "slug": "gas-stations",
+     "label": "Gas Stations"
+    },
+    {
+     "slug": "grocery",
+     "label": "Grocery & Supermarkets"
+    },
+    {
      "slug": "hair-salons",
      "label": "Hair Salons"
     },
     {
-     "slug": "barber-shops",
-     "label": "Barber Shops"
-    },
-    {
-     "slug": "nail-salons",
-     "label": "Nail Salons"
+     "slug": "home-health",
+     "label": "Home Health & Senior Care"
     },
     {
      "slug": "dry-cleaners",
      "label": "Laundry & Dry Cleaning"
     },
     {
-     "slug": "electronics",
-     "label": "Electronics & Cell Phones"
+     "slug": "clinics",
+     "label": "Medical Clinics & Urgent Care"
+    },
+    {
+     "slug": "nail-salons",
+     "label": "Nail Salons"
+    },
+    {
+     "slug": "optometrists",
+     "label": "Optometrists & Eye Care"
+    },
+    {
+     "slug": "pharmacies",
+     "label": "Pharmacies"
+    },
+    {
+     "slug": "quick-eats",
+     "label": "Quick Eats & Cafes"
+    },
+    {
+     "slug": "restaurants",
+     "label": "Restaurants"
+    },
+    {
+     "slug": "tire-shops",
+     "label": "Tire Shops"
     }
    ]
   },
