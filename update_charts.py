@@ -33,6 +33,16 @@ for f in sorted(glob.glob("data/guides/*.json")):
     else:
         lists[f"guide:{slug}"] = names(d.get("items", []))
 
+# Local QEN 10 lists that customers' clicks have re-ranked (ZIPs listed in "rankedZips").
+for f in sorted(glob.glob("data/qen10/*/*.json")):
+    d = json.load(open(f))
+    city, typ = f.split(os.sep)[-2], os.path.basename(f)[:-5]
+    for z in d.get("rankedZips", []):
+        rows = d["zips"].get(z, [])
+        feat = (d.get("featured") or {}).get(z, [])[:5]
+        rest = [r for r in rows if not any(x[0] == r[0] and x[1] == r[1] for x in feat)]
+        lists[f"local:{city}:{typ}:{z}"] = names(feat + rest)
+
 os.makedirs(DIR, exist_ok=True)
 today = datetime.date.today().isoformat()
 for key, order in lists.items():

@@ -38,13 +38,14 @@ Big plan (stages 1–14, brainstorm, research): the private Claude Doc plan (own
 ## Rules we decided
 1. Seniors first; every phone number is a big "Tap to call" button.
 2. Phone book numbers come **only from official sites**, each with `source` and `checked` date. No scraping Google or Yelp.
-3. Customers only read files (JSON). Firestore is only for business sign-ups waiting for approval.
+3. Customers mostly read files (JSON). Firestore holds business sign-ups waiting for approval, and anonymous click counters for Top 10 lists (collection `clicks`, rules in firestore-clicks.rules — no personal data).
 4. Members-only: Zoom learning, AI/language tutor booking, direct phone/text/email contact.
 5. **NYC first.** Finish and sign off New York before the other 9 cities.
 6. Show a preview first; upload only after the owner says yes.
 7. Customers are wiser than us — show the real options, no hard selling.
 8. **Look: only arrows and medals.** The only decorations are the ▲/▼ movement arrows and 🥇🥈🥉 for ranks 1–3. No other emoji, pictures, photos, icons or color decorations. White pages, black text, same text size for all 10 rows. Buttons that do something (Open, Tap to call, Print) stay.
 9. **Top 10 pages:** big rank number, one ▲/▼ arrow (only when the rank really moved vs. the list's previous update, saved in data/charts/ by update_charts.py), and 🥇🥈🥉 next to ranks 1–3. Never fake movement.
+10. **Customers make the ranking:** clicks on Open / Map / phone in a Top 10 are counted (clicks.js, max once per item per browser per day). On the 1st of each month tally_clicks.py re-ranks — more clicks go up, unclicked go down — then update_charts.py saves it so real ▲/▼ show (GitHub Action clicks.yml). Applies to product/health picks and local ZIP lists (paid featured stay on top). Public rankings (AI lists) are never re-ranked.
 
 ## Rules for any AI working on QEN
 Any AI (Claude, ChatGPT, Antigravity, others) must read this file first and follow these rules.

@@ -121,6 +121,17 @@ function decorate(){
     li.querySelectorAll(".x a:not(.tap-call)").forEach(a=>a.classList.add("go"));
   });
 }
+
+// Item name of a row (link text, or the first text in the name cell).
+const itemName=li=>{const n=li.querySelector(".n");if(!n)return "";const a=n.querySelector("a");return ((a?a.textContent:(n.childNodes[0]||{}).textContent)||"").trim()};
+// Click counting: Open / Map / phone taps raise an item; monthly tally_clicks.py re-ranks (more clicks = up).
+let CLICK_LIST="";
+document.getElementById("out").addEventListener("click",e=>{
+  const a=e.target.closest("a"); if(!a||!CLICK_LIST) return;
+  const li=a.closest("#out ol > li"); if(!li) return;
+  const name=itemName(li); if(!name) return;
+  import("./clicks.js").then(m=>m.countClick(CLICK_LIST,name)).catch(()=>{});
+});
 new MutationObserver(decorate).observe(document.getElementById("out")||document.body,{childList:true});
 
 // Top 10: copied as published from a named public ranking.
@@ -133,6 +144,7 @@ async function showTop(slug){
   const note=d.picks?`${esc(d.note||"")}${d.sourceUrl?` <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)} &#8599;</a>`:""} &middot; qen.us`:`Ranking from <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)} &#8599;</a>. Shown as published; we don't rank or test these. ${esc(d.note||"")} &middot; qen.us`;
   $("#out").innerHTML=sheet(d.title,rows,extra,note);
   decorate(); applyChart("top:"+slug);
+  CLICK_LIST=d.picks?"top:"+slug:"";
 }
 
 // QEN 10: local businesses by ZIP from public government data.
@@ -143,7 +155,8 @@ async function showLocal(city,type,zip){
   $("#bar").innerHTML=`<label for="z"><b>ZIP</b></label><select id="z">${zips.map(z=>`<option${z===zip?" selected":""}>${z}</option>`).join("")}</select>${printBtn}`;
   $("#z").onchange=e=>{q.set("zip",e.target.value);location.search=q.toString()};
   const all=d.zips[zip], feat=(d.featured&&d.featured[zip])||[];
-  const shift=all.length?new Date().getMonth()%all.length:0;          // monthly rotation, fair to everyone
+  const ranked=(d.rankedZips||[]).includes(zip);                     // re-ranked by customer clicks
+  const shift=ranked||!all.length?0:new Date().getMonth()%all.length; // else monthly rotation, fair to everyone
   const rot=all.slice(shift).concat(all.slice(0,shift)).filter(r=>!feat.some(f=>f[0]===r[0]&&f[1]===r[1]));
   const list=feat.slice(0,5).map(r=>[r[0],r[1],r[2]||"",true]).concat(rot).slice(0,10);
   // r = [name, phone, address?]. Phone -> tap to call. No phone -> name opens Google Maps.
@@ -162,6 +175,8 @@ async function showLocal(city,type,zip){
   const extra=`<div class="extra">Want your business in bold? <a href="info.html#contact">Get featured &#8599;</a></div>`;
   const note=`${d.hasPhones===false?"Tap a name to open it on Google Maps for phone and hours. ":""}Listed from ${d.sourceUrl?`<a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)}</a>`:esc(d.source)} (checked ${esc(d.checked)}). We don't check licenses or quality. Always get 3 quotes. Never pay in full upfront. &middot; qen.us`;
   $("#out").innerHTML=sheet(title,rows,extra,note);
+  decorate(); applyChart(`local:${city}:${type}:${zip}`);
+  CLICK_LIST=`local:${city}:${type}:${zip}`;
 }
 
 // Guide 10: verified 10-item directory/resource sheets (localized by city when available).
@@ -232,7 +247,7 @@ async function applyChart(key){
   const ol=document.querySelector("#out ol"); if(!ol||ol.classList.contains("chart")) return;
   ol.classList.add("chart");
   ol.querySelectorAll(":scope > li").forEach((li,i)=>{
-    const a=li.querySelector(".n a"); const name=a?a.textContent.trim():"";
+    const name=itemName(li);
     const lw=prev.o.indexOf(name)+1;
     const m=document.createElement("span"); m.className="mv";
     if(lw&&lw>i+1){m.textContent="▲";m.classList.add("up")}

@@ -1,0 +1,12 @@
+// Add this block inside "match /databases/{database}/documents { ... }" in the Firebase console
+// (Firestore Database > Rules), next to the rules you already have, then press Publish.
+    match /clicks/{id} {
+      // click totals are public: list, item name, month and a number. No personal data.
+      allow read: if true;
+      // anyone may add exactly 1 to a counter; nothing else can change
+      allow create: if request.resource.data.n == 1
+        && request.resource.data.keys().hasOnly(["list", "month", "item", "n"]);
+      allow update: if request.resource.data.n == resource.data.n + 1
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(["n"]);
+      allow delete: if false;
+    }
