@@ -145,9 +145,11 @@ export const GROUPS = {
   "label": "gadgets & value top 10",
   "band": "life",
   "cats": [
+   "v10_food",
    "v10_new",
    "v10_kitchen",
    "v10_beauty",
+   "v10_supp",
    "v10_gadgets",
    "v10_desk",
    "v10_tech"
@@ -523,6 +525,10 @@ export const CATS = {
   "label": "general",
   "group": "community"
  },
+ "v10_food": {
+  "label": "healthy foods",
+  "group": "value10"
+ },
  "v10_new": {
   "label": "new & trending",
   "group": "value10"
@@ -533,6 +539,10 @@ export const CATS = {
  },
  "v10_beauty": {
   "label": "beauty & care",
+  "group": "value10"
+ },
+ "v10_supp": {
+  "label": "supplements",
   "group": "value10"
  },
  "v10_gadgets": {

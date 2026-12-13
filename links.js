@@ -159,6 +159,8 @@ export const LINKS = {
   u10_ebay:    [["eBay", "buy it now, $10 and under", EBAY10("deals")]],
   u10_free:    [["Craigslist", "free stuff", CL("zip")], ["Freecycle", "free stuff", FIX("https://www.freecycle.org/")], ["Buy Nothing", "local gift groups", FIX("https://buynothingproject.org/")]],
   // ── gadgets & value top 10 (fallback if a Top 10 list is missing) ──
+  v10_food:    [["DietaryGuidelines.gov", "healthy eating basics", FIX("https://www.dietaryguidelines.gov/")]],
+  v10_supp:    [["NIH Office of Dietary Supplements", "fact sheets on vitamins and supplements", FIX("https://ods.od.nih.gov/")]],
   v10_new:     [["Amazon", "Movers & Shakers", FIX("https://www.amazon.com/gp/movers-and-shakers?tag=sale4all0b20-20")]],
   v10_kitchen: [["Amazon", "kitchen best sellers", FIX("https://www.amazon.com/Best-Sellers-Home-Kitchen/zgbs/home-garden?tag=sale4all0b20-20")]],
   v10_beauty:  [["Amazon", "beauty best sellers", FIX("https://www.amazon.com/Best-Sellers-Beauty/zgbs/beauty?tag=sale4all0b20-20")]],
