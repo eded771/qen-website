@@ -275,8 +275,8 @@ async function applyChart(key){
 }
 
 
-// Live arrows: this month's customer clicks so far vs. this month's official order (re-ranked on the 1st).
-// ▲ green = being clicked more than its rank (rising), ▼ red = less (falling), ◀ yellow = steady, ▲ blue = Top 3 steady.
+// Live arrows, once per item per month: ▲ green = picked (clicked) by any customer this month, it never changes after that.
+// Not picked yet: ▲ blue for Top 3, ◀ yellow for the rest. The order itself changes only on the 1st (tally_clicks.py).
 async function liveArrows(list){
   const ol=document.querySelector("#out ol"); if(!ol||ol.classList.contains("chart")) return;
   const rows=[...ol.querySelectorAll(":scope > li")], names=rows.map(itemName);
@@ -289,20 +289,15 @@ async function liveArrows(list){
   }catch(e){}
   if(ol.classList.contains("chart")) return;
   ol.classList.add("chart");
-  const total=Object.values(clicks).reduce((a,b)=>a+b,0);
-  const MIN_CLICKS=20; // until a list has this many clicks this month, everything shows as steady
-  const live=total<MIN_CLICKS?names:names.map((n,i)=>[n,i]).sort((a,b)=>(clicks[b[0]]||0)-(clicks[a[0]]||0)||a[1]-b[1]).map(x=>x[0]);
   rows.forEach((li,i)=>{
-    const p=live.indexOf(names[i]);
     const m=document.createElement("span"); m.className="mv";
-    if(p<i){m.textContent="▲";m.classList.add("up");m.title="Rising this month"}
-    else if(p>i){m.textContent="▼";m.classList.add("down");m.title="Falling this month"}
+    if(clicks[names[i]]>0){m.textContent="▲";m.classList.add("up");m.title="Picked by customers this month"}
     else if(i<3){m.textContent="▲";m.classList.add("top");m.title="Top 3"}
-    else {m.textContent="◀";m.classList.add("same");m.title="Steady"}
+    else {m.textContent="◀";m.classList.add("same");m.title="Not picked yet this month"}
     li.querySelector(".r").after(m);
   });
   const lg=document.createElement("p"); lg.className="legend";
-  lg.innerHTML='<span class="mv top">▲</span> Top 3 <span class="mv up">▲</span> rising <span class="mv down">▼</span> falling <span class="mv same">◀</span> steady &nbsp;·&nbsp; live from this month\'s clicks; new order every 1st';
+  lg.innerHTML='<span class="mv top">▲</span> Top 3 <span class="mv up">▲</span> picked this month <span class="mv same">◀</span> not picked yet &nbsp;·&nbsp; new order every 1st';
   ol.after(lg);
 }
 // Every other menu word: a Top 10 of the best places to look, built from the link table plus trusted big sites.
