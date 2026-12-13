@@ -35,7 +35,7 @@
   li .d{color:#666;font-size:15px;font-weight:normal;letter-spacing:0}
   li .medal{flex:none;width:34px;text-align:center;font-size:30px;line-height:1}
   li .mv{flex:none;width:34px;height:24px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900}
-  li .mv.up{color:#0a7a35;background:#c9f5df}li .mv.down{color:#d12b2b;background:#fde0e0}
+  li .mv.up{color:#0a7a35;background:#c9f5df}li .mv.down{color:#d12b2b;background:#fde0e0}li .mv.same{color:#d99a00;background:#fff1bf}
   .extra{margin:12px 18px 0;padding:10px 12px;border:1px dashed #d9c27a;background:#fffbea;border-radius:12px;font-size:15px}
   .extra a,.note a{color:var(--blue)}
   .note{font-size:13px;color:#666;margin:12px 22px 0}
@@ -239,19 +239,19 @@ async function showGuide(slug,city){
 
 
 
-// Chart arrow: ▲ moved up / ▼ moved down since the list's last update (data/charts/). Nothing else is shown.
+// Chart arrow vs. the list's last update (data/charts/): ▲ up (green), ▼ down (red), ◀ same rank (yellow).
 async function applyChart(key){
   let weeks; try{ weeks=await getJSON(`data/charts/${key.replace(/:/g,"__")}.json`); }catch(e){ return; }
-  if(!weeks||weeks.length<2) return;
-  const prev=weeks[weeks.length-2];
+  if(!weeks||!weeks.length) return;
+  const prev=weeks.length>1?weeks[weeks.length-2]:weeks[weeks.length-1]; // one record only: nothing has moved yet
   const ol=document.querySelector("#out ol"); if(!ol||ol.classList.contains("chart")) return;
   ol.classList.add("chart");
   ol.querySelectorAll(":scope > li").forEach((li,i)=>{
-    const name=itemName(li);
-    const lw=prev.o.indexOf(name)+1;
+    const lw=prev.o.indexOf(itemName(li))+1;
     const m=document.createElement("span"); m.className="mv";
-    if(lw&&lw>i+1){m.textContent="▲";m.classList.add("up")}
-    else if(lw&&lw<i+1){m.textContent="▼";m.classList.add("down")}
+    if(lw&&lw>i+1){m.textContent="▲";m.classList.add("up");m.title="Moved up"}
+    else if(lw&&lw<i+1){m.textContent="▼";m.classList.add("down");m.title="Moved down"}
+    else if(lw){m.textContent="◀";m.classList.add("same");m.title="Same rank"}
     li.querySelector(".r").after(m);
   });
 }
