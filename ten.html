@@ -148,8 +148,9 @@ async function showTop(slug){
   const extra=d.plain?"":`<div class="extra">Sponsored: <a href="info.html#contact">Your ad here &#8599;</a></div>`;
   const note=d.picks?`${esc(d.note||"")}${d.sourceUrl?` <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)} &#8599;</a>`:""} &middot; qen.us`:`Ranking from <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)} &#8599;</a>. Shown as published; we don't rank or test these. ${esc(d.note||"")} &middot; qen.us`;
   $("#out").innerHTML=sheet(d.title,rows,extra,note);
-  decorate(); applyChart("top:"+slug);
+  decorate();
   CLICK_LIST=d.picks?"top:"+slug:"";
+  if(d.picks) liveArrows(CLICK_LIST); else applyChart("top:"+slug);
 }
 
 // QEN 10: local businesses by ZIP from public government data.
@@ -180,8 +181,9 @@ async function showLocal(city,type,zip){
   const extra=`<div class="extra">Want your business in bold? <a href="info.html#contact">Get featured &#8599;</a></div>`;
   const note=`${d.hasPhones===false?"Tap a name to open it on Google Maps for phone and hours. ":""}Listed from ${d.sourceUrl?`<a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)}</a>`:esc(d.source)} (checked ${esc(d.checked)}). We don't check licenses or quality. Always get 3 quotes. Never pay in full upfront. &middot; qen.us`;
   $("#out").innerHTML=sheet(title,rows,extra,note);
-  decorate(); applyChart(`local:${city}:${type}:${zip}`);
+  decorate();
   CLICK_LIST=`local:${city}:${type}:${zip}`;
+  liveArrows(CLICK_LIST);
 }
 
 // Guide 10: verified 10-item directory/resource sheets (localized by city when available).
@@ -265,6 +267,37 @@ async function applyChart(key){
   ol.after(lg);
 }
 
+
+// Live arrows: this month's customer clicks so far vs. this month's official order (re-ranked on the 1st).
+// ▲ green = being clicked more than its rank (rising), ▼ red = less (falling), ◀ yellow = steady, ▲ blue = Top 3 steady.
+async function liveArrows(list){
+  const ol=document.querySelector("#out ol"); if(!ol||ol.classList.contains("chart")) return;
+  const rows=[...ol.querySelectorAll(":scope > li")], names=rows.map(itemName);
+  const clicks={};
+  try{
+    const r=await fetch("https://firestore.googleapis.com/v1/projects/qent-39136/databases/(default)/documents:runQuery",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({structuredQuery:{from:[{collectionId:"clicks"}],where:{compositeFilter:{op:"AND",filters:[
+      {fieldFilter:{field:{fieldPath:"list"},op:"EQUAL",value:{stringValue:list}}},
+      {fieldFilter:{field:{fieldPath:"month"},op:"EQUAL",value:{stringValue:new Date().toISOString().slice(0,7)}}}]}},limit:200}})});
+    for(const x of (r.ok?await r.json():[])){const f=x.document&&x.document.fields; if(f) clicks[f.item.stringValue]=(clicks[f.item.stringValue]||0)+Number(f.n.integerValue||0);}
+  }catch(e){}
+  if(ol.classList.contains("chart")) return;
+  ol.classList.add("chart");
+  const total=Object.values(clicks).reduce((a,b)=>a+b,0);
+  const MIN_CLICKS=20; // until a list has this many clicks this month, everything shows as steady
+  const live=total<MIN_CLICKS?names:names.map((n,i)=>[n,i]).sort((a,b)=>(clicks[b[0]]||0)-(clicks[a[0]]||0)||a[1]-b[1]).map(x=>x[0]);
+  rows.forEach((li,i)=>{
+    const p=live.indexOf(names[i]);
+    const m=document.createElement("span"); m.className="mv";
+    if(p<i){m.textContent="▲";m.classList.add("up");m.title="Rising this month"}
+    else if(p>i){m.textContent="▼";m.classList.add("down");m.title="Falling this month"}
+    else if(i<3){m.textContent="▲";m.classList.add("top");m.title="Top 3"}
+    else {m.textContent="◀";m.classList.add("same");m.title="Steady"}
+    li.querySelector(".r").after(m);
+  });
+  const lg=document.createElement("p"); lg.className="legend";
+  lg.innerHTML='<span class="mv top">▲</span> Top 3 <span class="mv up">▲</span> rising <span class="mv down">▼</span> falling <span class="mv same">◀</span> steady &nbsp;·&nbsp; live from this month\'s clicks; new order every 1st';
+  ol.after(lg);
+}
 // Every other menu word: a Top 10 of the best places to look, built from the link table plus trusted big sites.
 const E=encodeURIComponent;
 function padsFor(group,band,label,r){
