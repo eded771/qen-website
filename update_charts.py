@@ -1,0 +1,45 @@
+# Weekly chart snapshot: saves the order of every Top 10 / Guide 10 list so the
+# Top 10 pages can show real movement (▲ ▼ — NEW RE), last week, peak and weeks on chart.
+# Run once a week (GitHub Action does it every Monday). Safe to run again the same week.
+import json, os, glob, datetime
+
+CITIES = ["nyc","la","chi","hou","phx","phl","sa","sd","dal","fw","sf","sea","atl","mia","bos","dc","den","lv","oc","ie"]
+DIR = "data/charts"
+KEEP = 52
+
+def week_of(d):  # Monday of the week
+    return (d - datetime.timedelta(days=d.weekday())).isoformat()
+
+def names(items):
+    out, seen = [], set()
+    for it in items:
+        n = it[0]
+        if n in seen: continue
+        seen.add(n); out.append(n)
+        if len(out) == 10: break
+    return out
+
+lists = {}
+for f in sorted(glob.glob("data/top10/*.json")):
+    d = json.load(open(f))
+    lists["top:" + os.path.basename(f)[:-5]] = names(d.get("items", []))
+for f in sorted(glob.glob("data/guides/*.json")):
+    d = json.load(open(f)); slug = os.path.basename(f)[:-5]
+    city_items = d.get("cityItems") or {}
+    if city_items:
+        for c in CITIES:
+            lists[f"guide:{slug}:{c}"] = names(city_items.get(c, []) + d.get("items", []))
+    else:
+        lists[f"guide:{slug}"] = names(d.get("items", []))
+
+os.makedirs(DIR, exist_ok=True)
+wk = week_of(datetime.date.today())
+for key, order in lists.items():
+    f = os.path.join(DIR, key.replace(":", "__") + ".json")
+    weeks = json.load(open(f)) if os.path.exists(f) else []
+    if weeks and weeks[-1]["w"] == wk:
+        weeks[-1]["o"] = order          # same week: refresh
+    else:
+        weeks.append({"w": wk, "o": order})
+    json.dump(weeks[-KEEP:], open(f, "w"), separators=(",", ":"), ensure_ascii=False)
+print(len(lists), "lists saved for week of", wk)
