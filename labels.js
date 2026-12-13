@@ -113,16 +113,18 @@ export const GROUPS = {
    "u10_free"
   ]
  },
- "value10": {
-  "label": "gadgets & value top 10",
+ "local_food": {
+  "label": "food & neighborhood",
   "band": "life",
   "cats": [
-   "v10_new",
-   "v10_kitchen",
-   "v10_beauty",
-   "v10_gadgets",
-   "v10_desk",
-   "v10_tech"
+   "restaurants",
+   "quick_eats",
+   "grocery",
+   "bakeries",
+   "pharmacies",
+   "gas_stations",
+   "laundry",
+   "medical_supplies"
   ]
  },
  "community": {
@@ -139,18 +141,16 @@ export const GROUPS = {
    "free_board"
   ]
  },
- "local_food": {
-  "label": "food & neighborhood",
+ "value10": {
+  "label": "gadgets & value top 10",
   "band": "life",
   "cats": [
-   "restaurants",
-   "quick_eats",
-   "grocery",
-   "bakeries",
-   "pharmacies",
-   "gas_stations",
-   "laundry",
-   "medical_supplies"
+   "v10_new",
+   "v10_kitchen",
+   "v10_beauty",
+   "v10_gadgets",
+   "v10_desk",
+   "v10_tech"
   ]
  },
  "housing": {
@@ -459,29 +459,37 @@ export const CATS = {
   "label": "free stuff",
   "group": "under10"
  },
- "v10_new": {
-  "label": "new & trending",
-  "group": "value10"
+ "restaurants": {
+  "label": "restaurants",
+  "group": "local_food"
  },
- "v10_kitchen": {
-  "label": "kitchen & home",
-  "group": "value10"
+ "quick_eats": {
+  "label": "quick eats",
+  "group": "local_food"
  },
- "v10_beauty": {
-  "label": "beauty & care",
-  "group": "value10"
+ "grocery": {
+  "label": "grocery stores",
+  "group": "local_food"
  },
- "v10_gadgets": {
-  "label": "smart gadgets",
-  "group": "value10"
+ "bakeries": {
+  "label": "bakeries",
+  "group": "local_food"
  },
- "v10_desk": {
-  "label": "computer & desk",
-  "group": "value10"
+ "pharmacies": {
+  "label": "pharmacies",
+  "group": "local_food"
  },
- "v10_tech": {
-  "label": "digital & tech",
-  "group": "value10"
+ "gas_stations": {
+  "label": "gas stations",
+  "group": "local_food"
+ },
+ "laundry": {
+  "label": "laundry & cleaners",
+  "group": "local_food"
+ },
+ "medical_supplies": {
+  "label": "medical supplies",
+  "group": "local_food"
  },
  "meetups": {
   "label": "groups",
@@ -515,37 +523,29 @@ export const CATS = {
   "label": "general",
   "group": "community"
  },
- "restaurants": {
-  "label": "restaurants",
-  "group": "local_food"
+ "v10_new": {
+  "label": "new & trending",
+  "group": "value10"
  },
- "quick_eats": {
-  "label": "quick eats",
-  "group": "local_food"
+ "v10_kitchen": {
+  "label": "kitchen & home",
+  "group": "value10"
  },
- "grocery": {
-  "label": "grocery stores",
-  "group": "local_food"
+ "v10_beauty": {
+  "label": "beauty & care",
+  "group": "value10"
  },
- "bakeries": {
-  "label": "bakeries",
-  "group": "local_food"
+ "v10_gadgets": {
+  "label": "smart gadgets",
+  "group": "value10"
  },
- "pharmacies": {
-  "label": "pharmacies",
-  "group": "local_food"
+ "v10_desk": {
+  "label": "computer & desk",
+  "group": "value10"
  },
- "gas_stations": {
-  "label": "gas stations",
-  "group": "local_food"
- },
- "laundry": {
-  "label": "laundry & cleaners",
-  "group": "local_food"
- },
- "medical_supplies": {
-  "label": "medical supplies",
-  "group": "local_food"
+ "v10_tech": {
+  "label": "digital & tech",
+  "group": "value10"
  },
  "rent": {
   "label": "apartments / rent",
