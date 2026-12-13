@@ -2,6 +2,8 @@
 # more clicks = higher, no clicks = lower. Ties keep the current order.
 #   - product/health Top 10s (data/top10, "picks": true)
 #   - local QEN 10 lists by ZIP (data/qen10/<city>/<type>.json); paid "featured" stay on top
+#   - every other Top 10 page (guides, menu-word pages, card-title pages): data/order/<list>.json,
+#     clicked names first (most clicks first); the page keeps everything else in its usual order after them
 # Public rankings (AI lists) are never re-ranked. Run on the 1st of each month (GitHub Action clicks.yml),
 # then update_charts.py saves the new order so the real ▲/▼ arrows show.
 import json, os, glob, sys, datetime, urllib.request, urllib.parse
@@ -63,4 +65,15 @@ for f in sorted(glob.glob("data/qen10/*/*.json")):
             d["zips"][z] = new; touched = True
     if touched:
         json.dump(d, open(f, "w"), ensure_ascii=False, separators=(",", ":")); changed += 1
+os.makedirs("data/order", exist_ok=True)
+for key, sc in clicks.items():
+    if not key.startswith(("guide:", "cat:", "group:")):
+        continue
+    f = os.path.join("data/order", key.replace(":", "__").replace("/", "__") + ".json")
+    old = json.load(open(f)) if os.path.exists(f) else []
+    names = list(dict.fromkeys(list(sc) + old))
+    new = sorted(names, key=lambda n: (-sc.get(n, 0), old.index(n) if n in old else len(old)))
+    if new != old:
+        json.dump(new, open(f, "w"), ensure_ascii=False); changed += 1
+
 print(f"{month}: {sum(len(v) for v in clicks.values())} clicked items, {changed} files re-ranked")

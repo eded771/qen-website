@@ -18,5 +18,5 @@ jobs:
       - run: |
           git config user.name "qen-charts-bot"
           git config user.email "eded771@gmail.com"
-          git add data/top10 data/qen10 data/charts
+          git add data/top10 data/qen10 data/order data/charts
           git diff --cached --quiet || (git commit -m "Monthly re-rank from customer clicks" && git push)

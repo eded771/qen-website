@@ -129,6 +129,24 @@ function decorate(){
   });
 }
 
+
+// Monthly order from customer clicks (data/order/<list>.json, written on the 1st by tally_clicks.py).
+// Names in the file come first, in that order; everything else keeps its usual order after them.
+async function monthlyOrder(key,items,nameOf){
+  let o=[]; try{ o=await getJSON(`data/order/${key.replace(/[:/]/g,"__")}.json`); }catch(e){ return items; }
+  const pos=n=>{const k=o.indexOf(n);return k<0?1e9:k};
+  return items.map((x,i)=>[x,i]).sort((a,b)=>pos(nameOf(a[0]))-pos(nameOf(b[0]))||a[1]-b[1]).map(x=>x[0]);
+}
+
+// Adds 1 to this month's counter for list+item (Firestore "clicks", public, no personal data).
+function countClick(list,item,month){
+  let h=5381; for(const c of item) h=((h*33)^c.codePointAt(0))>>>0;
+  const id=`${month}__${list}__${h.toString(36)}`.replace(/\//g,"_");
+  const root="projects/qent-39136/databases/(default)/documents";
+  const body={writes:[{update:{name:`${root}/clicks/${id}`,fields:{list:{stringValue:list},month:{stringValue:month},item:{stringValue:item}}},
+    updateMask:{fieldPaths:["list","month","item"]},updateTransforms:[{fieldPath:"n",increment:{integerValue:"1"}}]}]};
+  try{ fetch(`https://firestore.googleapis.com/v1/${root}:commit`,{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}).catch(()=>{}); }catch(e){}
+}
 // Item name of a row (link text, or the first text in the name cell).
 const itemName=li=>{const n=li.querySelector(".n");if(!n)return "";const a=n.querySelector("a");return ((a?a.textContent:(n.childNodes[0]||{}).textContent)||"").trim()};
 // Click counting: Open / Map / phone taps raise an item; monthly tally_clicks.py re-ranks (more clicks = up).
@@ -142,7 +160,7 @@ document.getElementById("out").addEventListener("click",e=>{
   try{ if(localStorage.getItem(key)===month) return; localStorage.setItem(key,month); }catch(e){}
   const mv=li.querySelector(".mv"); // react once: this row's arrow turns green ▲ with a small pop
   if(mv){ mv.className="mv up pop"; mv.textContent="▲"; mv.title="You picked this"; }
-  import("./clicks.js").then(m=>m.countClick(CLICK_LIST,name)).catch(()=>{});
+  countClick(CLICK_LIST,name,month);
 });
 new MutationObserver(decorate).observe(document.getElementById("out")||document.body,{childList:true});
 
@@ -156,8 +174,8 @@ async function showTop(slug){
   const note=d.picks?`${esc(d.note||"")}${d.sourceUrl?` <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)} &#8599;</a>`:""} &middot; qen.us`:`Ranking from <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)} &#8599;</a>. Shown as published; we don't rank or test these. ${esc(d.note||"")} &middot; qen.us`;
   $("#out").innerHTML=sheet(d.title,rows,extra,note);
   decorate();
-  CLICK_LIST=d.picks?"top:"+slug:"";
-  if(d.picks) liveArrows(CLICK_LIST); else applyChart("top:"+slug);
+  CLICK_LIST="top:"+slug;   // public rankings (not picks) keep their order; arrows still react
+  liveArrows(CLICK_LIST);
 }
 
 // QEN 10: local businesses by ZIP from public government data.
@@ -235,6 +253,8 @@ async function showGuide(slug,city){
     merged.push([item[0],u,item[2]||"",item[3]||""]);
     if(merged.length>=10) break;
   }
+  const gkey=d.cityItems&&Object.keys(d.cityItems).length?`guide:${slug}:${CITY_META[city]?city:"nyc"}`:`guide:${slug}`;
+  const ordered=[...await monthlyOrder(gkey,merged,t=>t[0])]; merged.length=0; merged.push(...ordered);
   const title=d.band==="ai"?`QEN 10 · AI · ${d.title}`:`QEN 10 · ${d.title} · ${m.name}`;
   document.title=`${title} — QEN.US`;
   $("#bar").innerHTML=printBtn;
@@ -248,7 +268,8 @@ async function showGuide(slug,city){
   const extra=`<div class="extra">Want your business or service featured here? <a href="info.html#contact">Get featured &#8599;</a></div>`;
   const note=`${esc(d.source||"Verified public and major sites")} (checked ${esc(d.checked||"2026-12")}). Outside sites open in a new tab.${hasAmz?" Amazon links are affiliate links: QEN.US may earn a commission at no extra cost to you.":""} &middot; qen.us`;
   $("#out").innerHTML=sheet(title,rows,extra,note);
-  decorate(); applyChart(d.cityItems&&Object.keys(d.cityItems).length?`guide:${slug}:${CITY_META[city]?city:"nyc"}`:`guide:${slug}`);
+  decorate();
+  CLICK_LIST=gkey; liveArrows(CLICK_LIST);
 }
 
 
@@ -279,7 +300,7 @@ async function applyChart(key){
 // Not picked yet: ▲ blue for Top 3, ◀ yellow for the rest. The order itself changes only on the 1st (tally_clicks.py).
 async function liveArrows(list){
   const ol=document.querySelector("#out ol"); if(!ol||ol.classList.contains("chart")) return;
-  const rows=[...ol.querySelectorAll(":scope > li")], names=rows.map(itemName);
+  const rows=[...ol.querySelectorAll(":scope > li")].filter(li=>li.querySelector(".r")), names=rows.map(itemName);
   const clicks={};
   try{
     const r=await fetch("https://firestore.googleapis.com/v1/projects/qent-39136/databases/(default)/documents:runQuery",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({structuredQuery:{from:[{collectionId:"clicks"}],where:{compositeFilter:{op:"AND",filters:[
@@ -336,6 +357,8 @@ async function showCat(cat,city){
   for(const x of linksFor(cat,city).map(l=>[l.name,l.note,l.url]).concat(padsFor(group,band,label,r))){
     const k=x[0].toLowerCase(); if(seen.has(k)) continue; seen.add(k); items.push(x); if(items.length===10) break;
   }
+  const ckey=band==="ai"?`cat:${cat}`:`cat:${cat}:${city}`;
+  const ordered=[...await monthlyOrder(ckey,items,t=>t[0])]; items.length=0; items.push(...ordered);
   const Label=label.replace(/(^|[\s/&-])([a-z])/g,(m,a,b)=>a+b.toUpperCase());
   const title=`Top 10: ${Label}`+(band==="ai"?"":` · ${REGIONS[city]}`);
   document.title=`${title} — QEN.US`;
@@ -343,6 +366,7 @@ async function showCat(cat,city){
   const rows=items.map((t,i)=>{const ext=/^https?:/.test(t[2]);const tg=ext?' target="_blank" rel="noopener"':"";return `<li><span class="r">${i+1}.</span><span class="n"><a href="${esc(t[2])}"${tg}>${esc(t[0])}</a>${t[1]?`<br><span class="d">${esc(t[1])}</span>`:""}</span><span class="x"><a href="${esc(t[2])}"${tg}>Open &#8599;</a></span></li>`}).join("");
   const note=`Best places to look for ${esc(label)}, picked by QEN.US. Outside sites open in a new tab. Amazon links are affiliate links. &middot; qen.us`;
   $("#out").innerHTML=sheet(title,rows,"",note);
+  decorate(); CLICK_LIST=ckey; liveArrows(CLICK_LIST);
 }
 async function showGroup(g,city){
   const [{CATS,GROUPS,REGIONS},{REGION_INFO,DEFAULT_REGION}]=await Promise.all([import("./labels.js"),import("./links.js")]);
@@ -351,9 +375,12 @@ async function showGroup(g,city){
   const G=GROUPS[g], title=`Top 10: ${G.label.replace(/(^|[\s/&-])([a-z])/g,(m,a,b)=>a+b.toUpperCase())}`+(G.band==="ai"?"":` · ${REGIONS[city]}`);
   document.title=`${title} — QEN.US`;
   $("#bar").innerHTML=printBtn;
+  const gk=G.band==="ai"?`group:${g}`:`group:${g}:${city}`;
+  const cats=await monthlyOrder(gk,G.cats,c=>CATS[c].label);
   const extraRows=G.cats.length<10?padsFor(g,G.band,G.label,REGION_INFO[city]).slice(0,10-Math.min(10,G.cats.length)):[];
-  const rows=G.cats.slice(0,10).map((c,i)=>`<li><span class="r">${i+1}.</span><span class="n"><a href="ten.html?cat=${E(c)}&city=${E(city)}">${esc(CATS[c].label)}</a></span><span class="x"><a href="ten.html?cat=${E(c)}&city=${E(city)}">See 10 &#8250;</a></span></li>`).join("")+extraRows.map(t=>`<li><span class="r"></span><span class="n"><a href="${esc(t[2])}" target="_blank" rel="noopener">${esc(t[0])}</a><br><span class="d">${esc(t[1])}</span></span><span class="x"><a href="${esc(t[2])}" target="_blank" rel="noopener">Open &#8599;</a></span></li>`).join("");
+  const rows=cats.slice(0,10).map((c,i)=>`<li><span class="r">${i+1}.</span><span class="n"><a href="ten.html?cat=${E(c)}&city=${E(city)}">${esc(CATS[c].label)}</a></span><span class="x"><a href="ten.html?cat=${E(c)}&city=${E(city)}">See 10 &#8250;</a></span></li>`).join("")+extraRows.map(t=>`<li><span class="r"></span><span class="n"><a href="${esc(t[2])}" target="_blank" rel="noopener">${esc(t[0])}</a><br><span class="d">${esc(t[1])}</span></span><span class="x"><a href="${esc(t[2])}" target="_blank" rel="noopener">Open &#8599;</a></span></li>`).join("");
   $("#out").innerHTML=sheet(title,rows,"",`Tap any line to open its Top 10. &middot; qen.us`);
+  decorate(); CLICK_LIST=gk; liveArrows(CLICK_LIST);
 }
 // Menu of every list.
 async function showMenu(){
