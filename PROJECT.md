@@ -99,3 +99,4 @@ git push
 - [ ] Finish remaining QEN 10 cities (Atlanta, Miami, Orange County, Inland Empire) and Phoenix phone book
 - [ ] Business sign-up form → approval → JSON export
 - [ ] Owner: AdSense check, affiliate sign-ups, first product and prices
+- [ ] Later (not now): about once a month, re-rank the product Top 10s (gadgets & value, healthy foods, supplements) from public popularity rankings, so real ▲/▼ arrows appear. Never move ranks just to make arrows.
