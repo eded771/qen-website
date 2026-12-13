@@ -6,38 +6,56 @@
 <title>QEN 10 — QEN.US</title>
 <meta name="description" content="Short, printable lists of 10: free help numbers, local businesses by ZIP, and Top 10 rankings.">
 <style>
-  body{font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.45;margin:0;color:#111;background:#fff}
-  .wrap{max-width:720px;margin:0 auto;padding:16px}
-  .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-  .top a{color:#0b4fb3;text-decoration:none;font-weight:bold}
-  .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
-  select,input,button{font-size:18px;padding:8px 12px}
-  button{background:#1a7f37;color:#fff;border:0;border-radius:6px;cursor:pointer}
-  .sheet{border:1px solid #ccc;border-radius:8px;padding:14px 16px}
-  h1{font-size:22px;margin:0 0 8px}
-  ol{margin:0;padding:0;list-style:none}
-  li{display:flex;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px dotted #ddd}
-  li .r{width:2em;text-align:right;flex:none}
-  li .n{flex:1 1 auto;min-width:0;overflow-wrap:anywhere}
-  li .n a{color:inherit}
+  :root{--ink:#14161a;--muted:#5b6270;--line:#e7e9ef;--blue:#0b57d0;--soft:#eef3ff;--gold:#f5b400}
+  body{font-family:"Segoe UI",Arial,Helvetica,sans-serif;font-size:18px;line-height:1.45;margin:0;color:var(--ink);background:#f4f6fa}
+  .wrap{max-width:760px;margin:0 auto;padding:16px}
+  .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+  .top a{color:var(--blue);text-decoration:none;font-weight:bold}
+  .top a:first-child{color:#5b2a86;font-size:22px;letter-spacing:-.5px}
+  .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:flex-end;margin-bottom:12px}
+  select,input,button{font-size:17px;padding:8px 14px;border-radius:999px;border:1px solid #cfd5e1;background:#fff}
+  button{background:#1a7f37;color:#fff;border:0;cursor:pointer;font-weight:bold}
+  button:hover{background:#15692e}
+  .sheet{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.10);padding:0 0 12px}
+  .hero{display:flex;align-items:center;gap:16px;padding:22px 22px 18px;background:#000;color:#fff;background-image:linear-gradient(120deg,#000 55%,#2b0a3d 100%)}
+  .hero .ico{flex:none;width:62px;height:62px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:34px}
+  .hero .tag{display:block;font-size:12px;font-weight:900;letter-spacing:3px;color:#ffcc00;margin-bottom:4px;text-transform:uppercase}
+  .hero .when{display:block;font-size:13px;color:#bbb;margin-top:4px;letter-spacing:.5px}
+  h1{font-size:28px;margin:0;line-height:1.1;font-weight:900;letter-spacing:-.5px}
+  ol{margin:0;padding:0 18px;list-style:none}
+  li{display:flex;gap:16px;align-items:center;padding:14px 4px;border-bottom:1px solid #e6e6e6;background:#fff}
+  li:hover{background:#fafafa}
+  li .r{flex:none;width:52px;text-align:center;font-size:34px;font-weight:900;line-height:1;color:#000;font-family:"Arial Black",Arial,sans-serif;letter-spacing:-1px}
+  li .n{flex:1 1 auto;min-width:0;overflow-wrap:anywhere;font-weight:800;font-size:19px}
+  li .n a{color:#000;text-decoration:none}
+  li .n a:hover{text-decoration:underline}
   li .x{margin-left:auto;text-align:right;white-space:nowrap;flex:none}
-  li .x a{color:inherit;text-decoration:none}
-  li .d{color:#555;font-size:16px}
-  li.b{font-weight:bold;color:#0b4fb3;font-size:19px}
-  li.b .r::before{content:"\2605 "}
-  li.b .d{font-weight:normal}
-  .extra{margin-top:8px;padding:6px 8px;border:1px dashed #bbb;border-radius:6px;font-size:15px}
-  .extra a,.note a{color:#0b4fb3}
-  .note{font-size:14px;color:#444;margin-top:8px}
+  li .x a.go{display:inline-block;padding:7px 16px;border-radius:999px;background:#000;color:#fff;font-weight:bold;font-size:14px;text-decoration:none;letter-spacing:.3px}
+  li .x a.go:hover{background:#ffcc00;color:#000}
+  li .d{color:#666;font-size:15px;font-weight:normal;letter-spacing:0}
+  li.no1{padding:20px 4px;background:linear-gradient(90deg,#fff8d6,#fff 70%)}
+  li.no1 .r{font-size:54px;width:52px}
+  li.no1 .n{font-size:24px}
+  li.no1 .crown{display:block;font-size:12px;font-weight:900;letter-spacing:2px;color:#b38600;text-transform:uppercase;margin-bottom:2px}
+  li.b .n::after{content:" \2605";color:#e0a800;font-size:15px}
+  .extra{margin:12px 18px 0;padding:10px 12px;border:1px dashed #d9c27a;background:#fffbea;border-radius:12px;font-size:15px}
+  .extra a,.note a{color:var(--blue)}
+  .note{font-size:13px;color:#666;margin:12px 22px 0}
   .menu h2{font-size:20px;margin:18px 0 6px}
-  .menu a{display:block;padding:8px 0;color:#0b4fb3;font-size:19px}
+  .menu a{display:block;padding:8px 0;color:var(--blue);font-size:19px}
   .empty{color:#555}
   @media print{
+    body{background:#fff;font-size:12pt}
     .top,.bar,.extra{display:none}
-    body{font-size:12pt}
     .wrap{padding:0}
-    .sheet{border:0;padding:0;max-height:5in;overflow:hidden}
-    li.b{font-size:13pt;color:#000}
+    .sheet{border:0;box-shadow:none;padding:0;max-height:5in;overflow:hidden}
+    .hero{background:#fff;color:#000;padding:0 0 6px;border-bottom:2px solid #000}.hero .ico{width:30px;height:30px;font-size:18px}.hero .tag{color:#000}
+    h1{font-size:16pt}
+    ol{padding:0}
+    li,li.no1{padding:3px 0;background:#fff;border-bottom:1px dotted #bbb}
+    li .x a.go{display:none}
+    li .r,li.no1 .r{width:28px;font-size:13pt}
+    li .n,li.no1 .n{font-size:11pt}
   }
 
   a.tap-call {
@@ -57,11 +75,18 @@
     color: #ffffff;
   }
   @media (max-width: 560px) {
-    .wrap { padding: 12px; }
-    .sheet { padding: 12px; }
-    li { flex-wrap: wrap; padding: 8px 0; gap: 4px 8px; }
-    li .n { flex: 1 1 calc(100% - 2.6em); }
-    li .x { flex: 1 1 100%; margin-left: 2.2em; text-align: left; margin-top: 2px; }
+    .wrap { padding: 10px; }
+    .hero { padding: 16px 14px; gap: 12px; }
+    .hero .ico { width: 46px; height: 46px; font-size: 26px; }
+    h1 { font-size: 22px; }
+    ol { padding: 0 10px; }
+    li { gap: 10px; padding: 12px 2px; }
+    li .r { width: 34px; font-size: 26px; }
+    li.no1 .r { font-size: 40px; width: 34px; }
+    li .n { font-size: 17px; }
+    li.no1 .n { font-size: 19px; }
+    li .x a.go { padding: 6px 11px; font-size: 13px; }
+    a.tap-call { font-size: 14px; padding: 4px 8px; }
   }
 
 </style>
@@ -81,16 +106,29 @@ const telHref=p=>{const d=String(p||"").replace(/\D/g,"");if(!d)return "";if(d.l
 const getJSON=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
 const printBtn='<button onclick="window.print()">&#128424; Print (half page)</button>';
 
+const EMOJI=[[/health|food|nutri|grocer/i,"🥗"],[/supplement|vitamin|pharmac|medical/i,"💊"],[/kitchen|cook/i,"🍳"],[/beauty|salon|nail|hair|barber|skin/i,"💄"],[/gadget|smart/i,"🔌"],[/computer|desk/i,"💻"],[/digital|tech|phone|electronic/i,"📱"],[/trend|new/i,"🔥"],[/money|bill|tax|benefit|unclaimed|eitc/i,"💰"],[/under \$10|\$10|free stuff/i,"🏷️"],[/restaurant|eat|bakery|bakeries/i,"🍽️"],[/gas/i,"⛽"],[/laundry|clean/i,"🧺"],[/hous|rent|home|apartment|room|real estate|storage|parking/i,"🏠"],[/job|work|hiring|employ|freelance|hustle/i,"💼"],[/moving|truck|towing/i,"🚚"],[/auto|car|tire|oil/i,"🚗"],[/repair|appliance/i,"🛠️"],[/lesson|tutor|learn|course|english|spanish|language/i,"🎓"],[/legal/i,"⚖️"],[/church/i,"⛪"],[/pet/i,"🐾"],[/event|meetup|group|community|volunteer/i,"🤝"],[/news/i,"📰"],[/ai|prompt|chat/i,"🤖"],[/sale|shop|market|furniture|cloth|baby|sport|pawn/i,"🛍️"],[/help|211|senior/i,"🆘"]];
+const pickEmoji=t=>{for(const [re,e] of EMOJI) if(re.test(t)) return e; return "⭐"};
 function sheet(title,rows,extra,note){
-  return `<div class="sheet"><h1>${esc(title)}</h1><ol>${rows||'<li class="empty">Nothing here yet.</li>'}</ol>${extra||""}<p class="note">${note}</p></div>`;
+  const t=String(title).replace(/^(QEN 10|Top 10)\s*[·:]\s*/,"").replace(/^Top 10\s+/,"");
+  return `<div class="sheet"><div class="hero"><div class="ico">${pickEmoji(t)}</div><div><span class="tag">The QEN 10 &middot; Top 10</span><h1>${esc(t)}</h1><span class="when">Only the best 10 &middot; printable on one page &middot; qen.us</span></div></div><ol>${rows||'<li class="empty">Nothing here yet.</li>'}</ol>${extra||""}<p class="note">${note}</p></div>`;
 }
+function decorate(){
+  document.querySelectorAll("#out ol > li").forEach((li,i)=>{
+    const r=li.querySelector(".r"); if(!r) return;
+    if(r.dataset.done) return; r.dataset.done=1;
+    if(!r.textContent.trim()&&i>=10){r.textContent="+";} else r.textContent=String(i+1);
+    if(i===0){li.classList.add("no1");const n=li.querySelector(".n");if(n){const c=document.createElement("span");c.className="crown";c.textContent="👑 No. 1";n.prepend(c)}}
+    li.querySelectorAll(".x a:not(.tap-call)").forEach(a=>a.classList.add("go"));
+  });
+}
+new MutationObserver(decorate).observe(document.getElementById("out")||document.body,{childList:true});
 
 // Top 10: copied as published from a named public ranking.
 async function showTop(slug){
   const d=await getJSON(`data/top10/${encodeURIComponent(slug)}.json`);
   document.title=`${d.title} — QEN.US`;
   $("#bar").innerHTML=printBtn;
-  const rows=d.items.slice(0,10).map((t,i)=>`<li class="${i<5&&!d.plain?"b":""}"><span class="r">${i+1}.</span><span class="n"><a href="${esc(t[1])}" target="_blank" rel="noopener">${esc(t[0])} &#8599;</a></span><span class="x d">${esc(t[2]||"")}</span></li>`).join("");
+  const rows=d.items.slice(0,10).map((t,i)=>`<li class="${i<5&&!d.plain?"b":""}"><span class="r">${i+1}.</span><span class="n"><a href="${esc(t[1])}" target="_blank" rel="noopener">${esc(t[0])}</a>${t[2]?`<br><span class="d">${esc(t[2])}</span>`:""}</span><span class="x"><a href="${esc(t[1])}" target="_blank" rel="noopener">Open &#8599;</a></span></li>`).join("");
   const extra=d.plain?"":`<div class="extra">Sponsored: <a href="info.html#contact">Your ad here &#8599;</a></div>`;
   const note=d.picks?`${esc(d.note||"")}${d.sourceUrl?` <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)} &#8599;</a>`:""} &middot; qen.us`:`Ranking from <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)} &#8599;</a>. Shown as published; we don't rank or test these. ${esc(d.note||"")} &middot; qen.us`;
   $("#out").innerHTML=sheet(d.title,rows,extra,note);
@@ -175,13 +213,69 @@ async function showGuide(slug,city){
     if(t[1].includes("amazon.com")) hasAmz=true;
     const desc=t[2]?`<br><span class="d">${esc(t[2])}</span>`:"";
     const right=t[3]?`<a class="tap-call" href="${telHref(t[3])}" title="Tap to call">&#128222; ${esc(fmt(t[3]))}</a>`:`<a href="${esc(t[1])}" target="_blank" rel="noopener noreferrer">Open &#8599;</a>`;
-    return `<li class="${i<5?"b":""}"><span class="r">${i+1}.</span><span class="n"><a href="${esc(t[1])}" target="_blank" rel="noopener noreferrer">${esc(t[0])} &#8599;</a>${desc}</span><span class="x">${right}</span></li>`;
+    return `<li class="${i<5?"b":""}"><span class="r">${i+1}.</span><span class="n"><a href="${esc(t[1])}" target="_blank" rel="noopener noreferrer">${esc(t[0])}</a>${desc}</span><span class="x">${right}</span></li>`;
   }).join("");
   const extra=`<div class="extra">&#9733; Want your business or service featured here? <a href="info.html#contact">Get featured &#8599;</a></div>`;
   const note=`${esc(d.source||"Verified public and major sites")} (checked ${esc(d.checked||"2026-12")}). Outside sites open in a new tab.${hasAmz?" Amazon links are affiliate links: QEN.US may earn a commission at no extra cost to you.":""} &middot; qen.us`;
   $("#out").innerHTML=sheet(title,rows,extra,note);
 }
 
+
+// Every other menu word: a Top 10 of the best places to look, built from the link table plus trusted big sites.
+const E=encodeURIComponent;
+function padsFor(group,band,label,r){
+  const L=label, P=r.place, near=`${L} near ${P}`;
+  const shop=[["Amazon","search on Amazon (affiliate link)",`https://www.amazon.com/s?k=${E(L)}&tag=sale4all0b20-20`],["Walmart","search Walmart",`https://www.walmart.com/search?q=${E(L)}`],["Target","search Target",`https://www.target.com/s?searchTerm=${E(L)}`],["eBay","search eBay",`https://www.ebay.com/sch/i.html?_nkw=${E(L)}`],["Craigslist","local listings",`https://${r.cl}.craigslist.org/search/sss?query=${E(L)}`],["OfferUp","local buy & sell",`https://offerup.com/search?q=${E(L)}`],["Facebook Marketplace","local buy & sell",`https://www.facebook.com/marketplace/search/?query=${E(L)}`]];
+  const local=[["Google Maps","on the map near you",`https://www.google.com/maps/search/${E(near)}`],["Yelp","reviews near you",`https://www.yelp.com/search?find_desc=${E(L)}&find_loc=${E(P)}`],["Nextdoor","ask your neighbors","https://nextdoor.com/"],["BBB","check a business",`https://www.bbb.org/search?find_text=${E(L)}&find_loc=${E(P)}`]];
+  const svc=[["Thumbtack","compare local pros",`https://www.thumbtack.com/`],["Angi","home service pros","https://www.angi.com/"]];
+  const P_={
+    money:[["USA.gov","official government help","https://www.usa.gov/"],["211","free local help line","https://www.211.org/"],["CFPB","consumer money help","https://www.consumerfinance.gov/"]],
+    under10:shop, value10:shop, for_sale:shop,
+    community:[["Meetup","local groups",`https://www.meetup.com/find/?keywords=${E(L)}`],["Eventbrite","local events",`https://www.eventbrite.com/d/${r.eb}/events/`],["Nextdoor","neighbors","https://nextdoor.com/"],["Reddit",`r/${r.reddit}`,`https://www.reddit.com/r/${r.reddit}/`]],
+    local_food:local, services:svc.concat(local),
+    housing:[["Zillow","homes and rentals",`https://www.zillow.com/homes/${r.zil}_rb/`],["Apartments.com","apartments","https://www.apartments.com/"],["Realtor.com","homes for sale","https://www.realtor.com/"],["Redfin","homes for sale","https://www.redfin.com/"],["HotPads","rentals on a map","https://hotpads.com/"],["Craigslist","local housing",`https://${r.cl}.craigslist.org/search/hhh?query=${E(L)}`]],
+    jobs:[["Indeed","job search",`https://www.indeed.com/jobs?q=${E(L)}&l=${E(P)}`],["LinkedIn Jobs","job search",`https://www.linkedin.com/jobs/search/?keywords=${E(L)}&location=${E(P)}`],["ZipRecruiter","job search",`https://www.ziprecruiter.com/jobs-search?search=${E(L)}&location=${E(P)}`],["Glassdoor","jobs and pay","https://www.glassdoor.com/Job/index.htm"],["USAJOBS","government jobs","https://www.usajobs.gov/"],["CareerOneStop","free job help (US Dept. of Labor)","https://www.careeronestop.org/"],["Craigslist","local jobs",`https://${r.cl}.craigslist.org/search/jjj?query=${E(L)}`]],
+    learn_video:[["YouTube","free video lessons",`https://www.youtube.com/results?search_query=${E(L)}`],["Coursera","online courses",`https://www.coursera.org/search?query=${E(L)}`],["Khan Academy","free lessons","https://www.khanacademy.org/"],["Preply","online tutors","https://preply.com/"],["italki","language tutors","https://www.italki.com/"]]
+  };
+  const ai=[["There's An AI For That","AI tool directory","https://theresanaiforthat.com/"],["Futurepedia","AI tool directory","https://www.futurepedia.io/"],["Product Hunt","new products","https://www.producthunt.com/"],["Reddit r/artificial","AI discussion","https://www.reddit.com/r/artificial/"],["Upwork","freelance work",`https://www.upwork.com/nx/search/jobs/?q=${E(L)}`],["Fiverr","freelance services",`https://www.fiverr.com/search/gigs?query=${E(L)}`],["Coursera","AI courses",`https://www.coursera.org/search?query=${E(L)}`]];
+  const general=[["Google","web search",`https://www.google.com/search?q=${E(band==="ai"?L:near)}`],["YouTube","videos",`https://www.youtube.com/results?search_query=${E(L)}`],["Reddit","real people talking",`https://www.reddit.com/search/?q=${E(L)}`],["Google Maps","near you",`https://www.google.com/maps/search/${E(near)}`],["Bing","web search",`https://www.bing.com/search?q=${E(near)}`],["DuckDuckGo","private web search",`https://duckduckgo.com/?q=${E(near)}`],["Facebook","local pages and groups",`https://www.facebook.com/search/top?q=${E(near)}`],["Nextdoor","ask your neighbors","https://nextdoor.com/"]];
+  return (P_[group]||(band==="ai"?ai:[])).concat(band==="ai"&&P_[group]?ai:[]).concat(general);
+}
+async function showCat(cat,city){
+  const [{CATS,GROUPS,REGIONS},{LINKS,REGION_INFO,DEFAULT_REGION,linksFor},{TOP10_MAP,QEN10_MAP}]=await Promise.all([import("./labels.js"),import("./links.js"),import("./maps.js")]);
+  if(!CATS[cat]) throw new Error("no cat");
+  if(!REGION_INFO[city]) city=DEFAULT_REGION;
+  const r=REGION_INFO[city], label=CATS[cat].label, group=CATS[cat].group, band=GROUPS[group].band;
+  try{ // a real list exists? go there
+    const lists=await getJSON("data/lists.json");
+    const t=TOP10_MAP[cat]; if(t&&(lists.top||[]).some(x=>x.slug===t)) return location.replace("ten.html?top="+E(t));
+    const ce=(lists.cities||[]).find(c=>c.code===city);
+    const ls=(QEN10_MAP[cat]||[]).find(sl=>ce&&ce.types.some(x=>x.slug===sl)); if(ls) return location.replace(`ten.html?city=${E(city)}&type=${E(ls)}`);
+    if((lists.guides||[]).includes(cat)) return location.replace(`ten.html?guide=${E(cat)}&city=${E(city)}`);
+  }catch(e){}
+  const seen=new Set(), items=[];
+  for(const x of linksFor(cat,city).map(l=>[l.name,l.note,l.url]).concat(padsFor(group,band,label,r))){
+    const k=x[0].toLowerCase(); if(seen.has(k)) continue; seen.add(k); items.push(x); if(items.length===10) break;
+  }
+  const Label=label.replace(/(^|[\s/&-])([a-z])/g,(m,a,b)=>a+b.toUpperCase());
+  const title=`Top 10: ${Label}`+(band==="ai"?"":` · ${REGIONS[city]}`);
+  document.title=`${title} — QEN.US`;
+  $("#bar").innerHTML=printBtn;
+  const rows=items.map((t,i)=>{const ext=/^https?:/.test(t[2]);const tg=ext?' target="_blank" rel="noopener"':"";return `<li><span class="r">${i+1}.</span><span class="n"><a href="${esc(t[2])}"${tg}>${esc(t[0])}</a>${t[1]?`<br><span class="d">${esc(t[1])}</span>`:""}</span><span class="x"><a href="${esc(t[2])}"${tg}>Open &#8599;</a></span></li>`}).join("");
+  const note=`Best places to look for ${esc(label)}, picked by QEN.US. Outside sites open in a new tab. Amazon links are affiliate links. &middot; qen.us`;
+  $("#out").innerHTML=sheet(title,rows,"",note);
+}
+async function showGroup(g,city){
+  const [{CATS,GROUPS,REGIONS},{REGION_INFO,DEFAULT_REGION}]=await Promise.all([import("./labels.js"),import("./links.js")]);
+  if(!GROUPS[g]) throw new Error("no group");
+  if(!REGION_INFO[city]) city=DEFAULT_REGION;
+  const G=GROUPS[g], title=`Top 10: ${G.label.replace(/(^|[\s/&-])([a-z])/g,(m,a,b)=>a+b.toUpperCase())}`+(G.band==="ai"?"":` · ${REGIONS[city]}`);
+  document.title=`${title} — QEN.US`;
+  $("#bar").innerHTML=printBtn;
+  const extraRows=G.cats.length<10?padsFor(g,G.band,G.label,REGION_INFO[city]).slice(0,10-Math.min(10,G.cats.length)):[];
+  const rows=G.cats.slice(0,10).map((c,i)=>`<li><span class="r">${i+1}.</span><span class="n"><a href="ten.html?cat=${E(c)}&city=${E(city)}">${esc(CATS[c].label)}</a></span><span class="x"><a href="ten.html?cat=${E(c)}&city=${E(city)}">See 10 &#8250;</a></span></li>`).join("")+extraRows.map(t=>`<li><span class="r"></span><span class="n"><a href="${esc(t[2])}" target="_blank" rel="noopener">${esc(t[0])}</a><br><span class="d">${esc(t[1])}</span></span><span class="x"><a href="${esc(t[2])}" target="_blank" rel="noopener">Open &#8599;</a></span></li>`).join("");
+  $("#out").innerHTML=sheet(title,rows,"",`Tap any line to open its Top 10. &middot; qen.us`);
+}
 // Menu of every list.
 async function showMenu(){
   const c=await getJSON("data/lists.json");
@@ -197,6 +291,8 @@ async function showMenu(){
     if(q.get("top")) await showTop(q.get("top"));
     else if(q.get("city")&&q.get("type")) await showLocal(q.get("city"),q.get("type"),q.get("zip"));
     else if(q.get("guide")) await showGuide(q.get("guide"),q.get("city")||"nyc");
+    else if(q.get("cat")) await showCat(q.get("cat"),q.get("city")||"nyc");
+    else if(q.get("group")) await showGroup(q.get("group"),q.get("city")||"nyc");
     else await showMenu();
   }catch(e){ $("#out").innerHTML=`<p class="empty">This list isn't ready yet. <a href="ten.html">See all lists</a>.</p>`; }
 })();

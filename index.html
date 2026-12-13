@@ -449,6 +449,7 @@
 </script>
 
 <script type="module">
+  import { TOP10_MAP, QEN10_MAP } from "./maps.js";
   import { REGIONS } from "./labels.js";
   import { linksFor, isExternal, getRegion, setRegion } from "./links.js";
   // remember the city
@@ -495,50 +496,7 @@
   };
 
   // each menu word opens its 10-item list directly when available, otherwise its best site
-  const TOP10_MAP = {
-    ai_chat: "ai-websites",
-    ai_apps: "ai-phone-apps",
-    ai_web: "ai-web-builders",
-    v10_food: "healthy-foods",
-    v10_supp: "supplements",
-    v10_new: "new-trending",
-    v10_kitchen: "kitchen-home",
-    v10_beauty: "beauty-care",
-    v10_gadgets: "smart-gadgets",
-    v10_desk: "computer-desk",
-    v10_tech: "digital-tech"
-  };
-  const QEN10_MAP = {
-    restaurants: ["restaurants"],
-    quick_eats: ["quick-eats"],
-    grocery: ["grocery"],
-    bakeries: ["bakeries"],
-    pharmacies: ["pharmacies"],
-    gas_stations: ["gas-stations"],
-    laundry: ["laundry-dry-cleaning", "dry-cleaners"],
-    medical_supplies: ["medical-supplies"],
-    parking: ["parking"],
-    self_storage: ["self-storage"],
-    parking_storage: ["parking", "self-storage"],
-    employment_agencies: ["employment-agencies"],
-    repair: ["home-repair"],
-    appliance_repair: ["appliance-repair"],
-    electronics: ["electronics", "appliance-repair", "cell-phone-stores"],
-    cell_phones: ["cell-phone-stores"],
-    used_goods: ["used-goods"],
-    pawn_gold: ["pawn-gold"],
-    cars: ["used-cars", "car-dealers", "auto-repair"],
-    car_dealers: ["car-dealers"],
-    used_cars: ["used-cars"],
-    auto_repair: ["auto-repair"],
-    tire_shops: ["tire-shops"],
-    car_wash: ["oil-change-car-wash"],
-    towing: ["towing"],
-    beauty: ["beauty-salons", "hair-salons", "barber-shops", "nail-salons"],
-    hair_salons: ["hair-salons"],
-    barber_shops: ["barber-shops"],
-    nail_salons: ["nail-salons"]
-  };
+
 
   let topReady = new Set();
   let cityTypes = new Set();
@@ -570,10 +528,13 @@
       a.title = "QEN 10 · " + REGIONS[region];
       return;
     }
-    const first = linksFor(cat, region)[0];
-    if (!first) return;
-    a.href = first.url;
-    if (isExternal(first.url)) { a.target = "_blank"; a.rel = "noopener noreferrer"; a.title = first.name + " - " + first.note; }
+    a.href = "ten.html?cat=" + encodeURIComponent(cat) + "&city=" + encodeURIComponent(region);
+    a.title = "Top 10 · " + REGIONS[region];
+  });
+  // card titles open a Top 10 of that card's menu words
+  document.querySelectorAll('a[href^="links.html?group="]').forEach(a => {
+    const g = new URLSearchParams(a.getAttribute("href").split("?")[1]).get("group");
+    a.href = "ten.html?group=" + encodeURIComponent(g) + "&city=" + encodeURIComponent(region);
   });
 </script>
 
