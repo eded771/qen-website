@@ -1,7 +1,7 @@
 # Weekly chart snapshot: saves the order of every Top 10 / Guide 10 list so the
 # Top 10 pages can show real movement (▲ ▼ — NEW RE), last week, peak and weeks on chart.
 # A new entry is saved only when a list's order really changes, so arrows compare with the last update.
-# GitHub Action runs it whenever a list file changes and every Monday. Safe to run any time.
+# GitHub Actions run it on the 1st of every month (charts.yml, and clicks.yml after the re-rank). Safe to run any time.
 import json, os, glob, datetime
 
 CITIES = ["nyc","la","chi","hou","phx","phl","sa","sd","dal","fw","sf","sea","atl","mia","bos","dc","den","lv","oc","ie"]
