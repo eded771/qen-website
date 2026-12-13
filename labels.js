@@ -113,6 +113,18 @@ export const GROUPS = {
    "u10_free"
   ]
  },
+ "value10": {
+  "label": "gadgets & value top 10",
+  "band": "life",
+  "cats": [
+   "v10_new",
+   "v10_kitchen",
+   "v10_beauty",
+   "v10_gadgets",
+   "v10_desk",
+   "v10_tech"
+  ]
+ },
  "community": {
   "label": "community",
   "band": "life",
@@ -446,6 +458,30 @@ export const CATS = {
  "u10_free": {
   "label": "free stuff",
   "group": "under10"
+ },
+ "v10_new": {
+  "label": "new & trending",
+  "group": "value10"
+ },
+ "v10_kitchen": {
+  "label": "kitchen & home",
+  "group": "value10"
+ },
+ "v10_beauty": {
+  "label": "beauty & care",
+  "group": "value10"
+ },
+ "v10_gadgets": {
+  "label": "smart gadgets",
+  "group": "value10"
+ },
+ "v10_desk": {
+  "label": "computer & desk",
+  "group": "value10"
+ },
+ "v10_tech": {
+  "label": "digital & tech",
+  "group": "value10"
  },
  "meetups": {
   "label": "groups",

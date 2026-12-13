@@ -14,6 +14,7 @@ GROUPS = [
   ("life", "Everyday life", [
     ("money", "save & find money", [("unclaimed","unclaimed money"),("benefits","benefits finder"),("free_tax","free tax filing"),("eitc","EITC check"),("bill_help","help with bills"),("cut_bills","cut your bills")]),
     ("under10", "everything under $10", [("u10_amazon","Amazon under $10"),("u10_kitchen","kitchen & home"),("u10_beauty","beauty"),("u10_tech","phone & tech"),("u10_gifts","gifts"),("u10_local","local, under $10"),("u10_ebay","eBay under $10"),("u10_free","free stuff")]),
+    ("value10", "gadgets & value top 10", [("v10_new","new & trending"),("v10_kitchen","kitchen & home"),("v10_beauty","beauty & care"),("v10_gadgets","smart gadgets"),("v10_desk","computer & desk"),("v10_tech","digital & tech")]),
     ("community", "community", [("meetups","groups"),("events","events"),("church","churches"),("volunteer","volunteers"),("lost_found","lost & found"),("local_news","local news"),("pets","pets"),("free_board","general")]),
     ("local_food", "food & neighborhood", [("restaurants","restaurants"),("quick_eats","quick eats"),("grocery","grocery stores"),("bakeries","bakeries"),("pharmacies","pharmacies"),("gas_stations","gas stations"),("laundry","laundry & cleaners"),("medical_supplies","medical supplies")]),
     ("housing", "housing", [("rent","apartments / rent"),("roommates","rooms & shares"),("real_estate","homes for sale"),("commercial","office & commercial"),("short_term","short-term rentals"),("parking","parking"),("self_storage","self-storage"),("parking_storage","parking & storage")]),

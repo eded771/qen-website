@@ -90,9 +90,9 @@ async function showTop(slug){
   const d=await getJSON(`data/top10/${encodeURIComponent(slug)}.json`);
   document.title=`${d.title} — QEN.US`;
   $("#bar").innerHTML=printBtn;
-  const rows=d.items.slice(0,10).map((t,i)=>`<li class="${i<5?"b":""}"><span class="r">${i+1}.</span><span class="n"><a href="${esc(t[1])}" target="_blank" rel="noopener">${esc(t[0])} &#8599;</a></span><span class="x d">${esc(t[2]||"")}</span></li>`).join("");
-  const extra=`<div class="extra">Sponsored: <a href="info.html#contact">Your ad here &#8599;</a></div>`;
-  const note=`Ranking from <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)} &#8599;</a>. Shown as published; we don't rank or test these. ${esc(d.note||"")} &middot; qen.us`;
+  const rows=d.items.slice(0,10).map((t,i)=>`<li class="${i<5&&!d.plain?"b":""}"><span class="r">${i+1}.</span><span class="n"><a href="${esc(t[1])}" target="_blank" rel="noopener">${esc(t[0])} &#8599;</a></span><span class="x d">${esc(t[2]||"")}</span></li>`).join("");
+  const extra=d.plain?"":`<div class="extra">Sponsored: <a href="info.html#contact">Your ad here &#8599;</a></div>`;
+  const note=d.picks?`${esc(d.note||"")}${d.sourceUrl?` <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)} &#8599;</a>`:""} &middot; qen.us`:`Ranking from <a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener">${esc(d.source)} &#8599;</a>. Shown as published; we don't rank or test these. ${esc(d.note||"")} &middot; qen.us`;
   $("#out").innerHTML=sheet(d.title,rows,extra,note);
 }
 

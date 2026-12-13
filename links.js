@@ -158,6 +158,13 @@ export const LINKS = {
   u10_local:   [["Craigslist", "for sale near you, $10 and under", CL10("sss")], ["Craigslist", "free stuff near you", CL("zip")]],
   u10_ebay:    [["eBay", "buy it now, $10 and under", EBAY10("deals")]],
   u10_free:    [["Craigslist", "free stuff", CL("zip")], ["Freecycle", "free stuff", FIX("https://www.freecycle.org/")], ["Buy Nothing", "local gift groups", FIX("https://buynothingproject.org/")]],
+  // ── gadgets & value top 10 (fallback if a Top 10 list is missing) ──
+  v10_new:     [["Amazon", "Movers & Shakers", FIX("https://www.amazon.com/gp/movers-and-shakers?tag=sale4all0b20-20")]],
+  v10_kitchen: [["Amazon", "kitchen best sellers", FIX("https://www.amazon.com/Best-Sellers-Home-Kitchen/zgbs/home-garden?tag=sale4all0b20-20")]],
+  v10_beauty:  [["Amazon", "beauty best sellers", FIX("https://www.amazon.com/Best-Sellers-Beauty/zgbs/beauty?tag=sale4all0b20-20")]],
+  v10_gadgets: [["Amazon", "smart home best sellers", AMZ("smart home")]],
+  v10_desk:    [["Amazon", "computer accessories best sellers", AMZ("computer accessories")]],
+  v10_tech:    [["Amazon", "electronics best sellers", FIX("https://www.amazon.com/Best-Sellers-Electronics/zgbs/electronics?tag=sale4all0b20-20")]],
 
   electronics:  [["OfferUp", "used electronics", OU("electronics")], ["Craigslist", "electronics", CL("ela")], [AMZ_NOTE, "new electronics", AMZ("electronics")], ["eBay", "electronics", EBAY("electronics")]],
   cell_phones:  [["Google", "cell phone stores", GG("cell phone store")], ["OfferUp", "phones", OU("iphone")]],
