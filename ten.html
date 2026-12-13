@@ -40,10 +40,6 @@
   li.b .n::after{content:" \2605";color:#e0a800;font-size:15px}
   li .mv{flex:none;width:34px;height:24px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900}
   li .mv.up{color:#0a7a35;background:#c9f5df}li .mv.down{color:#d12b2b;background:#fde0e0}
-  li .art{flex:none;width:46px;height:46px;border-radius:8px;background:#f3f4f7;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:inset 0 0 0 1px #e6e6e6}
-  li .art{position:relative}
-  li .art .medal{position:absolute;right:-10px;top:-10px;font-size:26px;line-height:1;filter:drop-shadow(0 1px 1px rgba(0,0,0,.25))}
-  li.no1 .art{width:56px;height:56px;font-size:32px;background:#fff}
   .extra{margin:12px 18px 0;padding:10px 12px;border:1px dashed #d9c27a;background:#fffbea;border-radius:12px;font-size:15px}
   .extra a,.note a{color:var(--blue)}
   .note{font-size:13px;color:#666;margin:12px 22px 0}
@@ -60,7 +56,6 @@
     ol{padding:0}
     li,li.no1{padding:3px 0;background:#fff;border-bottom:1px dotted #bbb}
     li .x a.go{display:none}
-    li .art{width:auto;height:auto;background:none;box-shadow:none;font-size:12pt}
     li .r,li.no1 .r{width:28px;font-size:13pt}
     li .n,li.no1 .n{font-size:11pt}
   }
@@ -95,7 +90,6 @@
     li .x a.go { padding: 6px 11px; font-size: 13px; }
     a.tap-call { font-size: 14px; padding: 4px 8px; }
     li .mv { width: 28px; height: 22px; font-size: 12px; }
-    li .art { width: 36px; height: 36px; font-size: 20px; } li .art .medal { font-size: 20px; right: -8px; top: -8px; } li.no1 .art { width: 42px; height: 42px; font-size: 24px; }
   }
 
 </style>
@@ -121,8 +115,6 @@ function sheet(title,rows,extra,note){
   const t=String(title).replace(/^(QEN 10|Top 10)\s*[·:]\s*/,"").replace(/^Top 10\s+/,"");
   return `<div class="sheet"><div class="hero"><div class="ico">${pickEmoji(t)}</div><div><span class="tag">The QEN 10 &middot; Top 10</span><h1>${esc(t)}</h1><span class="when">Only the best 10 &middot; printable on one page &middot; qen.us</span></div></div><ol>${rows||'<li class="empty">Nothing here yet.</li>'}</ol>${extra||""}<p class="note">${note}</p></div>`;
 }
-const ART=[[/omega|fish|salmon|sardine/i,"🐟"],[/vitamin d|d3/i,"☀️"],[/magnes/i,"⚡"],[/probiotic|yogurt|kefir/i,"🦠"],[/multivit/i,"💊"],[/coq10/i,"❤️"],[/green|kale|spinach/i,"🥬"],[/bean|lentil/i,"🫘"],[/walnut|almond|nut/i,"🥜"],[/berr/i,"🫐"],[/oat/i,"🥣"],[/seed|chia|flax/i,"🌱"],[/olive/i,"🫒"],[/broccoli|cabbage/i,"🥦"],[/bottle|tumbler|quencher/i,"🥤"],[/airtag|tile|tracker|tag/i,"📍"],[/ice cream|creami/i,"🍦"],[/carpet|vacuum|robovac|bissell/i,"🧹"],[/kindle|book/i,"📖"],[/speaker|jbl|headphone|earbud|sound/i,"🎧"],[/alarm|sunrise|hatch/i,"⏰"],[/croc|shoe/i,"👟"],[/doorbell|ring|camera|cam\b|blink|wyze/i,"📹"],[/spinner|salad/i,"🥗"],[/skillet|cast iron|pan/i,"🍳"],[/thermometer/i,"🌡️"],[/scale/i,"⚖️"],[/container|storage/i,"🥡"],[/air fryer|cosori/i,"🍟"],[/instant pot|pressure/i,"🍲"],[/strain/i,"🍝"],[/chopper|dice/i,"🔪"],[/can opener/i,"🥫"],[/cream|lotion|moistur|aquaphor|ointment/i,"🧴"],[/cleanser|wash/i,"🫧"],[/serum|niacinamide/i,"💧"],[/sunscreen|spf/i,"🧴"],[/patch|pimple/i,"🩹"],[/lip/i,"💋"],[/hair|olaplex/i,"💇"],[/toothbrush|sonicare/i,"🪥"],[/echo|alexa|nest/i,"🔊"],[/plug|kasa/i,"🔌"],[/led|light|bulb|hue|govee/i,"💡"],[/fire tv|stream|tv/i,"📺"],[/keyboard/i,"⌨️"],[/mouse/i,"🖱️"],[/hub|usb|adapter|wi-fi/i,"🔌"],[/flash|drive|hard drive|microsd|sd card/i,"💾"],[/laptop stand|stand/i,"🖥️"],[/wrist/i,"✋"],[/webcam/i,"📷"],[/organizer|desk/i,"🗂️"],[/charger|power bank|battery/i,"🔋"],[/cable/i,"🔗"],[/case|otterbox/i,"📱"],[/screen protector|glass/i,"🛡️"],[/surge|power strip/i,"🔌"],[/chatgpt|gemini|claude|copilot|perplexity|grok|deepseek|ai\b/i,"🤖"],[/canva|design/i,"🎨"],[/capcut|video|youtube/i,"🎬"],[/google maps|map/i,"🗺️"],[/google|bing|duckduckgo|search/i,"🔎"],[/yelp|review/i,"⭐"],[/nextdoor|neighbor/i,"🏘️"],[/reddit/i,"💬"],[/facebook|meetup|eventbrite|group|event/i,"👥"],[/amazon|walmart|target|ebay|shop|marketplace|offerup|craigslist/i,"🛒"],[/zillow|apartment|realtor|redfin|hotpads|trulia|streeteasy|rent|home|housing/i,"🏠"],[/indeed|linkedin|ziprecruiter|glassdoor|usajobs|job|career/i,"💼"],[/bbb|license|check/i,"✅"],[/thumbtack|angi|pro/i,"🧰"],[/truck|moving|u-haul|penske|pods/i,"🚚"],[/phone|call|211|help/i,"📞"],[/coursera|khan|lesson|tutor|preply|italki|course/i,"🎓"],[/upwork|fiverr|freelance/i,"🧑‍💻"],[/gov|usa\.gov|cfpb|irs|tax/i,"🏛️"]];
-const artFor=(name,fallback)=>{for(const [re,e] of ART) if(re.test(name)) return e; return fallback};
 function decorate(){
   document.querySelectorAll("#out ol > li").forEach((li,i)=>{
     const r=li.querySelector(".r"); if(!r) return;
@@ -130,7 +122,6 @@ function decorate(){
     if(!r.textContent.trim()&&i>=10){r.textContent="+";} else r.textContent=String(i+1);
     if(i===0){li.classList.add("no1");const n=li.querySelector(".n");if(n){const c=document.createElement("span");c.className="crown";c.textContent="👑 No. 1";n.prepend(c)}}
     li.querySelectorAll(".x a:not(.tap-call)").forEach(a=>a.classList.add("go"));
-    const n=li.querySelector(".n"); if(n&&!li.querySelector(".art")){const a=n.querySelector("a");const nm=(a?a.textContent:n.textContent)||"";const fb=(document.querySelector(".hero .ico")||{}).textContent||"⭐";const t=document.createElement("span");t.className="art";t.textContent=artFor(nm,fb);if(i<3){const md=document.createElement("span");md.className="medal";md.textContent=["🥇","🥈","🥉"][i];t.append(md);}n.before(t);}
   });
 }
 new MutationObserver(decorate).observe(document.getElementById("out")||document.body,{childList:true});
