@@ -1,5 +1,8 @@
-name: Weekly chart snapshot
+name: Chart snapshot (arrows)
 on:
+  push:
+    branches: [main]
+    paths: ["data/top10/**", "data/guides/**"]
   schedule:
     - cron: "17 8 * * 1"   # every Monday 08:17 UTC
   workflow_dispatch:

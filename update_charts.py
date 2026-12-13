@@ -1,6 +1,7 @@
 # Weekly chart snapshot: saves the order of every Top 10 / Guide 10 list so the
 # Top 10 pages can show real movement (▲ ▼ — NEW RE), last week, peak and weeks on chart.
-# Run once a week (GitHub Action does it every Monday). Safe to run again the same week.
+# A new entry is saved only when a list's order really changes, so arrows compare with the last update.
+# GitHub Action runs it whenever a list file changes and every Monday. Safe to run any time.
 import json, os, glob, datetime
 
 CITIES = ["nyc","la","chi","hou","phx","phl","sa","sd","dal","fw","sf","sea","atl","mia","bos","dc","den","lv","oc","ie"]
@@ -33,13 +34,12 @@ for f in sorted(glob.glob("data/guides/*.json")):
         lists[f"guide:{slug}"] = names(d.get("items", []))
 
 os.makedirs(DIR, exist_ok=True)
-wk = week_of(datetime.date.today())
+today = datetime.date.today().isoformat()
 for key, order in lists.items():
     f = os.path.join(DIR, key.replace(":", "__") + ".json")
     weeks = json.load(open(f)) if os.path.exists(f) else []
-    if weeks and weeks[-1]["w"] == wk:
-        weeks[-1]["o"] = order          # same week: refresh
-    else:
-        weeks.append({"w": wk, "o": order})
+    if weeks and weeks[-1]["o"] == order:
+        continue                        # no change: nothing to save
+    weeks.append({"w": today, "o": order})
     json.dump(weeks[-KEEP:], open(f, "w"), separators=(",", ":"), ensure_ascii=False)
-print(len(lists), "lists saved for week of", wk)
+print(len(lists), "lists checked on", today)

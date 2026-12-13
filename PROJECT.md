@@ -44,7 +44,7 @@ Big plan (stages 1–14, brainstorm, research): the private Claude Doc plan (own
 6. Show a preview first; upload only after the owner says yes.
 7. Customers are wiser than us — show the real options, no hard selling.
 8. **Look: emoji only.** Decorate with emoji only — no pictures, photos, icons or color decorations. Keep pages white with black text. Exception the owner approved: the green ▲ / red ▼ movement arrows on Top 10 pages.
-9. **Top 10 pages:** big rank number, one ▲/▼ arrow (only when the rank really moved vs. the last saved week, data/charts/), and 🥇🥈🥉 next to ranks 1–3. Never fake movement.
+9. **Top 10 pages:** big rank number, one ▲/▼ arrow (only when the rank really moved vs. the list's previous update, saved in data/charts/ by update_charts.py), and 🥇🥈🥉 next to ranks 1–3. Never fake movement.
 
 ## Rules for any AI working on QEN
 Any AI (Claude, ChatGPT, Antigravity, others) must read this file first and follow these rules.

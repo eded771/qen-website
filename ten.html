@@ -232,7 +232,7 @@ async function showGuide(slug,city){
 
 
 
-// Chart arrow: ▲ moved up / ▼ moved down since last week's snapshot (data/charts/). Nothing else is shown.
+// Chart arrow: ▲ moved up / ▼ moved down since the list's last update (data/charts/). Nothing else is shown.
 async function applyChart(key){
   let weeks; try{ weeks=await getJSON(`data/charts/${key.replace(/:/g,"__")}.json`); }catch(e){ return; }
   if(!weeks||weeks.length<2) return;
