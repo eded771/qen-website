@@ -1,0 +1,12 @@
+[
+  { "rank": 1, "title": "VA.gov Official Benefits", "desc": "Healthcare, disability compensation & GI Bill", "url": "https://www.va.gov/" },
+  { "rank": 2, "title": "VA Home Loans", "desc": "0% down payment home loans for veterans", "url": "https://www.va.gov/housing-assistance/home-loans/" },
+  { "rank": 3, "title": "Home Depot Military Discount", "desc": "10% off year-round for veterans & active duty", "url": "https://www.homedepot.com/c/military" },
+  { "rank": 4, "title": "Lowe's Military Discount", "desc": "10% off everyday eligible purchases", "url": "https://www.lowes.com/l/about/honor-our-military" },
+  { "rank": 5, "title": "National Parks Lifetime Pass", "desc": "Free lifetime pass to 2,000+ US federal sites", "url": "https://www.nps.gov/planyourvisit/veterans-and-gold-star-families-free-access.htm" },
+  { "rank": 6, "title": "ID.me Veteran Verification", "desc": "Unlock hundreds of exclusive military discounts", "url": "https://www.id.me/" },
+  { "rank": 7, "title": "Nike Military Discount", "desc": "10% off for military members & veterans", "url": "https://www.nike.com/help/a/military-discount" },
+  { "rank": 8, "title": "Apple Veterans & Military Store", "desc": "10% off Apple products for veterans", "url": "https://www.apple.com/shop/browse/home/veterans_military" },
+  { "rank": 9, "title": "USAA Insurance & Banking", "desc": "Auto, home & banking tailored for military families", "url": "https://www.usaa.com/" },
+  { "rank": 10, "title": "Veterans Crisis Line (988)", "desc": "Free, confidential 24/7 support (Dial 988, Press 1)", "url": "https://www.veteranscrisisline.net/" }
+]

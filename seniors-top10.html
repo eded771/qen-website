@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seniors Top 10 — qen.us</title>
+  <link rel="stylesheet" href="./top10-list.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="back-link" href="index.html">← qen.us</a>
+    </div>
+    <h1>Seniors Top 10</h1>
+    <p class="subtitle">Only the best 10 · printable on one page · qen.us</p>
+    <p class="ftc-note">As an affiliate, we may earn a commission from qualifying purchases at no extra cost to you.</p>
+    <hr class="divider" />
+    <div id="list"></div>
+
+    <details style="margin-top:20px;font-size:12px;color:#555;">
+      <summary style="cursor:pointer;font-weight:600;color:#0055cc;">Request a Top 10 list ▾</summary>
+      <form action="https://formsubmit.co/sonkey777@gmail.com" method="POST" style="margin-top:8px;display:flex;gap:6px;">
+        <input type="hidden" name="_subject" value="qen.us Top 10 Request (Seniors)" />
+        <input type="text" name="topic" placeholder="Which Top 10 list do you want?" required style="flex:1;padding:6px 8px;border:1px solid #d1d5db;border-radius:6px;font-size:12px;" />
+        <button type="submit" style="padding:6px 12px;border:0;border-radius:6px;background:#111;color:#fff;font-size:12px;font-weight:700;cursor:pointer;">Send</button>
+      </form>
+    </details>
+  </div>
+  <script>
+    const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
+    fetch('./seniors-top10.json')
+      .then(r => r.json())
+      .then(items => {
+        document.getElementById('list').innerHTML = (Array.isArray(items) ? items : []).map(item => `
+          <div class="row">
+            <div class="rank">${item.rank}</div>
+            <span class="trend ${item.rank <= 3 ? 'up' : 'flat'}">${item.rank <= 3 ? '▲' : '◀'}</span>
+            <div class="medal">${medals[item.rank] || ''}</div>
+            <div class="info">
+              <div class="title">${item.title || '—'}</div>
+              <p class="desc">${item.desc || ''}</p>
+            </div>
+            ${item.url
+              ? `<a class="open-btn" href="${item.url}" target="_blank" rel="noopener noreferrer sponsored">Open ↗</a>`
+              : `<span class="open-btn disabled">Soon</span>`}
+          </div>
+        `).join('');
+      });
+  </script>
+</body>
+</html>
