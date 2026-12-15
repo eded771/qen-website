@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>미국 인기 할인 상품 TOP 10 (Hot Deals) — qen.us</title>
+  <title>Top 10 US Hot Deals — qen.us</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -162,8 +162,8 @@
       <a class="back-link" href="index.html">← Back to directory</a>
     </div>
 
-    <h1>미국 인기 할인 상품 TOP 10 (Hot Deals)</h1>
-    <p class="subtitle">지금 미국에서 가장 인기 있는 브랜드 특가 및 멤버십·기프트 할인 모음입니다.</p>
+    <h1>Top 10 US Hot Deals</h1>
+    <p class="subtitle">Curated limited-time deals and member offers from top US brands.</p>
 
     <div class="ftc-box">
       As an affiliate, we may earn a commission from qualifying purchases at no extra cost to you.
@@ -198,7 +198,7 @@
           item => !item.expiresAt || item.expiresAt >= todayPT
         );
         if (activeItems.length === 0) {
-          grid.innerHTML = '<p style="color:#64748b;">현재 진행 중인 할인 상품이 없습니다.</p>';
+          grid.innerHTML = '<p style="color:#64748b;">No active deals right now.</p>';
           return;
         }
         grid.innerHTML = activeItems.map(item => `
@@ -209,16 +209,16 @@
                 <span class="store-badge">${item.store}</span>
               </div>
               <h2>${item.title}</h2>
-              <p>마감일: ${item.expiresAt} (PT)</p>
+              <p>Ends: ${item.expiresAt} (PT)</p>
             </div>
             <a class="cta" href="${item.affiliateUrl}" target="_blank" rel="noopener noreferrer sponsored">
-              할인 보기 →
+              Shop Deal →
             </a>
           </article>
         `).join('');
       })
       .catch(() => {
-        grid.innerHTML = '<p style="color:#64748b;">상품 목록을 불러오지 못했습니다.</p>';
+        grid.innerHTML = '<p style="color:#64748b;">Unable to load deals.</p>';
       });
   </script>
 </body>
