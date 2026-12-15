@@ -1,0 +1,92 @@
+[
+  {
+    "rank": 1,
+    "name": "Orca",
+    "repo": "stablyai/orca",
+    "category": "AI Agent Fleet · TypeScript",
+    "stars": "183.6k",
+    "desc": "Run a fleet of AI coding bots (Claude Code, Grok, Agy, Codex) using your own subscriptions across desktop, mobile, and remote.",
+    "url": "https://github.com/stablyai/orca"
+  },
+  {
+    "rank": 2,
+    "name": "Strata",
+    "repo": "Niko1221/Strata",
+    "category": "Local Inference · C++",
+    "stars": "63.6k",
+    "desc": "One-click local inference engine for big AI models on Intel, AMD, NVIDIA, and Apple hardware.",
+    "url": "https://github.com/Niko1221/Strata"
+  },
+  {
+    "rank": 3,
+    "name": "Magnitude",
+    "repo": "magnitudedev/magnitude",
+    "category": "Inference Engine · Rust",
+    "stars": "19.7k",
+    "desc": "Open-source inference engine that spreads models across GPU, RAM, and SSD to run on everyday Macs and PCs.",
+    "url": "https://github.com/magnitudedev/magnitude"
+  },
+  {
+    "rank": 4,
+    "name": "awesome-design-md",
+    "repo": "VoltAgent/awesome-design-md",
+    "category": "UI Design · Markdown",
+    "stars": "140.6k",
+    "desc": "Collection of DESIGN.md files from popular brand design systems so coding agents can generate matching UIs.",
+    "url": "https://github.com/VoltAgent/awesome-design-md"
+  },
+  {
+    "rank": 5,
+    "name": "OpenUI",
+    "repo": "thesysdev/openui",
+    "category": "Generative UI · TypeScript",
+    "stars": "23.7k",
+    "desc": "The open standard for Generative UI.",
+    "url": "https://github.com/thesysdev/openui"
+  },
+  {
+    "rank": 6,
+    "name": "AI Tool Slot #6",
+    "repo": "Coming Soon",
+    "category": "AI / Dev Tool",
+    "stars": "-",
+    "desc": "Upcoming trending open-source AI tool.",
+    "url": ""
+  },
+  {
+    "rank": 7,
+    "name": "AI Tool Slot #7",
+    "repo": "Coming Soon",
+    "category": "AI / Dev Tool",
+    "stars": "-",
+    "desc": "Upcoming trending open-source AI tool.",
+    "url": ""
+  },
+  {
+    "rank": 8,
+    "name": "AI Tool Slot #8",
+    "repo": "Coming Soon",
+    "category": "AI / Dev Tool",
+    "stars": "-",
+    "desc": "Upcoming trending open-source AI tool.",
+    "url": ""
+  },
+  {
+    "rank": 9,
+    "name": "AI Tool Slot #9",
+    "repo": "Coming Soon",
+    "category": "AI / Dev Tool",
+    "stars": "-",
+    "desc": "Upcoming trending open-source AI tool.",
+    "url": ""
+  },
+  {
+    "rank": 10,
+    "name": "AI Tool Slot #10",
+    "repo": "Coming Soon",
+    "category": "AI / Dev Tool",
+    "stars": "-",
+    "desc": "Upcoming trending open-source AI tool.",
+    "url": ""
+  }
+]
