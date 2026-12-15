@@ -84,6 +84,10 @@
       justify-content: space-between;
       box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
     }
+    .card.top3-card {
+      border: 2px solid var(--accent);
+      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.1);
+    }
     .meta-row {
       display: flex;
       align-items: center;
@@ -190,7 +194,7 @@
             : `<button class="cta-disabled" type="button" disabled>Coming Soon</button>`;
 
           return `
-            <article class="card">
+            <article class="card ${item.rank <= 3 ? 'top3-card' : ''}">
               <div>
                 <div class="meta-row">
                   <span class="rank-badge ${item.rank <= 3 ? 'top3' : ''}">TOP ${item.rank}</span>

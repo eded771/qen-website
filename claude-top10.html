@@ -46,6 +46,10 @@
       background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
       display: flex; flex-direction: column; justify-content: space-between;
     }
+    .card.top3-card {
+      border: 2px solid var(--accent);
+      box-shadow: 0 6px 16px rgba(217, 119, 6, 0.12);
+    }
     .rank-badge {
       display: inline-block; background: #0f172a; color: #fff; font-size: 12px;
       font-weight: 800; padding: 4px 10px; border-radius: 999px; margin-bottom: 10px;
@@ -100,7 +104,7 @@
       .then(data => {
         const items = Array.isArray(data[activeCat]) ? data[activeCat] : [];
         document.getElementById('claude-grid').innerHTML = items.map(item => `
-          <article class="card">
+          <article class="card ${item.rank <= 3 ? 'top3-card' : ''}">
             <div>
               <span class="rank-badge ${item.rank <= 3 ? 'top3' : ''}">TOP ${item.rank}</span>
               <h2>${item.title}</h2>
