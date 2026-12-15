@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://qen.us/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://qen.us/directory.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://qen.us/seniors-top10.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://qen.us/veterans-top10.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://qen.us/ten.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qen.us/ai.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qen.us/ai-tools-top10.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qen.us/hot-deals-top10.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qen.us/coupons-top10.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://qen.us/walmart-top10.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qen.us/rakuten-top10.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qen.us/digistore24-top10.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qen.us/claude-top10.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qen.us/dating-apps-top10.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qen.us/links.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://qen.us/about.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://qen.us/info.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://qen.us/web.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://qen.us/tutors.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+</urlset>

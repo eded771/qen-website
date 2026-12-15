@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "note": "Public and nonprofit phone numbers only, each checked on the source page listed. Re-check every 3 months.",
  "categories": {
   "emergency": "Emergency and crisis",
@@ -508,6 +508,56 @@
      "url": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
      "source": "https://www.dfps.texas.gov/Contact_Us/report_abuse.asp",
      "checked": "2026-12-11"
+    },
+    {
+     "cat": "help",
+     "name": "Dallas 311",
+     "phone": "311",
+     "what": "City of Dallas non-emergency services and information. Outside city limits call 214-670-5111.",
+     "hours": "24/7",
+     "url": "https://dallascityhall.com/departments/311/Pages/default.aspx",
+     "source": "https://dallascityhall.com/departments/311/Pages/default.aspx",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "aging",
+     "name": "Dallas Area Agency on Aging",
+     "phone": "214-871-5065",
+     "what": "Help for seniors 60+ and caregivers in Dallas County: meals, home care, transportation, and benefits counseling.",
+     "hours": "Mon-Fri",
+     "url": "https://txregionalcouncil.org/agencies-on-aging/dallas-area-agency-on-aging/",
+     "source": "https://dallas.gov/departments/community-care/DCH%20Documents/Placemat%20for%20Seniors%202020%20.pdf",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "food",
+     "name": "North Texas Food Bank",
+     "phone": "214-347-9595",
+     "what": "Free food pantry locator and hunger relief across North Texas including Dallas County.",
+     "hours": "Mon-Fri",
+     "url": "https://www.ntfb.org/",
+     "source": "https://www.ntfb.org/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "legal",
+     "name": "Legal Aid of NorthWest Texas (Dallas)",
+     "phone": "214-748-1234",
+     "what": "Free civil legal help for low-income people in Dallas: housing, family, consumer, and benefits.",
+     "hours": "Mon-Fri",
+     "url": "https://www.lanwt.org/",
+     "source": "https://www.lanwt.org/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "veterans",
+     "name": "Dallas VA Medical Center",
+     "phone": "214-742-8387",
+     "what": "VA health care and veterans services in Dallas.",
+     "hours": "Call for hours",
+     "url": "https://www.va.gov/north-texas-health-care/",
+     "source": "https://www.va.gov/north-texas-health-care/",
+     "checked": "2026-12-14"
     }
    ]
   },
@@ -633,6 +683,391 @@
      "url": "https://www.veterans.ocgov.com/",
      "source": "https://www.veterans.ocgov.com/",
      "checked": "2026-12-12"
+    }
+   ]
+  },
+  "atl": {
+   "name": "Atlanta, GA",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "Georgia 211 (Statewide Help Line)",
+     "phone": "211",
+     "what": "Free 24/7 referrals for food, housing, utility bills, health care, and senior services across Georgia. Also dial 1-800-282-9211.",
+     "hours": "24/7",
+     "url": "https://www.211.org/",
+     "source": "https://aging.georgia.gov/about-us",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "aging",
+     "name": "Atlanta Regional Commission AAA — Aging Connection",
+     "phone": "404-463-3333",
+     "what": "Area Agency on Aging for metro Atlanta. Help finding meals, in-home care, caregiver support, and senior services. Toll-free: 1-800-676-2433.",
+     "hours": "Mon-Fri",
+     "url": "https://aging.georgia.gov/atlanta-regional-commission",
+     "source": "https://aging.georgia.gov/document/publication/adobe-acrobat-format-764k/download",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "aging",
+     "name": "Georgia Aging Services (State HelpLine)",
+     "phone": "1-866-552-4464",
+     "what": "Statewide information and referrals for older adults and caregivers anywhere in Georgia.",
+     "hours": "Mon-Fri",
+     "url": "https://aging.georgia.gov/about-us",
+     "source": "https://aging.georgia.gov/about-us",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "food",
+     "name": "Atlanta Community Food Bank",
+     "phone": "678-553-5917",
+     "what": "Help finding free food pantries and SNAP benefits across metro Atlanta and north Georgia.",
+     "hours": "Mon-Fri 9am-4pm",
+     "url": "https://www.acfb.org/get-help/benefits/",
+     "source": "https://www.acfb.org/get-help/benefits/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "legal",
+     "name": "Atlanta Legal Aid Society",
+     "phone": "404-524-5811",
+     "what": "Free civil legal help for low-income people in metro Atlanta: housing, family, consumer, benefits, and health law.",
+     "hours": "Mon-Fri",
+     "url": "https://atlantalegalaid.org/get-help-2/",
+     "source": "https://atlantalegalaid.org/get-help-2/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "legal",
+     "name": "Georgia Senior Legal Aid",
+     "phone": "404-389-9992",
+     "what": "Free legal advice and referrals for Georgians age 60 and older.",
+     "hours": "Mon-Fri",
+     "url": "https://aging.georgia.gov/document/document/legal-resources-georgia-2025pdf/download",
+     "source": "https://aging.georgia.gov/document/document/legal-resources-georgia-2025pdf/download",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "abuse",
+     "name": "Georgia Adult Protective Services (State Hotline)",
+     "phone": "1-866-552-4464",
+     "what": "Report suspected abuse, neglect, or exploitation of older adults or adults with disabilities in Georgia.",
+     "hours": "24/7",
+     "url": "https://aging.georgia.gov/about-us",
+     "source": "https://aging.georgia.gov/about-us",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "veterans",
+     "name": "Atlanta VA Medical Center",
+     "phone": "404-321-6111",
+     "what": "VA health care and veterans benefits in Atlanta.",
+     "hours": "Call for hours",
+     "url": "https://www.va.gov/atlanta-health-care/",
+     "source": "https://www.va.gov/atlanta-health-care/",
+     "checked": "2026-12-14"
+    }
+   ]
+  },
+  "mia": {
+   "name": "Miami, FL",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "Miami-Dade 311 (County Help Line)",
+     "phone": "311",
+     "what": "Miami-Dade County services and referrals. Outside county call 305-468-5900.",
+     "hours": "24/7",
+     "url": "https://www.miamidade.gov/global/my311.page",
+     "source": "https://www.miamidade.gov/global/my311.page",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "aging",
+     "name": "Alliance for Aging — Senior HelpLine",
+     "phone": "305-670-4357",
+     "what": "Free help for older adults and caregivers in Miami-Dade and Monroe counties: meals, home care, Medicare counseling, and benefits.",
+     "hours": "Mon-Fri 8am-5pm",
+     "url": "https://allianceforaging.org/",
+     "source": "https://secure.miamidade.gov/internal/calltaker-faq.page?Mduid_faq=faq1638904906747799",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "aging",
+     "name": "Miami-Dade Elderly Services — Home Care",
+     "phone": "786-469-4707",
+     "what": "Home-delivered meals, in-home care, and adult day care for older adults and residents with disabilities.",
+     "hours": "Mon-Fri",
+     "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1540580907924775",
+     "source": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1540580907924775",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "abuse",
+     "name": "Florida Abuse Hotline (Elder & Adult)",
+     "phone": "1-800-962-2873",
+     "what": "24/7 Florida state hotline to report suspected abuse, neglect, or exploitation of an older adult or vulnerable adult.",
+     "hours": "24/7",
+     "url": "https://www.myflfamilies.com/services/abuse/adult-protective-services",
+     "source": "https://miamisao.com/our-work/victim-services/elder-exploitation-unit/resources-elder-exploitation-unit/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "legal",
+     "name": "Legal Services of Greater Miami",
+     "phone": "305-576-0080",
+     "what": "Free civil legal help for low-income residents of Miami-Dade County: housing, family, immigration, and benefits.",
+     "hours": "Mon-Fri",
+     "url": "https://www.legalservicesmiami.org/",
+     "source": "https://www.legalservicesmiami.org/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "medicare",
+     "name": "Florida SHINE — Free Medicare Counseling",
+     "phone": "1-800-963-5337",
+     "what": "Free, unbiased Medicare counseling from trained volunteers. Florida's official State Health Insurance Assistance Program.",
+     "hours": "Mon-Fri",
+     "url": "https://elderaffairs.org/shine/",
+     "source": "https://elderaffairs.org/shine/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "veterans",
+     "name": "Miami VA Healthcare System",
+     "phone": "305-575-7000",
+     "what": "VA health care and veterans services in Miami-Dade.",
+     "hours": "Call for hours",
+     "url": "https://www.va.gov/miami-health-care/",
+     "source": "https://www.va.gov/miami-health-care/",
+     "checked": "2026-12-14"
+    }
+   ]
+  },
+  "den": {
+   "name": "Denver, CO",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "Denver 311",
+     "phone": "311",
+     "what": "City and County of Denver services and referrals. Outside city call 720-913-1311.",
+     "hours": "Mon-Fri 7am-8pm",
+     "url": "https://www.denvergov.org/Government/City-Contacts/311",
+     "source": "https://www.denvergov.org/Government/City-Contacts/311",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "aging",
+     "name": "Denver Human Services — Older Adult Support",
+     "phone": "720-944-4347",
+     "what": "Denver city services for older adults: in-home support, benefits, and referrals for seniors.",
+     "hours": "Mon-Fri",
+     "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Human-Services/Be-Supported/Support-for-Older-Adults",
+     "source": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Human-Services/Be-Supported/Support-for-Older-Adults",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "aging",
+     "name": "DRCOG Aging & Disability Resource Center",
+     "phone": "303-480-6700",
+     "what": "Free help connecting older adults, caregivers, and adults with disabilities to local services in the Denver metro area.",
+     "hours": "Mon-Fri",
+     "url": "https://drcog.org/area-agency-aging/aging-disability-resource-center",
+     "source": "https://drcog.org/area-agency-aging/aging-disability-resource-center",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "food",
+     "name": "Food Bank of the Rockies",
+     "phone": "877-460-8504",
+     "what": "Free food assistance and pantry locator across Colorado and Wyoming.",
+     "hours": "Mon-Fri",
+     "url": "https://www.foodbankrockies.org/",
+     "source": "https://www.denvergov.org/files/assets/public/public-health-and-environment/documents/cbh/dhsfoodresources_updated6.23.21.pdf",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "abuse",
+     "name": "Denver HRCP Aging Division (Elder Abuse)",
+     "phone": "1-800-269-0271",
+     "what": "Denver city resource line for elder abuse and older adult concerns.",
+     "hours": "Mon-Fri",
+     "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Human-Rights-Community-Partnerships/Divisions/Aging-Financial-Wellbeing/Aging/Older-Adult-Resource-Guide",
+     "source": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Human-Rights-Community-Partnerships/Divisions/Aging-Financial-Wellbeing/Aging/Older-Adult-Resource-Guide",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "veterans",
+     "name": "Denver Human Services — Veteran Services",
+     "phone": "720-944-3500",
+     "what": "Free support for veterans in Denver: housing, food assistance, and benefits navigation.",
+     "hours": "Mon-Fri",
+     "url": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Human-Services/Be-Supported/Additional-Assistance/Veteran-Services",
+     "source": "https://denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Denver-Human-Services/Be-Supported/Additional-Assistance/Veteran-Services",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "medicare",
+     "name": "SHIP Colorado — Free Medicare Counseling",
+     "phone": "1-888-696-7213",
+     "what": "Free, unbiased Medicare counseling from trained volunteers. Colorado's official State Health Insurance Assistance Program.",
+     "hours": "Mon-Fri",
+     "url": "https://www.colorado.gov/pacific/sites/default/files/SHIP_brochure.pdf",
+     "source": "https://www.shiphelp.org/",
+     "checked": "2026-12-14"
+    }
+   ]
+  },
+  "ie": {
+   "name": "Inland Empire, CA",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "2-1-1 San Bernardino County",
+     "phone": "211",
+     "what": "Free 24/7 referrals for housing, food, utility bills, health care, and senior services in San Bernardino County.",
+     "hours": "24/7",
+     "url": "https://adrc.sbcounty.gov/partners/inland-empire-united-way-211/",
+     "source": "https://adrc.sbcounty.gov/partners/inland-empire-united-way-211/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "aging",
+     "name": "Riverside County Office on Aging",
+     "phone": "877-932-4100",
+     "what": "Free help for older adults and caregivers in Riverside County: meals, home care, transportation, and benefits.",
+     "hours": "Mon-Fri",
+     "url": "https://rcaging.org/",
+     "source": "https://rcaging.org/sites/g/files/aldnop336/files/users/user76/FY%2026%20APU%20Public%20Hearing%20Presentation.pdf",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "aging",
+     "name": "San Bernardino County Aging — ADRC",
+     "phone": "800-510-2020",
+     "what": "Aging and Disability Resource Center for San Bernardino County older adults, caregivers, and adults with disabilities.",
+     "hours": "Mon-Fri",
+     "url": "https://aging.ca.gov/Find_Services_in_My_County/",
+     "source": "https://aging.ca.gov/Find_Services_in_My_County/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "abuse",
+     "name": "San Bernardino County APS Hotline",
+     "phone": "877-565-2020",
+     "what": "24/7 San Bernardino County hotline to report suspected abuse, neglect, or exploitation of older adults.",
+     "hours": "24/7",
+     "url": "https://hss.sbcounty.gov/daas/",
+     "source": "https://www.inlandaging.org/_files/ugd/b4b140_4df85ce6cbe04d76905978bdd3d3986c.pdf",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "medicare",
+     "name": "California HICAP — Free Medicare Counseling (IE)",
+     "phone": "1-800-434-0222",
+     "what": "Free, unbiased Medicare counseling from the California Department of Aging. Covers Riverside and San Bernardino counties.",
+     "hours": "Mon-Fri",
+     "url": "https://aging.ca.gov/Programs_and_Services/Medicare_Counseling/",
+     "source": "https://aging.ca.gov/Programs_and_Services/Medicare_Counseling/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "veterans",
+     "name": "Loma Linda VA Medical Center",
+     "phone": "909-825-7084",
+     "what": "VA health care for veterans in the Inland Empire (Riverside and San Bernardino counties).",
+     "hours": "Call for hours",
+     "url": "https://www.va.gov/loma-linda-health-care/",
+     "source": "https://www.va.gov/loma-linda-health-care/",
+     "checked": "2026-12-14"
+    }
+   ]
+  },
+  "phx": {
+   "name": "Phoenix, AZ",
+   "entries": [
+    {
+     "cat": "help",
+     "name": "Arizona 211",
+     "phone": "211",
+     "what": "Free 24/7 referrals for food, housing, utility bills, senior services, and health care across Arizona.",
+     "hours": "24/7",
+     "url": "https://www.211arizona.org/",
+     "source": "https://www.211arizona.org/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "aging",
+     "name": "Maricopa County Area Agency on Aging",
+     "phone": "602-264-2255",
+     "what": "Free help for older adults and caregivers in Maricopa County: home-delivered meals, in-home care, transportation, and benefits.",
+     "hours": "Mon-Fri 8am-5pm",
+     "url": "https://www.maricopacountyaaa.gov/",
+     "source": "https://www.maricopacountyaaa.gov/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "aging",
+     "name": "Arizona Long-Term Care Ombudsman",
+     "phone": "602-542-4446",
+     "what": "Free, confidential help resolving complaints in nursing homes or assisted living facilities in Arizona.",
+     "hours": "Mon-Fri",
+     "url": "https://des.az.gov/services/aging-and-adult/division-aging-and-adult-services/long-term-care-ombudsman",
+     "source": "https://des.az.gov/services/aging-and-adult/division-aging-and-adult-services/long-term-care-ombudsman",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "food",
+     "name": "St. Mary's Food Bank (Phoenix)",
+     "phone": "602-242-3663",
+     "what": "Free food pantry locator and hunger relief across Maricopa County and Arizona.",
+     "hours": "Mon-Fri",
+     "url": "https://www.firstfoodbank.org/",
+     "source": "https://www.firstfoodbank.org/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "abuse",
+     "name": "Arizona Adult Protective Services",
+     "phone": "1-877-767-2385",
+     "what": "24/7 Arizona state hotline to report suspected abuse, neglect, or exploitation of older adults or vulnerable adults.",
+     "hours": "24/7",
+     "url": "https://des.az.gov/services/aging-and-adult/adult-protective-services",
+     "source": "https://des.az.gov/services/aging-and-adult/adult-protective-services",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "medicare",
+     "name": "Arizona SHIP — Free Medicare Counseling",
+     "phone": "1-800-432-4040",
+     "what": "Free, unbiased Medicare counseling from trained volunteers. Arizona's official State Health Insurance Assistance Program.",
+     "hours": "Mon-Fri",
+     "url": "https://des.az.gov/ship",
+     "source": "https://des.az.gov/ship",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "veterans",
+     "name": "Phoenix VA Health Care System",
+     "phone": "602-277-5551",
+     "what": "VA health care and veterans services in Phoenix.",
+     "hours": "Call for hours",
+     "url": "https://www.va.gov/phoenix-health-care/",
+     "source": "https://www.va.gov/phoenix-health-care/",
+     "checked": "2026-12-14"
+    },
+    {
+     "cat": "legal",
+     "name": "Community Legal Services (Phoenix)",
+     "phone": "602-258-3434",
+     "what": "Free civil legal help for low-income people in Maricopa County: housing, benefits, family, and consumer law.",
+     "hours": "Mon-Fri",
+     "url": "https://clsaz.org/",
+     "source": "https://clsaz.org/",
+     "checked": "2026-12-14"
     }
    ]
   }
