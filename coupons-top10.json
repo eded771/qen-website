@@ -1,0 +1,82 @@
+[
+  {
+    "rank": 1,
+    "store": "Giftory",
+    "title": "AMC Movie 4-Pack (Up to 70% Off)",
+    "code": "MERRYMOVIES",
+    "expiresAt": "2026-12-21",
+    "affiliateUrl": "https://mavely.app.link/9IRlhJBjS8b"
+  },
+  {
+    "rank": 2,
+    "store": "Walgreens",
+    "title": "Holiday Gifting 20% + Extra Up to 20% Off",
+    "code": "GIFT15 / GIFT20",
+    "expiresAt": "2026-12-21",
+    "affiliateUrl": "https://mavely.app.link/g6AOaZCjS8b"
+  },
+  {
+    "rank": 3,
+    "store": "Store #3",
+    "title": "Coupon Deal #3 (Coming Soon)",
+    "code": "CODE",
+    "expiresAt": "2026-12-31",
+    "affiliateUrl": ""
+  },
+  {
+    "rank": 4,
+    "store": "Store #4",
+    "title": "Coupon Deal #4 (Coming Soon)",
+    "code": "CODE",
+    "expiresAt": "2026-12-31",
+    "affiliateUrl": ""
+  },
+  {
+    "rank": 5,
+    "store": "Store #5",
+    "title": "Coupon Deal #5 (Coming Soon)",
+    "code": "CODE",
+    "expiresAt": "2026-12-31",
+    "affiliateUrl": ""
+  },
+  {
+    "rank": 6,
+    "store": "Store #6",
+    "title": "Coupon Deal #6 (Coming Soon)",
+    "code": "CODE",
+    "expiresAt": "2026-12-31",
+    "affiliateUrl": ""
+  },
+  {
+    "rank": 7,
+    "store": "Store #7",
+    "title": "Coupon Deal #7 (Coming Soon)",
+    "code": "CODE",
+    "expiresAt": "2026-12-31",
+    "affiliateUrl": ""
+  },
+  {
+    "rank": 8,
+    "store": "Store #8",
+    "title": "Coupon Deal #8 (Coming Soon)",
+    "code": "CODE",
+    "expiresAt": "2026-12-31",
+    "affiliateUrl": ""
+  },
+  {
+    "rank": 9,
+    "store": "Store #9",
+    "title": "Coupon Deal #9 (Coming Soon)",
+    "code": "CODE",
+    "expiresAt": "2026-12-31",
+    "affiliateUrl": ""
+  },
+  {
+    "rank": 10,
+    "store": "Store #10",
+    "title": "Coupon Deal #10 (Coming Soon)",
+    "code": "CODE",
+    "expiresAt": "2026-12-31",
+    "affiliateUrl": ""
+  }
+]
