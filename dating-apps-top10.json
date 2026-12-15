@@ -1,0 +1,12 @@
+[
+  { "rank": 1, "title": "Hinge", "desc": "Designed to be deleted · serious relationships", "url": "https://hinge.co/" },
+  { "rank": 2, "title": "Bumble", "desc": "Women make the first move · dating & friends", "url": "https://bumble.com/" },
+  { "rank": 3, "title": "Match", "desc": "Classic US dating site for long-term matches", "url": "https://www.match.com/" },
+  { "rank": 4, "title": "eHarmony", "desc": "Compatibility-based matchmaking", "url": "https://www.eharmony.com/" },
+  { "rank": 5, "title": "Tinder", "desc": "Fast local swiping and casual meetups", "url": "https://tinder.com/" },
+  { "rank": 6, "title": "OkCupid", "desc": "Question-based matching with detailed profiles", "url": "https://www.okcupid.com/" },
+  { "rank": 7, "title": "Coffee Meets Bagel", "desc": "Curated daily matches for busy professionals", "url": "https://coffeemeetsbagel.com/" },
+  { "rank": 8, "title": "Plenty of Fish (POF)", "desc": "Large free US dating community", "url": "https://www.pof.com/" },
+  { "rank": 9, "title": "Zoosk", "desc": "Behavioral matchmaking across desktop & mobile", "url": "https://www.zoosk.com/" },
+  { "rank": 10, "title": "Feeld", "desc": "Open-minded dating for singles and couples", "url": "https://feeld.co/" }
+]
