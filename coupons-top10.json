@@ -1,82 +1,82 @@
 [
   {
     "rank": 1,
-    "store": "Giftory",
-    "title": "AMC Movie 4-Pack (Up to 70% Off)",
-    "code": "MERRYMOVIES",
-    "expiresAt": "2026-12-21",
-    "affiliateUrl": "https://mavely.app.link/9IRlhJBjS8b"
+    "store": "Amazon",
+    "title": "Amazon Gift Card — Email Delivery",
+    "code": "No code needed",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/dp/B086HDNQK3?tag=sale4all0b20-20"
   },
   {
     "rank": 2,
-    "store": "Walgreens",
-    "title": "Holiday Gifting 20% + Extra Up to 20% Off",
-    "code": "GIFT15 / GIFT20",
-    "expiresAt": "2026-12-21",
-    "affiliateUrl": "https://mavely.app.link/g6AOaZCjS8b"
+    "store": "Rakuten",
+    "title": "Rakuten — Get $30 Cash Back on First Purchase",
+    "code": "No code needed",
+    "expiresAt": "2027-06-30",
+    "affiliateUrl": "https://www.rakuten.com/r/QENUS?eeid=28187"
   },
   {
     "rank": 3,
-    "store": "Store #3",
-    "title": "Coupon Deal #3 (Coming Soon)",
-    "code": "CODE",
-    "expiresAt": "2026-12-31",
-    "affiliateUrl": ""
+    "store": "Honey",
+    "title": "Honey — Auto-applies best coupon codes at checkout",
+    "code": "No code needed",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.joinhoney.com/ref/qenus"
   },
   {
     "rank": 4,
-    "store": "Store #4",
-    "title": "Coupon Deal #4 (Coming Soon)",
-    "code": "CODE",
-    "expiresAt": "2026-12-31",
-    "affiliateUrl": ""
+    "store": "Amazon",
+    "title": "Amazon Subscribe & Save — Extra 15% Off",
+    "code": "No code needed",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/subscribeandsave?tag=sale4all0b20-20"
   },
   {
     "rank": 5,
-    "store": "Store #5",
-    "title": "Coupon Deal #5 (Coming Soon)",
-    "code": "CODE",
-    "expiresAt": "2026-12-31",
-    "affiliateUrl": ""
+    "store": "Walgreens",
+    "title": "Walgreens — Weekly Deals & Digital Coupons",
+    "code": "No code needed",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.walgreens.com/topic/promotion/coupon.jsp"
   },
   {
     "rank": 6,
-    "store": "Store #6",
-    "title": "Coupon Deal #6 (Coming Soon)",
-    "code": "CODE",
-    "expiresAt": "2026-12-31",
-    "affiliateUrl": ""
+    "store": "Target",
+    "title": "Target Circle — Free Membership, Weekly Deals",
+    "code": "No code needed",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.target.com/circle"
   },
   {
     "rank": 7,
-    "store": "Store #7",
-    "title": "Coupon Deal #7 (Coming Soon)",
-    "code": "CODE",
-    "expiresAt": "2026-12-31",
-    "affiliateUrl": ""
+    "store": "Walmart",
+    "title": "Walmart Rollbacks — Price Drops This Week",
+    "code": "No code needed",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.walmart.com/shop/deals"
   },
   {
     "rank": 8,
-    "store": "Store #8",
-    "title": "Coupon Deal #8 (Coming Soon)",
-    "code": "CODE",
-    "expiresAt": "2026-12-31",
-    "affiliateUrl": ""
+    "store": "RetailMeNot",
+    "title": "RetailMeNot — Top Coupon Codes Today",
+    "code": "No code needed",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.retailmenot.com/"
   },
   {
     "rank": 9,
-    "store": "Store #9",
-    "title": "Coupon Deal #9 (Coming Soon)",
-    "code": "CODE",
-    "expiresAt": "2026-12-31",
-    "affiliateUrl": ""
+    "store": "Ibotta",
+    "title": "Ibotta — Earn Cash Back at Grocery Stores",
+    "code": "No code needed",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://home.ibotta.com/"
   },
   {
     "rank": 10,
-    "store": "Store #10",
-    "title": "Coupon Deal #10 (Coming Soon)",
-    "code": "CODE",
-    "expiresAt": "2026-12-31",
-    "affiliateUrl": ""
+    "store": "Coupons.com",
+    "title": "Coupons.com — Print & Digital Grocery Coupons",
+    "code": "No code needed",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.coupons.com/"
   }
 ]
