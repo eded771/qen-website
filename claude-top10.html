@@ -3,98 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Claude TOP 10 — qen.us</title>
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
-      --accent: #d97706;
-      --accent-hover: #b45309;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-    }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px 56px; }
-    .topbar {
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
-      padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 24px;
-    }
-    .brand { font-weight: 800; font-size: 20px; color: var(--text); text-decoration: none; }
-    .back-link { font-size: 14px; color: #0071ce; text-decoration: none; font-weight: 600; }
-    .back-link:hover { text-decoration: underline; }
-    h1 { margin: 0 0 8px; font-size: 28px; }
-    .subtitle { margin: 0 0 18px; color: var(--muted); font-size: 15px; }
-    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-    .tab {
-      padding: 7px 14px; border-radius: 999px; border: 1px solid var(--border);
-      background: #fff; color: var(--text); font-size: 13px; font-weight: 600; cursor: pointer;
-      text-decoration: none;
-    }
-    .tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
-    .grid { display: grid; grid-template-columns: repeat(1, minmax(0, 1fr)); gap: 18px; }
-    @media (min-width: 640px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (min-width: 960px) { .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
-    .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
-      display: flex; flex-direction: column; justify-content: space-between;
-    }
-    .card.top3-card {
-      border: 2px solid var(--accent);
-      box-shadow: 0 6px 16px rgba(217, 119, 6, 0.12);
-    }
-    .rank-badge {
-      display: inline-block; background: #0f172a; color: #fff; font-size: 12px;
-      font-weight: 800; padding: 4px 10px; border-radius: 999px; margin-bottom: 10px;
-    }
-    .rank-badge.top3 { background: var(--accent); }
-    .card h2 { margin: 0 0 6px; font-size: 17px; }
-    .card p { margin: 0 0 16px; color: var(--muted); font-size: 14px; }
-    .cta {
-      display: inline-flex; align-items: center; justify-content: center; width: 100%;
-      padding: 10px 14px; border-radius: 10px; background: var(--accent); color: #fff;
-      font-weight: 700; font-size: 14px; text-decoration: none;
-    }
-    .cta:hover { background: var(--accent-hover); }
-    .cta-disabled {
-      display: inline-flex; align-items: center; justify-content: center; width: 100%;
-      padding: 10px 14px; border-radius: 10px; background: #e2e8f0; color: #64748b;
-      font-weight: 700; font-size: 14px; border: 0; cursor: not-allowed;
-    }
-  </style>
+  <title>Claude Top 10 — qen.us</title>
+  <link rel="stylesheet" href="./top10-list.css" />
 </head>
 <body>
   <div class="wrap">
     <div class="topbar">
-      <a class="brand" href="index.html">qen.us</a>
-      <a class="back-link" href="index.html">← Back to directory</a>
+      <a class="back-link" href="index.html">← qen.us</a>
     </div>
-
-    <h1>Claude TOP 10</h1>
-    <p class="subtitle">Skills, MCP Servers, Claude Code, Prompts, Agents, and Workflows.</p>
-
-    <div class="tabs" id="tabs">
-      <a class="tab" href="?cat=skills" data-cat="skills">Skills</a>
-      <a class="tab" href="?cat=mcp" data-cat="mcp">MCP Servers</a>
-      <a class="tab" href="?cat=claude-code" data-cat="claude-code">Claude Code</a>
-      <a class="tab" href="?cat=prompts" data-cat="prompts">Prompts</a>
-      <a class="tab" href="?cat=agents" data-cat="agents">Agents</a>
-      <a class="tab" href="?cat=workflows" data-cat="workflows">Workflows</a>
+    <h1>Claude Top 10</h1>
+    <p class="subtitle">Only the best 10 · printable on one page · qen.us</p>
+    <div class="tabs">
+      <a class="tab" href="?cat=skills" data-cat="skills">Skills Top 10</a>
+      <a class="tab" href="?cat=mcp" data-cat="mcp">MCP Top 10</a>
+      <a class="tab" href="?cat=claude-code" data-cat="claude-code">Claude Code Top 10</a>
+      <a class="tab" href="?cat=prompts" data-cat="prompts">Prompts Top 10</a>
+      <a class="tab" href="?cat=agents" data-cat="agents">Agents Top 10</a>
+      <a class="tab" href="?cat=workflows" data-cat="workflows">Workflows Top 10</a>
     </div>
-
-    <div id="claude-grid" class="grid"></div>
+    <hr class="divider" />
+    <div id="list"></div>
   </div>
-
   <script>
-    const params = new URLSearchParams(location.search);
-    const activeCat = params.get('cat') || 'skills';
+    const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
+    const activeCat = new URLSearchParams(location.search).get('cat') || 'skills';
     document.querySelectorAll('.tab').forEach(t => {
       if (t.dataset.cat === activeCat) t.classList.add('active');
     });
@@ -103,17 +35,19 @@
       .then(r => r.json())
       .then(data => {
         const items = Array.isArray(data[activeCat]) ? data[activeCat] : [];
-        document.getElementById('claude-grid').innerHTML = items.map(item => `
-          <article class="card ${item.rank <= 3 ? 'top3-card' : ''}">
-            <div>
-              <span class="rank-badge ${item.rank <= 3 ? 'top3' : ''}">TOP ${item.rank}</span>
-              <h2>${item.title}</h2>
-              <p>${item.desc}</p>
+        document.getElementById('list').innerHTML = items.map(item => `
+          <div class="row">
+            <div class="rank">${item.rank}</div>
+            <span class="trend ${item.rank <= 3 ? 'up' : 'flat'}">${item.rank <= 3 ? '▲' : '◀'}</span>
+            <div class="medal">${medals[item.rank] || ''}</div>
+            <div class="info">
+              <div class="title">${item.title}</div>
+              <p class="desc">${item.desc}</p>
             </div>
             ${item.url
-              ? `<a class="cta" href="${item.url}" target="_blank" rel="noopener noreferrer">Open →</a>`
-              : `<button class="cta-disabled" type="button" disabled>Coming Soon</button>`}
-          </article>
+              ? `<a class="open-btn" href="${item.url}" target="_blank" rel="noopener noreferrer">Open ↗</a>`
+              : `<span class="open-btn disabled">Soon</span>`}
+          </div>
         `).join('');
       });
   </script>

@@ -3,238 +3,44 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Top 10 US Coupons &amp; Promo Codes — qen.us</title>
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
-      --accent: #7c3aed;
-      --accent-hover: #6d28d9;
-      --code-bg: #f5f3ff;
-      --code-text: #5b21b6;
-      --store-bg: #f1f5f9;
-      --store-text: #334155;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.5;
-    }
-    .wrap {
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 24px 16px 56px;
-    }
-    .topbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid var(--border);
-      margin-bottom: 24px;
-    }
-    .brand {
-      font-weight: 800;
-      font-size: 20px;
-      color: var(--text);
-      text-decoration: none;
-    }
-    .back-link {
-      font-size: 14px;
-      color: #0071ce;
-      text-decoration: none;
-      font-weight: 600;
-    }
-    .back-link:hover { text-decoration: underline; }
-    h1 {
-      margin: 0 0 8px;
-      font-size: 28px;
-      line-height: 1.25;
-    }
-    .subtitle {
-      margin: 0 0 18px;
-      color: var(--muted);
-      font-size: 15px;
-    }
-    .ftc-box {
-      background: #eff6ff;
-      border: 1px solid #bfdbfe;
-      color: #1e3a8a;
-      border-radius: 10px;
-      padding: 12px 16px;
-      font-size: 13px;
-      margin-bottom: 24px;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(1, minmax(0, 1fr));
-      gap: 18px;
-    }
-    @media (min-width: 640px) {
-      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
-    @media (min-width: 960px) {
-      .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-    }
-    .meta-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 12px;
-    }
-    .rank-badge {
-      background: #0f172a;
-      color: #fff;
-      font-size: 12px;
-      font-weight: 800;
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-    .rank-badge.top3 {
-      background: var(--accent);
-    }
-    .store-badge {
-      background: var(--store-bg);
-      color: var(--store-text);
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 6px;
-    }
-    .code-badge {
-      display: inline-block;
-      background: var(--code-bg);
-      color: var(--code-text);
-      border: 1px dashed #c4b5fd;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: 6px;
-      margin-bottom: 10px;
-    }
-    .card h2 {
-      margin: 0 0 6px;
-      font-size: 17px;
-      line-height: 1.35;
-    }
-    .card p {
-      margin: 0 0 16px;
-      color: var(--muted);
-      font-size: 14px;
-    }
-    .cta {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      padding: 11px 14px;
-      border-radius: 10px;
-      background: var(--accent);
-      color: #fff;
-      font-weight: 700;
-      font-size: 14px;
-      text-decoration: none;
-    }
-    .cta:hover { background: var(--accent-hover); }
-    .cta-disabled {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 100%;
-      padding: 11px 14px;
-      border-radius: 10px;
-      background: #e2e8f0;
-      color: #64748b;
-      font-weight: 700;
-      font-size: 14px;
-      border: 0;
-      cursor: not-allowed;
-    }
-  </style>
+  <title>Coupons Top 10 — qen.us</title>
+  <link rel="stylesheet" href="./top10-list.css" />
 </head>
 <body>
   <div class="wrap">
     <div class="topbar">
-      <a class="brand" href="index.html">qen.us</a>
-      <a class="back-link" href="index.html">← Back to directory</a>
+      <a class="back-link" href="index.html">← qen.us</a>
     </div>
-
-    <h1>Top 10 US Coupons &amp; Promo Codes</h1>
-    <p class="subtitle">Verified promo codes and limited-time coupon offers.</p>
-
-    <div class="ftc-box">
-      As an affiliate, we may earn a commission from qualifying purchases at no extra cost to you.
-    </div>
-
-    <div id="coupons-grid" class="grid"></div>
+    <h1>Coupons Top 10</h1>
+    <p class="subtitle">Only the best 10 · printable on one page · qen.us</p>
+    <p class="ftc-note">As an affiliate, we may earn a commission from qualifying purchases at no extra cost to you.</p>
+    <hr class="divider" />
+    <div id="list"></div>
   </div>
-
   <script>
-    const grid = document.getElementById('coupons-grid');
-
-    function getPacificToday() {
-      return new Intl.DateTimeFormat('en-CA', {
-        timeZone: 'America/Los_Angeles',
-        year: 'numeric',
-        month: '2-digit',
-        day: '2-digit'
-      }).format(new Date());
-    }
+    const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
+    const todayPT = new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'America/Los_Angeles', year: 'numeric', month: '2-digit', day: '2-digit'
+    }).format(new Date());
 
     fetch('./coupons-top10.json')
-      .then(res => res.json())
+      .then(r => r.json())
       .then(items => {
-        const todayPT = getPacificToday();
-        const activeItems = (Array.isArray(items) ? items : []).filter(
-          item => !item.expiresAt || item.expiresAt >= todayPT
-        );
-        if (activeItems.length === 0) {
-          grid.innerHTML = '<p style="color:#64748b;">No active coupons right now.</p>';
-          return;
-        }
-        grid.innerHTML = activeItems.map(item => {
-          const hasUrl = item.affiliateUrl && item.affiliateUrl !== '#';
-          const ctaHtml = hasUrl
-            ? `<a class="cta" href="${item.affiliateUrl}" target="_blank" rel="noopener noreferrer sponsored">Get Coupon →</a>`
-            : `<button class="cta-disabled" type="button" disabled>Coming Soon</button>`;
-
-          return `
-            <article class="card">
-              <div>
-                <div class="meta-row">
-                  <span class="rank-badge ${item.rank <= 3 ? 'top3' : ''}">TOP ${item.rank}</span>
-                  <span class="store-badge">${item.store}</span>
-                </div>
-                <span class="code-badge">CODE: ${item.code}</span>
-                <h2>${item.title}</h2>
-                <p>Ends: ${item.expiresAt} (PT)</p>
-              </div>
-              ${ctaHtml}
-            </article>
-          `;
-        }).join('');
-      })
-      .catch(() => {
-        grid.innerHTML = '<p style="color:#64748b;">Unable to load coupons.</p>';
+        const active = (Array.isArray(items) ? items : []).filter(i => !i.expiresAt || i.expiresAt >= todayPT);
+        document.getElementById('list').innerHTML = active.map(item => `
+          <div class="row">
+            <div class="rank">${item.rank}</div>
+            <span class="trend ${item.rank <= 3 ? 'up' : 'flat'}">${item.rank <= 3 ? '▲' : '◀'}</span>
+            <div class="medal">${medals[item.rank] || ''}</div>
+            <div class="info">
+              <div class="title">${item.title}</div>
+              <p class="desc">${item.store} · Code: ${item.code} · Ends ${item.expiresAt} (PT)</p>
+            </div>
+            ${item.affiliateUrl && item.affiliateUrl !== '#'
+              ? `<a class="open-btn" href="${item.affiliateUrl}" target="_blank" rel="noopener noreferrer sponsored">Open ↗</a>`
+              : `<span class="open-btn disabled">Soon</span>`}
+          </div>
+        `).join('');
       });
   </script>
 </body>
