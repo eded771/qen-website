@@ -8,7 +8,7 @@ description: QEN.US(eded771/qen-website) 포털의 운영 규칙, 빌드 파이�
 ## 1. 프로젝트 핵심 원칙 및 설정 (`PROJECT.md` 기준)
 - **로컬 경로:** `C:\Users\eded7\qen-website`
 - **저장소:** `https://github.com/eded771/qen-website` (GitHub Pages 호스팅, 페이지당 100KB 이하 유지)
-- **타깃 및 핵심 가치:** 미국 대상 영문 전용 사이트(**공개 영역에 한국어 절대 금지**). 시니어와 보호자(Seniors & caregivers) 최우선 — 큰 글씨, 탭하여 바로 전화 걸기("Tap to call") 버튼 필수.
+- **타깃 및 핵심 가치:** 미국·미국인 전용 영어 사이트(**`.html`·`.js`·`.json`·`.css` 공개 파일의 텍스트·데이터·예비 슬롯·주석 어디에도 한글 단 1자도 절대 금지**, `[\uac00-\ud7af]` 0건 필수). 시니어와 보호자(Seniors & caregivers) 최우선 — 큰 글씨, 탭하여 바로 전화 걸기("Tap to call") 버튼 필수.
 - **연결 블로그:** `qenus.blogspot.com` ("QEN Guide: Free help, local deals, real people", 영문 전용)
 - **수익화:** Google AdSense (`ca-pub-1960831233821388`), Amazon Associates (`sale4all0b20-20`)
 
@@ -34,6 +34,10 @@ description: QEN.US(eded771/qen-website) 포털의 운영 규칙, 빌드 파이�
 2. **가벼운 링크 중심 구조:** 동영상은 유튜브 텍스트 링크(`▶ Watch video ↗`)만 사용하고 직접 임베드하지 않습니다.
 3. **개인정보 보호:** 회원의 전화번호·이메일은 Firestore에만 보관하고 공개 JSON 파일에 절대 넣지 않습니다.
 4. **작업 브랜치 및 승인:** `main` 브랜치에 바로 푸시하지 않고 작업 브랜치에서 미리보기를 먼저 확인한 뒤 승인 후 반영합니다.
+5. **한글 0자(Zero Hangul) 강제 검증:** 모든 `.html`, `.js`, `.json`, `.css` 파일의 코드·데이터·예비 슬롯(`Coming soon`)·주석까지 한글 1자도 금지합니다. 완료 보고·푸시 전 정규식(`[\uac00-\ud7af]`) 검사 결과 0건이어야 합니다.
+6. **첫 화면(`index.html`) 레이아웃 보호 & 푸시 전 필수 QA:**
+   - 첫 화면 상단·`Start here:` 아래에 `data-ad-slot="auto"` 같은 미검증 `<ins class="adsbygoogle">` 슬롯, 거대한 빈 공백, 가로 넘침(`scrollWidth > innerWidth`)을 만드는 요소를 절대 넣지 않습니다.
+   - 수정 후에는 반드시 데스크톱·모바일(`390px`) 브라우저에서 첫 화면이 깨지지 않았는지(공백·겹침 없음, 콘솔/HTTP 400·404 `0건`) 확인한 뒤에만 미리보기를 보고하고 승인 후 푸시합니다.
 
 ---
 
@@ -42,3 +46,5 @@ description: QEN.US(eded771/qen-website) 포털의 운영 규칙, 빌드 파이�
 ### 로컬 미리보기 서버 실행 (`file://` 직접 열기 금지)
 ```powershell
 py -m http.server 8000 --directory C:\Users\eded7\qen-website
+```
+브라우저에서 `http://localhost:8000/`으로 접속해 데스크톱·모바일 첫 화면, 링크 404 여부, 한글 0자 여부를 확인합니다.
