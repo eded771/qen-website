@@ -1,29 +1,45 @@
 {
   "skills": [
-    { "rank": 1, "title": "anthropic/skills (Official)", "desc": "Official Anthropic Claude skills collection", "url": "https://github.com/anthropics/skills" },
-    { "rank": 2, "title": "awesome-claude-skills", "desc": "Community-curated Claude skills directory", "url": "https://github.com/travisvn/awesome-claude-skills" },
-    { "rank": 3, "title": "Claude Skill Slot #3", "desc": "Coming soon", "url": "" }
+    { "rank": 1, "title": "anthropics/skills (Official)", "desc": "Official Anthropic Claude skills collection", "url": "https://github.com/anthropics/skills" },
+    { "rank": 2, "title": "ComposioHQ/awesome-claude-skills", "desc": "Curated list of Claude skills, resources & customization tools", "url": "https://github.com/ComposioHQ/awesome-claude-skills" },
+    { "rank": 3, "title": "travisvn/awesome-claude-skills", "desc": "Community-curated Claude skills directory", "url": "https://github.com/travisvn/awesome-claude-skills" }
   ],
   "mcp": [
-    { "rank": 1, "title": "modelcontextprotocol/servers", "desc": "Official MCP server reference implementations", "url": "https://github.com/modelcontextprotocol/servers" },
-    { "rank": 2, "title": "awesome-mcp-servers", "desc": "Popular curated MCP servers", "url": "https://github.com/punkpeye/awesome-mcp-servers" },
-    { "rank": 3, "title": "MCP Server Slot #3", "desc": "Coming soon", "url": "" }
+    { "rank": 1, "title": "modelcontextprotocol.io (Official Docs)", "desc": "Official Model Context Protocol getting started & guides", "url": "https://modelcontextprotocol.io/introduction" },
+    { "rank": 2, "title": "modelcontextprotocol/servers", "desc": "Official MCP server reference implementations", "url": "https://github.com/modelcontextprotocol/servers" },
+    { "rank": 3, "title": "modelcontextprotocol/inspector", "desc": "Visual testing and debugging tool for MCP servers", "url": "https://github.com/modelcontextprotocol/inspector" },
+    { "rank": 4, "title": "modelcontextprotocol/python-sdk", "desc": "Official Python SDK for MCP servers and clients", "url": "https://github.com/modelcontextprotocol/python-sdk" },
+    { "rank": 5, "title": "modelcontextprotocol/typescript-sdk", "desc": "Official TypeScript SDK for MCP servers and clients", "url": "https://github.com/modelcontextprotocol/typescript-sdk" },
+    { "rank": 6, "title": "modelcontextprotocol/specification", "desc": "Model Context Protocol specification and architecture", "url": "https://github.com/modelcontextprotocol/modelcontextprotocol" },
+    { "rank": 7, "title": "punkpeye/awesome-mcp-servers", "desc": "Popular community-curated directory of MCP servers", "url": "https://github.com/punkpeye/awesome-mcp-servers" }
   ],
   "claude-code": [
-    { "rank": 1, "title": "anthropics/claude-code", "desc": "Official Anthropic Claude Code terminal CLI", "url": "https://github.com/anthropics/claude-code" },
-    { "rank": 2, "title": "awesome-claude-code", "desc": "Curated Claude Code tips, hooks & commands", "url": "https://github.com/hesreallyhim/awesome-claude-code" },
-    { "rank": 3, "title": "Claude Code Slot #3", "desc": "Coming soon", "url": "" }
+    { "rank": 1, "title": "Claude Code Official Docs", "desc": "Official setup, commands, hooks & workflow documentation", "url": "https://code.claude.com/docs/en/overview" },
+    { "rank": 2, "title": "anthropics/claude-code", "desc": "Official Anthropic Claude Code terminal CLI", "url": "https://github.com/anthropics/claude-code" },
+    { "rank": 3, "title": "anthropics/claude-code-action", "desc": "Official GitHub Action for PR reviews and code fixes", "url": "https://github.com/anthropics/claude-code-action" },
+    { "rank": 4, "title": "anthropics/claude-code-security-review", "desc": "Automated AI security review GitHub Action by Anthropic", "url": "https://github.com/anthropics/claude-code-security-review" },
+    { "rank": 5, "title": "hesreallyhim/awesome-claude-code", "desc": "Curated Claude Code tips, hooks, slash commands & tools", "url": "https://github.com/hesreallyhim/awesome-claude-code" },
+    { "rank": 6, "title": "disler/claude-code-hooks-mastery", "desc": "Practical examples for Claude Code lifecycle hooks", "url": "https://github.com/disler/claude-code-hooks-mastery" }
   ],
   "prompts": [
-    { "rank": 1, "title": "Anthropic Prompt Library", "desc": "Official Claude prompt library", "url": "https://docs.anthropic.com/en/prompt-library/library" },
-    { "rank": 2, "title": "Prompt Slot #2", "desc": "Coming soon", "url": "" }
+    { "rank": 1, "title": "Anthropic Prompt Library", "desc": "Official tested Claude prompts by task", "url": "https://docs.anthropic.com/en/prompt-library/library" },
+    { "rank": 2, "title": "Prompt Engineering Overview", "desc": "Official Anthropic best practices for prompting Claude", "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview" },
+    { "rank": 3, "title": "Interactive Prompt Engineering Tutorial", "desc": "Hands-on Anthropic tutorial repository", "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial" },
+    { "rank": 4, "title": "anthropics/claude-cookbooks", "desc": "Official notebooks and recipes for real Claude use cases", "url": "https://github.com/anthropics/claude-cookbooks" },
+    { "rank": 5, "title": "anthropics/courses", "desc": "Official Anthropic educational courses on API & prompting", "url": "https://github.com/anthropics/courses" }
   ],
   "agents": [
-    { "rank": 1, "title": "Claude Agent SDK", "desc": "Official Anthropic Agent SDK", "url": "https://github.com/anthropics/claude-agent-sdk-python" },
-    { "rank": 2, "title": "Agent Slot #2", "desc": "Coming soon", "url": "" }
+    { "rank": 1, "title": "Building Effective Agents (Anthropic)", "desc": "Official Anthropic guide to reliable agent patterns", "url": "https://www.anthropic.com/research/building-effective-agents" },
+    { "rank": 2, "title": "Claude Agent SDK (Python)", "desc": "Official Anthropic Agent SDK for building autonomous agents", "url": "https://github.com/anthropics/claude-agent-sdk-python" },
+    { "rank": 3, "title": "Anthropic Tool Use Guide", "desc": "Official documentation for structured tool calling", "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview" },
+    { "rank": 4, "title": "anthropics/anthropic-sdk-python", "desc": "Official Python client library for the Claude API", "url": "https://github.com/anthropics/anthropic-sdk-python" },
+    { "rank": 5, "title": "anthropics/anthropic-sdk-typescript", "desc": "Official TypeScript client library for the Claude API", "url": "https://github.com/anthropics/anthropic-sdk-typescript" },
+    { "rank": 6, "title": "ruvnet/ruflo (Agent Swarm)", "desc": "Multi-agent orchestration harness for Claude workflows", "url": "https://github.com/ruvnet/ruflo" }
   ],
   "workflows": [
-    { "rank": 1, "title": "n8n + Claude AI Workflows", "desc": "Claude automation workflows built with n8n", "url": "https://n8n.io/workflows/" },
-    { "rank": 2, "title": "Workflow Slot #2", "desc": "Coming soon", "url": "" }
+    { "rank": 1, "title": "n8n + Claude AI Workflows", "desc": "Ready-to-use Claude automation workflow templates", "url": "https://n8n.io/workflows/" },
+    { "rank": 2, "title": "n8n-io/n8n (Open Source)", "desc": "Self-hosted workflow automation platform with AI agent nodes", "url": "https://github.com/n8n-io/n8n" },
+    { "rank": 3, "title": "anthropics/claude-code-action", "desc": "Automated GitHub PR and issue workflows powered by Claude", "url": "https://github.com/anthropics/claude-code-action" },
+    { "rank": 4, "title": "langgenius/dify", "desc": "Visual builder for RAG and multi-step LLM workflows", "url": "https://github.com/langgenius/dify" }
   ]
 }

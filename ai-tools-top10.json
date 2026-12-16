@@ -46,47 +46,47 @@
   },
   {
     "rank": 6,
-    "name": "AI Tool Slot #6",
-    "repo": "Coming Soon",
-    "category": "AI / Dev Tool",
-    "stars": "-",
-    "desc": "Upcoming trending open-source AI tool.",
-    "url": ""
+    "name": "n8n",
+    "repo": "n8n-io/n8n",
+    "category": "Workflow Automation · TypeScript",
+    "stars": "214.3k",
+    "desc": "Fair-code workflow automation platform with native AI agent and tool nodes.",
+    "url": "https://github.com/n8n-io/n8n"
   },
   {
     "rank": 7,
-    "name": "AI Tool Slot #7",
-    "repo": "Coming Soon",
-    "category": "AI / Dev Tool",
-    "stars": "-",
-    "desc": "Upcoming trending open-source AI tool.",
-    "url": ""
+    "name": "Ollama",
+    "repo": "ollama/ollama",
+    "category": "Local LLM Runner · Go",
+    "stars": "190.3k",
+    "desc": "Run open-weight AI models locally on Mac, Windows, and Linux with one command.",
+    "url": "https://github.com/ollama/ollama"
   },
   {
     "rank": 8,
-    "name": "AI Tool Slot #8",
-    "repo": "Coming Soon",
-    "category": "AI / Dev Tool",
-    "stars": "-",
-    "desc": "Upcoming trending open-source AI tool.",
-    "url": ""
+    "name": "Dify",
+    "repo": "langgenius/dify",
+    "category": "Agentic Workflows · TypeScript",
+    "stars": "163.1k",
+    "desc": "Visual builder for agentic workflows, RAG pipelines, and AI tool integrations.",
+    "url": "https://github.com/langgenius/dify"
   },
   {
     "rank": 9,
-    "name": "AI Tool Slot #9",
-    "repo": "Coming Soon",
-    "category": "AI / Dev Tool",
-    "stars": "-",
-    "desc": "Upcoming trending open-source AI tool.",
-    "url": ""
+    "name": "Open WebUI",
+    "repo": "open-webui/open-webui",
+    "category": "AI Chat Interface · Python",
+    "stars": "161.2k",
+    "desc": "User-friendly self-hosted AI web interface supporting Ollama and OpenAI-compatible APIs.",
+    "url": "https://github.com/open-webui/open-webui"
   },
   {
     "rank": 10,
-    "name": "AI Tool Slot #10",
-    "repo": "Coming Soon",
-    "category": "AI / Dev Tool",
-    "stars": "-",
-    "desc": "Upcoming trending open-source AI tool.",
-    "url": ""
+    "name": "browser-use",
+    "repo": "browser-use/browser-use",
+    "category": "AI Browser Agent · Python",
+    "stars": "123.7k",
+    "desc": "Make websites accessible for AI agents with automated browser control.",
+    "url": "https://github.com/browser-use/browser-use"
   }
 ]
