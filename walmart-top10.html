@@ -28,10 +28,12 @@
         <span class="trend ${item.rank <= 3 ? 'up' : 'flat'}">${item.rank <= 3 ? '▲' : '◀'}</span>
         <div class="medal">${medals[item.rank] || ''}</div>
         <div class="info">
-          <div class="title">${item.title}</div>
-          <p class="desc">${item.priceBadge} · ${item.desc}</p>
+          <div class="title">${item.title || '—'}</div>
+          <p class="desc">${item.priceBadge ? `${item.priceBadge} · ` : ''}${item.desc || ''}</p>
         </div>
-        <a class="open-btn" href="${item.affiliateUrl}" target="_blank" rel="noopener noreferrer sponsored">Open ↗</a>
+        ${item.affiliateUrl
+          ? `<a class="open-btn" href="${item.affiliateUrl}" target="_blank" rel="nofollow sponsored noopener noreferrer">Open ↗</a>`
+          : `<span class="open-btn disabled">Soon</span>`}
       </div>
     `).join('');
   </script>

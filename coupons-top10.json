@@ -34,49 +34,49 @@
   {
     "rank": 5,
     "store": "Walgreens",
-    "title": "Walgreens — Weekly Deals & Digital Coupons",
-    "code": "No code needed",
-    "expiresAt": "2027-12-31",
-    "affiliateUrl": "https://www.walgreens.com/topic/promotion/coupon.jsp"
+    "title": "Walgreens — Holiday Gifting 20% + Extra 20% Off",
+    "code": "GIFT15 / GIFT20",
+    "expiresAt": "2026-12-21",
+    "affiliateUrl": "https://mavely.app.link/g6AOaZCjS8b"
   },
   {
     "rank": 6,
-    "store": "Target",
-    "title": "Target Circle — Free Membership, Weekly Deals",
-    "code": "No code needed",
-    "expiresAt": "2027-12-31",
-    "affiliateUrl": "https://www.target.com/circle"
+    "store": "Giftory",
+    "title": "AMC 4-Ticket Movie Package (Popcorn & Drinks)",
+    "code": "MERRYMOVIES",
+    "expiresAt": "2026-12-21",
+    "affiliateUrl": "https://mavely.app.link/9IRlhJBjS8b"
   },
   {
     "rank": 7,
-    "store": "Walmart",
-    "title": "Walmart Rollbacks — Price Drops This Week",
+    "store": "Groupon",
+    "title": "Costco Membership + $45 Digital Shop Card",
     "code": "No code needed",
-    "expiresAt": "2027-12-31",
-    "affiliateUrl": "https://www.walmart.com/shop/deals"
+    "expiresAt": "2026-12-21",
+    "affiliateUrl": "https://mavely.app.link/P6BlrJAjS8b"
   },
   {
     "rank": 8,
-    "store": "RetailMeNot",
-    "title": "RetailMeNot — Top Coupon Codes Today",
+    "store": "Sam's Club",
+    "title": "Sam's Club Membership $60 / Walmart+ Bundle",
     "code": "No code needed",
-    "expiresAt": "2027-12-31",
-    "affiliateUrl": "https://www.retailmenot.com/"
+    "expiresAt": "2026-12-21",
+    "affiliateUrl": "https://mavely.app.link/Rxd8rfEjS8b"
   },
   {
     "rank": 9,
-    "store": "Ibotta",
-    "title": "Ibotta — Earn Cash Back at Grocery Stores",
+    "store": "Amazon",
+    "title": "Amazon Today's Deals — Daily Markdowns",
     "code": "No code needed",
     "expiresAt": "2027-12-31",
-    "affiliateUrl": "https://home.ibotta.com/"
+    "affiliateUrl": "https://www.amazon.com/deals?tag=sale4all0b20-20"
   },
   {
     "rank": 10,
-    "store": "Coupons.com",
-    "title": "Coupons.com — Print & Digital Grocery Coupons",
+    "store": "Amazon",
+    "title": "Amazon Outlet — Overstock & Clearance Savings",
     "code": "No code needed",
     "expiresAt": "2027-12-31",
-    "affiliateUrl": "https://www.coupons.com/"
+    "affiliateUrl": "https://www.amazon.com/outlet?tag=sale4all0b20-20"
   }
 ]

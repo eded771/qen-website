@@ -1,7 +1,7 @@
 {
  "title": "Amazon Deals Under $10",
  "band": "life",
- "source": "Amazon & national under-$10 retailers (affiliate links included)",
+ "source": "Amazon (affiliate links included)",
  "items": [
   [
    "Amazon Deals Under $10",
@@ -29,29 +29,29 @@
    "Cables, adapters & holders"
   ],
   [
-   "Five Below",
-   "https://www.fivebelow.com/",
-   "Most items $5 and under"
+   "Amazon Beauty Under $10",
+   "https://www.amazon.com/s?k=beauty+skincare&rh=p_36%3A1-1000&tag=sale4all0b20-20",
+   "Skincare, makeup & personal care under $10"
   ],
   [
-   "Dollar Tree",
-   "https://www.dollartree.com/",
-   "Dollar store essentials online"
+   "Amazon Books Under $10",
+   "https://www.amazon.com/s?k=bestselling+books&rh=p_36%3A1-1000&tag=sale4all0b20-20",
+   "Popular paperbacks, guides & gift books under $10"
   ],
   [
-   "Target Clearance",
-   "https://www.target.com/c/clearance/-/N-5q0ga",
-   "Target clearance deals"
+   "Amazon Toys & Games Under $10",
+   "https://www.amazon.com/s?k=toys+games&rh=p_36%3A1-1000&tag=sale4all0b20-20",
+   "Puzzles, family games & gifts under $10"
   ],
   [
-   "Walmart Under $10",
-   "https://www.walmart.com/cp/under-10/6428916",
-   "Everyday items under $10"
+   "Amazon Pet Supplies Under $10",
+   "https://www.amazon.com/s?k=pet+supplies&rh=p_36%3A1-1000&tag=sale4all0b20-20",
+   "Dog & cat treats, toys & essentials under $10"
   ],
   [
-   "eBay Under $10 Buy It Now",
-   "https://www.ebay.com/sch/i.html?_nkw=deals&_udhi=10&LH_BIN=1",
-   "Fixed-price deals under $10"
+   "Amazon Household Essentials Under $10",
+   "https://www.amazon.com/s?k=household+essentials&rh=p_36%3A1-1000&tag=sale4all0b20-20",
+   "Daily home & cleaning staples under $10"
   ]
  ],
  "checked": "2026-12"

@@ -100,7 +100,7 @@ export const GROUPS = {
   ]
  },
  "under10": {
-  "label": "everything under $10",
+  "label": "top brands top 10",
   "band": "life",
   "cats": [
    "u10_amazon",
