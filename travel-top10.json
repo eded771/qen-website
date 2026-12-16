@@ -2,61 +2,61 @@
   {
     "rank": 1,
     "title": "Booking.com",
-    "desc": "Hotels, stays, flights & airport taxis worldwide",
-    "url": "https://www.booking.com/"
+    "desc": "Hotels, resorts & vacation rentals worldwide",
+    "url": "https://www.booking.com"
   },
   {
     "rank": 2,
     "title": "Expedia",
     "desc": "Flights, hotels, car rentals & vacation packages",
-    "url": "https://www.expedia.com/"
+    "url": "https://www.expedia.com"
   },
   {
     "rank": 3,
-    "title": "KAYAK",
-    "desc": "Compare flight, hotel & rental car prices across sites",
-    "url": "https://www.kayak.com/"
+    "title": "Viator",
+    "desc": "Top-rated tours, day trips & activities",
+    "url": "https://www.viator.com"
   },
   {
     "rank": 4,
-    "title": "Hotels.com",
-    "desc": "Hotels, resorts & member reward nights",
-    "url": "https://www.hotels.com/"
+    "title": "Tripadvisor",
+    "desc": "Reviews, hotels & travel deals",
+    "url": "https://www.tripadvisor.com"
   },
   {
     "rank": 5,
-    "title": "Skyscanner",
-    "desc": "Flight fare search & flexible month price calendar",
-    "url": "https://www.skyscanner.com/"
+    "title": "GetYourGuide",
+    "desc": "Skip-the-line tickets & guided tours",
+    "url": "https://www.getyourguide.com"
   },
   {
     "rank": 6,
-    "title": "Tripadvisor",
-    "desc": "Traveler reviews, hotel comparisons & things to do",
-    "url": "https://www.tripadvisor.com/"
+    "title": "Klook",
+    "desc": "Attractions, theme parks & rail passes",
+    "url": "https://www.klook.com"
   },
   {
     "rank": 7,
-    "title": "Viator",
-    "desc": "Guided tours, day trips, attraction tickets & activities",
-    "url": "https://www.viator.com/"
+    "title": "Agoda",
+    "desc": "Best-price hotels & last-minute deals",
+    "url": "https://www.agoda.com"
   },
   {
     "rank": 8,
-    "title": "Vrbo",
-    "desc": "Whole-home cabins, beach houses & family rentals",
-    "url": "https://www.vrbo.com/"
+    "title": "Rentalcars.com",
+    "desc": "Compare car rental prices worldwide",
+    "url": "https://www.rentalcars.com"
   },
   {
     "rank": 9,
-    "title": "Airbnb",
-    "desc": "Short-term homes, rooms & local stays",
-    "url": "https://www.airbnb.com/"
+    "title": "Kiwi.com",
+    "desc": "Smart flight deals & multi-city routes",
+    "url": "https://www.kiwi.com"
   },
   {
     "rank": 10,
-    "title": "Rentalcars.com",
-    "desc": "Compare car rental rates across major agencies",
-    "url": "https://www.rentalcars.com/"
+    "title": "Airalo",
+    "desc": "Affordable travel eSIM data in 200+ countries",
+    "url": "https://www.airalo.com"
   }
 ]
