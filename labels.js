@@ -156,17 +156,14 @@ export const GROUPS = {
   ]
  },
  "housing": {
-  "label": "housing",
+  "label": "auto & housing top 10",
   "band": "life",
   "cats": [
    "rent",
    "roommates",
    "real_estate",
    "commercial",
-   "short_term",
-   "parking",
-   "self_storage",
-   "parking_storage"
+   "short_term"
   ]
  },
  "jobs": {
