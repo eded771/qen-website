@@ -57,16 +57,72 @@
   },
   {
     "rank": 9,
-    "store": "Gilt & Gilt City",
-    "title": "Designer Menswear Sale",
-    "expiresAt": "2026-12-16",
-    "affiliateUrl": "https://mavely.app.link/TnBjJ8wjS8b"
+    "store": "Amazon",
+    "title": "Amazon Today's Deals — Daily Markdowns",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/deals?tag=sale4all0b20-20"
   },
   {
     "rank": 10,
-    "store": "Under Armour US",
-    "title": "Holiday Sale",
-    "expiresAt": "2026-12-14",
-    "affiliateUrl": "https://mavely.app.link/amNKBxGjS8b"
+    "store": "Amazon",
+    "title": "Amazon Best Sellers — Top Trending Picks",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/gp/bestsellers?tag=sale4all0b20-20"
+  },
+  {
+    "rank": 11,
+    "store": "Amazon",
+    "title": "Amazon Movers & Shakers — Fastest Rising Deals",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/gp/movers-and-shakers?tag=sale4all0b20-20"
+  },
+  {
+    "rank": 12,
+    "store": "Amazon",
+    "title": "Amazon Resale — Open-Box & Warehouse Savings",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/b?node=10158976011&tag=sale4all0b20-20"
+  },
+  {
+    "rank": 13,
+    "store": "Amazon",
+    "title": "Amazon Outlet — Overstock & Clearance",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/outlet?tag=sale4all0b20-20"
+  },
+  {
+    "rank": 14,
+    "store": "Amazon",
+    "title": "Amazon Home Deals — Everyday Home Savings",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/s?k=home+deals&rh=p_n_deal_type%3A23566064011&tag=sale4all0b20-20"
+  },
+  {
+    "rank": 15,
+    "store": "Amazon",
+    "title": "Amazon Electronics Deals — Tech Markdowns",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/s?k=electronics+deals&rh=p_n_deal_type%3A23566064011&tag=sale4all0b20-20"
+  },
+  {
+    "rank": 16,
+    "store": "Amazon",
+    "title": "Amazon Kitchen Deals — Cookware & Appliances",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/s?k=kitchen+deals&rh=p_n_deal_type%3A23566064011&tag=sale4all0b20-20"
+  },
+  {
+    "rank": 17,
+    "store": "Amazon",
+    "title": "Amazon Beauty Deals — Skincare & Personal Care",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/s?k=beauty+deals&rh=p_n_deal_type%3A23566064011&tag=sale4all0b20-20"
+  },
+  {
+    "rank": 18,
+    "store": "Amazon",
+    "title": "Amazon Coupons — Digital Clip Savings",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/Coupons/b?ie=UTF8&node=2231352011&tag=sale4all0b20-20"
   }
 ]

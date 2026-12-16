@@ -157,6 +157,21 @@ h1 {
   flex-shrink: 0;
 }
 .open-btn:hover { background: #222222; }
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: flex-end;
+  flex-shrink: 0;
+}
+.open-btn.alt {
+  background: #ffffff;
+  color: #111111;
+  border: 1.5px solid #d1d5db;
+}
+.open-btn.alt:hover {
+  background: #f3f4f6;
+}
 .open-btn.disabled {
   background: #e5e7eb;
   color: #6b7280;

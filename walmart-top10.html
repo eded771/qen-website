@@ -24,19 +24,25 @@
   <script src="./walmart-top10.js"></script>
   <script>
     const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
+    const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     const items = Array.isArray(window.WALMART_TOP10) ? window.WALMART_TOP10 : [];
     document.getElementById('list').innerHTML = items.map(item => `
       <div class="row">
-        <div class="rank">${item.rank}</div>
+        <div class="rank">${esc(item.rank)}</div>
         <span class="trend ${item.rank <= 3 ? 'up' : 'flat'}">${item.rank <= 3 ? '▲' : '◀'}</span>
         <div class="medal">${medals[item.rank] || ''}</div>
         <div class="info">
-          <div class="title">${item.title || '—'}</div>
-          <p class="desc">${item.priceBadge ? `${item.priceBadge} · ` : ''}${item.desc || ''}</p>
+          <div class="title">${esc(item.title || '—')}</div>
+          <p class="desc">${item.priceBadge ? `${esc(item.priceBadge)} · ` : ''}${esc(item.desc || '')}</p>
         </div>
-        ${item.affiliateUrl
-          ? `<a class="open-btn" href="${item.affiliateUrl}" target="_blank" rel="nofollow sponsored noopener noreferrer">Open ↗</a>`
-          : `<span class="open-btn disabled">Soon</span>`}
+        <div class="actions">
+          ${item.affiliateUrl
+            ? `<a class="open-btn" href="${esc(item.affiliateUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer">Open ↗</a>`
+            : `<span class="open-btn disabled">Soon</span>`}
+          ${item.amazonUrl
+            ? `<a class="open-btn alt" href="${esc(item.amazonUrl)}" target="_blank" rel="nofollow sponsored noopener noreferrer">Amazon ↗</a>`
+            : ''}
+        </div>
       </div>
     `).join('');
   </script>

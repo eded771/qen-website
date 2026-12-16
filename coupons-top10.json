@@ -9,19 +9,19 @@
   },
   {
     "rank": 2,
-    "store": "Rakuten",
-    "title": "Rakuten — Get $30 Cash Back on First Purchase",
-    "code": "No code needed",
-    "expiresAt": "2027-06-30",
-    "affiliateUrl": "https://www.rakuten.com/r/QENUS?eeid=28187"
+    "store": "Amazon",
+    "title": "Amazon Coupons — Digital Clip Savings",
+    "code": "Clip on page",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/Coupons/b?ie=UTF8&node=2231352011&tag=sale4all0b20-20"
   },
   {
     "rank": 3,
-    "store": "Honey",
-    "title": "Honey — Auto-applies best coupon codes at checkout",
+    "store": "Amazon",
+    "title": "Amazon Resale — Open-Box & Used Savings",
     "code": "No code needed",
     "expiresAt": "2027-12-31",
-    "affiliateUrl": "https://www.joinhoney.com/ref/qenus"
+    "affiliateUrl": "https://www.amazon.com/b?node=10158976011&tag=sale4all0b20-20"
   },
   {
     "rank": 4,
@@ -78,5 +78,37 @@
     "code": "No code needed",
     "expiresAt": "2027-12-31",
     "affiliateUrl": "https://www.amazon.com/outlet?tag=sale4all0b20-20"
+  },
+  {
+    "rank": 11,
+    "store": "Amazon",
+    "title": "Amazon Best Sellers — Top Value Picks",
+    "code": "No code needed",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/gp/bestsellers?tag=sale4all0b20-20"
+  },
+  {
+    "rank": 12,
+    "store": "Amazon",
+    "title": "Amazon Home Deals — Everyday Home Savings",
+    "code": "No code needed",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/s?k=home+deals&rh=p_n_deal_type%3A23566064011&tag=sale4all0b20-20"
+  },
+  {
+    "rank": 13,
+    "store": "Amazon",
+    "title": "Amazon Electronics Deals — Tech Markdowns",
+    "code": "No code needed",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/s?k=electronics+deals&rh=p_n_deal_type%3A23566064011&tag=sale4all0b20-20"
+  },
+  {
+    "rank": 14,
+    "store": "Amazon",
+    "title": "Amazon Prime Access — 50% Off Eligible Membership",
+    "code": "Verify eligibility",
+    "expiresAt": "2027-12-31",
+    "affiliateUrl": "https://www.amazon.com/primeaccess?tag=sale4all0b20-20"
   }
 ]
