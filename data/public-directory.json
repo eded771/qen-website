@@ -515,8 +515,8 @@
      "phone": "311",
      "what": "City of Dallas non-emergency services and information. Outside city limits call 214-670-5111.",
      "hours": "24/7",
-     "url": "https://dallascityhall.com/departments/311/Pages/default.aspx",
-     "source": "https://dallascityhall.com/departments/311/Pages/default.aspx",
+     "url": "https://dallascityhall.com/services/311/Pages/default.aspx",
+     "source": "https://dallascityhall.com/services/311/Pages/default.aspx",
      "checked": "2026-12-14"
     },
     {
@@ -830,8 +830,8 @@
      "phone": "1-800-963-5337",
      "what": "Free, unbiased Medicare counseling from trained volunteers. Florida's official State Health Insurance Assistance Program.",
      "hours": "Mon-Fri",
-     "url": "https://elderaffairs.org/shine/",
-     "source": "https://elderaffairs.org/shine/",
+     "url": "https://www.floridashine.org/",
+     "source": "https://www.floridashine.org/",
      "checked": "2026-12-14"
     },
     {
@@ -855,8 +855,8 @@
      "phone": "311",
      "what": "City and County of Denver services and referrals. Outside city call 720-913-1311.",
      "hours": "Mon-Fri 7am-8pm",
-     "url": "https://www.denvergov.org/Government/City-Contacts/311",
-     "source": "https://www.denvergov.org/Government/City-Contacts/311",
+     "url": "https://www.denvergov.org/",
+     "source": "https://www.denvergov.org/",
      "checked": "2026-12-14"
     },
     {
@@ -915,9 +915,9 @@
      "phone": "1-888-696-7213",
      "what": "Free, unbiased Medicare counseling from trained volunteers. Colorado's official State Health Insurance Assistance Program.",
      "hours": "Mon-Fri",
-     "url": "https://www.colorado.gov/pacific/sites/default/files/SHIP_brochure.pdf",
-     "source": "https://www.shiphelp.org/",
-     "checked": "2026-12-14"
+     "url": "https://doi.colorado.gov/insurance-products/health-insurance/senior-health-care-medicare",
+     "source": "https://doi.colorado.gov/insurance-products/health-insurance/senior-health-care-medicare",
+     "checked": "2026-12-16"
     }
    ]
   },
@@ -1005,8 +1005,8 @@
      "phone": "602-264-2255",
      "what": "Free help for older adults and caregivers in Maricopa County: home-delivered meals, in-home care, transportation, and benefits.",
      "hours": "Mon-Fri 8am-5pm",
-     "url": "https://www.maricopacountyaaa.gov/",
-     "source": "https://www.maricopacountyaaa.gov/",
+     "url": "https://www.aaaphx.org/",
+     "source": "https://www.aaaphx.org/",
      "checked": "2026-12-14"
     },
     {
