@@ -1,0 +1,11 @@
+# Blocked domains and affiliate patterns for qen.us (one entry per line, lowercase)
+# Reason: aggressive VSL exit-intent popups, popstate/pushState back-button traps, or unvetted offers
+uswaterrevolution.com
+advancedbionutritionals.com
+medicinalseedkit.com
+independentbackyard.com
+primeperformpro.com
+wsl.365dailyhealth.com
+clearvisionbreakthrough.com
+digistore24.com
+aff=sonkey777e479
