@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>QEN.US - Create Post</title>
-<link rel="stylesheet" href="board.css">
+<link rel="stylesheet" href="../board.css">
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjE4MzI5.js?t=618329'; document.head.appendChild(script); })(); </script>
 </head>
 <body>
 <div class="wrap">
   <div class="head">
-    <div class="crumb"><a class="logo" href="index.html">QEN.US</a> <span id="crumb"></span></div>
+    <div class="crumb"><a class="logo" href="../index.html">QEN.US</a> <span id="crumb"></span></div>
     <div class="acct" id="acct"></div>
   </div>
 
@@ -37,7 +37,7 @@
 
 <script type="module">
   import { addPost } from "./db.js";
-  import { GROUPS, CATS, REGIONS, UI } from "./labels.js";
+  import { GROUPS, CATS, REGIONS, UI } from "../labels.js";
   import { $, params, accountBar, setMsg } from "./common.js";
 
   $("title").textContent = UI.post;
@@ -70,7 +70,7 @@
     $("needLogin").classList.toggle("hidden", !!user);
     if (!user) {
       $("needLogin").textContent = "";
-      const a = document.createElement("a"); a.href = "login.html"; a.textContent = UI.login;
+      const a = document.createElement("a"); a.href = "../login.html"; a.textContent = UI.login;
       $("needLogin").append(UI.needLogin + " ", a);
     }
   });

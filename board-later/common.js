@@ -1,7 +1,7 @@
 // Shared board helpers: top account bar, URL query params, date formatting
-import { auth } from "./auth.js";
+import { auth } from "../auth.js";
 import { onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
-import { UI, dateText } from "./labels.js";
+import { UI, dateText } from "../labels.js";
 
 export const $ = (id) => document.getElementById(id);
 export const params = new URLSearchParams(location.search);
@@ -19,8 +19,8 @@ export function accountBar(cb) {
       out.onclick = (ev) => { ev.preventDefault(); signOut(auth); };
       box.append(who, out);
     } else {
-      const a1 = document.createElement("a"); a1.href = "login.html"; a1.textContent = UI.login;
-      const a2 = document.createElement("a"); a2.href = "login.html#signup"; a2.textContent = UI.signup;
+      const a1 = document.createElement("a"); a1.href = "../login.html"; a1.textContent = UI.login;
+      const a2 = document.createElement("a"); a2.href = "../login.html#signup"; a2.textContent = UI.signup;
       box.append(a1, document.createTextNode(" | "), a2);
     }
     if (cb) cb(user);

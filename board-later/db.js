@@ -1,5 +1,5 @@
 // QEN.US board database (Firestore, project qent-39136)
-import { app, auth } from "./auth.js";
+import { app, auth } from "../auth.js";
 import {
   getFirestore, collection, addDoc, getDoc, getDocs, deleteDoc, doc,
   query, orderBy, limit, serverTimestamp
