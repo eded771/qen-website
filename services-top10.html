@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>QEN.US — All 11 US Service Industries Top 10</title>
+<title>QEN.US — All 30 US Service Industries Top 10</title>
 <link rel="stylesheet" href="board.css">
 <style>
   .services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; max-width: 1020px; margin: 14px 0 24px; }
@@ -15,9 +15,9 @@
 <body>
 <div class="wrap">
   <div class="head">
-    <div class="crumb"><a class="logo" href="index.html">QEN.US</a> &gt; All 11 Services Top 10</div>
+    <div class="crumb"><a class="logo" href="index.html">QEN.US</a> &gt; All 30 Services Top 10</div>
   </div>
-  <h1>All 11 US Service Industries — Click Any Category for Top 10</h1>
+  <h1>All 30 US Service Industries — Click Any Category for Top 10</h1>
   <p class="note">Click any service industry below to view its Top 10 official US platforms.</p>
   <div class="services-grid" id="services-grid"></div>
 </div>
@@ -25,139 +25,1267 @@
 <script>
 (function () {
   const DATA = {
-    "Home & Living": [
-      ["TaskRabbit", "https://www.taskrabbit.com"],
-      ["Angi", "https://www.angi.com"],
-      ["Thumbtack", "https://www.thumbtack.com"],
-      ["Rover", "https://www.rover.com"],
-      ["Care.com", "https://www.care.com"],
-      ["Nextdoor", "https://nextdoor.com"],
-      ["Ring", "https://ring.com"],
-      ["iRobot", "https://www.irobot.com"],
-      ["Chewy", "https://www.chewy.com"],
-      ["Wayfair", "https://www.wayfair.com"]
+  "Home & Lifestyle Services": [
+    [
+      "Thumbtack",
+      "https://www.thumbtack.com"
     ],
-    "Food & Lodging": [
-      ["DoorDash", "https://www.doordash.com"],
-      ["Uber Eats", "https://www.ubereats.com"],
-      ["Grubhub", "https://www.grubhub.com"],
-      ["Instacart", "https://www.instacart.com"],
-      ["OpenTable", "https://www.opentable.com"],
-      ["Airbnb", "https://www.airbnb.com"],
-      ["Booking.com", "https://www.booking.com"],
-      ["Expedia", "https://www.expedia.com"],
-      ["Yelp", "https://www.yelp.com"],
-      ["Marriott Bonvoy", "https://www.marriott.com"]
+    [
+      "Angi",
+      "https://www.angi.com"
     ],
-    "Medical, Health & Beauty": [
-      ["Zocdoc", "https://www.zocdoc.com"],
-      ["Teladoc Health", "https://www.teladochealth.com"],
-      ["MyChart (Epic)", "https://www.mychart.org"],
-      ["GoodRx", "https://www.goodrx.com"],
-      ["CVS Health", "https://www.cvs.com"],
-      ["Walgreens", "https://www.walgreens.com"],
-      ["Peloton", "https://www.onepeloton.com"],
-      ["Calm", "https://www.calm.com"],
-      ["Sephora", "https://www.sephora.com"],
-      ["Ulta Beauty", "https://www.ulta.com"]
+    [
+      "TaskRabbit",
+      "https://www.taskrabbit.com"
     ],
-    "Education & Learning": [
-      ["Coursera", "https://www.coursera.org"],
-      ["Khan Academy", "https://www.khanacademy.org"],
-      ["Duolingo", "https://www.duolingo.com"],
-      ["Udemy", "https://www.udemy.com"],
-      ["edX", "https://www.edx.org"],
-      ["LinkedIn Learning", "https://www.linkedin.com/learning"],
-      ["Quizlet", "https://quizlet.com"],
-      ["MasterClass", "https://www.masterclass.com"],
-      ["Skillshare", "https://www.skillshare.com"],
-      ["Codecademy", "https://www.codecademy.com"]
+    [
+      "Nextdoor",
+      "https://nextdoor.com"
     ],
-    "Professional & B2B": [
-      ["LinkedIn", "https://www.linkedin.com"],
-      ["Slack", "https://slack.com"],
-      ["Zoom", "https://zoom.us"],
-      ["Salesforce", "https://www.salesforce.com"],
-      ["HubSpot", "https://www.hubspot.com"],
-      ["Notion", "https://www.notion.so"],
-      ["Asana", "https://asana.com"],
-      ["Upwork", "https://www.upwork.com"],
-      ["Fiverr", "https://www.fiverr.com"],
-      ["DocuSign", "https://www.docusign.com"]
+    [
+      "Yelp",
+      "https://www.yelp.com"
     ],
-    "IT, Digital & Media": [
-      ["Google", "https://www.google.com"],
-      ["YouTube", "https://www.youtube.com"],
-      ["Netflix", "https://www.netflix.com"],
-      ["Spotify", "https://open.spotify.com"],
-      ["Apple", "https://www.apple.com"],
-      ["Microsoft 365", "https://www.microsoft.com"],
-      ["Amazon Web Services (AWS)", "https://aws.amazon.com"],
-      ["GitHub", "https://github.com"],
-      ["ChatGPT (OpenAI)", "https://chatgpt.com"],
-      ["Adobe Creative Cloud", "https://www.adobe.com"]
+    [
+      "Care.com",
+      "https://www.care.com"
     ],
-    "Finance & Real Estate": [
-      ["Chase", "https://www.chase.com"],
-      ["Bank of America", "https://www.bankofamerica.com"],
-      ["PayPal", "https://www.paypal.com"],
-      ["Venmo", "https://venmo.com"],
-      ["Robinhood", "https://robinhood.com"],
-      ["Fidelity", "https://www.fidelity.com"],
-      ["TurboTax (Intuit)", "https://turbotax.intuit.com"],
-      ["Zillow", "https://www.zillow.com"],
-      ["Redfin", "https://www.redfin.com"],
-      ["Realtor.com", "https://www.realtor.com"]
+    [
+      "Porch",
+      "https://porch.com"
     ],
-    "Transport & Logistics": [
-      ["Uber", "https://www.uber.com"],
-      ["Lyft", "https://www.lyft.com"],
-      ["Google Maps", "https://maps.google.com"],
-      ["Waze", "https://www.waze.com"],
-      ["UPS", "https://www.ups.com"],
-      ["FedEx", "https://www.fedex.com"],
-      ["USPS", "https://www.usps.com"],
-      ["Turo", "https://turo.com"],
-      ["Enterprise Rent-A-Car", "https://www.enterprise.com"],
-      ["Delta Air Lines", "https://www.delta.com"]
+    [
+      "HomeAdvisor",
+      "https://www.homeadvisor.com"
     ],
-    "Culture, Leisure & Events": [
-      ["Ticketmaster", "https://www.ticketmaster.com"],
-      ["Eventbrite", "https://www.eventbrite.com"],
-      ["StubHub", "https://www.stubhub.com"],
-      ["Meetup", "https://www.meetup.com"],
-      ["Fandango", "https://www.fandango.com"],
-      ["AMC Theatres", "https://www.amctheatres.com"],
-      ["Steam", "https://store.steampowered.com"],
-      ["Twitch", "https://www.twitch.tv"],
-      ["Tripadvisor", "https://www.tripadvisor.com"],
-      ["AllTrails", "https://www.alltrails.com"]
+    [
+      "Bark",
+      "https://www.bark.com"
     ],
-    "Retail & Rental": [
-      ["Amazon", "https://www.amazon.com"],
-      ["Walmart", "https://www.walmart.com"],
-      ["Target", "https://www.target.com"],
-      ["Costco", "https://www.costco.com"],
-      ["The Home Depot", "https://www.homedepot.com"],
-      ["Best Buy", "https://www.bestbuy.com"],
-      ["eBay", "https://www.ebay.com"],
-      ["Etsy", "https://www.etsy.com"],
-      ["Rent the Runway", "https://www.renttherunway.com"],
-      ["U-Haul", "https://www.uhaul.com"]
-    ],
-    "Public, Social & Utilities": [
-      ["USA.gov", "https://www.usa.gov"],
-      ["IRS (Internal Revenue Service)", "https://www.irs.gov"],
-      ["Social Security Administration (SSA)", "https://www.ssa.gov"],
-      ["Medicare.gov", "https://www.medicare.gov"],
-      ["HealthCare.gov", "https://www.healthcare.gov"],
-      ["FEMA", "https://www.fema.gov"],
-      ["EPA (Environmental Protection Agency)", "https://www.epa.gov"],
-      ["National Weather Service (NOAA)", "https://www.weather.gov"],
-      ["DMV.org", "https://www.dmv.org"],
-      ["GoFundMe", "https://www.gofundme.com"]
+    [
+      "Better Business Bureau (BBB)",
+      "https://www.bbb.org"
     ]
-  };
+  ],
+  "Moving & Storage": [
+    [
+      "U-Haul",
+      "https://www.uhaul.com"
+    ],
+    [
+      "PODS",
+      "https://www.pods.com"
+    ],
+    [
+      "Two Men and a Truck",
+      "https://twomenandatruck.com"
+    ],
+    [
+      "Allied Van Lines",
+      "https://www.allied.com"
+    ],
+    [
+      "United Van Lines",
+      "https://www.unitedvanlines.com"
+    ],
+    [
+      "Mayflower Transit",
+      "https://www.mayflower.com"
+    ],
+    [
+      "Penske Truck Rental",
+      "https://www.pensketruckrental.com"
+    ],
+    [
+      "Budget Truck Rental",
+      "https://www.budgettruck.com"
+    ],
+    [
+      "Public Storage",
+      "https://www.publicstorage.com"
+    ],
+    [
+      "Extra Space Storage",
+      "https://www.extraspace.com"
+    ]
+  ],
+  "Home Cleaning": [
+    [
+      "Merry Maids",
+      "https://www.merrymaids.com"
+    ],
+    [
+      "Molly Maid",
+      "https://www.mollymaid.com"
+    ],
+    [
+      "Handy",
+      "https://www.handy.com"
+    ],
+    [
+      "The Maids",
+      "https://www.themaids.com"
+    ],
+    [
+      "MaidPro",
+      "https://www.maidpro.com"
+    ],
+    [
+      "Two Maids",
+      "https://www.twomaids.com"
+    ],
+    [
+      "Stanley Steemer",
+      "https://www.stanleysteemer.com"
+    ],
+    [
+      "Servpro",
+      "https://www.servpro.com"
+    ],
+    [
+      "Tidy",
+      "https://www.tidy.com"
+    ],
+    [
+      "Homeaglow",
+      "https://www.homeaglow.com"
+    ]
+  ],
+  "Home Repair & Handyman": [
+    [
+      "Mr. Handyman",
+      "https://www.mrhandyman.com"
+    ],
+    [
+      "Ace Handyman Services",
+      "https://www.acehandymanservices.com"
+    ],
+    [
+      "Roto-Rooter",
+      "https://www.rotorooter.com"
+    ],
+    [
+      "Neighborly",
+      "https://www.neighborly.com"
+    ],
+    [
+      "Lowe's Installation Services",
+      "https://www.lowes.com/l/about/installation-services"
+    ],
+    [
+      "The Home Depot Home Services",
+      "https://www.homedepot.com/services"
+    ],
+    [
+      "Frontdoor",
+      "https://www.frontdoor.com"
+    ],
+    [
+      "American Home Shield",
+      "https://www.ahs.com"
+    ],
+    [
+      "Choice Home Warranty",
+      "https://www.choicehomewarranty.com"
+    ],
+    [
+      "Mr. Rooter Plumbing",
+      "https://www.mrrooter.com"
+    ]
+  ],
+  "Pet Care & Veterinary": [
+    [
+      "Rover",
+      "https://www.rover.com"
+    ],
+    [
+      "Chewy",
+      "https://www.chewy.com"
+    ],
+    [
+      "Petco",
+      "https://www.petco.com"
+    ],
+    [
+      "PetSmart",
+      "https://www.petsmart.com"
+    ],
+    [
+      "Wag!",
+      "https://wagwalking.com"
+    ],
+    [
+      "Banfield Pet Hospital",
+      "https://www.banfield.com"
+    ],
+    [
+      "VCA Animal Hospitals",
+      "https://vcahospitals.com"
+    ],
+    [
+      "Trupanion",
+      "https://www.trupanion.com"
+    ],
+    [
+      "Lemonade Pet Insurance",
+      "https://www.lemonade.com/pet"
+    ],
+    [
+      "Embark",
+      "https://embarkvet.com"
+    ]
+  ],
+  "Food & Grocery Delivery": [
+    [
+      "DoorDash",
+      "https://www.doordash.com"
+    ],
+    [
+      "Uber Eats",
+      "https://www.ubereats.com"
+    ],
+    [
+      "Grubhub",
+      "https://www.grubhub.com"
+    ],
+    [
+      "Instacart",
+      "https://www.instacart.com"
+    ],
+    [
+      "Postmates",
+      "https://postmates.com"
+    ],
+    [
+      "Gopuff",
+      "https://www.gopuff.com"
+    ],
+    [
+      "Shipt",
+      "https://www.shipt.com"
+    ],
+    [
+      "Amazon Fresh",
+      "https://www.amazon.com/fmc/learn-more"
+    ],
+    [
+      "Walmart+ Delivery",
+      "https://www.walmart.com/plus"
+    ],
+    [
+      "HelloFresh",
+      "https://www.hellofresh.com"
+    ]
+  ],
+  "Hotels & Lodging": [
+    [
+      "Booking.com",
+      "https://www.booking.com"
+    ],
+    [
+      "Airbnb",
+      "https://www.airbnb.com"
+    ],
+    [
+      "Expedia",
+      "https://www.expedia.com"
+    ],
+    [
+      "Hotels.com",
+      "https://www.hotels.com"
+    ],
+    [
+      "Marriott Bonvoy",
+      "https://www.marriott.com"
+    ],
+    [
+      "Hilton",
+      "https://www.hilton.com"
+    ],
+    [
+      "Vrbo",
+      "https://www.vrbo.com"
+    ],
+    [
+      "Hyatt",
+      "https://www.hyatt.com"
+    ],
+    [
+      "IHG Hotels & Resorts",
+      "https://www.ihg.com"
+    ],
+    [
+      "Priceline",
+      "https://www.priceline.com"
+    ]
+  ],
+  "Healthcare & Hospitals": [
+    [
+      "Mayo Clinic",
+      "https://www.mayoclinic.org"
+    ],
+    [
+      "Cleveland Clinic",
+      "https://my.clevelandclinic.org"
+    ],
+    [
+      "Kaiser Permanente",
+      "https://healthy.kaiserpermanente.org"
+    ],
+    [
+      "Zocdoc",
+      "https://www.zocdoc.com"
+    ],
+    [
+      "WebMD",
+      "https://www.webmd.com"
+    ],
+    [
+      "Healthgrades",
+      "https://www.healthgrades.com"
+    ],
+    [
+      "CVS MinuteClinic",
+      "https://www.cvs.com/minuteclinic"
+    ],
+    [
+      "Walgreens Healthcare",
+      "https://www.walgreens.com/findcare"
+    ],
+    [
+      "Johns Hopkins Medicine",
+      "https://www.hopkinsmedicine.org"
+    ],
+    [
+      "UnitedHealthcare",
+      "https://www.uhc.com"
+    ]
+  ],
+  "Telehealth & Online Therapy": [
+    [
+      "Teladoc Health",
+      "https://www.teladochealth.com"
+    ],
+    [
+      "BetterHelp",
+      "https://www.betterhelp.com"
+    ],
+    [
+      "Talkspace",
+      "https://www.talkspace.com"
+    ],
+    [
+      "MDLIVE",
+      "https://www.mdlive.com"
+    ],
+    [
+      "Amwell",
+      "https://business.amwell.com"
+    ],
+    [
+      "Sesame",
+      "https://sesamecare.com"
+    ],
+    [
+      "Hims",
+      "https://www.hims.com"
+    ],
+    [
+      "Hers",
+      "https://www.forhers.com"
+    ],
+    [
+      "GoodRx Care",
+      "https://www.goodrx.com/care"
+    ],
+    [
+      "Ro",
+      "https://ro.co"
+    ]
+  ],
+  "Fitness & Wellness": [
+    [
+      "Peloton",
+      "https://www.onepeloton.com"
+    ],
+    [
+      "Planet Fitness",
+      "https://www.planetfitness.com"
+    ],
+    [
+      "ClassPass",
+      "https://classpass.com"
+    ],
+    [
+      "Equinox",
+      "https://www.equinox.com"
+    ],
+    [
+      "Orangetheory Fitness",
+      "https://www.orangetheory.com"
+    ],
+    [
+      "MyFitnessPal",
+      "https://www.myfitnesspal.com"
+    ],
+    [
+      "Strava",
+      "https://www.strava.com"
+    ],
+    [
+      "Calm",
+      "https://www.calm.com"
+    ],
+    [
+      "Headspace",
+      "https://www.headspace.com"
+    ],
+    [
+      "Apple Fitness+",
+      "https://www.apple.com/apple-fitness-plus"
+    ]
+  ],
+  "Beauty & Salon Booking": [
+    [
+      "Booksy",
+      "https://booksy.com"
+    ],
+    [
+      "Vagaro",
+      "https://www.vagaro.com"
+    ],
+    [
+      "Fresha",
+      "https://www.fresha.com"
+    ],
+    [
+      "StyleSeat",
+      "https://www.styleseat.com"
+    ],
+    [
+      "GlossGenius",
+      "https://glossgenius.com"
+    ],
+    [
+      "Sephora",
+      "https://www.sephora.com"
+    ],
+    [
+      "Ulta Beauty",
+      "https://www.ulta.com"
+    ],
+    [
+      "Mindbody",
+      "https://www.mindbodyonline.com"
+    ],
+    [
+      "Drybar",
+      "https://www.drybarshops.com"
+    ],
+    [
+      "European Wax Center",
+      "https://waxcenter.com"
+    ]
+  ],
+  "Online Education & Courses": [
+    [
+      "Coursera",
+      "https://www.coursera.org"
+    ],
+    [
+      "Udemy",
+      "https://www.udemy.com"
+    ],
+    [
+      "edX",
+      "https://www.edx.org"
+    ],
+    [
+      "Khan Academy",
+      "https://www.khanacademy.org"
+    ],
+    [
+      "LinkedIn Learning",
+      "https://www.linkedin.com/learning"
+    ],
+    [
+      "MasterClass",
+      "https://www.masterclass.com"
+    ],
+    [
+      "Skillshare",
+      "https://www.skillshare.com"
+    ],
+    [
+      "Pluralsight",
+      "https://www.pluralsight.com"
+    ],
+    [
+      "Codecademy",
+      "https://www.codecademy.com"
+    ],
+    [
+      "Udacity",
+      "https://www.udacity.com"
+    ]
+  ],
+  "Language Learning": [
+    [
+      "Duolingo",
+      "https://www.duolingo.com"
+    ],
+    [
+      "Babbel",
+      "https://www.babbel.com"
+    ],
+    [
+      "Rosetta Stone",
+      "https://www.rosettastone.com"
+    ],
+    [
+      "iTalki",
+      "https://www.italki.com"
+    ],
+    [
+      "Preply",
+      "https://preply.com"
+    ],
+    [
+      "Busuu",
+      "https://www.busuu.com"
+    ],
+    [
+      "Pimsleur",
+      "https://www.pimsleur.com"
+    ],
+    [
+      "Memrise",
+      "https://www.memrise.com"
+    ],
+    [
+      "Cambly",
+      "https://www.cambly.com"
+    ],
+    [
+      "Lingoda",
+      "https://www.lingoda.com"
+    ]
+  ],
+  "Legal & Business Formation": [
+    [
+      "LegalZoom",
+      "https://www.legalzoom.com"
+    ],
+    [
+      "Rocket Lawyer",
+      "https://www.rocketlawyer.com"
+    ],
+    [
+      "ZenBusiness",
+      "https://www.zenbusiness.com"
+    ],
+    [
+      "Northwest Registered Agent",
+      "https://www.northwestregisteredagent.com"
+    ],
+    [
+      "Bizee (Incfile)",
+      "https://bizee.com"
+    ],
+    [
+      "Avvo",
+      "https://www.avvo.com"
+    ],
+    [
+      "Nolo",
+      "https://www.nolo.com"
+    ],
+    [
+      "DocuSign",
+      "https://www.docusign.com"
+    ],
+    [
+      "Stripe Atlas",
+      "https://stripe.com/atlas"
+    ],
+    [
+      "LegalShield",
+      "https://www.legalshield.com"
+    ]
+  ],
+  "Freelance & Talent Marketplaces": [
+    [
+      "Upwork",
+      "https://www.upwork.com"
+    ],
+    [
+      "Fiverr",
+      "https://www.fiverr.com"
+    ],
+    [
+      "Toptal",
+      "https://www.toptal.com"
+    ],
+    [
+      "Freelancer.com",
+      "https://www.freelancer.com"
+    ],
+    [
+      "FlexJobs",
+      "https://www.flexjobs.com"
+    ],
+    [
+      "Contra",
+      "https://contra.com"
+    ],
+    [
+      "99designs",
+      "https://99designs.com"
+    ],
+    [
+      "Guru",
+      "https://www.guru.com"
+    ],
+    [
+      "PeoplePerHour",
+      "https://www.peopleperhour.com"
+    ],
+    [
+      "Dribbble Hiring",
+      "https://dribbble.com/hiring"
+    ]
+  ],
+  "Digital Marketing & SEO": [
+    [
+      "HubSpot",
+      "https://www.hubspot.com"
+    ],
+    [
+      "Semrush",
+      "https://www.semrush.com"
+    ],
+    [
+      "Ahrefs",
+      "https://ahrefs.com"
+    ],
+    [
+      "Mailchimp",
+      "https://mailchimp.com"
+    ],
+    [
+      "Google Ads",
+      "https://ads.google.com"
+    ],
+    [
+      "Meta Business Suite",
+      "https://business.facebook.com"
+    ],
+    [
+      "Klaviyo",
+      "https://www.klaviyo.com"
+    ],
+    [
+      "Hootsuite",
+      "https://www.hootsuite.com"
+    ],
+    [
+      "Moz",
+      "https://moz.com"
+    ],
+    [
+      "Sprout Social",
+      "https://sproutsocial.com"
+    ]
+  ],
+  "Personal Finance & Banking": [
+    [
+      "Chase",
+      "https://www.chase.com"
+    ],
+    [
+      "Bank of America",
+      "https://www.bankofamerica.com"
+    ],
+    [
+      "SoFi",
+      "https://www.sofi.com"
+    ],
+    [
+      "Chime",
+      "https://www.chime.com"
+    ],
+    [
+      "Fidelity",
+      "https://www.fidelity.com"
+    ],
+    [
+      "Charles Schwab",
+      "https://www.schwab.com"
+    ],
+    [
+      "Vanguard",
+      "https://investor.vanguard.com"
+    ],
+    [
+      "Robinhood",
+      "https://robinhood.com"
+    ],
+    [
+      "NerdWallet",
+      "https://www.nerdwallet.com"
+    ],
+    [
+      "Credit Karma",
+      "https://www.creditkarma.com"
+    ]
+  ],
+  "Insurance": [
+    [
+      "GEICO",
+      "https://www.geico.com"
+    ],
+    [
+      "Progressive",
+      "https://www.progressive.com"
+    ],
+    [
+      "State Farm",
+      "https://www.statefarm.com"
+    ],
+    [
+      "Allstate",
+      "https://www.allstate.com"
+    ],
+    [
+      "Liberty Mutual",
+      "https://www.libertymutual.com"
+    ],
+    [
+      "USAA",
+      "https://www.usaa.com"
+    ],
+    [
+      "Lemonade",
+      "https://www.lemonade.com"
+    ],
+    [
+      "Policygenius",
+      "https://www.policygenius.com"
+    ],
+    [
+      "Nationwide",
+      "https://www.nationwide.com"
+    ],
+    [
+      "Travelers",
+      "https://www.travelers.com"
+    ]
+  ],
+  "Real Estate & Rentals": [
+    [
+      "Zillow",
+      "https://www.zillow.com"
+    ],
+    [
+      "Realtor.com",
+      "https://www.realtor.com"
+    ],
+    [
+      "Redfin",
+      "https://www.redfin.com"
+    ],
+    [
+      "Apartments.com",
+      "https://www.apartments.com"
+    ],
+    [
+      "Trulia",
+      "https://www.trulia.com"
+    ],
+    [
+      "Zumper",
+      "https://www.zumper.com"
+    ],
+    [
+      "Rent.com",
+      "https://www.rent.com"
+    ],
+    [
+      "LoopNet",
+      "https://www.loopnet.com"
+    ],
+    [
+      "Opendoor",
+      "https://www.opendoor.com"
+    ],
+    [
+      "Compass",
+      "https://www.compass.com"
+    ]
+  ],
+  "Tax Filing & Accounting": [
+    [
+      "TurboTax",
+      "https://turbotax.intuit.com"
+    ],
+    [
+      "H&R Block",
+      "https://www.hrblock.com"
+    ],
+    [
+      "QuickBooks",
+      "https://quickbooks.intuit.com"
+    ],
+    [
+      "TaxAct",
+      "https://www.taxact.com"
+    ],
+    [
+      "TaxSlayer",
+      "https://www.taxslayer.com"
+    ],
+    [
+      "FreeTaxUSA",
+      "https://www.freetaxusa.com"
+    ],
+    [
+      "Cash App Taxes",
+      "https://cash.app/taxes"
+    ],
+    [
+      "FreshBooks",
+      "https://www.freshbooks.com"
+    ],
+    [
+      "Xero",
+      "https://www.xero.com"
+    ],
+    [
+      "Wave",
+      "https://www.waveapps.com"
+    ]
+  ],
+  "Rideshare & Car Sharing": [
+    [
+      "Uber",
+      "https://www.uber.com"
+    ],
+    [
+      "Lyft",
+      "https://www.lyft.com"
+    ],
+    [
+      "Turo",
+      "https://turo.com"
+    ],
+    [
+      "Zipcar",
+      "https://www.zipcar.com"
+    ],
+    [
+      "Waymo",
+      "https://waymo.com"
+    ],
+    [
+      "Getaround",
+      "https://www.getaround.com"
+    ],
+    [
+      "Curb",
+      "https://www.gocurb.com"
+    ],
+    [
+      "Hertz",
+      "https://www.hertz.com"
+    ],
+    [
+      "Enterprise Rent-A-Car",
+      "https://www.enterprise.com"
+    ],
+    [
+      "Avis",
+      "https://www.avis.com"
+    ]
+  ],
+  "Shipping, Courier & Logistics": [
+    [
+      "USPS",
+      "https://www.usps.com"
+    ],
+    [
+      "UPS",
+      "https://www.ups.com"
+    ],
+    [
+      "FedEx",
+      "https://www.fedex.com"
+    ],
+    [
+      "DHL Express",
+      "https://www.dhl.com/us-en/home.html"
+    ],
+    [
+      "ShipStation",
+      "https://www.shipstation.com"
+    ],
+    [
+      "Pirate Ship",
+      "https://www.pirateship.com"
+    ],
+    [
+      "EasyPost",
+      "https://www.easypost.com"
+    ],
+    [
+      "Flexport",
+      "https://www.flexport.com"
+    ],
+    [
+      "Pitney Bowes",
+      "https://www.pitneybowes.com"
+    ],
+    [
+      "Roadie",
+      "https://www.roadie.com"
+    ]
+  ],
+  "Travel, Flights & Tours": [
+    [
+      "Google Flights",
+      "https://www.google.com/travel/flights"
+    ],
+    [
+      "Kayak",
+      "https://www.kayak.com"
+    ],
+    [
+      "Skyscanner",
+      "https://www.skyscanner.com"
+    ],
+    [
+      "TripAdvisor",
+      "https://www.tripadvisor.com"
+    ],
+    [
+      "Viator",
+      "https://www.viator.com"
+    ],
+    [
+      "GetYourGuide",
+      "https://www.getyourguide.com"
+    ],
+    [
+      "Hopper",
+      "https://hopper.com"
+    ],
+    [
+      "Southwest Airlines",
+      "https://www.southwest.com"
+    ],
+    [
+      "Delta Air Lines",
+      "https://www.delta.com"
+    ],
+    [
+      "United Airlines",
+      "https://www.united.com"
+    ]
+  ],
+  "Tickets & Live Events": [
+    [
+      "Ticketmaster",
+      "https://www.ticketmaster.com"
+    ],
+    [
+      "StubHub",
+      "https://www.stubhub.com"
+    ],
+    [
+      "SeatGeek",
+      "https://seatgeek.com"
+    ],
+    [
+      "Vivid Seats",
+      "https://www.vividseats.com"
+    ],
+    [
+      "Eventbrite",
+      "https://www.eventbrite.com"
+    ],
+    [
+      "Live Nation",
+      "https://www.livenation.com"
+    ],
+    [
+      "AXS",
+      "https://www.axs.com"
+    ],
+    [
+      "Gametime",
+      "https://gametime.co"
+    ],
+    [
+      "Fandango",
+      "https://www.fandango.com"
+    ],
+    [
+      "AMC Theatres",
+      "https://www.amctheatres.com"
+    ]
+  ],
+  "E-Commerce & Marketplaces": [
+    [
+      "Amazon",
+      "https://www.amazon.com"
+    ],
+    [
+      "Walmart",
+      "https://www.walmart.com"
+    ],
+    [
+      "Target",
+      "https://www.target.com"
+    ],
+    [
+      "eBay",
+      "https://www.ebay.com"
+    ],
+    [
+      "Etsy",
+      "https://www.etsy.com"
+    ],
+    [
+      "Shopify",
+      "https://www.shopify.com"
+    ],
+    [
+      "Best Buy",
+      "https://www.bestbuy.com"
+    ],
+    [
+      "Costco",
+      "https://www.costco.com"
+    ],
+    [
+      "Wayfair",
+      "https://www.wayfair.com"
+    ],
+    [
+      "Temu",
+      "https://www.temu.com"
+    ]
+  ],
+  "Equipment, Furniture & Car Rental": [
+    [
+      "United Rentals",
+      "https://www.unitedrentals.com"
+    ],
+    [
+      "Sunbelt Rentals",
+      "https://www.sunbeltrentals.com"
+    ],
+    [
+      "Home Depot Tool Rental",
+      "https://www.homedepot.com/c/tool_and_truck_rental"
+    ],
+    [
+      "CORT Furniture Rental",
+      "https://www.cort.com"
+    ],
+    [
+      "Fernish",
+      "https://www.fernish.com"
+    ],
+    [
+      "Rent the Runway",
+      "https://www.renttherunway.com"
+    ],
+    [
+      "Nuuly",
+      "https://www.nuuly.com"
+    ],
+    [
+      "National Car Rental",
+      "https://www.nationalcar.com"
+    ],
+    [
+      "Sixt",
+      "https://www.sixt.com"
+    ],
+    [
+      "Alamo Rent A Car",
+      "https://www.alamo.com"
+    ]
+  ],
+  "Government & Utilities": [
+    [
+      "USA.gov",
+      "https://www.usa.gov"
+    ],
+    [
+      "IRS",
+      "https://www.irs.gov"
+    ],
+    [
+      "Social Security Administration (SSA)",
+      "https://www.ssa.gov"
+    ],
+    [
+      "DMV.org",
+      "https://www.dmv.org"
+    ],
+    [
+      "Medicare.gov",
+      "https://www.medicare.gov"
+    ],
+    [
+      "AT&T",
+      "https://www.att.com"
+    ],
+    [
+      "Verizon",
+      "https://www.verizon.com"
+    ],
+    [
+      "T-Mobile",
+      "https://www.t-mobile.com"
+    ],
+    [
+      "Xfinity (Comcast)",
+      "https://www.xfinity.com"
+    ],
+    [
+      "Spectrum",
+      "https://www.spectrum.com"
+    ]
+  ],
+  "AI Tools & Assistants": [
+    [
+      "ChatGPT (OpenAI)",
+      "https://chatgpt.com"
+    ],
+    [
+      "Claude (Anthropic)",
+      "https://claude.ai"
+    ],
+    [
+      "Google Gemini",
+      "https://gemini.google.com"
+    ],
+    [
+      "Perplexity AI",
+      "https://www.perplexity.ai"
+    ],
+    [
+      "Midjourney",
+      "https://www.midjourney.com"
+    ],
+    [
+      "Runway",
+      "https://runwayml.com"
+    ],
+    [
+      "ElevenLabs",
+      "https://elevenlabs.io"
+    ],
+    [
+      "Cursor",
+      "https://www.cursor.com"
+    ],
+    [
+      "GitHub Copilot",
+      "https://github.com/features/copilot"
+    ],
+    [
+      "Hugging Face",
+      "https://huggingface.co"
+    ]
+  ],
+  "Cloud, SaaS & Web/App Dev": [
+    [
+      "Amazon Web Services (AWS)",
+      "https://aws.amazon.com"
+    ],
+    [
+      "Microsoft Azure",
+      "https://azure.microsoft.com"
+    ],
+    [
+      "Google Cloud",
+      "https://cloud.google.com"
+    ],
+    [
+      "Cloudflare",
+      "https://www.cloudflare.com"
+    ],
+    [
+      "Vercel",
+      "https://vercel.com"
+    ],
+    [
+      "GitHub",
+      "https://github.com"
+    ],
+    [
+      "Supabase",
+      "https://supabase.com"
+    ],
+    [
+      "Stripe",
+      "https://stripe.com"
+    ],
+    [
+      "Notion",
+      "https://www.notion.so"
+    ],
+    [
+      "Figma",
+      "https://www.figma.com"
+    ]
+  ],
+  "Cybersecurity, VPN & Video Streaming/OTT": [
+    [
+      "NordVPN",
+      "https://nordvpn.com"
+    ],
+    [
+      "ExpressVPN",
+      "https://www.expressvpn.com"
+    ],
+    [
+      "1Password",
+      "https://1password.com"
+    ],
+    [
+      "CrowdStrike",
+      "https://www.crowdstrike.com"
+    ],
+    [
+      "Okta",
+      "https://www.okta.com"
+    ],
+    [
+      "Netflix",
+      "https://www.netflix.com"
+    ],
+    [
+      "YouTube",
+      "https://www.youtube.com"
+    ],
+    [
+      "Disney+",
+      "https://www.disneyplus.com"
+    ],
+    [
+      "Hulu",
+      "https://www.hulu.com"
+    ],
+    [
+      "Max",
+      "https://www.max.com"
+    ]
+  ]
+};
   const grid = document.getElementById("services-grid");
   const params = new URLSearchParams(location.search);
   const selected = params.get("cat");
@@ -169,7 +1297,7 @@
     wrap.innerHTML = `
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;max-width:760px;">
         <a href="index.html" style="border:1px solid #0b4fb3;border-radius:999px;padding:4px 12px;font-size:13px;color:#0b4fb3;text-decoration:none;">&larr; QEN.US Home</a>
-        <a href="services-top10.html" style="font-size:13px;font-weight:bold;color:#0b4fb3;text-decoration:none;">All Services</a>
+        <a href="services-top10.html" style="font-size:13px;font-weight:bold;color:#0b4fb3;text-decoration:none;">All 30 Services</a>
       </div>
       <div style="max-width:760px;text-align:right;margin-bottom:10px;">
         <button type="button" onclick="window.print()" style="background:#167a3c;color:#fff;border:0;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:bold;cursor:pointer;">Print (half page)</button>
