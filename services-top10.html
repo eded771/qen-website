@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QEN.US — All 11 US Service Industries Top 10</title>
+<link rel="stylesheet" href="board.css">
+<style>
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; max-width: 1020px; margin: 14px 0 24px; }
+  .service-cat { border: 1px solid #ddd; border-radius: 6px; background: #fafafa; padding: 8px 10px; }
+  .service-btn { width: 100%; text-align: left; background: none; border: 0; font-size: 14px; font-weight: bold; color: #00c; cursor: pointer; padding: 2px 0; display: flex; justify-content: space-between; text-decoration: none; }
+  .service-btn:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="crumb"><a class="logo" href="index.html">QEN.US</a> &gt; All 11 Services Top 10</div>
+  </div>
+  <h1>All 11 US Service Industries — Click Any Category for Top 10</h1>
+  <p class="note">Click any service industry below to view its Top 10 official US platforms.</p>
+  <div class="services-grid" id="services-grid"></div>
+</div>
+<footer>&copy; 2026 QEN.US &middot; <a href="info.html">help</a></footer>
+<script>
+(function () {
+  const DATA = {
+    "Home & Living": [
+      ["TaskRabbit", "https://www.taskrabbit.com"],
+      ["Angi", "https://www.angi.com"],
+      ["Thumbtack", "https://www.thumbtack.com"],
+      ["Rover", "https://www.rover.com"],
+      ["Care.com", "https://www.care.com"],
+      ["Nextdoor", "https://nextdoor.com"],
+      ["Ring", "https://ring.com"],
+      ["iRobot", "https://www.irobot.com"],
+      ["Chewy", "https://www.chewy.com"],
+      ["Wayfair", "https://www.wayfair.com"]
+    ],
+    "Food & Lodging": [
+      ["DoorDash", "https://www.doordash.com"],
+      ["Uber Eats", "https://www.ubereats.com"],
+      ["Grubhub", "https://www.grubhub.com"],
+      ["Instacart", "https://www.instacart.com"],
+      ["OpenTable", "https://www.opentable.com"],
+      ["Airbnb", "https://www.airbnb.com"],
+      ["Booking.com", "https://www.booking.com"],
+      ["Expedia", "https://www.expedia.com"],
+      ["Yelp", "https://www.yelp.com"],
+      ["Marriott Bonvoy", "https://www.marriott.com"]
+    ],
+    "Medical, Health & Beauty": [
+      ["Zocdoc", "https://www.zocdoc.com"],
+      ["Teladoc Health", "https://www.teladochealth.com"],
+      ["MyChart (Epic)", "https://www.mychart.org"],
+      ["GoodRx", "https://www.goodrx.com"],
+      ["CVS Health", "https://www.cvs.com"],
+      ["Walgreens", "https://www.walgreens.com"],
+      ["Peloton", "https://www.onepeloton.com"],
+      ["Calm", "https://www.calm.com"],
+      ["Sephora", "https://www.sephora.com"],
+      ["Ulta Beauty", "https://www.ulta.com"]
+    ],
+    "Education & Learning": [
+      ["Coursera", "https://www.coursera.org"],
+      ["Khan Academy", "https://www.khanacademy.org"],
+      ["Duolingo", "https://www.duolingo.com"],
+      ["Udemy", "https://www.udemy.com"],
+      ["edX", "https://www.edx.org"],
+      ["LinkedIn Learning", "https://www.linkedin.com/learning"],
+      ["Quizlet", "https://quizlet.com"],
+      ["MasterClass", "https://www.masterclass.com"],
+      ["Skillshare", "https://www.skillshare.com"],
+      ["Codecademy", "https://www.codecademy.com"]
+    ],
+    "Professional & B2B": [
+      ["LinkedIn", "https://www.linkedin.com"],
+      ["Slack", "https://slack.com"],
+      ["Zoom", "https://zoom.us"],
+      ["Salesforce", "https://www.salesforce.com"],
+      ["HubSpot", "https://www.hubspot.com"],
+      ["Notion", "https://www.notion.so"],
+      ["Asana", "https://asana.com"],
+      ["Upwork", "https://www.upwork.com"],
+      ["Fiverr", "https://www.fiverr.com"],
+      ["DocuSign", "https://www.docusign.com"]
+    ],
+    "IT, Digital & Media": [
+      ["Google", "https://www.google.com"],
+      ["YouTube", "https://www.youtube.com"],
+      ["Netflix", "https://www.netflix.com"],
+      ["Spotify", "https://open.spotify.com"],
+      ["Apple", "https://www.apple.com"],
+      ["Microsoft 365", "https://www.microsoft.com"],
+      ["Amazon Web Services (AWS)", "https://aws.amazon.com"],
+      ["GitHub", "https://github.com"],
+      ["ChatGPT (OpenAI)", "https://chatgpt.com"],
+      ["Adobe Creative Cloud", "https://www.adobe.com"]
+    ],
+    "Finance & Real Estate": [
+      ["Chase", "https://www.chase.com"],
+      ["Bank of America", "https://www.bankofamerica.com"],
+      ["PayPal", "https://www.paypal.com"],
+      ["Venmo", "https://venmo.com"],
+      ["Robinhood", "https://robinhood.com"],
+      ["Fidelity", "https://www.fidelity.com"],
+      ["TurboTax (Intuit)", "https://turbotax.intuit.com"],
+      ["Zillow", "https://www.zillow.com"],
+      ["Redfin", "https://www.redfin.com"],
+      ["Realtor.com", "https://www.realtor.com"]
+    ],
+    "Transport & Logistics": [
+      ["Uber", "https://www.uber.com"],
+      ["Lyft", "https://www.lyft.com"],
+      ["Google Maps", "https://maps.google.com"],
+      ["Waze", "https://www.waze.com"],
+      ["UPS", "https://www.ups.com"],
+      ["FedEx", "https://www.fedex.com"],
+      ["USPS", "https://www.usps.com"],
+      ["Turo", "https://turo.com"],
+      ["Enterprise Rent-A-Car", "https://www.enterprise.com"],
+      ["Delta Air Lines", "https://www.delta.com"]
+    ],
+    "Culture, Leisure & Events": [
+      ["Ticketmaster", "https://www.ticketmaster.com"],
+      ["Eventbrite", "https://www.eventbrite.com"],
+      ["StubHub", "https://www.stubhub.com"],
+      ["Meetup", "https://www.meetup.com"],
+      ["Fandango", "https://www.fandango.com"],
+      ["AMC Theatres", "https://www.amctheatres.com"],
+      ["Steam", "https://store.steampowered.com"],
+      ["Twitch", "https://www.twitch.tv"],
+      ["Tripadvisor", "https://www.tripadvisor.com"],
+      ["AllTrails", "https://www.alltrails.com"]
+    ],
+    "Retail & Rental": [
+      ["Amazon", "https://www.amazon.com"],
+      ["Walmart", "https://www.walmart.com"],
+      ["Target", "https://www.target.com"],
+      ["Costco", "https://www.costco.com"],
+      ["The Home Depot", "https://www.homedepot.com"],
+      ["Best Buy", "https://www.bestbuy.com"],
+      ["eBay", "https://www.ebay.com"],
+      ["Etsy", "https://www.etsy.com"],
+      ["Rent the Runway", "https://www.renttherunway.com"],
+      ["U-Haul", "https://www.uhaul.com"]
+    ],
+    "Public, Social & Utilities": [
+      ["USA.gov", "https://www.usa.gov"],
+      ["IRS (Internal Revenue Service)", "https://www.irs.gov"],
+      ["Social Security Administration (SSA)", "https://www.ssa.gov"],
+      ["Medicare.gov", "https://www.medicare.gov"],
+      ["HealthCare.gov", "https://www.healthcare.gov"],
+      ["FEMA", "https://www.fema.gov"],
+      ["EPA (Environmental Protection Agency)", "https://www.epa.gov"],
+      ["National Weather Service (NOAA)", "https://www.weather.gov"],
+      ["DMV.org", "https://www.dmv.org"],
+      ["GoFundMe", "https://www.gofundme.com"]
+    ]
+  };
+  const grid = document.getElementById("services-grid");
+  const params = new URLSearchParams(location.search);
+  const selected = params.get("cat");
+  if (selected && DATA[selected]) {
+    document.title = "THE QEN 10 · " + selected + " — QEN.US";
+    const wrap = document.querySelector(".wrap");
+    const items = DATA[selected];
+    const medals = ["🥇", "🥈", "🥉"];
+    wrap.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;max-width:760px;">
+        <a href="index.html" style="border:1px solid #0b4fb3;border-radius:999px;padding:4px 12px;font-size:13px;color:#0b4fb3;text-decoration:none;">&larr; QEN.US Home</a>
+        <a href="services-top10.html" style="font-size:13px;font-weight:bold;color:#0b4fb3;text-decoration:none;">All Services</a>
+      </div>
+      <div style="max-width:760px;text-align:right;margin-bottom:10px;">
+        <button type="button" onclick="window.print()" style="background:#167a3c;color:#fff;border:0;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:bold;cursor:pointer;">Print (half page)</button>
+      </div>
+      <div style="max-width:760px;border:1px solid #ddd;border-radius:10px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.06);overflow:hidden;">
+        <div style="padding:18px 20px;border-bottom:2px solid #111;">
+          <div style="font-size:11px;font-weight:bold;letter-spacing:1px;color:#444;">THE QEN 10 &middot; TOP 10</div>
+          <h1 style="margin:4px 0;font-size:22px;">${selected} &middot; Top 10</h1>
+          <div style="font-size:12px;color:#666;">Only the best 10 &middot; printable on one page &middot; qen.us</div>
+        </div>
+        <div id="ten-rows"></div>
+      </div>
+    `;
+    const rows = document.getElementById("ten-rows");
+    items.forEach(([name, url], i) => {
+      const row = document.createElement("div");
+      row.style.cssText = "display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #eee;";
+      row.innerHTML = `
+        <div style="display:flex;align-items:center;gap:14px;">
+          <span style="font-size:20px;font-weight:bold;width:28px;text-align:center;">${i + 1}</span>
+          <span style="font-size:18px;width:24px;text-align:center;">${medals[i] || ""}</span>
+          <div>
+            <div style="font-size:15px;font-weight:bold;color:#111;">${name}</div>
+            <div style="font-size:12px;color:#666;">Official ${selected} platform</div>
+          </div>
+        </div>
+        <a href="${url}" target="_blank" rel="sponsored noopener noreferrer" style="background:#000;color:#fff;border-radius:999px;padding:6px 14px;font-size:12px;font-weight:bold;text-decoration:none;white-space:nowrap;">Open &#8599;</a>
+      `;
+      rows.appendChild(row);
+    });
+  } else {
+    Object.keys(DATA).forEach(cat => {
+      const box = document.createElement("section");
+      box.className = "service-cat";
+      const a = document.createElement("a");
+      a.className = "service-btn";
+      a.href = "services-top10.html?cat=" + encodeURIComponent(cat);
+      a.textContent = cat;
+      box.appendChild(a);
+      grid.appendChild(box);
+    });
+  }
+})();
+</script>
+<script type="text/javascript" src="https://s.skimresources.com/js/314942X1803788.skimlinks.js"></script>
+</body>
+</html>
