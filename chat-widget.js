@@ -1,4 +1,13 @@
 (function () {
+  var THEME_KEY = "qen_theme";
+  var savedTheme = null;
+  try {
+    savedTheme = localStorage.getItem(THEME_KEY);
+  } catch (e) {}
+  if (savedTheme === "dark") {
+    document.documentElement.classList.add("dark");
+  }
+
   if (document.getElementById("qen-chat-btn")) return;
 
   var style = document.createElement("style");
@@ -66,7 +75,44 @@
     '  background: #1a56db; color: #fff; border: none; border-radius: 8px;' +
     '  padding: 7px 12px; font-size: 13px; font-weight: 600; cursor: pointer;' +
     '}' +
-    '#qen-chat-send:hover { background: #1e40af; }';
+    '#qen-chat-send:hover { background: #1e40af; }' +
+    '#qen-theme-toggle {' +
+    '  background: #f1f5f9; color: #0f172a; border: 1px solid #cbd5e1; border-radius: 9999px;' +
+    '  padding: 4px 10px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;' +
+    '  font-size: 12px; font-weight: 600; cursor: pointer; line-height: 1.3;' +
+    '  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;' +
+    '}' +
+    '#qen-theme-toggle.qen-theme-fixed {' +
+    '  position: fixed; top: 14px; right: 16px; z-index: 9998;' +
+    '  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);' +
+    '}' +
+    '#qen-theme-toggle:hover { opacity: 0.9; }' +
+    'html.dark #qen-theme-toggle {' +
+    '  background: #1e293b; color: #f1f5f9; border-color: #334155;' +
+    '}' +
+    'html.dark, html.dark body {' +
+    '  background-color: #0f172a !important; color: #f1f5f9 !important;' +
+    '}' +
+    'html.dark a { color: #60a5fa !important; }' +
+    'html.dark .card, html.dark .box, html.dark .panel, html.dark .modal,' +
+    'html.dark .dropdown, html.dark .cat, html.dark .section, html.dark .hero,' +
+    'html.dark .item, html.dark .list-item, html.dark .qen-card, html.dark .qen-box,' +
+    'html.dark [class*="card"], html.dark [class*="box"],' +
+    'html.dark header, html.dark nav, html.dark footer, html.dark aside,' +
+    'html.dark #qen-chat-box, html.dark .qen-msg-bot, html.dark .qen-chat-footer {' +
+    '  background-color: #1e293b !important; color: #f1f5f9 !important; border-color: #334155 !important;' +
+    '}' +
+    'html.dark .qen-chat-body { background-color: #0f172a !important; color: #f1f5f9 !important; }' +
+    'html.dark .qen-quick-btn {' +
+    '  background-color: #0f172a !important; color: #60a5fa !important; border-color: #334155 !important;' +
+    '}' +
+    'html.dark input, html.dark select, html.dark textarea {' +
+    '  background-color: #0f172a !important; color: #f1f5f9 !important; border-color: #334155 !important;' +
+    '}' +
+    'html.dark table, html.dark th, html.dark td, html.dark hr {' +
+    '  border-color: #334155 !important;' +
+    '}' +
+    'html.dark .acct, html.dark .acct .sep { color: #cbd5e1 !important; }';
   document.head.appendChild(style);
 
   var btn = document.createElement("button");
@@ -104,6 +150,37 @@
 
   document.body.appendChild(btn);
   document.body.appendChild(box);
+
+  var themeBtn = document.createElement("button");
+  themeBtn.id = "qen-theme-toggle";
+  themeBtn.type = "button";
+  themeBtn.setAttribute("aria-label", "Toggle Night or Day mode");
+
+  function syncThemeLabel() {
+    var isDark = document.documentElement.classList.contains("dark");
+    themeBtn.textContent = isDark ? "☀️ Day" : "🌙 Night";
+  }
+  syncThemeLabel();
+
+  themeBtn.addEventListener("click", function () {
+    var isDark = document.documentElement.classList.toggle("dark");
+    try {
+      localStorage.setItem(THEME_KEY, isDark ? "dark" : "light");
+    } catch (e) {}
+    syncThemeLabel();
+  });
+
+  var acctBar = document.querySelector(".acct");
+  if (acctBar) {
+    var sep = document.createElement("span");
+    sep.className = "sep";
+    sep.textContent = "|";
+    acctBar.appendChild(sep);
+    acctBar.appendChild(themeBtn);
+  } else {
+    themeBtn.className = "qen-theme-fixed";
+    document.body.appendChild(themeBtn);
+  }
 
   var closeBtn = document.getElementById("qen-chat-close");
   var form = document.getElementById("qen-chat-form");
