@@ -69,18 +69,18 @@
     "writing / editing": [["Mediabistro","https://www.mediabistro.com/jobs/openings/?q="],["ProBlogger","https://problogger.com/jobs/?q="],["JournalismJobs","https://www.journalismjobs.com/job-listings?q="]]
   };
   const grid = document.getElementById("jobs-grid");
-  Object.keys(NICHE).forEach(cat => {
-    const box = document.createElement("section");
-    box.className = "job-cat";
-    const btn = document.createElement("button");
-    btn.type = "button";
-    btn.className = "job-btn";
-    btn.innerHTML = "<span>" + cat + "</span><span>+</span>";
+  const params = new URLSearchParams(location.search);
+  const selected = params.get("cat");
+  if (selected && NICHE[selected]) {
+    document.title = "QEN.US — " + selected + " Top 10";
+    document.querySelector(".crumb").innerHTML = '<a class="logo" href="index.html">QEN.US</a> &gt; <a href="jobs-top10.html">All 31 Jobs</a> &gt; ' + selected;
+    document.querySelector("h1").textContent = selected + " — Top 10";
+    document.querySelector(".note").textContent = "Top 10 US job boards for " + selected + ".";
+    grid.style.display = "block";
     const ol = document.createElement("ol");
-    ol.className = "job-top10";
-    const q = encodeURIComponent(cat);
-    const items = NICHE[cat].concat(BASE).slice(0, 10);
-    items.forEach(([name, url]) => {
+    ol.style.cssText = "font-size:15px;line-height:1.9;padding-left:22px;";
+    const q = encodeURIComponent(selected);
+    NICHE[selected].concat(BASE).slice(0, 10).forEach(([name, url]) => {
       const li = document.createElement("li");
       const a = document.createElement("a");
       a.href = url + q;
@@ -90,13 +90,19 @@
       li.appendChild(a);
       ol.appendChild(li);
     });
-    btn.onclick = () => {
-      const open = box.classList.toggle("open");
-      btn.lastElementChild.textContent = open ? "−" : "+";
-    };
-    box.append(btn, ol);
-    grid.appendChild(box);
-  });
+    grid.appendChild(ol);
+  } else {
+    Object.keys(NICHE).forEach(cat => {
+      const box = document.createElement("section");
+      box.className = "job-cat";
+      const a = document.createElement("a");
+      a.className = "job-btn";
+      a.href = "jobs-top10.html?cat=" + encodeURIComponent(cat);
+      a.textContent = cat;
+      box.appendChild(a);
+      grid.appendChild(box);
+    });
+  }
 })();
 </script>
 <script type="text/javascript" src="https://s.skimresources.com/js/314942X1803788.skimlinks.js"></script>
