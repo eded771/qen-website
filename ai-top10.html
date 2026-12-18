@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Top 10 — qen.us</title>
+  <link rel="stylesheet" href="./top10-list.css" />
+  <style>
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 20px 0;
+    }
+    .hub-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 18px;
+      border: 1px solid #d4d4d8;
+      border-radius: 10px;
+      background: #ffffff;
+      color: #18181b;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 16px;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .hub-btn:hover {
+      border-color: #18181b;
+      background: #f4f4f5;
+    }
+    .hub-btn span {
+      font-size: 13px;
+      font-weight: 500;
+      color: #71717a;
+    }
+    .topbar {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+  </style>
+<script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjE4MzI5.js?t=618329'; document.head.appendChild(script); })(); </script>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <a class="back-link" href="index.html">← QEN.US Home</a>
+      <a class="back-link" id="all-ai-link" href="ai-top10.html" style="display:none;">All AI Top 10</a>
+    </div>
+    <h1 id="page-title">AI Top 10</h1>
+    <p class="subtitle" id="page-subtitle">THE QEN 10 · TOP 10 · 5 AI categories · qen.us</p>
+    <hr class="divider" />
+    <div id="content"></div>
+    <div class="bottom-nav">
+      <a class="back-link" href="index.html">← Back to QEN.US Home</a>
+    </div>
+  </div>
+  <script>
+    const AI_GROUPS = {
+      community: {
+        label: 'AI Community',
+        subtitle: 'THE QEN 10 · TOP 10 · AI Community · qen.us',
+        items: [
+          { rank: 1, name: 'Hugging Face', desc: 'Open-source AI models, datasets, and Spaces community.', url: 'https://huggingface.co' },
+          { rank: 2, name: 'Reddit r/LocalLLaMA', desc: 'Local LLM enthusiasts, benchmarks, and quantization guides.', url: 'https://www.reddit.com/r/LocalLLaMA/' },
+          { rank: 3, name: 'Reddit r/MachineLearning', desc: 'ML research papers, discussions, and industry news.', url: 'https://www.reddit.com/r/MachineLearning/' },
+          { rank: 4, name: 'Kaggle', desc: 'Data science competitions, notebooks, and public datasets.', url: 'https://www.kaggle.com' },
+          { rank: 5, name: 'GitHub', desc: 'Open-source AI repositories, frameworks, and collaboration.', url: 'https://github.com' },
+          { rank: 6, name: 'OpenAI Developer Community', desc: 'Official forum for OpenAI API builders and prompt engineers.', url: 'https://community.openai.com' },
+          { rank: 7, name: 'Latent Space', desc: 'AI engineering podcast, newsletter, and builder community.', url: 'https://www.latent.space' },
+          { rank: 8, name: 'Weights & Biases Community', desc: 'MLOps practitioners sharing experiments and model tracking.', url: 'https://wandb.ai/community' },
+          { rank: 9, name: 'EleutherAI', desc: 'Grassroots open-source AI research collective.', url: 'https://www.eleuther.ai' },
+          { rank: 10, name: 'Discord (AI & Midjourney Hubs)', desc: 'Real-time AI servers for Midjourney, Stable Diffusion, and devs.', url: 'https://discord.com' }
+        ]
+      },
+      tools: {
+        label: 'AI Tools',
+        subtitle: 'THE QEN 10 · TOP 10 · AI Tools · qen.us',
+        items: [
+          { rank: 1, name: 'ChatGPT', desc: 'Versatile AI assistant for writing, coding, and reasoning.', url: 'https://chatgpt.com' },
+          { rank: 2, name: 'Claude', desc: 'Anthropic AI assistant for deep analysis, writing, and code.', url: 'https://claude.ai' },
+          { rank: 3, name: 'Google Gemini', desc: 'Google multimodal AI integrated with Search and Workspace.', url: 'https://gemini.google.com' },
+          { rank: 4, name: 'Perplexity', desc: 'AI-powered answer engine with live web citations.', url: 'https://www.perplexity.ai' },
+          { rank: 5, name: 'Cursor', desc: 'AI-first code editor built for fast software development.', url: 'https://www.cursor.com' },
+          { rank: 6, name: 'Midjourney', desc: 'High-aesthetic AI image generation via web and Discord.', url: 'https://www.midjourney.com' },
+          { rank: 7, name: 'GitHub Copilot', desc: 'AI pair programmer for inline code completion and chat.', url: 'https://github.com/features/copilot' },
+          { rank: 8, name: 'ElevenLabs', desc: 'Realistic AI voice synthesis, cloning, and dubbing.', url: 'https://elevenlabs.io' },
+          { rank: 9, name: 'Notion AI', desc: 'AI writing, Q&A, and workspace automation inside Notion.', url: 'https://www.notion.com/product/ai' },
+          { rank: 10, name: 'Zapier AI', desc: 'No-code AI workflow automation across thousands of apps.', url: 'https://zapier.com/ai' }
+        ]
+      },
+      marketplace: {
+        label: 'AI Marketplace',
+        subtitle: 'THE QEN 10 · TOP 10 · AI Marketplace · qen.us',
+        items: [
+          { rank: 1, name: 'Hugging Face Hub', desc: 'Central marketplace for open-weight models and datasets.', url: 'https://huggingface.co/models' },
+          { rank: 2, name: 'OpenRouter', desc: 'Unified API marketplace to route across top LLM providers.', url: 'https://openrouter.ai' },
+          { rank: 3, name: 'Replicate', desc: 'Run and deploy open-source AI models via cloud API.', url: 'https://replicate.com' },
+          { rank: 4, name: 'Civitai', desc: 'Community hub for Stable Diffusion models and LoRAs.', url: 'https://civitai.com' },
+          { rank: 5, name: 'Poe', desc: 'Multi-model AI chat platform and creator bot marketplace.', url: 'https://poe.com' },
+          { rank: 6, name: 'PromptBase', desc: 'Marketplace for buying and selling tested AI prompts.', url: 'https://promptbase.com' },
+          { rank: 7, name: 'Fal.ai', desc: 'Fast generative media APIs for image, video, and audio.', url: 'https://fal.ai' },
+          { rank: 8, name: 'Together AI', desc: 'Cloud platform for running and fine-tuning open models.', url: 'https://www.together.ai' },
+          { rank: 9, name: 'AWS Marketplace (AI/ML)', desc: 'Enterprise AI/ML models and solutions on AWS.', url: 'https://aws.amazon.com/marketplace/solutions/machine-learning' },
+          { rank: 10, name: 'Google Cloud Marketplace (AI)', desc: 'Ready-to-deploy AI models and APIs on Google Cloud.', url: 'https://console.cloud.google.com/marketplace' }
+        ]
+      },
+      services: {
+        label: 'AI Services',
+        subtitle: 'THE QEN 10 · TOP 10 · AI Services · qen.us',
+        items: [
+          { rank: 1, name: 'OpenAI API', desc: 'Developer platform for GPT, reasoning, and multimodal APIs.', url: 'https://platform.openai.com' },
+          { rank: 2, name: 'Anthropic Claude API', desc: 'Enterprise-grade API for Claude models and tool use.', url: 'https://www.anthropic.com/api' },
+          { rank: 3, name: 'AWS Bedrock', desc: 'Managed service for foundation models on Amazon Web Services.', url: 'https://aws.amazon.com/bedrock/' },
+          { rank: 4, name: 'Google Vertex AI', desc: 'Unified AI platform for training, tuning, and deploying Gemini.', url: 'https://cloud.google.com/vertex-ai' },
+          { rank: 5, name: 'Microsoft Azure AI', desc: 'Cloud AI services, OpenAI hosting, and enterprise tooling.', url: 'https://azure.microsoft.com/en-us/solutions/ai' },
+          { rank: 6, name: 'Groq', desc: 'Ultra-low-latency LPU inference cloud for open LLMs.', url: 'https://groq.com' },
+          { rank: 7, name: 'Cohere', desc: 'Enterprise LLMs, embeddings, and RAG search APIs.', url: 'https://cohere.com' },
+          { rank: 8, name: 'Pinecone', desc: 'Managed vector database for AI search and RAG.', url: 'https://www.pinecone.io' },
+          { rank: 9, name: 'Scale AI', desc: 'Data labeling, RLHF, and AI evaluation infrastructure.', url: 'https://scale.com' },
+          { rank: 10, name: 'Databricks Mosaic AI', desc: 'End-to-end platform to build and govern enterprise AI.', url: 'https://www.databricks.com/product/machine-learning' }
+        ]
+      },
+      news: {
+        label: 'AI News',
+        subtitle: 'THE QEN 10 · TOP 10 · AI News · qen.us',
+        items: [
+          { rank: 1, name: 'TechCrunch AI', desc: 'Breaking news on AI startups, funding, and product launches.', url: 'https://techcrunch.com/category/artificial-intelligence/' },
+          { rank: 2, name: 'The Verge AI', desc: 'Consumer tech, AI policy, and major platform updates.', url: 'https://www.theverge.com/ai-artificial-intelligence' },
+          { rank: 3, name: 'VentureBeat AI', desc: 'Enterprise AI adoption, research, and industry analysis.', url: 'https://venturebeat.com/category/ai/' },
+          { rank: 4, name: 'MIT Technology Review', desc: 'In-depth journalism on AI breakthroughs and impact.', url: 'https://www.technologyreview.com/topic/artificial-intelligence/' },
+          { rank: 5, name: 'The Rundown AI', desc: 'Daily AI news digest for founders and builders.', url: 'https://www.therundown.ai' },
+          { rank: 6, name: 'TLDR AI', desc: 'Concise daily summary of AI research, tools, and news.', url: 'https://tldr.tech/ai' },
+          { rank: 7, name: 'The Neuron', desc: 'Readable daily newsletter covering AI trends and tools.', url: 'https://www.theneurondaily.com' },
+          { rank: 8, name: 'Import AI', desc: 'Weekly technical AI newsletter by Jack Clark.', url: 'https://importai.substack.com' },
+          { rank: 9, name: 'The Batch (DeepLearning.AI)', desc: 'Weekly AI news and insights curated by Andrew Ng.', url: 'https://www.deeplearning.ai/the-batch/' },
+          { rank: 10, name: "Ben's Bites", desc: 'Daily AI product launches, tutorials, and industry news.', url: 'https://www.bensbites.com' }
+        ]
+      }
+    };
+
+    const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
+    const cat = new URLSearchParams(location.search).get('cat');
+    const group = cat && AI_GROUPS[cat];
+    const contentEl = document.getElementById('content');
+
+    if (group) {
+      document.title = `${group.label} Top 10 — qen.us`;
+      document.getElementById('page-title').textContent = `${group.label} Top 10`;
+      document.getElementById('page-subtitle').textContent = group.subtitle;
+      document.getElementById('all-ai-link').style.display = 'inline-block';
+      contentEl.innerHTML = group.items.map(item => `
+        <div class="row">
+          <div class="rank">${item.rank}</div>
+          <span class="trend ${item.rank <= 3 ? 'up' : 'flat'}">${item.rank <= 3 ? '▲' : '◀'}</span>
+          <div class="medal">${medals[item.rank] || ''}</div>
+          <div class="info">
+            <div class="title">${item.name}</div>
+            <p class="desc">${item.desc}</p>
+          </div>
+          <a class="open-btn" href="${item.url}" target="_blank" rel="noopener noreferrer">Open ↗</a>
+        </div>
+      `).join('');
+    } else {
+      contentEl.innerHTML = `
+        <div class="hub-grid">
+          ${Object.entries(AI_GROUPS).map(([key, g]) => `
+            <a class="hub-btn" href="?cat=${key}">
+              ${g.label}
+              <span>Top 10 →</span>
+            </a>
+          `).join('')}
+        </div>
+      `;
+    }
+  </script>
+<script type="text/javascript" src="https://s.skimresources.com/js/314942X1803788.skimlinks.js"></script>
+<script src="chat-widget.js"></script>
+</body>
+</html>
