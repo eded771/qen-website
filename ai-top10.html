@@ -51,7 +51,7 @@
       <a class="back-link" id="all-ai-link" href="ai-top10.html" style="display:none;">All AI Top 10</a>
     </div>
     <h1 id="page-title">AI Top 10</h1>
-    <p class="subtitle" id="page-subtitle">THE QEN 10 · TOP 10 · 10 AI categories · qen.us</p>
+    <p class="subtitle" id="page-subtitle">THE QEN 10 · TOP 10 · 13 AI categories · qen.us</p>
     <hr class="divider" />
     <div id="content"></div>
     <div class="bottom-nav">
@@ -218,6 +218,54 @@
           { rank: 8, name: 'Whisper', desc: 'OpenAI open-source speech recognition and transcription.', url: 'https://openai.com/index/whisper/' },
           { rank: 9, name: 'Descript', desc: 'AI audio and video editor with text-based editing.', url: 'https://www.descript.com' },
           { rank: 10, name: 'AIVA', desc: 'AI music composition assistant for soundtracks.', url: 'https://www.aiva.ai' }
+        ]
+      },
+      core_terms: {
+        label: 'Core AI Terms',
+        subtitle: 'THE QEN 10 · TOP 10 · Core AI Terms · qen.us',
+        items: [
+          { rank: 1, name: 'LLM (Large Language Model)', desc: '방대한 텍스트를 학습해 사람처럼 글을 이해하고 생성하는 초대형 언어 모델', url: 'https://developers.google.com/machine-learning/resources/intro-llms' },
+          { rank: 2, name: 'Generative AI', desc: '기존 데이터를 분석하는 데 그치지 않고 글·이미지·코드 등 새로운 콘텐츠를 직접 만들어내는 AI', url: 'https://research.ibm.com/blog/what-is-generative-AI' },
+          { rank: 3, name: 'Prompt Engineering', desc: 'AI에게 원하는 결과를 정확히 얻어내기 위해 질문과 지시문을 설계·최적화하는 기술', url: 'https://platform.openai.com/docs/guides/prompt-engineering' },
+          { rank: 4, name: 'RAG (Retrieval-Augmented Generation)', desc: 'AI가 답변하기 전에 외부 최신 문서나 DB를 먼저 검색해 근거를 붙여 대답하는 기술', url: 'https://aws.amazon.com/what-is/retrieval-augmented-generation/' },
+          { rank: 5, name: 'Hallucination', desc: 'AI가 사실이 아닌 정보를 마치 진짜인 것처럼 그럴듯하게 지어내는 오류 현상', url: 'https://cloud.google.com/discover/what-are-ai-hallucinations' },
+          { rank: 6, name: 'Multimodal AI', desc: '텍스트뿐 아니라 이미지·오디오·영상 등 여러 형태의 데이터를 동시에 이해하고 처리하는 AI', url: 'https://deepmind.google/technologies/gemini/' },
+          { rank: 7, name: 'Token', desc: 'AI가 텍스트를 처리할 때 쪼개는 최소 단위로, 보통 영어 단어 1개 미만·한글 1~2음절에 해당하며 과금 기준이 됨', url: 'https://platform.openai.com/tokenizer' },
+          { rank: 8, name: 'Context Window', desc: 'AI가 한 번의 대화에서 기억하고 동시에 처리할 수 있는 최대 토큰(분량) 범위', url: 'https://docs.anthropic.com/en/docs/build-with-claude/context-windows' },
+          { rank: 9, name: 'Fine-Tuning', desc: '이미 학습된 범용 AI 모델에 특정 분야 데이터를 추가로 학습시켜 전문화하는 과정', url: 'https://platform.openai.com/docs/guides/fine-tuning' },
+          { rank: 10, name: 'Reasoning Model', desc: '질문에 바로 답하지 않고 내부적으로 단계별 생각(Chain-of-Thought)을 거친 뒤 논리적 해답을 내놓는 모델', url: 'https://openai.com/index/learning-to-reason-with-llms/' }
+        ]
+      },
+      agent_terms: {
+        label: 'AI Agent & Coding Terms',
+        subtitle: 'THE QEN 10 · TOP 10 · AI Agent & Coding Terms · qen.us',
+        items: [
+          { rank: 1, name: 'AI Agent', desc: '단순 대화를 넘어 목표를 주면 스스로 계획하고 도구를 호출해 작업을 끝까지 수행하는 자율형 AI', url: 'https://www.anthropic.com/research/building-effective-agents' },
+          { rank: 2, name: 'Vibe Coding', desc: '코드를 한 줄씩 직접 짜는 대신 자연어로 AI에게 느낌과 요구사항을 지시하며 소프트웨어를 만드는 새로운 개발 방식', url: 'https://x.com/karpathy/status/1886192184808149383' },
+          { rank: 3, name: 'MCP (Model Context Protocol)', desc: 'AI 모델이 로컬 파일, DB, 외부 앱 등 다양한 데이터 소스와 표준화된 방식으로 연결되도록 돕는 개방형 프로토콜', url: 'https://modelcontextprotocol.io/introduction' },
+          { rank: 4, name: 'Function Calling (Tool Use)', desc: 'AI가 텍스트만 출력하는 것이 아니라 웹 검색, API 호출, 코드 실행 같은 외부 도구를 직접 실행하는 기능', url: 'https://platform.openai.com/docs/guides/function-calling' },
+          { rank: 5, name: 'Agentic Workflow', desc: '여러 AI 에이전트가 기획·실행·검수 역할을 나누어 반복적으로 협업하며 결과를 완성하는 자동화 흐름', url: 'https://www.deeplearning.ai/the-batch/how-agents-can-improve-llm-performance/' },
+          { rank: 6, name: 'Human-in-the-Loop (HITL)', desc: 'AI 자동화 과정의 핵심 결정이나 최종 검수 단계에 사람이 개입해 안전성과 품질을 보증하는 구조', url: 'https://cloud.google.com/discover/what-is-human-in-the-loop' },
+          { rank: 7, name: 'System Prompt', desc: 'AI에게 역할, 말투, 절대 규칙 등을 사전에 부여해 모든 대화의 기준을 잡는 최상위 지시문', url: 'https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/system-prompts' },
+          { rank: 8, name: 'AI Coding Assistant', desc: '개발자의 에디터 안에서 코드 자동완성, 버그 수정, 리팩토링을 실시간으로 돕는 AI 도구', url: 'https://github.com/features/copilot' },
+          { rank: 9, name: 'Guardrails', desc: 'AI가 위험하거나 잘못된 답변·행동을 하지 않도록 입출력을 감시하고 차단하는 안전장치', url: 'https://www.nvidia.com/en-us/glossary/ai-guardrails/' },
+          { rank: 10, name: 'Orchestration', desc: '여러 AI 모델, 프롬프트, 메모리, 외부 API를 하나의 서비스로 매끄럽게 연결·조율하는 기술', url: 'https://python.langchain.com/docs/introduction/' }
+        ]
+      },
+      media_terms: {
+        label: 'AI Media & Business Terms',
+        subtitle: 'THE QEN 10 · TOP 10 · AI Media & Business Terms · qen.us',
+        items: [
+          { rank: 1, name: 'Text-to-Video', desc: '글로 장면을 묘사하면 AI가 움직이는 고화질 영상을 자동으로 생성해 주는 기술', url: 'https://openai.com/sora/' },
+          { rank: 2, name: 'Text-to-Image', desc: '원하는 그림체와 구도를 텍스트로 입력하면 AI가 즉시 이미지나 일러스트를 그려주는 기술', url: 'https://www.midjourney.com/home' },
+          { rank: 3, name: 'AI Voice Cloning / TTS', desc: '짧은 샘플 목소리만으로 억양과 감정을 학습해 자연스러운 내레이션 음성을 생성하는 기술', url: 'https://elevenlabs.io/docs/overview' },
+          { rank: 4, name: 'AI Avatar / Digital Twin', desc: '실제 인물과 똑같은 외모와 목소리로 24시간 영상 출연·발표가 가능한 가상 인간', url: 'https://www.heygen.com/' },
+          { rank: 5, name: 'Deepfake', desc: 'AI로 특정 인물의 얼굴이나 목소리를 다른 영상·음성에 정교하게 합성해 진짜처럼 만드는 기술', url: 'https://www.nist.gov/itl/iad/image-group/deepfake' },
+          { rank: 6, name: 'AI Slop', desc: '조회수나 수익을 노리고 AI로 무분별하게 대량 생산해 온라인에 뿌리는 저품질·무의미한 콘텐츠', url: 'https://www.merriam-webster.com/slang/slop' },
+          { rank: 7, name: 'AI Wrapper', desc: '거대 AI 모델의 API 위에 특정 목적에 맞는 UI와 워크플로우만 얹어 만든 서비스', url: 'https://www.ycombinator.com/library' },
+          { rank: 8, name: 'Shadow AI', desc: '회사나 보안팀의 공식 승인 없이 직원들이 업무 효율을 위해 개인적으로 몰래 사용하는 AI 도구', url: 'https://www.ibm.com/think/topics/shadow-ai' },
+          { rank: 9, name: 'Foundation Model', desc: '방대한 데이터로 사전 학습되어 다양한 산업·서비스의 기반(뼈대) 역할을 하는 초대형 범용 AI 모델', url: 'https://crfm.stanford.edu/report.html' },
+          { rank: 10, name: 'AI Alignment', desc: 'AI의 목표와 행동이 인간의 가치관, 윤리, 의도와 어긋나지 않도록 맞추는 안전 연구 분야', url: 'https://openai.com/alignment/' }
         ]
       }
     };
