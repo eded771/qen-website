@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QEN.US — All 12 AI Jobs Top 10</title>
+<link rel="stylesheet" href="board.css">
+<style>
+  .jobs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; max-width: 1020px; margin: 14px 0 24px; }
+  .job-cat { border: 1px solid #ddd; border-radius: 6px; background: #fafafa; padding: 8px 10px; }
+  .job-btn { width: 100%; text-align: left; background: none; border: 0; font-size: 14px; font-weight: bold; color: #00c; cursor: pointer; padding: 2px 0; display: flex; justify-content: space-between; text-decoration: none; }
+  .job-btn:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="crumb"><a class="logo" href="index.html">QEN.US</a> &gt; All 12 AI Jobs Top 10</div>
+  </div>
+  <h1>All 12 AI Jobs — Click Any Category for Top 10</h1>
+  <p class="note">Click any AI job category below to view its Top 10 job boards.</p>
+  <div class="jobs-grid" id="jobs-grid"></div>
+</div>
+<footer>&copy; 2026 QEN.US &middot; <a href="info.html">help</a></footer>
+<script>
+(function () {
+  const SITES = [
+    ["AIJobs.net", "https://aijobs.net/jobs/?q="],
+    ["Hugging Face Jobs", "https://huggingface.co/jobs?q="],
+    ["Wellfound", "https://wellfound.com/jobs?q="],
+    ["Built In", "https://builtin.com/jobs?search="],
+    ["Dice", "https://www.dice.com/jobs?q="],
+    ["LinkedIn", "https://www.linkedin.com/jobs/search/?keywords="],
+    ["Indeed", "https://www.indeed.com/jobs?q="],
+    ["Glassdoor", "https://www.glassdoor.com/Job/jobs.htm?sc.keyword="],
+    ["ZipRecruiter", "https://www.ziprecruiter.com/jobs-search?search="],
+    ["RemoteOK AI", "https://remoteok.com/remote-ai-jobs?search="]
+  ];
+  const CATEGORIES = [
+    "Prompt Engineer",
+    "AI Agent Developer",
+    "LLM / ML Engineer",
+    "AI Automation (n8n/Zapier)",
+    "AI Video & Content Creator",
+    "AI Product Manager",
+    "Computer Vision Engineer",
+    "NLP / Speech Engineer",
+    "AI Data Scientist",
+    "AI Solutions Architect",
+    "AI Ethics & Safety",
+    "AI Sales & Marketing"
+  ];
+  const grid = document.getElementById("jobs-grid");
+  const params = new URLSearchParams(location.search);
+  const selected = params.get("cat");
+  if (selected && CATEGORIES.includes(selected)) {
+    document.title = "THE QEN 10 · " + selected + " — QEN.US";
+    const wrap = document.querySelector(".wrap");
+    const q = encodeURIComponent(selected);
+    const medals = ["🥇", "🥈", "🥉"];
+    wrap.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;max-width:760px;">
+        <a href="index.html" style="border:1px solid #0b4fb3;border-radius:999px;padding:4px 12px;font-size:13px;color:#0b4fb3;text-decoration:none;">&larr; QEN.US Home</a>
+        <a href="ai-jobs-top10.html" style="font-size:13px;font-weight:bold;color:#0b4fb3;text-decoration:none;">All AI Jobs</a>
+      </div>
+      <div style="max-width:760px;border:1px solid #ddd;border-radius:10px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.06);overflow:hidden;">
+        <div style="padding:18px 20px;border-bottom:2px solid #111;">
+          <div style="font-size:11px;font-weight:bold;letter-spacing:1px;color:#444;">THE QEN 10 &middot; TOP 10</div>
+          <h1 style="margin:4px 0;font-size:22px;">${selected} &middot; Top 10</h1>
+          <div style="font-size:12px;color:#666;">Only the best 10 &middot; printable on one page &middot; qen.us</div>
+        </div>
+        <div id="ten-rows"></div>
+      </div>
+    `;
+    const rows = document.getElementById("ten-rows");
+    SITES.forEach(([name, url], i) => {
+      const row = document.createElement("div");
+      row.style.cssText = "display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #eee;";
+      row.innerHTML = `
+        <div style="display:flex;align-items:center;gap:14px;">
+          <span style="font-size:20px;font-weight:bold;width:28px;text-align:center;">${i + 1}</span>
+          <span style="font-size:18px;width:24px;text-align:center;">${medals[i] || ""}</span>
+          <div>
+            <div style="font-size:15px;font-weight:bold;color:#111;">${name}</div>
+            <div style="font-size:12px;color:#666;">Official ${selected} job board</div>
+          </div>
+        </div>
+        <a href="${url + q}" target="_blank" rel="sponsored noopener noreferrer" style="background:#000;color:#fff;border-radius:999px;padding:6px 14px;font-size:12px;font-weight:bold;text-decoration:none;white-space:nowrap;">Open &#8599;</a>
+      `;
+      rows.appendChild(row);
+    });
+  } else {
+    CATEGORIES.forEach(cat => {
+      const box = document.createElement("section");
+      box.className = "job-cat";
+      const a = document.createElement("a");
+      a.className = "job-btn";
+      a.href = "ai-jobs-top10.html?cat=" + encodeURIComponent(cat);
+      a.textContent = cat;
+      box.appendChild(a);
+      grid.appendChild(box);
+    });
+  }
+})();
+</script>
+<script type="text/javascript" src="https://s.skimresources.com/js/314942X1803788.skimlinks.js"></script>
+<script src="chat-widget.js"></script>
+</body>
+</html>
