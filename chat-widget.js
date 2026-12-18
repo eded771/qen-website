@@ -88,31 +88,35 @@
     '}' +
     '#qen-theme-toggle:hover { opacity: 0.9; }' +
     'html.dark #qen-theme-toggle {' +
-    '  background: #1e293b; color: #f1f5f9; border-color: #334155;' +
+    '  background: #111111 !important; color: #ffffff !important; border-color: #333333 !important;' +
     '}' +
     'html.dark, html.dark body {' +
-    '  background-color: #0f172a !important; color: #f1f5f9 !important;' +
+    '  background-color: #000000 !important; color: #ffffff !important;' +
     '}' +
-    'html.dark a { color: #60a5fa !important; }' +
+    'html.dark a, html.dark h1, html.dark h2, html.dark h3, html.dark h4,' +
+    'html.dark p, html.dark span, html.dark li, html.dark td, html.dark th,' +
+    'html.dark label, html.dark small, html.dark strong {' +
+    '  color: #ffffff !important;' +
+    '}' +
     'html.dark .card, html.dark .box, html.dark .panel, html.dark .modal,' +
     'html.dark .dropdown, html.dark .cat, html.dark .section, html.dark .hero,' +
     'html.dark .item, html.dark .list-item, html.dark .qen-card, html.dark .qen-box,' +
     'html.dark [class*="card"], html.dark [class*="box"],' +
     'html.dark header, html.dark nav, html.dark footer, html.dark aside,' +
     'html.dark #qen-chat-box, html.dark .qen-msg-bot, html.dark .qen-chat-footer {' +
-    '  background-color: #1e293b !important; color: #f1f5f9 !important; border-color: #334155 !important;' +
+    '  background-color: #111111 !important; color: #ffffff !important; border-color: #333333 !important;' +
     '}' +
-    'html.dark .qen-chat-body { background-color: #0f172a !important; color: #f1f5f9 !important; }' +
+    'html.dark .qen-chat-body { background-color: #000000 !important; color: #ffffff !important; }' +
     'html.dark .qen-quick-btn {' +
-    '  background-color: #0f172a !important; color: #60a5fa !important; border-color: #334155 !important;' +
+    '  background-color: #111111 !important; color: #ffffff !important; border-color: #333333 !important;' +
     '}' +
     'html.dark input, html.dark select, html.dark textarea {' +
-    '  background-color: #0f172a !important; color: #f1f5f9 !important; border-color: #334155 !important;' +
+    '  background-color: #000000 !important; color: #ffffff !important; border-color: #333333 !important;' +
     '}' +
     'html.dark table, html.dark th, html.dark td, html.dark hr {' +
-    '  border-color: #334155 !important;' +
+    '  border-color: #333333 !important;' +
     '}' +
-    'html.dark .acct, html.dark .acct .sep { color: #cbd5e1 !important; }';
+    'html.dark .acct, html.dark .acct .sep { color: #ffffff !important; }';
   document.head.appendChild(style);
 
   var btn = document.createElement("button");
