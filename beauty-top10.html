@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>US Beauty &amp; Cosmetics Top 10 — QEN.US</title>
+<meta name="description" content="US Beauty & Cosmetics Top 10 across K-Beauty, Skincare & Serums, Lip & Makeup, and Hair Care.">
+<style>
+  :root{--ink:#14161a;--muted:#5b6270;--line:#e7e9ef;--blue:#0b57d0;--soft:#eef3ff;--gold:#f5b400}
+  body{font-family:"Segoe UI",Arial,Helvetica,sans-serif;font-size:18px;line-height:1.45;margin:0;color:var(--ink);background:#f4f6fa}
+  .wrap{max-width:760px;margin:0 auto;padding:16px}
+  .top{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;margin-bottom:12px;background:rgba(244,246,250,.96);border-bottom:1px solid var(--line)}
+  .top a{color:var(--blue);text-decoration:none;font-weight:bold}
+  .top a:first-child{color:#0b4fb3;background:#eef4ff;border:1.5px solid #0b4fb3;border-radius:999px;padding:6px 14px;font-size:15px}
+  .top a:first-child:hover{background:#0b4fb3;color:#fff}
+  .bottom-nav{margin-top:16px;padding:12px 4px 4px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+  .bottom-nav a.home-btn{display:inline-flex;align-items:center;padding:8px 16px;border-radius:999px;border:1.5px solid #0b4fb3;background:#eef4ff;color:#0b4fb3;font-size:15px;font-weight:bold;text-decoration:none}
+  .bottom-nav a.home-btn:hover{background:#0b4fb3;color:#fff}
+  .bottom-nav a:not(.home-btn){color:var(--blue);font-weight:bold;text-decoration:none;font-size:15px}
+  .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:flex-end;margin-bottom:12px}
+  button{font-size:17px;padding:8px 14px;border-radius:999px;background:#1a7f37;color:#fff;border:0;cursor:pointer;font-weight:bold}
+  button:hover{background:#15692e}
+  .sheet{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.10);padding:0 0 12px}
+  .hero{display:flex;align-items:center;gap:16px;padding:22px 22px 16px;background:#fff;color:#000;border-bottom:3px solid #000}
+  .hero .ico{flex:none;width:62px;height:62px;display:flex;align-items:center;justify-content:center;font-size:34px}
+  .hero .tag{display:block;font-size:12px;font-weight:900;letter-spacing:3px;color:#000;margin-bottom:4px;text-transform:uppercase}
+  .hero .when{display:block;font-size:13px;color:#555;margin-top:4px;letter-spacing:.5px}
+  h1{font-size:28px;margin:0;line-height:1.1;font-weight:900;letter-spacing:-.5px}
+  ol{margin:0;padding:0 18px;list-style:none}
+  li{display:flex;gap:16px;align-items:center;padding:14px 4px;border-bottom:1px solid #e6e6e6;background:#fff}
+  li:hover{background:#fafafa}
+  li .r{flex:none;width:44px;text-align:center;font-size:30px;font-weight:900;line-height:1;color:#000;font-family:"Arial Black",Arial,sans-serif;letter-spacing:-1px}
+  li .n{flex:1 1 auto;min-width:0;overflow-wrap:anywhere;font-weight:800;font-size:18px}
+  li .x{margin-left:auto;text-align:right;white-space:nowrap;flex:none}
+  li .x a.go{display:inline-block;padding:7px 16px;border-radius:999px;background:#000;color:#fff;font-weight:bold;font-size:14px;text-decoration:none;letter-spacing:.3px}
+  li .x a.go:hover{background:#ffcc00;color:#000}
+  li .d{color:#666;font-size:14px;font-weight:normal;letter-spacing:0;margin-top:2px}
+  li .medal{flex:none;width:34px;text-align:center;font-size:28px;line-height:1}
+  li .mv{flex:none;width:34px;height:24px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900}
+  li .mv.up{color:#0a7a35;background:#c9f5df}
+  li .mv.same{color:#d99a00;background:#fff1bf}
+  .note{font-size:13px;color:#666;margin:12px 22px 0}
+  .menu-section{margin-top:18px}
+  .menu-section h2{font-size:20px;margin:18px 0 10px;display:flex;align-items:center;gap:8px}
+  .cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:10px}
+  .cat-btn{display:flex;flex-direction:column;gap:4px;padding:14px 16px;background:#fff;border:1.5px solid #d5dbe7;border-radius:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:16px;box-shadow:0 2px 8px rgba(0,0,0,.04);transition:border-color .15s,transform .15s}
+  .cat-btn:hover{border-color:var(--blue);transform:translateY(-1px)}
+  .cat-btn .sub{font-size:13px;font-weight:normal;color:var(--muted)}
+  @media print{
+    body{background:#fff;font-size:12pt}
+    .top,.bar,.bottom-nav{display:none}
+    .wrap{padding:0}
+    .sheet{border:0;box-shadow:none;padding:0;max-height:5in;overflow:hidden}
+    .hero{padding:10px 14px 8px}
+    h1{font-size:20px}
+    li{padding:6px 4px;gap:10px}
+    li .r{font-size:20px;width:30px}
+    li .n{font-size:14px}
+    li .d{font-size:11px}
+    li .medal{font-size:18px;width:24px}
+    li .x a.go{padding:3px 10px;font-size:11px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← QEN.US Home</a>
+    <a id="allBeautyLink" href="beauty-top10.html" style="display:none">All Beauty</a>
+  </div>
+  <div id="app"></div>
+  <div class="bottom-nav">
+    <a class="home-btn" href="index.html">← Back to QEN.US Home</a>
+    <a href="partners.html">Partner Brands &amp; Deals →</a>
+  </div>
+</div>
+
+<script>
+const DATA = {
+  "k-beauty": {
+    store: "Beauty",
+    category: "K-Beauty Top 10",
+    ico: "✨",
+    items: [
+      { title: "Medicube Zero Pore Pad 2.0", desc: "Amazon 뷰티 최상위권 상시 유지, 각질·모공 케어 토너 패드", url: "https://www.amazon.com/s?k=Medicube+Zero+Pore+Pad+2.0&tag=sale4all0b20-20" },
+      { title: "Biodance Bio-Collagen Real Deep Mask", desc: "밤사이 투명해지는 하이드로겔 \"Glass Skin\" 바이럴 마스크", url: "https://www.amazon.com/s?k=Biodance+Bio-Collagen+Real+Deep+Mask&tag=sale4all0b20-20" },
+      { title: "Anua Heartleaf 77% Soothing Toner", desc: "민감성·트러블 피부 진정 및 피지 케어 스테디셀러", url: "https://www.amazon.com/s?k=Anua+Heartleaf+77+Soothing+Toner&tag=sale4all0b20-20" },
+      { title: "COSRX Advanced Snail 96 Mucin Power Essence", desc: "미국 Amazon K-Beauty 부동의 1위급 수분·장벽 에센스", url: "https://www.amazon.com/s?k=COSRX+Advanced+Snail+96+Mucin+Power+Essence&tag=sale4all0b20-20" },
+      { title: "Beauty of Joseon Relief Sun: Rice + Probiotics", desc: "백탁 없는 세럼 제형으로 미국 선크림 차트 장악", url: "https://www.amazon.com/s?k=Beauty+of+Joseon+Relief+Sun&tag=sale4all0b20-20" },
+      { title: "Torriden Dive-In Low Molecular Hyaluronic Acid Serum", desc: "끈적임 없는 다층 수분 공급으로 차트 급상승 세럼", url: "https://www.amazon.com/s?k=Torriden+Dive+In+Hyaluronic+Acid+Serum&tag=sale4all0b20-20" },
+      { title: "Round Lab 1025 Dokdo Toner", desc: "울릉도 해양 심층수 기반 데일리 각질·진정 토너", url: "https://www.amazon.com/s?k=Round+Lab+1025+Dokdo+Toner&tag=sale4all0b20-20" },
+      { title: "Skin1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum", desc: "지성·민감성 피부용 수분 선세럼 붐 핵심 아이템", url: "https://www.amazon.com/s?k=Skin1004+Hyalu+Cica+Water+Fit+Sun+Serum&tag=sale4all0b20-20" },
+      { title: "Dr. Althea 345 Relief Cream", desc: "트러블 흔적 완화 및 장벽 회복으로 바이럴 중인 크림", url: "https://www.amazon.com/s?k=Dr.+Althea+345+Relief+Cream&tag=sale4all0b20-20" },
+      { title: "Tirtir Mask Fit Red Cushion Foundation", desc: "롱웨어·스킨케어 하이브리드 쿠션으로 미국 검색량 상위", url: "https://www.amazon.com/s?k=Tirtir+Mask+Fit+Red+Cushion&tag=sale4all0b20-20" }
+    ]
+  },
+  "skincare-serums": {
+    store: "Beauty",
+    category: "Skincare & Serums Top 10",
+    ico: "🧴",
+    items: [
+      { title: "COSRX Snail Mucin 96% Power Repairing Essence", desc: "유리알 피부(Glass Skin) 루틴 핵심 에센스·세럼", url: "https://www.amazon.com/s?k=COSRX+Snail+Mucin+96+Essence&tag=sale4all0b20-20" },
+      { title: "The Ordinary Niacinamide 10% + Zinc 1%", desc: "유분 밸런스·모공 케어 가성비 최강 베스트셀러", url: "https://www.amazon.com/s?k=The+Ordinary+Niacinamide+10+Zinc+1&tag=sale4all0b20-20" },
+      { title: "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant", desc: "블랙헤드·모공 각질 제거 분야 부동의 1위 각질제거제", url: "https://www.amazon.com/s?k=Paulas+Choice+2+BHA+Liquid+Exfoliant&tag=sale4all0b20-20" },
+      { title: "Anua Niacinamide 10% + TXA 4% Dark Spot Correcting Serum", desc: "색소침착·기미·트러블 흔적 케어로 급상승한 세럼", url: "https://www.amazon.com/s?k=Anua+TXA+Dark+Spot+Correcting+Serum&tag=sale4all0b20-20" },
+      { title: "Good Molecules Daily Brightening Serum", desc: "알부틴 기반 저자극 광채·톤업 데일리 세럼", url: "https://www.amazon.com/s?k=Good+Molecules+Daily+Brightening+Serum&tag=sale4all0b20-20" },
+      { title: "La Roche-Posay Toleriane Double Repair Face Moisturizer", desc: "피부과 추천 세라마이드 장벽 회복 크림 판매량 최상위", url: "https://www.amazon.com/s?k=La+Roche+Posay+Toleriane+Double+Repair+Moisturizer&tag=sale4all0b20-20" },
+      { title: "CeraVe Moisturizing Cream", desc: "페이스·바디 겸용 대용량 보습 크림 스테디셀러", url: "https://www.amazon.com/s?k=CeraVe+Moisturizing+Cream&tag=sale4all0b20-20" },
+      { title: "Neutrogena Hydro Boost Water Gel", desc: "오일프리 히알루론산 수분 젤 크림 대표주자", url: "https://www.amazon.com/s?k=Neutrogena+Hydro+Boost+Water+Gel&tag=sale4all0b20-20" },
+      { title: "Anua PDRN Hyaluronic Acid 100+ Moisture Cream", desc: "PDRN + 다중 히알루론산 탄력 수분 크림", url: "https://www.amazon.com/s?k=Anua+PDRN+Hyaluronic+Acid+Moisture+Cream&tag=sale4all0b20-20" },
+      { title: "Medicube Hyaluronic Moisturizing Capsule Cream", desc: "판테놀 젤 속 수분 캡슐 비주얼로 바이럴 중인 보습 크림", url: "https://www.amazon.com/s?k=Medicube+Hyaluronic+Moisturizing+Capsule+Cream&tag=sale4all0b20-20" }
+    ]
+  },
+  "lip-makeup": {
+    store: "Beauty",
+    category: "Lip & Makeup Top 10",
+    ico: "💄",
+    items: [
+      { title: "e.l.f. Glow Reviver Lip Oil", desc: "끈적임 없는 고광택 틴트 립 오일 가성비 1위", url: "https://www.amazon.com/s?k=elf+Glow+Reviver+Lip+Oil&tag=sale4all0b20-20" },
+      { title: "NYX Professional Makeup Fat Oil Lip Drip", desc: "12시간 보습·도톰한 유리알 광택 드럭스토어 인기템", url: "https://www.amazon.com/s?k=NYX+Fat+Oil+Lip+Drip&tag=sale4all0b20-20" },
+      { title: "Tower 28 Beauty ShineOn Lip Jelly", desc: "민감한 입술용 클린 뷰티 립 젤리 컬트 인기템", url: "https://www.amazon.com/s?k=Tower+28+ShineOn+Lip+Jelly&tag=sale4all0b20-20" },
+      { title: "Dior Addict Lip Glow Oil", desc: "체리 오일·pH 반응 발색 럭셔리 립 오일 위시리스트 1위", url: "https://www.amazon.com/s?k=Dior+Addict+Lip+Glow+Oil&tag=sale4all0b20-20" },
+      { title: "Maybelline Lifter Gloss (Hyaluronic Acid)", desc: "히알루론산 플럼핑·립 라인 정돈 베스트셀러", url: "https://www.amazon.com/s?k=Maybelline+Lifter+Gloss&tag=sale4all0b20-20" },
+      { title: "Clarins Lip Comfort Oil", desc: "가벼운 보태니컬 오일 트리트먼트 럭셔리 립 오일", url: "https://www.amazon.com/s?k=Clarins+Lip+Comfort+Oil&tag=sale4all0b20-20" },
+      { title: "Gisou Honey Infused Lip Oil", desc: "미르살레히 꿀 성분 골든 글래스 립 피니시 바이럴", url: "https://www.amazon.com/s?k=Gisou+Honey+Infused+Lip+Oil&tag=sale4all0b20-20" },
+      { title: "Burt's Bees Tinted Lip Balm", desc: "자연스러운 데일리 혈색·보습 국민 립밤", url: "https://www.amazon.com/s?k=Burts+Bees+Tinted+Lip+Balm&tag=sale4all0b20-20" },
+      { title: "Olehenriksen Pout Preserve Hydrating Peptide Lip Treatment", desc: "펩타이드 플럼핑·잔주름 케어 프리미엄 립 트리트먼트", url: "https://www.amazon.com/s?k=Olehenriksen+Pout+Preserve+Lip+Treatment&tag=sale4all0b20-20" },
+      { title: "Laneige Lip Glowy Balm", desc: "슬리핑 마스크 인기에 이은 주간용 포켓 광택 립밤", url: "https://www.amazon.com/s?k=Laneige+Lip+Glowy+Balm&tag=sale4all0b20-20" }
+    ]
+  },
+  "hair-care": {
+    store: "Beauty",
+    category: "Hair Care Top 10",
+    ico: "💇‍♀️",
+    items: [
+      { title: "Olaplex No. 4 Bond Maintenance Shampoo", desc: "손상모 본드 리페어 샴푸 Amazon 부동의 베스트셀러", url: "https://www.amazon.com/s?k=Olaplex+No.+4+Bond+Maintenance+Shampoo&tag=sale4all0b20-20" },
+      { title: "Nizoral Anti-Dandruff Shampoo (1% Ketoconazole)", desc: "두피 케어·비듬 완화 기능성 샴푸 차트 최상위", url: "https://www.amazon.com/s?k=Nizoral+Anti+Dandruff+Shampoo&tag=sale4all0b20-20" },
+      { title: "Pureology Hydrate Shampoo", desc: "염색모·건조모용 무설페이트 럭셔리 보습 샴푸", url: "https://www.amazon.com/s?k=Pureology+Hydrate+Shampoo&tag=sale4all0b20-20" },
+      { title: "Mielle Organics Rosemary Mint Strengthening Shampoo", desc: "로즈마리·비오틴 기반 두피 강화 바이럴 샴푸", url: "https://www.amazon.com/s?k=Mielle+Rosemary+Mint+Strengthening+Shampoo&tag=sale4all0b20-20" },
+      { title: "Dyson Chitosan Post-Style Serum", desc: "습기 차단·유연한 스타일 유지를 돕는 하이테크 세럼", url: "https://www.amazon.com/s?k=Dyson+Chitosan+Post+Style+Serum&tag=sale4all0b20-20" },
+      { title: "Cécred Restoring Hair & Edge Drops", desc: "비욘세 브랜드의 펩타이드 두피·헤어라인 집중 드롭", url: "https://www.amazon.com/s?k=Cecred+Restoring+Hair+Edge+Drops&tag=sale4all0b20-20" },
+      { title: "SEEN Magic Serum", desc: "피부과 개발 논코메도제닉·무향 프리징 방지 세럼", url: "https://www.amazon.com/s?k=SEEN+Magic+Serum+Hair&tag=sale4all0b20-20" },
+      { title: "Kérastase Initialiste Advanced Scalp & Hair Serum", desc: "모근 강화·모발 광채 럭셔리 두피 세럼", url: "https://www.amazon.com/s?k=Kerastase+Initialiste+Scalp+Hair+Serum&tag=sale4all0b20-20" },
+      { title: "Mielle Organics Rosemary Mint Scalp & Hair Strengthening Oil", desc: "두피 마사지·모발 끝 케어 Amazon 헤어 오일 1위권", url: "https://www.amazon.com/s?k=Mielle+Rosemary+Mint+Scalp+Hair+Oil&tag=sale4all0b20-20" },
+      { title: "Mise En Scene Perfect Serum Original Hair Oil", desc: "K-뷰티 헤어케어 붐을 이끄는 아르간·마룰라 오일 세럼", url: "https://www.amazon.com/s?k=Mise+En+Scene+Perfect+Serum+Original&tag=sale4all0b20-20" }
+    ]
+  }
+};
+
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
+const params = new URLSearchParams(location.search);
+const cat = params.get('cat');
+const app = document.getElementById('app');
+const allBeautyLink = document.getElementById('allBeautyLink');
+
+if (cat && DATA[cat]) {
+  const d = DATA[cat];
+  allBeautyLink.style.display = 'inline';
+  document.title = `${d.store} — ${d.category} — QEN.US`;
+  app.innerHTML = `
+    <div class="bar">
+      <button type="button" onclick="window.print()">Print (half page)</button>
+    </div>
+    <div class="sheet">
+      <div class="hero">
+        <div class="ico">${d.ico}</div>
+        <div>
+          <span class="tag">THE QEN 10 · TOP 10</span>
+          <h1>${esc(d.store)} — ${esc(d.category)}</h1>
+          <span class="when">2026-12-18 · Only the best 10 · printable on half page</span>
+        </div>
+      </div>
+      <ol>
+        ${d.items.map((item, idx) => {
+          const rank = idx + 1;
+          return `
+            <li>
+              <div class="r">${rank}</div>
+              <span class="mv ${rank <= 3 ? 'up' : 'same'}">${rank <= 3 ? '▲' : '◀'}</span>
+              <div class="medal">${medals[rank] || ''}</div>
+              <div class="n">
+                <div>${esc(item.title)}</div>
+                <div class="d">${esc(item.desc)}</div>
+              </div>
+              <div class="x">
+                <a class="go" href="${esc(item.url)}" target="_blank" rel="nofollow sponsored noopener noreferrer">Open ↗</a>
+              </div>
+            </li>
+          `;
+        }).join('')}
+      </ol>
+      <p class="note">As an affiliate, QEN.US may earn a commission from qualifying purchases at no extra cost to you (#ad).</p>
+    </div>
+  `;
+} else {
+  const cats = [
+    { key: 'k-beauty', label: 'K-Beauty', sub: 'Medicube, Biodance, Anua, COSRX' },
+    { key: 'skincare-serums', label: 'Skincare & Serums', sub: 'The Ordinary, Paula\'s Choice, CeraVe' },
+    { key: 'lip-makeup', label: 'Lip & Makeup', sub: 'e.l.f., NYX, Dior, Laneige' },
+    { key: 'hair-care', label: 'Hair Care', sub: 'Olaplex, Nizoral, Mielle, Dyson' }
+  ];
+  app.innerHTML = `
+    <div class="sheet" style="padding:22px">
+      <span class="tag" style="display:block;font-size:12px;font-weight:900;letter-spacing:3px;margin-bottom:4px">THE QEN 10 · TOP 10</span>
+      <h1>US Beauty &amp; Cosmetics Top 10</h1>
+      <p class="note" style="margin:6px 0 0">Select a category below to view the printable Top 10 card (#ad).</p>
+      <div class="menu-section">
+        <h2>✨ Beauty Categories</h2>
+        <div class="cat-grid">
+          ${cats.map(c => `<a class="cat-btn" href="?cat=${c.key}"><span>${esc(c.label)}</span><span class="sub">${esc(c.sub)}</span></a>`).join('')}
+        </div>
+      </div>
+    </div>
+  `;
+}
+</script>
+<script type="text/javascript" src="https://s.skimresources.com/js/314942X1803788.skimlinks.js"></script>
+</body>
+</html>
