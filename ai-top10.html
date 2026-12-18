@@ -51,7 +51,7 @@
       <a class="back-link" id="all-ai-link" href="ai-top10.html" style="display:none;">All AI Top 10</a>
     </div>
     <h1 id="page-title">AI Top 10</h1>
-    <p class="subtitle" id="page-subtitle">THE QEN 10 · TOP 10 · 16 AI categories · qen.us</p>
+    <p class="subtitle" id="page-subtitle">THE QEN 10 · TOP 10 · 19 AI categories · qen.us</p>
     <hr class="divider" />
     <div id="content"></div>
     <div class="bottom-nav">
@@ -314,6 +314,54 @@
           { rank: 8, name: 'LocalAI', desc: '로컬 환경에서 LLM, 이미지 생성(FLUX/SD), 음성 인식(Whisper), TTS를 단일 OpenAI 호환 API로 제공하는 올인원 엔진.', url: 'https://github.com/mudler/LocalAI' },
           { rank: 9, name: 'Whisper', desc: '다국어 음성 인식(STT)과 자막 추출을 로컬에서 무료·고정밀로 수행하는 OpenAI 오픈소스 모델.', url: 'https://github.com/openai/whisper' },
           { rank: 10, name: 'Hugging Face Diffusers', desc: '최신 이미지·비디오·오디오 확산(Diffusion) 모델을 파이썬으로 로컬 실행·커스터마이징하는 표준 라이브러리.', url: 'https://github.com/huggingface/diffusers' }
+        ]
+      },
+      huggingface: {
+        label: 'Hugging Face',
+        subtitle: 'THE QEN 10 · TOP 10 · Hugging Face · qen.us',
+        items: [
+          { rank: 1, name: 'Trending Models', desc: 'Hugging Face Hub의 실시간 인기 오픈소스 AI 모델 및 다운로드 트렌드.', url: 'https://huggingface.co/models' },
+          { rank: 2, name: 'Spaces Demos', desc: 'Gradio·Streamlit 기반 최신 AI 앱과 모델을 브라우저에서 바로 체험하는 호스팅 공간.', url: 'https://huggingface.co/spaces' },
+          { rank: 3, name: 'Datasets', desc: 'LLM·비전·오디오 학습 및 평가를 위한 수십만 개의 오픈소스 데이터셋 허브.', url: 'https://huggingface.co/datasets' },
+          { rank: 4, name: 'Open LLM Leaderboard', desc: '오픈소스 대형 언어 모델의 벤치마크 성능을 객관적으로 비교·순위화하는 리더보드.', url: 'https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard' },
+          { rank: 5, name: 'Transformers', desc: 'PyTorch·TensorFlow·JAX에서 사전학습 모델을 손쉽게 로드·학습하는 표준 파이썬 라이브러리.', url: 'https://huggingface.co/docs/transformers' },
+          { rank: 6, name: 'Diffusers', desc: 'Stable Diffusion·FLUX 등 최신 이미지·비디오 생성 확산 모델 실행 및 파인튜닝 라이브러리.', url: 'https://huggingface.co/docs/diffusers' },
+          { rank: 7, name: 'Inference API', desc: '별도 서버 구축 없이 Hugging Face 호스팅 모델을 REST API로 즉시 추론 호출하는 서비스.', url: 'https://huggingface.co/inference-api' },
+          { rank: 8, name: 'HuggingChat', desc: 'Llama·Qwen·Mistral 등 최신 오픈소스 모델을 무료로 대화할 수 있는 공식 오픈채팅 인터페이스.', url: 'https://huggingface.co/chat' },
+          { rank: 9, name: 'AutoTrain', desc: '코딩 없이 노코드 UI로 LLM·이미지·텍스트 분류 모델을 자동 파인튜닝하는 도구.', url: 'https://huggingface.co/autotrain' },
+          { rank: 10, name: 'ZeroGPU Spaces', desc: 'Spaces 데모에 고성능 GPU를 온디맨드로 무료 할당해 주는 Hugging Face의 공유 GPU 인프라.', url: 'https://huggingface.co/zero-gpu-explorers' }
+        ]
+      },
+      chatgpt: {
+        label: 'ChatGPT',
+        subtitle: 'THE QEN 10 · TOP 10 · ChatGPT · qen.us',
+        items: [
+          { rank: 1, name: 'ChatGPT Web', desc: '텍스트·이미지·파일 분석과 웹 검색을 지원하는 OpenAI의 대표 대화형 AI 웹 서비스.', url: 'https://chatgpt.com' },
+          { rank: 2, name: 'GPT-4o', desc: '텍스트·비전·오디오를 단일 모델로 실시간 처리하는 OpenAI의 주력 멀티모달 플래그십 모델.', url: 'https://openai.com/index/hello-gpt-4o/' },
+          { rank: 3, name: 'OpenAI o1/o3 Reasoning', desc: '수학·코딩·과학 문제에서 심층 사고(Chain-of-Thought)로 고난도 추론을 수행하는 모델 시리즈.', url: 'https://openai.com/o1/' },
+          { rank: 4, name: 'Custom GPTs Store', desc: '특정 목적·지식·액션에 맞춰 커스터마이징된 수백만 개의 GPT 에이전트 마켓플레이스.', url: 'https://chatgpt.com/gpts' },
+          { rank: 5, name: 'ChatGPT Canvas', desc: '글쓰기와 코딩을 나란히 편집·리뷰·부분 수정할 수 있는 인터랙티브 작업 공간.', url: 'https://openai.com/index/introducing-canvas/' },
+          { rank: 6, name: 'Advanced Voice Mode', desc: '자연스러운 억양·감정·실시간 끼어들기를 지원하는 초저지연 음성 대화 모드.', url: 'https://openai.com/index/chatgpt-can-now-see-hear-and-speak/' },
+          { rank: 7, name: 'Sora Video', desc: '텍스트 프롬프트와 이미지로 고화질 시네마틱 영상을 생성·편집하는 OpenAI 비디오 AI.', url: 'https://sora.com' },
+          { rank: 8, name: 'DALL-E Image', desc: 'ChatGPT 대화 맥락을 이해하고 정교한 일러스트·실사 이미지를 생성하는 이미지 모델.', url: 'https://openai.com/dall-e-3' },
+          { rank: 9, name: 'Deep Research', desc: '수십 개 웹 소스를 자율 탐색·교차 검증해 심층 리서치 보고서를 작성하는 에이전트 기능.', url: 'https://openai.com/index/introducing-deep-research/' },
+          { rank: 10, name: 'OpenAI API', desc: 'GPT·o-시리즈·Realtime·Assistants API를 애플리케이션에 연동하는 개발자 플랫폼.', url: 'https://platform.openai.com' }
+        ]
+      },
+      claude: {
+        label: 'Claude',
+        subtitle: 'THE QEN 10 · TOP 10 · Claude · qen.us',
+        items: [
+          { rank: 1, name: 'Claude.ai', desc: '긴 문맥 이해와 정교한 글쓰기·코딩에 강점을 지닌 Anthropic의 공식 대화형 AI 웹.', url: 'https://claude.ai' },
+          { rank: 2, name: 'Claude Code CLI', desc: '터미널에서 코드베이스를 직접 탐색·수정·테스트·커밋하는 에이전트형 코딩 CLI 도구.', url: 'https://docs.anthropic.com/en/docs/claude-code/overview' },
+          { rank: 3, name: 'Claude Artifacts', desc: '대화 중 생성한 코드·React 앱·SVG·문서를 실시간 미리보기로 렌더링하는 사이드 패널.', url: 'https://support.anthropic.com/en/articles/9487310-what-are-artifacts-and-how-do-i-use-them' },
+          { rank: 4, name: 'MCP Protocol', desc: 'AI 모델과 외부 도구·데이터베이스·로컬 파일을 표준 방식으로 연결하는 오픈 프로토콜.', url: 'https://modelcontextprotocol.io' },
+          { rank: 5, name: 'Claude Projects', desc: '문서·코드·지침을 프로젝트 단위로 묶어 팀과 공유하고 일관된 컨텍스트를 유지하는 기능.', url: 'https://support.anthropic.com/en/articles/9517075-what-are-projects' },
+          { rank: 6, name: 'Anthropic API', desc: 'Claude Opus·Sonnet·Haiku 모델을 프로덕션 앱에 통합하는 공식 개발자 콘솔 및 API.', url: 'https://console.anthropic.com' },
+          { rank: 7, name: 'Prompt Caching', desc: '반복되는 긴 시스템 프롬프트와 컨텍스트를 캐싱해 API 비용과 지연 시간을 대폭 절감하는 기능.', url: 'https://docs.anthropic.com/en/docs/build-with-claude/prompt-caching' },
+          { rank: 8, name: 'Claude Vision', desc: '차트·UI 스크린샷·PDF 문서·다이어그램을 고정밀로 판독하고 코드로 변환하는 비전 기능.', url: 'https://docs.anthropic.com/en/docs/build-with-claude/vision' },
+          { rank: 9, name: 'Extended Thinking', desc: '복잡한 아키텍처 설계와 추론 문제에서 단계별 사고 과정을 거쳐 정확도를 높이는 확장 사고 모드.', url: 'https://docs.anthropic.com/en/docs/build-with-claude/extended-thinking' },
+          { rank: 10, name: 'Claude Skills', desc: '재사용 가능한 워크플로우와 전문 지침을 모듈화해 Claude에 장착하는 스킬 패키지 시스템.', url: 'https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills/overview' }
         ]
       }
     };
