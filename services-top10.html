@@ -1331,8 +1331,20 @@
   const grid = document.getElementById("services-grid");
   const params = new URLSearchParams(location.search);
   const selected = params.get("cat");
+  const CITY_NAMES = {
+    nyc: "New York", la: "Los Angeles", chi: "Chicago", hou: "Houston",
+    phx: "Phoenix", phi: "Philadelphia", sa: "San Antonio", sd: "San Diego",
+    dal: "Dallas", sj: "San Jose", aus: "Austin", jax: "Jacksonville",
+    sf: "San Francisco", sea: "Seattle", den: "Denver", dc: "Washington, D.C.",
+    bos: "Boston", mia: "Miami", atl: "Atlanta", lv: "Las Vegas"
+  };
+  let rawCity = "";
+  try {
+    rawCity = (params.get("city") || localStorage.getItem("qen_region") || "").trim();
+  } catch (e) {}
+  const cityName = CITY_NAMES[rawCity.toLowerCase()] || rawCity || "New York";
   if (selected && DATA[selected]) {
-    document.title = "THE QEN 10 · " + selected + " — QEN.US";
+    document.title = "THE QEN 10 · " + selected + " · " + cityName + " — QEN.US";
     const wrap = document.querySelector(".wrap");
     const items = DATA[selected];
     const medals = ["🥇", "🥈", "🥉"];
@@ -1347,7 +1359,7 @@
       <div style="max-width:760px;border:1px solid #ddd;border-radius:10px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.06);overflow:hidden;">
         <div style="padding:18px 20px;border-bottom:2px solid #111;">
           <div style="font-size:11px;font-weight:bold;letter-spacing:1px;color:#444;">THE QEN 10 &middot; TOP 10</div>
-          <h1 style="margin:4px 0;font-size:22px;">${selected} &middot; Top 10</h1>
+          <h1 style="margin:4px 0;font-size:22px;">${selected} &middot; ${cityName}</h1>
           <div style="font-size:12px;color:#666;">Only the best 10 &middot; printable on one page &middot; qen.us</div>
         </div>
         <div id="ten-rows"></div>
