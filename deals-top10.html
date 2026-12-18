@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amazon &amp; Walmart Top 10 Deals — QEN.US</title>
+<meta name="description" content="Amazon & Walmart Top 10 deals across Tech, Home, Beauty, and Flash Deals / Rollbacks.">
+<style>
+  :root{--ink:#14161a;--muted:#5b6270;--line:#e7e9ef;--blue:#0b57d0;--soft:#eef3ff;--gold:#f5b400}
+  body{font-family:"Segoe UI",Arial,Helvetica,sans-serif;font-size:18px;line-height:1.45;margin:0;color:var(--ink);background:#f4f6fa}
+  .wrap{max-width:760px;margin:0 auto;padding:16px}
+  .top{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;margin-bottom:12px;background:rgba(244,246,250,.96);border-bottom:1px solid var(--line)}
+  .top a{color:var(--blue);text-decoration:none;font-weight:bold}
+  .top a:first-child{color:#0b4fb3;background:#eef4ff;border:1.5px solid #0b4fb3;border-radius:999px;padding:6px 14px;font-size:15px}
+  .top a:first-child:hover{background:#0b4fb3;color:#fff}
+  .bottom-nav{margin-top:16px;padding:12px 4px 4px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+  .bottom-nav a.home-btn{display:inline-flex;align-items:center;padding:8px 16px;border-radius:999px;border:1.5px solid #0b4fb3;background:#eef4ff;color:#0b4fb3;font-size:15px;font-weight:bold;text-decoration:none}
+  .bottom-nav a.home-btn:hover{background:#0b4fb3;color:#fff}
+  .bottom-nav a:not(.home-btn){color:var(--blue);font-weight:bold;text-decoration:none;font-size:15px}
+  .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:flex-end;margin-bottom:12px}
+  button{font-size:17px;padding:8px 14px;border-radius:999px;background:#1a7f37;color:#fff;border:0;cursor:pointer;font-weight:bold}
+  button:hover{background:#15692e}
+  .sheet{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.10);padding:0 0 12px}
+  .hero{display:flex;align-items:center;gap:16px;padding:22px 22px 16px;background:#fff;color:#000;border-bottom:3px solid #000}
+  .hero .ico{flex:none;width:62px;height:62px;display:flex;align-items:center;justify-content:center;font-size:34px}
+  .hero .tag{display:block;font-size:12px;font-weight:900;letter-spacing:3px;color:#000;margin-bottom:4px;text-transform:uppercase}
+  .hero .when{display:block;font-size:13px;color:#555;margin-top:4px;letter-spacing:.5px}
+  h1{font-size:28px;margin:0;line-height:1.1;font-weight:900;letter-spacing:-.5px}
+  ol{margin:0;padding:0 18px;list-style:none}
+  li{display:flex;gap:16px;align-items:center;padding:14px 4px;border-bottom:1px solid #e6e6e6;background:#fff}
+  li:hover{background:#fafafa}
+  li .r{flex:none;width:44px;text-align:center;font-size:30px;font-weight:900;line-height:1;color:#000;font-family:"Arial Black",Arial,sans-serif;letter-spacing:-1px}
+  li .n{flex:1 1 auto;min-width:0;overflow-wrap:anywhere;font-weight:800;font-size:18px}
+  li .x{margin-left:auto;text-align:right;white-space:nowrap;flex:none}
+  li .x a.go{display:inline-block;padding:7px 16px;border-radius:999px;background:#000;color:#fff;font-weight:bold;font-size:14px;text-decoration:none;letter-spacing:.3px}
+  li .x a.go:hover{background:#ffcc00;color:#000}
+  li .d{color:#666;font-size:14px;font-weight:normal;letter-spacing:0;margin-top:2px}
+  li .medal{flex:none;width:34px;text-align:center;font-size:28px;line-height:1}
+  li .mv{flex:none;width:34px;height:24px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900}
+  li .mv.up{color:#0a7a35;background:#c9f5df}
+  li .mv.same{color:#d99a00;background:#fff1bf}
+  .note{font-size:13px;color:#666;margin:12px 22px 0}
+  .menu-section{margin-top:18px}
+  .menu-section h2{font-size:20px;margin:18px 0 10px;display:flex;align-items:center;gap:8px}
+  .cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:10px}
+  .cat-btn{display:flex;flex-direction:column;gap:4px;padding:14px 16px;background:#fff;border:1.5px solid #d5dbe7;border-radius:10px;text-decoration:none;color:var(--ink);font-weight:800;font-size:16px;box-shadow:0 2px 8px rgba(0,0,0,.04);transition:border-color .15s,transform .15s}
+  .cat-btn:hover{border-color:var(--blue);transform:translateY(-1px)}
+  .cat-btn .sub{font-size:13px;font-weight:normal;color:var(--muted)}
+  @media print{
+    body{background:#fff;font-size:12pt}
+    .top,.bar,.bottom-nav{display:none}
+    .wrap{padding:0}
+    .sheet{border:0;box-shadow:none;padding:0;max-height:5in;overflow:hidden}
+    .hero{padding:10px 14px 8px}
+    h1{font-size:20px}
+    li{padding:6px 4px;gap:10px}
+    li .r{font-size:20px;width:30px}
+    li .n{font-size:14px}
+    li .d{font-size:11px}
+    li .medal{font-size:18px;width:24px}
+    li .x a.go{padding:3px 10px;font-size:11px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a href="index.html">← QEN.US Home</a>
+    <a id="allDealsLink" href="deals-top10.html" style="display:none">All Deals</a>
+  </div>
+  <div id="app"></div>
+  <div class="bottom-nav">
+    <a class="home-btn" href="index.html">← Back to QEN.US Home</a>
+    <a href="partners.html">Partner Brands &amp; Deals →</a>
+  </div>
+</div>
+
+<script>
+const DATA = {
+  "amazon-tech": {
+    store: "Amazon",
+    category: "Tech Top 10",
+    ico: "🎧",
+    items: [
+      { title: "Beats Solo 4 Wireless Headphones", desc: "[급상승/특가] 50시간 배터리, 크리에이터 필수템 및 시즌 특가 빈번", url: "https://www.amazon.com/s?k=Beats+Solo+4&tag=sale4all0b20-20" },
+      { title: "Soundcore by Anker Q20i Hybrid ANC Headphones", desc: "[가성비/베스트] 노이즈 캔슬링 가성비 1위권", url: "https://www.amazon.com/s?k=Soundcore+Q20i&tag=sale4all0b20-20" },
+      { title: "Magcubic HY300Pro Mini Projector", desc: "[바이럴/특가] 침실·야외 영화관용 미니 빔프로젝터 대폭 할인", url: "https://www.amazon.com/s?k=Magcubic+HY300Pro&tag=sale4all0b20-20" },
+      { title: "Hisense QD4 Series QLED Smart TV", desc: "[플래시딜] 가성비 QLED 스마트 TV 급상승", url: "https://www.amazon.com/s?k=Hisense+QD4+QLED&tag=sale4all0b20-20" },
+      { title: "Blink Mini 2K+ Smart Security Camera", desc: "[신상품/인기] 2K+ 고화질 실내외 스마트 보안 카메라", url: "https://www.amazon.com/s?k=Blink+Mini+2K+Plus&tag=sale4all0b20-20" },
+      { title: "Anker Qi2 3-in-1 Charging Station", desc: "[신상품/특가] Qi2 고속 무선충전 멀티 스테이션", url: "https://www.amazon.com/s?k=Anker+Qi2+3-in-1&tag=sale4all0b20-20" },
+      { title: "Plaud NotePin AI Voice Recorder", desc: "[신상품/바이럴] 웨어러블 AI 음성 녹음·요약 기기", url: "https://www.amazon.com/s?k=Plaud+NotePin&tag=sale4all0b20-20" },
+      { title: "JBL Clip / Portable Bluetooth Speaker", desc: "[특가] 야외·여행용 방수 블루투스 스피커", url: "https://www.amazon.com/s?k=JBL+Portable+Bluetooth+Speaker&tag=sale4all0b20-20" },
+      { title: "Tile / Smart Key & Item Finder", desc: "[급상승] 라이트닝 딜 단골 스마트 위치 추적기", url: "https://www.amazon.com/s?k=Tile+Item+Finder&tag=sale4all0b20-20" },
+      { title: "Portable Mini Photo & Label Printer", desc: "[바이럴] 스마트폰 연동 휴대용 미니 라벨/포토 프린터", url: "https://www.amazon.com/s?k=Portable+Mini+Label+Printer&tag=sale4all0b20-20" }
+    ]
+  },
+  "amazon-home": {
+    store: "Amazon",
+    category: "Home Top 10",
+    ico: "🏠",
+    items: [
+      { title: "Levoit Air Purifier (Core 300 / Eleva 300X)", desc: "[베스트/특가] 미국 가정 필수 공기청정기", url: "https://www.amazon.com/s?k=Levoit+Air+Purifier&tag=sale4all0b20-20" },
+      { title: "Fullstar 4-in-1 Vegetable Chopper", desc: "[바이럴/특가] 틱톡·릴스 주방 숏폼 최강자", url: "https://www.amazon.com/s?k=Fullstar+Vegetable+Chopper&tag=sale4all0b20-20" },
+      { title: "Cosori TurboBlaze Air Fryer", desc: "[급상승] 초고속 히팅 에어프라이어", url: "https://www.amazon.com/s?k=Cosori+TurboBlaze+Air+Fryer&tag=sale4all0b20-20" },
+      { title: "RopVACNIC Robot Vacuum & Mop Combo", desc: "[대폭할인] 가성비 로봇청소기+물걸레 콤보", url: "https://www.amazon.com/s?k=RopVACNIC+Robot+Vacuum&tag=sale4all0b20-20" },
+      { title: "Countertop Nugget Ice Maker", desc: "[급상승] 홈카페·주방용 미니 제빙기", url: "https://www.amazon.com/s?k=Countertop+Ice+Maker&tag=sale4all0b20-20" },
+      { title: "Compression Packing Cubes Set", desc: "[베스트] 여행·수납 필수 압축 파우치 세트", url: "https://www.amazon.com/s?k=Compression+Packing+Cubes&tag=sale4all0b20-20" },
+      { title: "Electric Spin Scrubber", desc: "[바이럴] 욕실·타일 청소용 전동 회전 솔", url: "https://www.amazon.com/s?k=Electric+Spin+Scrubber&tag=sale4all0b20-20" },
+      { title: "Renpho Heated Eye Massager", desc: "[특가/선물] 온열 눈 마사지기 급상승", url: "https://www.amazon.com/s?k=Renpho+Eye+Massager&tag=sale4all0b20-20" },
+      { title: "Filtered High-Pressure Shower Head", desc: "[신상품/트렌드] 피부·모발 케어용 정수 샤워기", url: "https://www.amazon.com/s?k=Filtered+Shower+Head&tag=sale4all0b20-20" },
+      { title: "KitchenAid Ribbed Silicone Oven Mitts", desc: "[인기] 세척 간편 미니멀 실리콘 오븐 장갑", url: "https://www.amazon.com/s?k=KitchenAid+Silicone+Oven+Mitts&tag=sale4all0b20-20" }
+    ]
+  },
+  "amazon-beauty": {
+    store: "Amazon",
+    category: "Beauty Top 10",
+    ico: "✨",
+    items: [
+      { title: "Medicube Booster Pro (6-in-1 Glass Glow Device)", desc: "[신상품/바이럴] 홈케어 K-뷰티 디바이스 1위권", url: "https://www.amazon.com/s?k=Medicube+Booster+Pro&tag=sale4all0b20-20" },
+      { title: "Biodance Bio-Collagen Real Deep Mask", desc: "[급상승] 수면 콜라겐 하이드로겔 팩", url: "https://www.amazon.com/s?k=Biodance+Bio+Collagen+Mask&tag=sale4all0b20-20" },
+      { title: "Shark CryoGlow / FlexStyle Multi-Styler", desc: "[특가/신상품] 프리미엄 LED 마스크 및 헤어 스타일러", url: "https://www.amazon.com/s?k=Shark+FlexStyle&tag=sale4all0b20-20" },
+      { title: "Laneige Lip Sleeping Mask", desc: "[베스트/번들특가] 미국 뷰티 부동의 스테디셀러", url: "https://www.amazon.com/s?k=Laneige+Lip+Sleeping+Mask&tag=sale4all0b20-20" },
+      { title: "Wonderskin Peel & Reveal Lip Stain", desc: "[바이럴] 파란색 바르고 떼어내는 립 스테인", url: "https://www.amazon.com/s?k=Wonderskin+Lip+Stain&tag=sale4all0b20-20" },
+      { title: "Kitsch Volumizing Rice Protein Dry Shampoo Powder", desc: "[급상승] 에어로졸 프리 파우더 드라이 샴푸", url: "https://www.amazon.com/s?k=Kitsch+Dry+Shampoo+Powder&tag=sale4all0b20-20" },
+      { title: "The Ordinary Serum Gift Set (Niacinamide + Hyaluronic)", desc: "[특가/선물] 가성비 세럼 번들 세트", url: "https://www.amazon.com/s?k=The+Ordinary+Serum+Set&tag=sale4all0b20-20" },
+      { title: "Anua Heartleaf Pore Control Cleansing Oil", desc: "[K-뷰티/베스트] 모공 케어 클렌징 오일", url: "https://www.amazon.com/s?k=Anua+Heartleaf+Cleansing+Oil&tag=sale4all0b20-20" },
+      { title: "Beauty of Joseon Relief Sun SPF 50", desc: "[베스트] 미국 내 백탁 없는 선크림 1위권", url: "https://www.amazon.com/s?k=Beauty+of+Joseon+Relief+Sun&tag=sale4all0b20-20" },
+      { title: "Sol de Janeiro Cheirosa Body Mist", desc: "[선물/인기] 바디·헤어 미스트 연말 기프트 대세", url: "https://www.amazon.com/s?k=Sol+de+Janeiro+Cheirosa&tag=sale4all0b20-20" }
+    ]
+  },
+  "amazon-deals": {
+    store: "Amazon",
+    category: "Deals Top 10",
+    ico: "🔥",
+    items: [
+      { title: "Amazon Today's Deals 실시간 특가 허브", desc: "[실시간] 매일 갱신되는 라이트닝 딜", url: "https://www.amazon.com/gp/goldbox?tag=sale4all0b20-20" },
+      { title: "Amazon Movers & Shakers 급상승 허브", desc: "[실시간] 24시간 판매량 급증 순위", url: "https://www.amazon.com/gp/movers-and-shakers?tag=sale4all0b20-20" },
+      { title: "Laifen Swift High-Speed Hair Dryer", desc: "[특가/듀프] 다이슨 대안 고속 드라이어", url: "https://www.amazon.com/s?k=Laifen+Swift+Hair+Dryer&tag=sale4all0b20-20" },
+      { title: "TYMO CurlPro Automatic Curling Iron", desc: "[플래시딜] 자동 회전 고데기", url: "https://www.amazon.com/s?k=TYMO+CurlPro&tag=sale4all0b20-20" },
+      { title: "Extra-Large Electric Heating Pad", desc: "[시즌특가] 겨울철·통증 완화 대형 온열 패드", url: "https://www.amazon.com/s?k=Extra+Large+Heating+Pad&tag=sale4all0b20-20" },
+      { title: "Compact Garment Steamer", desc: "[특가] 여행·가정용 휴대용 스팀 다리미", url: "https://www.amazon.com/s?k=Compact+Garment+Steamer&tag=sale4all0b20-20" },
+      { title: "Clear Fridge & Pantry Organizer Bins", desc: "[할인] 냉장고·팬트리 투명 정리함 세트", url: "https://www.amazon.com/s?k=Clear+Fridge+Organizer+Bins&tag=sale4all0b20-20" },
+      { title: "Smart Wi-Fi Plugs (4-Pack)", desc: "[특가] 알렉사/구글홈 연동 스마트 플러그", url: "https://www.amazon.com/s?k=Smart+WiFi+Plug+4+Pack&tag=sale4all0b20-20" },
+      { title: "e.l.f. Power Grip Primer & Setting Spray", desc: "[가성비/급상승] 초가성비 메이크업 픽서·프라이머", url: "https://www.amazon.com/s?k=elf+Power+Grip+Primer&tag=sale4all0b20-20" },
+      { title: "Naturium & EOS Body Care Sets", desc: "[특가] 바디워시·바디오일 기프트 세트", url: "https://www.amazon.com/s?k=Naturium+Body+Wash&tag=sale4all0b20-20" }
+    ]
+  },
+  "walmart-tech": {
+    store: "Walmart",
+    category: "Tech Top 10",
+    ico: "📱",
+    items: [
+      { title: "Apple AirPods 4 / AirPods Pro", desc: "[롤백특가] 월마트 테크 베스트셀러 부동의 1위", url: "https://sovrn.co/hvmmeue" },
+      { title: "Samsung 4K UHD & Mini-LED Smart TV", desc: "[대형롤백] AI 기능 탑재 대화면 스마트 TV", url: "https://sovrn.co/hvmmeue" },
+      { title: "Apple iPad & Lenovo IdeaPad Laptops", desc: "[특가] 학생·재택근무용 태블릿 및 노트북", url: "https://sovrn.co/hvmmeue" },
+      { title: "onn. Waterproof & Party Bluetooth Speakers", desc: "[가성비] 월마트 자체 브랜드 인기 스피커", url: "https://sovrn.co/hvmmeue" },
+      { title: "Bose QuietComfort / Beats Studio Pro", desc: "[할인] 프리미엄 노이즈 캔슬링 헤드폰", url: "https://sovrn.co/hvmmeue" },
+      { title: "TCL & onn. Roku Smart TVs", desc: "[플래시딜] 초가성비 스트리밍 스마트 TV", url: "https://sovrn.co/hvmmeue" },
+      { title: "PlayStation / Nintendo / Xbox Gaming Gear", desc: "[신상품/특가] 콘솔·컨트롤러·게이밍 액세서리", url: "https://sovrn.co/hvmmeue" },
+      { title: "Entry-to-Midtier VR Headsets", desc: "[급상승] 연말 게이밍 VR 기기", url: "https://sovrn.co/hvmmeue" },
+      { title: "Compact Personal Water Flosser", desc: "[바이럴] 구강 세정기 테크 가젯", url: "https://sovrn.co/hvmmeue" },
+      { title: "Walmart Resold (Refurbished Tech)", desc: "[초특가] 인증 리퍼비시 전자제품", url: "https://sovrn.co/hvmmeue" }
+    ]
+  },
+  "walmart-home": {
+    store: "Walmart",
+    category: "Home Top 10",
+    ico: "🛋️",
+    items: [
+      { title: "Ninja SLUSHi Frozen Drink Maker", desc: "[바이럴/신상품] 미국 주방 최고 화제 슬러시 메이커", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Dyson V8 Cordless Stick Vacuum", desc: "[대폭롤백] 다이슨 무선청소기 특가", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Tineco Cordless Floor Washer / Vacuum", desc: "[특가] 물걸레+진공 무선 청소기", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Caraway & Carote Ceramic Cookware Sets", desc: "[인기/할인] 감성 세라믹 논스틱 냄비·프라이팬 세트", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Candle Warmer Lamp", desc: "[바이럴/인테리어] 화재 위험 없는 감성 캔들 워머 램프", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Chefman Electric Glass Kettle", desc: "[트렌드] 감성 디자인 유리 전기포트", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Ninja & Hicloud Air Fryers", desc: "[롤백] 대용량·듀얼존 에어프라이어", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Smart LED Home Lighting", desc: "[신상품] 거실·침실 무드용 스마트 LED 조명", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Modular Kitchen & Pantry Storage Bins", desc: "[정리정돈] 미니멀 모듈형 주방 수납함", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "HSA/FSA-Eligible Electric Heating Pads", desc: "[급상승] 건강보험 혜택 적용 온열 패드", url: "https://mavely.app.link/2pqqcqOFX8b" }
+    ]
+  },
+  "walmart-beauty": {
+    store: "Walmart",
+    category: "Beauty Top 10",
+    ico: "💄",
+    items: [
+      { title: "LED Red Light Therapy Face Mask", desc: "[신상품/특가] 홈케어 레드라이트 테라피 마스크", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Olaplex Bond Maintenance Hair Care", desc: "[롤백] 살롱급 손상모 케어 샴푸·컨디셔너", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Designer Fragrances (Jimmy Choo / Calvin Klein / Gucci Bloom)", desc: "[클리어런스/특가] 명품 향수 최대 반값 이상 할인", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Dyson Hair Styling Tools (Digital Storefront)", desc: "[프리미엄] 월마트 온라인 입점 다이슨 헤어기기", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Laneige & Tula Skincare Staples", desc: "[바이럴] 수분 장벽 케어 스킨케어", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "EltaMD Daily Sunscreen", desc: "[베스트] 메이크업 전 밀림 없는 데일리 선크림", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "RoC Derm Correxion Lip Plumper", desc: "[신상품] 펩타이드 함유 립 플럼퍼", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Native & Dr Teal's Seasonal Body Care", desc: "[시즌신상] 연말 한정판 바디케어 라인", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Bond-Repair & Blonde-Maintenance Hair Trios", desc: "[번들특가] 모발 복구 3종 세트", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Viral Beauty Picks (New & Trending)", desc: "[큐레이션] 크리에이터 선정 바이럴 뷰티 모음", url: "https://mavely.app.link/2pqqcqOFX8b" }
+    ]
+  },
+  "walmart-deals": {
+    store: "Walmart",
+    category: "Deals Top 10",
+    ico: "⚡",
+    items: [
+      { title: "Walmart Flash Deals Hub", desc: "[실시간] 일일/주간 한정 수량 초특가", url: "https://sovrn.co/hvmmeue" },
+      { title: "Walmart Rollbacks Hub", desc: "[상시할인] 생필품·가전·주방용품 가격 인하", url: "https://sovrn.co/hvmmeue" },
+      { title: "Espresso Makers (Flash Deal)", desc: "[특가] 홈카페 에스프레소 머신 대폭 할인", url: "https://sovrn.co/hvmmeue" },
+      { title: "Seasonal Bedding & Throws", desc: "[시즌특가] 겨울용 침구·블랭킷 롤백", url: "https://sovrn.co/hvmmeue" },
+      { title: "Patio & Outdoor Essentials (Off-Season Clearance)", desc: "[클리어런스] 야외용 가구·용품 시즌오프 특가", url: "https://sovrn.co/hvmmeue" },
+      { title: "Nautica & Designer Fragrance Gift Sets", desc: "[선물특가] 연말 향수 기프트 세트", url: "https://sovrn.co/hvmmeue" },
+      { title: "Streamlined Cleaning Utility Tools", desc: "[롤백] 청소 도구 및 생활용품 특가", url: "https://sovrn.co/hvmmeue" },
+      { title: "Walmart New & Trending Hub", desc: "[실시간] 실시간 신상품 및 급상승 아이템", url: "https://mavely.app.link/2pqqcqOFX8b" },
+      { title: "Multi-Device Charging Stations", desc: "[특가] 데스크테리어용 멀티 충전 스테이션", url: "https://sovrn.co/hvmmeue" },
+      { title: "Everyday Pantry & Household Bulk Rollbacks", desc: "[생활필수] 대용량 생필품 롤백", url: "https://sovrn.co/hvmmeue" }
+    ]
+  }
+};
+
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
+const params = new URLSearchParams(location.search);
+const cat = params.get('cat');
+const app = document.getElementById('app');
+const allDealsLink = document.getElementById('allDealsLink');
+
+if (cat && DATA[cat]) {
+  const d = DATA[cat];
+  allDealsLink.style.display = 'inline';
+  document.title = `${d.store} — ${d.category} — QEN.US`;
+  app.innerHTML = `
+    <div class="bar">
+      <button type="button" onclick="window.print()">Print (half page)</button>
+    </div>
+    <div class="sheet">
+      <div class="hero">
+        <div class="ico">${d.ico}</div>
+        <div>
+          <span class="tag">THE QEN 10 · TOP 10</span>
+          <h1>${esc(d.store)} — ${esc(d.category)}</h1>
+          <span class="when">2026-12-18 · Only the best 10 · printable on half page</span>
+        </div>
+      </div>
+      <ol>
+        ${d.items.map((item, idx) => {
+          const rank = idx + 1;
+          return `
+            <li>
+              <div class="r">${rank}</div>
+              <span class="mv ${rank <= 3 ? 'up' : 'same'}">${rank <= 3 ? '▲' : '◀'}</span>
+              <div class="medal">${medals[rank] || ''}</div>
+              <div class="n">
+                <div>${esc(item.title)}</div>
+                <div class="d">${esc(item.desc)}</div>
+              </div>
+              <div class="x">
+                <a class="go" href="${esc(item.url)}" target="_blank" rel="nofollow sponsored noopener noreferrer">Open ↗</a>
+              </div>
+            </li>
+          `;
+        }).join('')}
+      </ol>
+      <p class="note">As an affiliate, QEN.US may earn a commission from qualifying purchases at no extra cost to you (#ad).</p>
+    </div>
+  `;
+} else {
+  const amz = [
+    { key: 'amazon-tech', label: 'Amazon — Tech', sub: 'Headphones, Projectors, TVs' },
+    { key: 'amazon-home', label: 'Amazon — Home', sub: 'Air Purifiers, Kitchen, Vacuums' },
+    { key: 'amazon-beauty', label: 'Amazon — Beauty', sub: 'K-Beauty, Skincare, Hair' },
+    { key: 'amazon-deals', label: 'Amazon — Deals', sub: 'Movers & Shakers, Today\'s Deals' }
+  ];
+  const wmt = [
+    { key: 'walmart-tech', label: 'Walmart — Tech', sub: 'AirPods, TVs, Gaming, Laptops' },
+    { key: 'walmart-home', label: 'Walmart — Home', sub: 'Ninja, Dyson, Cookware, Lighting' },
+    { key: 'walmart-beauty', label: 'Walmart — Beauty', sub: 'LED Masks, Olaplex, Fragrances' },
+    { key: 'walmart-deals', label: 'Walmart — Deals', sub: 'Flash Deals & Rollbacks' }
+  ];
+  app.innerHTML = `
+    <div class="sheet" style="padding:22px">
+      <span class="tag" style="display:block;font-size:12px;font-weight:900;letter-spacing:3px;margin-bottom:4px">THE QEN 10 · TOP 10</span>
+      <h1>Amazon &amp; Walmart Top 10 Deals</h1>
+      <p class="note" style="margin:6px 0 0">Select a category below to view the printable Top 10 card (#ad).</p>
+      <div class="menu-section">
+        <h2>🛒 Amazon Top 10</h2>
+        <div class="cat-grid">
+          ${amz.map(c => `<a class="cat-btn" href="?cat=${c.key}"><span>${esc(c.label)}</span><span class="sub">${esc(c.sub)}</span></a>`).join('')}
+        </div>
+      </div>
+      <div class="menu-section">
+        <h2>🏬 Walmart Top 10</h2>
+        <div class="cat-grid">
+          ${wmt.map(c => `<a class="cat-btn" href="?cat=${c.key}"><span>${esc(c.label)}</span><span class="sub">${esc(c.sub)}</span></a>`).join('')}
+        </div>
+      </div>
+    </div>
+  `;
+}
+</script>
+<script type="text/javascript" src="https://s.skimresources.com/js/314942X1803788.skimlinks.js"></script>
+</body>
+</html>
