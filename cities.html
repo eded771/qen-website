@@ -92,11 +92,14 @@
     const btnAbc = document.getElementById("sort-abc");
     function sortBy(mode) {
       boxes.forEach(ul => {
-        const items = Array.from(ul.children);
+        const all = Array.from(ul.children);
+        const more = all.find(li => li.textContent.trim() === "more...");
+        const items = all.filter(li => li !== more);
         items.sort((a, b) => mode === "abc"
           ? a.textContent.localeCompare(b.textContent)
           : Number(a.dataset.pop) - Number(b.dataset.pop));
         items.forEach(li => ul.appendChild(li));
+        if (more) ul.appendChild(more);
       });
       btnPop.style.fontWeight = mode === "pop" ? "bold" : "normal";
       btnAbc.style.fontWeight = mode === "abc" ? "bold" : "normal";
