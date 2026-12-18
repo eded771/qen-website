@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QEN.US — State Cities</title>
+<link rel="stylesheet" href="board.css">
+<style>
+  .city-cols { column-count: 3; column-gap: 20px; max-width: 820px; margin: 14px 0 24px; }
+  @media (max-width: 700px) { .city-cols { column-count: 2; } }
+  @media (max-width: 440px) { .city-cols { column-count: 1; } }
+  .city-cols li { list-style: none; font-size: 14px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="crumb"><a class="logo" href="index.html">QEN.US</a> &gt; <a href="cities.html">US States</a> &gt; <span id="st-crumb"></span></div>
+  </div>
+  <h1 id="st-title">State Cities</h1>
+  <div style="margin: 8px 0 12px;">
+    <button type="button" id="sort-abc" style="padding:4px 10px;cursor:pointer;font-weight:bold;">A–Z (ABC)</button>
+    <button type="button" id="sort-pop" style="padding:4px 10px;cursor:pointer;">Largest Cities</button>
+  </div>
+  <ul class="city-cols" id="city-list"></ul>
+</div>
+<footer>&copy; 2026 QEN.US &middot; <a href="info.html">help</a></footer>
+<script>
+(function () {
+  const DATA = {
+    "Alabama": ["Birmingham","Huntsville","Mobile","Montgomery","Tuscaloosa","Hoover","Auburn","Dothan","Decatur","Madison"],
+    "Alaska": ["Anchorage","Fairbanks","Juneau","Wasilla","Sitka","Ketchikan","Kenai","Kodiak","Palmer","Bethel"],
+    "Arizona": ["Phoenix","Tucson","Mesa","Chandler","Gilbert","Glendale","Scottsdale","Peoria","Tempe","Surprise"],
+    "Arkansas": ["Little Rock","Fayetteville","Fort Smith","Springdale","Jonesboro","Rogers","Conway","North Little Rock","Bentonville","Pine Bluff"],
+    "California": ["Los Angeles","San Diego","San Jose","San Francisco","Fresno","Sacramento","Long Beach","Oakland","Bakersfield","Anaheim","Santa Ana","Riverside","Stockton","Irvine","Chula Vista"],
+    "Colorado": ["Denver","Colorado Springs","Aurora","Fort Collins","Lakewood","Thornton","Arvada","Westminster","Pueblo","Boulder"],
+    "Connecticut": ["Bridgeport","Stamford","New Haven","Hartford","Waterbury","Norwalk","Danbury","New Britain","Bristol","Meriden"],
+    "Delaware": ["Wilmington","Dover","Newark","Middletown","Smyrna","Milford","Seaford","Georgetown","Elsmere","New Castle"],
+    "District of Columbia": ["Washington, DC"],
+    "Florida": ["Jacksonville","Miami","Tampa","Orlando","St. Petersburg","Hialeah","Port St. Lucie","Cape Coral","Tallahassee","Fort Lauderdale"],
+    "Georgia": ["Atlanta","Augusta","Columbus","Macon","Savannah","Athens","Sandy Springs","Roswell","Johns Creek","Warner Robins"],
+    "Hawaii": ["Honolulu","East Honolulu","Pearl City","Hilo","Kailua","Waipahu","Kaneohe","Mililani Town","Kahului","Ewa Gentry"],
+    "Idaho": ["Boise","Meridian","Nampa","Idaho Falls","Caldwell","Pocatello","Coeur d'Alene","Twin Falls","Post Falls","Lewiston"],
+    "Illinois": ["Chicago","Aurora","Naperville","Joliet","Rockford","Springfield","Elgin","Peoria","Champaign","Waukegan"],
+    "Indiana": ["Indianapolis","Fort Wayne","Evansville","South Bend","Carmel","Fishers","Bloomington","Hammond","Gary","Lafayette"],
+    "Iowa": ["Des Moines","Cedar Rapids","Davenport","Sioux City","Iowa City","West Des Moines","Ankeny","Waterloo","Ames","Council Bluffs"],
+    "Kansas": ["Wichita","Overland Park","Kansas City","Olathe","Topeka","Lawrence","Shawnee","Lenexa","Manhattan","Salina"],
+    "Kentucky": ["Louisville","Lexington","Bowling Green","Owensboro","Covington","Richmond","Georgetown","Florence","Hopkinsville","Nicholasville"],
+    "Louisiana": ["New Orleans","Baton Rouge","Shreveport","Lafayette","Lake Charles","Kenner","Bossier City","Monroe","Alexandria","Houma"],
+    "Maine": ["Portland","Lewiston","Bangor","South Portland","Auburn","Biddeford","Sanford","Saco","Augusta","Westbrook"],
+    "Maryland": ["Baltimore","Columbia","Germantown","Silver Spring","Waldorf","Frederick","Ellicott City","Glen Burnie","Gaithersburg","Rockville"],
+    "Massachusetts": ["Boston","Worcester","Springfield","Cambridge","Lowell","Brockton","New Bedford","Quincy","Lynn","Fall River"],
+    "Michigan": ["Detroit","Grand Rapids","Warren","Sterling Heights","Ann Arbor","Lansing","Flint","Dearborn","Livonia","Troy"],
+    "Minnesota": ["Minneapolis","St. Paul","Rochester","Duluth","Bloomington","Brooklyn Park","Plymouth","Woodbury","Maple Grove","St. Cloud"],
+    "Mississippi": ["Jackson","Gulfport","Southaven","Biloxi","Hattiesburg","Olive Branch","Tupelo","Meridian","Greenville","Horn Lake"],
+    "Missouri": ["Kansas City","St. Louis","Springfield","Columbia","Independence","Lee's Summit","O'Fallon","St. Joseph","St. Charles","Blue Springs"],
+    "Montana": ["Billings","Missoula","Great Falls","Bozeman","Butte","Helena","Kalispell","Havre","Anaconda","Miles City"],
+    "Nebraska": ["Omaha","Lincoln","Bellevue","Grand Island","Kearney","Fremont","Hastings","Norfolk","North Platte","Columbus"],
+    "Nevada": ["Las Vegas","Henderson","Reno","North Las Vegas","Enterprise","Spring Valley","Sunrise Manor","Paradise","Sparks","Carson City"],
+    "New Hampshire": ["Manchester","Nashua","Concord","Derry","Dover","Rochester","Salem","Merrimack","Hudson","Londonderry"],
+    "New Jersey": ["Newark","Jersey City","Paterson","Elizabeth","Lakewood","Edison","Woodbridge","Toms River","Hamilton","Trenton"],
+    "New Mexico": ["Albuquerque","Las Cruces","Rio Rancho","Santa Fe","Roswell","Farmington","Clovis","Hobbs","Alamogordo","Carlsbad"],
+    "New York": ["New York City","Buffalo","Rochester","Yonkers","Syracuse","Albany","New Rochelle","Mount Vernon","Schenectady","Utica"],
+    "North Carolina": ["Charlotte","Raleigh","Greensboro","Durham","Winston-Salem","Fayetteville","Cary","Wilmington","High Point","Concord"],
+    "North Dakota": ["Fargo","Bismarck","Grand Forks","Minot","West Fargo","Williston","Dickinson","Mandan","Jamestown","Wahpeton"],
+    "Ohio": ["Columbus","Cleveland","Cincinnati","Toledo","Akron","Dayton","Parma","Canton","Youngstown","Lorain"],
+    "Oklahoma": ["Oklahoma City","Tulsa","Norman","Broken Arrow","Edmond","Lawton","Moore","Midwest City","Enid","Stillwater"],
+    "Oregon": ["Portland","Salem","Eugene","Gresham","Hillsboro","Beaverton","Bend","Medford","Springfield","Corvallis"],
+    "Pennsylvania": ["Philadelphia","Pittsburgh","Allentown","Reading","Erie","Upper Darby","Scranton","Bethlehem","Lancaster","Harrisburg"],
+    "Rhode Island": ["Providence","Cranston","Warwick","Pawtucket","East Providence","Woonsocket","Coventry","Cumberland","North Providence","South Kingstown"],
+    "South Carolina": ["Charleston","Columbia","North Charleston","Mount Pleasant","Rock Hill","Greenville","Summerville","Goose Creek","Hilton Head Island","Florence"],
+    "South Dakota": ["Sioux Falls","Rapid City","Aberdeen","Brookings","Watertown","Mitchell","Yankton","Huron","Pierre","Spearfish"],
+    "Tennessee": ["Nashville","Memphis","Knoxville","Chattanooga","Clarksville","Murfreesboro","Franklin","Jackson","Johnson City","Bartlett"],
+    "Texas": ["Houston","San Antonio","Dallas","Austin","Fort Worth","El Paso","Arlington","Corpus Christi","Plano","Laredo"],
+    "Utah": ["Salt Lake City","West Valley City","Provo","West Jordan","Orem","Sandy","Ogden","St. George","Layton","South Jordan"],
+    "Vermont": ["Burlington","South Burlington","Rutland","Barre","Montpelier","Winooski","St. Albans","Newport","Vergennes","Middlebury"],
+    "Virginia": ["Virginia Beach","Chesapeake","Norfolk","Richmond","Newport News","Alexandria","Hampton","Roanoke","Portsmouth","Suffolk"],
+    "Washington": ["Seattle","Spokane","Tacoma","Vancouver","Bellevue","Kent","Everett","Renton","Spokane Valley","Federal Way"],
+    "West Virginia": ["Charleston","Huntington","Morgantown","Parkersburg","Wheeling","Martinsburg","Fairmont","Beckley","Clarksburg","South Charleston"],
+    "Wisconsin": ["Milwaukee","Madison","Green Bay","Kenosha","Racine","Appleton","Waukesha","Eau Claire","Oshkosh","Janesville"],
+    "Wyoming": ["Cheyenne","Casper","Laramie","Gillette","Rock Springs","Sheridan","Green River","Evanston","Riverton","Jackson"]
+  };
+  const params = new URLSearchParams(location.search);
+  const st = params.get("s") || "California";
+  const cities = DATA[st] || DATA["California"];
+  document.title = "QEN.US — " + st + " Cities";
+  document.getElementById("st-crumb").textContent = st;
+  document.getElementById("st-title").textContent = st + " — All Cities";
+
+  const ul = document.getElementById("city-list");
+  function render(mode) {
+    const list = cities.map((c, i) => ({ name: c, idx: i }));
+    if (mode === "abc") list.sort((a, b) => a.name.localeCompare(b.name));
+    ul.innerHTML = "";
+    list.forEach(item => {
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = "index.html?q=" + encodeURIComponent(item.name + " " + st);
+      a.textContent = item.name;
+      li.appendChild(a);
+      ul.appendChild(li);
+    });
+    document.getElementById("sort-abc").style.fontWeight = mode === "abc" ? "bold" : "normal";
+    document.getElementById("sort-pop").style.fontWeight = mode === "pop" ? "bold" : "normal";
+  }
+  document.getElementById("sort-abc").onclick = () => render("abc");
+  document.getElementById("sort-pop").onclick = () => render("pop");
+  render("abc");
+})();
+</script>
+<script type="text/javascript" src="https://s.skimresources.com/js/314942X1803788.skimlinks.js"></script>
+</body>
+</html>
