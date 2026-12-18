@@ -51,7 +51,7 @@
       <a class="back-link" id="all-ai-link" href="ai-top10.html" style="display:none;">All AI Top 10</a>
     </div>
     <h1 id="page-title">AI Top 10</h1>
-    <p class="subtitle" id="page-subtitle">THE QEN 10 · TOP 10 · 13 AI categories · qen.us</p>
+    <p class="subtitle" id="page-subtitle">THE QEN 10 · TOP 10 · 16 AI categories · qen.us</p>
     <hr class="divider" />
     <div id="content"></div>
     <div class="bottom-nav">
@@ -266,6 +266,54 @@
           { rank: 8, name: 'Shadow AI', desc: '회사나 보안팀의 공식 승인 없이 직원들이 업무 효율을 위해 개인적으로 몰래 사용하는 AI 도구', url: 'https://www.ibm.com/think/topics/shadow-ai' },
           { rank: 9, name: 'Foundation Model', desc: '방대한 데이터로 사전 학습되어 다양한 산업·서비스의 기반(뼈대) 역할을 하는 초대형 범용 AI 모델', url: 'https://crfm.stanford.edu/report.html' },
           { rank: 10, name: 'AI Alignment', desc: 'AI의 목표와 행동이 인간의 가치관, 윤리, 의도와 어긋나지 않도록 맞추는 안전 연구 분야', url: 'https://openai.com/alignment/' }
+        ]
+      },
+      github_agents: {
+        label: 'GitHub AI Agents & Frameworks',
+        subtitle: 'THE QEN 10 · TOP 10 · GitHub AI Agents & Frameworks · qen.us',
+        items: [
+          { rank: 1, name: 'AutoGPT', desc: '목표를 입력하면 스스로 하위 작업을 분해·실행하는 자율 AI 에이전트 플랫폼의 대표 오픈소스 프로젝트.', url: 'https://github.com/Significant-Gravitas/AutoGPT' },
+          { rank: 2, name: 'Dify', desc: '워크플로우 오케스트레이션, RAG, 에이전트 빌더를 시각적 캔버스로 제공하는 프로덕션급 오픈소스 LLM 앱 개발 플랫폼.', url: 'https://github.com/langgenius/dify' },
+          { rank: 3, name: 'Langflow', desc: '드래그 앤 드롭 노드 UI로 AI 에이전트와 프롬프트 체인을 빠르게 설계·배포하는 비주얼 빌더.', url: 'https://github.com/langflow-ai/langflow' },
+          { rank: 4, name: 'LangChain / LangGraph', desc: '상태 머신(Directed Graph) 기반으로 복잡한 멀티 에이전트 루프와 내구성 있는 실행을 제어하는 표준 프레임워크.', url: 'https://github.com/langchain-ai/langgraph' },
+          { rank: 5, name: 'n8n', desc: '400개 이상의 앱 연동과 AI 에이전트 노드를 결합해 로컬·셀프호스팅으로 자동화를 구축하는 워크플로우 엔진.', url: 'https://github.com/n8n-io/n8n' },
+          { rank: 6, name: 'MetaGPT', desc: '한 줄 요구사항만으로 PM·아키텍트·엔지니어 역할의 멀티 에이전트가 협업해 소프트웨어를 생성하는 프레임워크.', url: 'https://github.com/FoundationAgents/MetaGPT' },
+          { rank: 7, name: 'CrewAI', desc: '역할·목표·도구를 부여받은 자율 에이전트 팀이 협력해 복합 업무를 처리하도록 설계된 멀티 에이전트 프레임워크.', url: 'https://github.com/crewAIInc/crewAI' },
+          { rank: 8, name: 'OpenHands (구 OpenDevin)', desc: '터미널·브라우저·코드 에디터를 직접 조작하며 실제 개발자처럼 코딩 및 디버깅을 수행하는 AI 소프트웨어 엔지니어 에이전트.', url: 'https://github.com/All-Hands-AI/OpenHands' },
+          { rank: 9, name: 'Browser-Use', desc: 'AI 에이전트가 웹 브라우저를 사람처럼 탐색·클릭·입력하며 웹 작업을 자동화할 수 있게 해주는 오픈소스 라이브러리.', url: 'https://github.com/browser-use/browser-use' },
+          { rank: 10, name: 'LlamaIndex', desc: '외부 데이터 소스와 LLM을 연결해 RAG 및 데이터 기반 에이전트를 구축하는 대표적인 데이터 프레임워크.', url: 'https://github.com/run-llama/llama_index' }
+        ]
+      },
+      mcp_skills: {
+        label: 'MCP Servers & Claude Skills',
+        subtitle: 'THE QEN 10 · TOP 10 · MCP Servers & Claude Skills · qen.us',
+        items: [
+          { rank: 1, name: 'Model Context Protocol (Official Servers)', desc: 'Anthropic 공식 MCP 레퍼런스 서버 모음(Filesystem, Git, Fetch, Memory 등 표준 도구 제공).', url: 'https://github.com/modelcontextprotocol/servers' },
+          { rank: 2, name: 'Context7 MCP', desc: '최신 라이브러리 공식 문서와 코드 예제를 LLM 컨텍스트에 실시간 주입해 API 환각을 방지하는 MCP 서버.', url: 'https://github.com/upstash/context7' },
+          { rank: 3, name: 'Playwright MCP', desc: 'Microsoft 공식 브라우저 자동화 MCP 서버로, 에이전트가 웹 탐색·테스트·데이터 추출을 네이티브로 수행.', url: 'https://github.com/microsoft/playwright-mcp' },
+          { rank: 4, name: 'GitHub MCP Server', desc: 'GitHub 이슈, PR, 저장소 파일, Actions 워크플로우를 AI 에이전트가 직접 조회·관리할 수 있는 공식 MCP 서버.', url: 'https://github.com/github/github-mcp-server' },
+          { rank: 5, name: 'Blender MCP', desc: 'Claude 등 LLM이 Blender와 직접 연동해 3D 모델링·씬 구성·렌더링을 제어할 수 있게 해주는 MCP 서버.', url: 'https://github.com/ahujasid/blender-mcp' },
+          { rank: 6, name: 'Firecrawl MCP Server', desc: '웹페이지를 깔끔한 마크다운으로 크롤링·스크래핑해 AI 에이전트에게 전달하는 공식 MCP 서버.', url: 'https://github.com/mendableai/firecrawl-mcp-server' },
+          { rank: 7, name: 'Awesome MCP Servers', desc: '전 세계 개발자들이 만든 검증된 MCP 서버들을 카테고리별로 큐레이션한 대표 GitHub 인덱스.', url: 'https://github.com/punkpeye/awesome-mcp-servers' },
+          { rank: 8, name: 'Anthropic Official Skills', desc: 'Claude Code 및 에이전트가 특정 워크플로우를 수행하도록 가르치는 Anthropic 공식 SKILL.md 스킬 저장소.', url: 'https://github.com/anthropics/skills' },
+          { rank: 9, name: 'Agent Reach', desc: 'X(트위터), Reddit, YouTube, GitHub 등의 플랫폼 콘텐츠를 API 제한 없이 읽어들이는 에이전트 리서치 도구.', url: 'https://github.com/Panniantong/Agent-Reach' },
+          { rank: 10, name: 'Claude Skills MCP', desc: 'Claude Agent Skills를 지능형 검색 레이어로 감싸 모든 MCP 호환 클라이언트에서 실행할 수 있게 해주는 브리지 서버.', url: 'https://github.com/K-Dense-AI/claude-skills-mcp' }
+        ]
+      },
+      local_llm_media: {
+        label: 'Open-Source Local LLM & Media',
+        subtitle: 'THE QEN 10 · TOP 10 · Open-Source Local LLM & Media · qen.us',
+        items: [
+          { rank: 1, name: 'Ollama', desc: 'Llama, Qwen, Mistral 등 오픈소스 LLM을 로컬 PC에서 명령어 한 줄로 실행·서빙하는 가장 대중적인 로컬 LLM 런타임.', url: 'https://github.com/ollama/ollama' },
+          { rank: 2, name: 'Stable Diffusion WebUI (AUTOMATIC1111)', desc: '방대한 확장 기능과 ControlNet·LoRA 지원을 갖춘 로컬 이미지 생성 웹 인터페이스의 표준.', url: 'https://github.com/AUTOMATIC1111/stable-diffusion-webui' },
+          { rank: 3, name: 'Open WebUI', desc: 'Ollama 및 OpenAI 호환 API와 연동해 로컬에서 ChatGPT와 유사한 웹 UI·RAG·음성 기능을 제공하는 셀프호스팅 인터페이스.', url: 'https://github.com/open-webui/open-webui' },
+          { rank: 4, name: 'ComfyUI', desc: '노드 기반 그래프 파이프라인으로 이미지·영상(HunyuanVideo, LTX-Video 등) 생성 워크플로우를 정밀 제어하는 로컬 엔진.', url: 'https://github.com/comfyanonymous/ComfyUI' },
+          { rank: 5, name: 'llama.cpp', desc: '순수 C/C++ 기반 경량 추론 엔진으로, GGUF 양자화 모델을 CPU/GPU 환경에서 초고속으로 실행.', url: 'https://github.com/ggml-org/llama.cpp' },
+          { rank: 6, name: 'Unsloth', desc: '기존 대비 2배 빠른 속도와 70% 적은 VRAM으로 오픈소스 LLM 파인튜닝 및 로컬 실행을 지원하는 최적화 도구.', url: 'https://github.com/unslothai/unsloth' },
+          { rank: 7, name: 'vLLM', desc: 'PagedAttention 기술을 적용해 대규모 오픈소스 LLM을 프로덕션 수준으로 초고속 서빙하는 추론 엔진.', url: 'https://github.com/vllm-project/vllm' },
+          { rank: 8, name: 'LocalAI', desc: '로컬 환경에서 LLM, 이미지 생성(FLUX/SD), 음성 인식(Whisper), TTS를 단일 OpenAI 호환 API로 제공하는 올인원 엔진.', url: 'https://github.com/mudler/LocalAI' },
+          { rank: 9, name: 'Whisper', desc: '다국어 음성 인식(STT)과 자막 추출을 로컬에서 무료·고정밀로 수행하는 OpenAI 오픈소스 모델.', url: 'https://github.com/openai/whisper' },
+          { rank: 10, name: 'Hugging Face Diffusers', desc: '최신 이미지·비디오·오디오 확산(Diffusion) 모델을 파이썬으로 로컬 실행·커스터마이징하는 표준 라이브러리.', url: 'https://github.com/huggingface/diffusers' }
         ]
       }
     };
