@@ -72,25 +72,45 @@
   const params = new URLSearchParams(location.search);
   const selected = params.get("cat");
   if (selected && NICHE[selected]) {
-    document.title = "QEN.US — " + selected + " Top 10";
-    document.querySelector(".crumb").innerHTML = '<a class="logo" href="index.html">QEN.US</a> &gt; <a href="jobs-top10.html">All 31 Jobs</a> &gt; ' + selected;
-    document.querySelector("h1").textContent = selected + " — Top 10";
-    document.querySelector(".note").textContent = "Top 10 US job boards for " + selected + ".";
-    grid.style.display = "block";
-    const ol = document.createElement("ol");
-    ol.style.cssText = "font-size:15px;line-height:1.9;padding-left:22px;";
+    document.title = "THE QEN 10 · " + selected + " — QEN.US";
+    const wrap = document.querySelector(".wrap");
     const q = encodeURIComponent(selected);
-    NICHE[selected].concat(BASE).slice(0, 10).forEach(([name, url]) => {
-      const li = document.createElement("li");
-      const a = document.createElement("a");
-      a.href = url + q;
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
-      a.textContent = name;
-      li.appendChild(a);
-      ol.appendChild(li);
+    const items = NICHE[selected].concat(BASE).slice(0, 10);
+    const medals = ["🥇", "🥈", "🥉"];
+    wrap.innerHTML = `
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;max-width:760px;">
+        <a href="index.html" style="border:1px solid #0b4fb3;border-radius:999px;padding:4px 12px;font-size:13px;color:#0b4fb3;text-decoration:none;">&larr; QEN.US Home</a>
+        <a href="jobs-top10.html" style="font-size:13px;font-weight:bold;color:#0b4fb3;text-decoration:none;">All 31 Jobs</a>
+      </div>
+      <div style="max-width:760px;text-align:right;margin-bottom:10px;">
+        <button type="button" onclick="window.print()" style="background:#167a3c;color:#fff;border:0;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:bold;cursor:pointer;">Print (half page)</button>
+      </div>
+      <div style="max-width:760px;border:1px solid #ddd;border-radius:10px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,0.06);overflow:hidden;">
+        <div style="padding:18px 20px;border-bottom:2px solid #111;">
+          <div style="font-size:11px;font-weight:bold;letter-spacing:1px;color:#444;">THE QEN 10 &middot; TOP 10</div>
+          <h1 style="margin:4px 0;font-size:22px;">${selected} &middot; Top 10</h1>
+          <div style="font-size:12px;color:#666;">Only the best 10 &middot; printable on one page &middot; qen.us</div>
+        </div>
+        <div id="ten-rows"></div>
+      </div>
+    `;
+    const rows = document.getElementById("ten-rows");
+    items.forEach(([name, url], i) => {
+      const row = document.createElement("div");
+      row.style.cssText = "display:flex;align-items:center;justify-content:space-between;padding:12px 20px;border-bottom:1px solid #eee;";
+      row.innerHTML = `
+        <div style="display:flex;align-items:center;gap:14px;">
+          <span style="font-size:20px;font-weight:bold;width:28px;text-align:center;">${i + 1}</span>
+          <span style="font-size:18px;width:24px;text-align:center;">${medals[i] || ""}</span>
+          <div>
+            <div style="font-size:15px;font-weight:bold;color:#111;">${name}</div>
+            <div style="font-size:12px;color:#666;">Official ${selected} job board</div>
+          </div>
+        </div>
+        <a href="${url + q}" target="_blank" rel="sponsored noopener noreferrer" style="background:#000;color:#fff;border-radius:999px;padding:6px 14px;font-size:12px;font-weight:bold;text-decoration:none;white-space:nowrap;">Open &#8599;</a>
+      `;
+      rows.appendChild(row);
     });
-    grid.appendChild(ol);
   } else {
     Object.keys(NICHE).forEach(cat => {
       const box = document.createElement("section");
