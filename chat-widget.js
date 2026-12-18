@@ -108,6 +108,7 @@
     'html.dark #qen-chat-box, html.dark .qen-msg-bot, html.dark .qen-chat-footer {' +
     '  background-color: #111111 !important; color: #ffffff !important; border-color: #333333 !important;' +
     '}' +
+    'html.dark [style*="background:#fff"], html.dark [style*="background: #fff"], html.dark [style*="background:#fafafa"], html.dark .svc-btn, html.dark .job-btn, html.dark .deal-btn, html.dark .beauty-btn { background: #111111 !important; color: #ffffff !important; }' +
     'html.dark .qen-chat-body { background-color: #000000 !important; color: #ffffff !important; }' +
     'html.dark .qen-quick-btn {' +
     '  background-color: #111111 !important; color: #ffffff !important; border-color: #333333 !important;' +
