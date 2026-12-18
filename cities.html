@@ -22,6 +22,10 @@
   </div>
   <h1>All 50 US States &amp; Cities</h1>
   <p class="note">Select any city to view local AI tools, jobs, housing &amp; everyday links.</p>
+  <div style="margin: 8px 0 12px;">
+    <button type="button" id="sort-pop" style="padding:4px 10px;cursor:pointer;font-weight:bold;">Largest Cities</button>
+    <button type="button" id="sort-abc" style="padding:4px 10px;cursor:pointer;">A–Z (ABC)</button>
+  </div>
 
   <div class="states-grid">
     <section class="state-box"><h2>Alabama</h2><ul><li><a href="index.html?q=Birmingham+AL">Birmingham</a></li><li><a href="index.html?q=Huntsville+AL">Huntsville</a></li><li><a href="index.html?q=Mobile+AL">Mobile</a></li><li><a href="index.html?q=Montgomery+AL">Montgomery</a></li></ul></section>
@@ -78,6 +82,29 @@
   </div>
 </div>
 <footer>&copy; 2026 QEN.US &middot; <a href="info.html">help</a></footer>
+<script>
+  (function () {
+    const boxes = Array.from(document.querySelectorAll(".state-box ul"));
+    boxes.forEach(ul => {
+      Array.from(ul.children).forEach((li, i) => li.dataset.pop = i);
+    });
+    const btnPop = document.getElementById("sort-pop");
+    const btnAbc = document.getElementById("sort-abc");
+    function sortBy(mode) {
+      boxes.forEach(ul => {
+        const items = Array.from(ul.children);
+        items.sort((a, b) => mode === "abc"
+          ? a.textContent.localeCompare(b.textContent)
+          : Number(a.dataset.pop) - Number(b.dataset.pop));
+        items.forEach(li => ul.appendChild(li));
+      });
+      btnPop.style.fontWeight = mode === "pop" ? "bold" : "normal";
+      btnAbc.style.fontWeight = mode === "abc" ? "bold" : "normal";
+    }
+    btnPop.onclick = () => sortBy("pop");
+    btnAbc.onclick = () => sortBy("abc");
+  })();
+</script>
 <script type="text/javascript" src="https://s.skimresources.com/js/314942X1803788.skimlinks.js"></script>
 </body>
 </html>
