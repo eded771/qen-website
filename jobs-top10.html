@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QEN.US — All 31 Jobs Top 10</title>
+<link rel="stylesheet" href="board.css">
+<style>
+  .jobs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; max-width: 1020px; margin: 14px 0 24px; }
+  .job-cat { border: 1px solid #ddd; border-radius: 6px; background: #fafafa; padding: 8px 10px; }
+  .job-btn { width: 100%; text-align: left; background: none; border: 0; font-size: 14px; font-weight: bold; color: #00c; cursor: pointer; padding: 2px 0; display: flex; justify-content: space-between; }
+  .job-btn:hover { text-decoration: underline; }
+  .job-top10 { display: none; margin: 8px 0 2px; padding-left: 18px; font-size: 13px; line-height: 1.55; }
+  .job-cat.open .job-top10 { display: block; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <div class="crumb"><a class="logo" href="index.html">QEN.US</a> &gt; All 31 Jobs Top 10</div>
+  </div>
+  <h1>All 31 Jobs — Click Any Category for Top 10</h1>
+  <p class="note">Click any job category below to expand its Top 10 US job boards.</p>
+  <div class="jobs-grid" id="jobs-grid"></div>
+</div>
+<footer>&copy; 2026 QEN.US &middot; <a href="info.html">help</a></footer>
+<script>
+(function () {
+  const BASE = [
+    ["Indeed", "https://www.indeed.com/jobs?q="],
+    ["LinkedIn Jobs", "https://www.linkedin.com/jobs/search/?keywords="],
+    ["Glassdoor", "https://www.glassdoor.com/Job/jobs.htm?sc.keyword="],
+    ["ZipRecruiter", "https://www.ziprecruiter.com/jobs-search?search="],
+    ["SimplyHired", "https://www.simplyhired.com/search?q="],
+    ["Monster", "https://www.monster.com/jobs/search?q="],
+    ["CareerBuilder", "https://www.careerbuilder.com/jobs?keywords="]
+  ];
+  const NICHE = {
+    "accounting + finance": [["eFinancialCareers","https://www.efinancialcareers.com/search?q="],["Accountingfly","https://www.accountingfly.com/jobs?q="],["Robert Half","https://www.roberthalf.com/us/en/jobs/all/"]],
+    "admin / office": [["FlexJobs","https://www.flexjobs.com/search?search="],["Snagajob","https://www.snagajob.com/search?q="],["Robert Half","https://www.roberthalf.com/us/en/jobs/all/"]],
+    "arch / engineering": [["Archinect","https://archinect.com/jobs/search?q="],["EngineerJobs","https://www.engineerjobs.com/jobs?q="],["AIA Career Center","https://careercenter.aia.org/jobs/?keywords="]],
+    "art / media / design": [["Behance Jobs","https://www.behance.net/joblist?search="],["Dribbble Jobs","https://dribbble.com/jobs?keyword="],["AIGA Design Jobs","https://designjobs.aiga.org/jobs/?keywords="]],
+    "biotech / science": [["BioSpace","https://www.biospace.com/jobs/?Keywords="],["Science Careers","https://jobs.sciencecareers.org/jobs/?keywords="],["Nature Careers","https://www.nature.com/naturecareers/jobs?keywords="]],
+    "business / mgmt": [["Ladders","https://www.theladders.com/jobs/searchresults-jobs?keywords="],["Harvard Business Review","https://jobs.hbr.org/jobs/?keywords="],["Wellfound","https://wellfound.com/jobs?q="]],
+    "customer service": [["FlexJobs","https://www.flexjobs.com/search?search="],["Rat Race Rebellion","https://ratracerebellion.com/?s="],["Snagajob","https://www.snagajob.com/search?q="]],
+    "education": [["HigherEdJobs","https://www.higheredjobs.com/search/advanced_action.cfm?Keyword="],["ChronicleVitae","https://jobs.chronicle.com/jobs/?keywords="],["K12JobSpot","https://www.k12jobspot.com/Search/Jobs?keyword="]],
+    "etc / misc": [["Snagajob","https://www.snagajob.com/search?q="],["FlexJobs","https://www.flexjobs.com/search?search="],["Craigslist Jobs","https://www.craigslist.org/search/jjj?query="]],
+    "food / bev / hosp": [["Culinary Agents","https://culinaryagents.com/search/jobs?search="],["Poached Jobs","https://poachedjobs.com/jobs/all/?q="],["Hcareers","https://www.hcareers.com/jobs?q="]],
+    "general labor": [["Snagajob","https://www.snagajob.com/search?q="],["Instawork","https://www.instawork.com/jobs?q="],["Bluecrew","https://www.bluecrewjobs.com/jobs?q="]],
+    "government": [["USAJOBS","https://www.usajobs.gov/Search/Results?k="],["GovernmentJobs","https://www.governmentjobs.com/jobs?keyword="],["PublicServiceCareers","https://www.publicservicecareers.org/jobs/?keywords="]],
+    "human resources": [["SHRM HR Jobs","https://jobs.shrm.org/jobs/?keywords="],["iHireHR","https://www.ihirehr.com/search?q="],["HR.com Jobs","https://www.hr.com/en/jobs/?q="]],
+    "legal / paralegal": [["LawJobs.com","https://www.lawjobs.com/jobs/?keywords="],["NALP Jobs","https://www.nalp.org/jobs?q="],["Robert Half Legal","https://www.roberthalf.com/us/en/jobs/all/"]],
+    "manufacturing": [["iHireManufacturing","https://www.ihiremanufacturing.com/search?q="],["ManufacturingJobs","https://www.manufacturingjobs.com/jobs?q="],["Snagajob","https://www.snagajob.com/search?q="]],
+    "marketing / pr / ad": [["Mediabistro","https://www.mediabistro.com/jobs/openings/?q="],["AMA Marketing Jobs","https://jobs.ama.org/jobs/?keywords="],["Wellfound","https://wellfound.com/jobs?q="]],
+    "medical / health": [["Vivian Health","https://www.vivian.com/jobs/?search="],["Health eCareers","https://www.healthecareers.com/search-jobs?keyword="],["PracticeLink","https://www.practicelink.com/jobs?q="]],
+    "nonprofit sector": [["Idealist","https://www.idealist.org/en/jobs?q="],["Philanthropy News","https://philanthropynewsdigest.org/jobs?q="],["Work for Good","https://www.workforgood.org/jobs/?keywords="]],
+    "real estate": [["SelectLeaders","https://www.selectleaders.com/jobs?q="],["NAR Career Center","https://www.nar.realtor/careers?q="],["Bisnow Jobs","https://www.bisnow.com/jobs?q="]],
+    "retail / wholesale": [["Snagajob","https://www.snagajob.com/search?q="],["AllRetailJobs","https://www.allretailjobs.com/jobs?q="],["Instawork","https://www.instawork.com/jobs?q="]],
+    "sales / biz dev": [["SalesGravy","https://www.salesgravy.com/jobs?q="],["Rainmakers","https://www.rainmakers.co/jobs?q="],["Wellfound","https://wellfound.com/jobs?q="]],
+    "salon / spa / fitness": [["BehindTheChair","https://behindthechair.com/jobs/?q="],["BeautyJobs","https://www.indeed.com/jobs?q=salon+"], ["FitnessJobs","https://www.indeed.com/jobs?q=fitness+"]],
+    "security": [["ClearanceJobs","https://www.clearancejobs.com/jobs?keywords="],["SecurityJobs","https://www.indeed.com/jobs?q=security+"],["Silent Professionals","https://silentprofessionals.org/?s="]],
+    "skilled trade / craft": [["Roadtechs","https://www.roadtechs.com/jobs?q="],["TradeJobs","https://www.indeed.com/jobs?q=skilled+trade+"],["iHireConstruction","https://www.ihireconstruction.com/search?q="]],
+    "software / qa / dba": [["Dice","https://www.dice.com/jobs?q="],["Built In","https://builtin.com/jobs?search="],["Wellfound","https://wellfound.com/jobs?q="]],
+    "systems / network": [["Dice","https://www.dice.com/jobs?q="],["ClearedJobs","https://clearedjobs.net/job/search?q="],["Built In","https://builtin.com/jobs?search="]],
+    "technical support": [["Dice","https://www.dice.com/jobs?q="],["FlexJobs","https://www.flexjobs.com/search?search="],["Remote.co","https://remote.co/remote-jobs/search/?search_keywords="]],
+    "transport": [["CDLjobs.com","https://www.cdljobs.com/jobs?q="],["AllTruckJobs","https://www.alltruckjobs.com/jobs?q="],["TruckersReport","https://www.thetruckersreport.com/jobs/?q="]],
+    "tv / film / video": [["ProductionHUB","https://www.productionhub.com/jobs?q="],["Staff Me Up","https://staffmeup.com/jobs?q="],["EntertainmentCareers","https://www.entertainmentcareers.net/jcat.asp?q="]],
+    "web / info design": [["Dribbble Jobs","https://dribbble.com/jobs?keyword="],["Smashing Jobs","https://www.smashingmagazine.com/jobs/?q="],["Authentic Jobs","https://authenticjobs.com/?q="]],
+    "writing / editing": [["Mediabistro","https://www.mediabistro.com/jobs/openings/?q="],["ProBlogger","https://problogger.com/jobs/?q="],["JournalismJobs","https://www.journalismjobs.com/job-listings?q="]]
+  };
+  const grid = document.getElementById("jobs-grid");
+  Object.keys(NICHE).forEach(cat => {
+    const box = document.createElement("section");
+    box.className = "job-cat";
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "job-btn";
+    btn.innerHTML = "<span>" + cat + "</span><span>+</span>";
+    const ol = document.createElement("ol");
+    ol.className = "job-top10";
+    const q = encodeURIComponent(cat);
+    const items = NICHE[cat].concat(BASE).slice(0, 10);
+    items.forEach(([name, url]) => {
+      const li = document.createElement("li");
+      const a = document.createElement("a");
+      a.href = url + q;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      a.textContent = name;
+      li.appendChild(a);
+      ol.appendChild(li);
+    });
+    btn.onclick = () => {
+      const open = box.classList.toggle("open");
+      btn.lastElementChild.textContent = open ? "−" : "+";
+    };
+    box.append(btn, ol);
+    grid.appendChild(box);
+  });
+})();
+</script>
+<script type="text/javascript" src="https://s.skimresources.com/js/314942X1803788.skimlinks.js"></script>
+</body>
+</html>
