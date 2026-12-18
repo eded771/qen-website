@@ -100,6 +100,8 @@
     '}' +
     'html.dark .card, html.dark .box, html.dark .panel, html.dark .modal,' +
     'html.dark .dropdown, html.dark .cat, html.dark .section, html.dark .hero,' +
+    'html.dark .svc-cat, html.dark .job-cat, html.dark .deal-cat, html.dark .beauty-cat,' +
+    'html.dark .deal-card, html.dark .state-box, html.dark .ten-card,' +
     'html.dark .item, html.dark .list-item, html.dark .qen-card, html.dark .qen-box,' +
     'html.dark [class*="card"], html.dark [class*="box"],' +
     'html.dark header, html.dark nav, html.dark footer, html.dark aside,' +
