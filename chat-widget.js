@@ -169,12 +169,104 @@
   }
   syncThemeLabel();
 
+  // ---- Global night-mode contrast guard ----
+  // Night mode forces most text to white, but many pages have their own light
+  // cards/buttons. This scans the rendered page and fixes any element whose
+  // background is still light, then fixes any text whose contrast is too low.
+  var QEN_MARK = "data-qen-css";
+  var SKIP_TAGS = { IMG: 1, SVG: 1, VIDEO: 1, CANVAS: 1, IFRAME: 1, PICTURE: 1, SOURCE: 1, SCRIPT: 1, STYLE: 1, path: 1 };
+  function parseRGB(c) {
+    var m = c && c.match(/rgba?\(([^)]+)\)/);
+    if (!m) return null;
+    var p = m[1].split(",").map(parseFloat);
+    if (p.length > 3 && p[3] < 0.5) return null;
+    return p;
+  }
+  function relLum(p) {
+    var a = [p[0], p[1], p[2]].map(function (v) {
+      v = v / 255;
+      return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+    });
+    return 0.2126 * a[0] + 0.7152 * a[1] + 0.0722 * a[2];
+  }
+  function contrast(l1, l2) {
+    return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+  }
+  function remember(el) {
+    if (!el.hasAttribute(QEN_MARK)) el.setAttribute(QEN_MARK, el.style.cssText || "");
+  }
+  function effectiveBg(el) {
+    while (el && el.nodeType === 1) {
+      var p = parseRGB(getComputedStyle(el).backgroundColor);
+      if (p) return relLum(p);
+      el = el.parentElement;
+    }
+    return 0;
+  }
+  function hasOwnText(el) {
+    for (var n = el.firstChild; n; n = n.nextSibling) {
+      if (n.nodeType === 3 && n.nodeValue.trim()) return true;
+    }
+    return false;
+  }
+  function fixContrast() {
+    if (!document.documentElement.classList.contains("dark") || !document.body) return;
+    var els = document.body.getElementsByTagName("*");
+    var i, el, cs, p;
+    for (i = 0; i < els.length; i++) {
+      el = els[i];
+      if (SKIP_TAGS[el.tagName] || el.id === "qen-theme-toggle" || el.id === "qen-chat-btn") continue;
+      p = parseRGB(getComputedStyle(el).backgroundColor);
+      if (p && relLum(p) > 0.6) {
+        remember(el);
+        el.style.setProperty("background-color", "#161920", "important");
+        el.style.setProperty("border-color", "#2c313c", "important");
+      }
+    }
+    for (i = 0; i < els.length; i++) {
+      el = els[i];
+      if (SKIP_TAGS[el.tagName] || el.id === "qen-theme-toggle" || el.id === "qen-chat-btn" || !hasOwnText(el)) continue;
+      cs = getComputedStyle(el);
+      p = parseRGB(cs.color);
+      if (!p) continue;
+      var bg = effectiveBg(el);
+      if (contrast(relLum(p), bg) < 3) {
+        remember(el);
+        el.style.setProperty("color", contrast(1, bg) >= contrast(0, bg) ? "#ffffff" : "#000000", "important");
+      }
+    }
+  }
+  function clearContrast() {
+    var marked = document.querySelectorAll("[" + QEN_MARK + "]");
+    for (var i = 0; i < marked.length; i++) {
+      marked[i].style.cssText = marked[i].getAttribute(QEN_MARK);
+      marked[i].removeAttribute(QEN_MARK);
+    }
+  }
+  var fixTimer = null;
+  function scheduleFix() {
+    clearTimeout(fixTimer);
+    fixTimer = setTimeout(fixContrast, 60);
+  }
+  if (window.MutationObserver) {
+    new MutationObserver(scheduleFix).observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
+  window.addEventListener("load", scheduleFix);
+  window.addEventListener("popstate", scheduleFix);
+  scheduleFix();
+
   themeBtn.addEventListener("click", function () {
     var isDark = document.documentElement.classList.toggle("dark");
     try {
       localStorage.setItem(THEME_KEY, isDark ? "dark" : "light");
     } catch (e) {}
     syncThemeLabel();
+    if (isDark) {
+      fixContrast();
+      setTimeout(fixContrast, 250);
+    } else {
+      clearContrast();
+    }
   });
 
   var acctBar = document.querySelector(".acct");
