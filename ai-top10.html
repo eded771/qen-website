@@ -453,19 +453,27 @@
       document.title = `${group.label} Top 10 — qen.us`;
       document.getElementById('page-title').textContent = `${group.label} Top 10`;
       document.getElementById('page-subtitle').textContent = 'Only the best 10 · Updated Dec 2026 · qen.us';
-      document.getElementById('all-ai-link').style.display = 'inline-block';
-      contentEl.innerHTML = group.items.map(item => `
-        <div class="row">
-          <div class="rank">${item.rank}</div>
-          <span class="trend ${item.rank <= 3 ? 'up' : 'flat'}">${item.rank <= 3 ? '▲' : '◀'}</span>
-          <div class="medal">${medals[item.rank] || ''}</div>
-          <div class="info">
-            <div class="title">${item.name}</div>
-            <p class="desc">${item.desc}</p>
+      const renderItems = (items) => {
+        contentEl.innerHTML = items.map(item => `
+          <div class="row">
+            <div class="rank">${item.rank}</div>
+            <span class="trend ${item.rank <= 3 ? 'up' : 'flat'}">${item.rank <= 3 ? '▲' : '◀'}</span>
+            <div class="medal">${medals[item.rank] || ''}</div>
+            <div class="info">
+              <div class="title">${item.name}</div>
+              <p class="desc">${item.desc}</p>
+            </div>
+            <a class="open-btn" href="${item.url}" target="_blank" rel="sponsored noopener noreferrer">Open ↗</a>
           </div>
-          <a class="open-btn" href="${item.url}" target="_blank" rel="sponsored noopener noreferrer">Open ↗</a>
-        </div>
-      `).join('');
+        `).join('');
+      };
+      renderItems(group.items);
+      if (['tools', 'models', 'news', 'opensource'].includes(cat)) {
+        fetch(`./data/ai/${cat}.json`, { cache: 'no-cache' })
+          .then(r => r.ok ? r.json() : null)
+          .then(data => { if (data && Array.isArray(data.items) && data.items.length) renderItems(data.items); })
+          .catch(() => {});
+      }
     } else {
       contentEl.innerHTML = `
         <div class="hub-grid">
