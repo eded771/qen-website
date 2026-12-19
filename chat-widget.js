@@ -106,6 +106,22 @@
     'html.dark .qen-mode-btn[aria-pressed="true"] {' +
     '  background: #2563eb !important; color: #ffffff !important; border-color: #3b82f6 !important;' +
     '}' +
+    '#qen-global-header {' +
+    '  display: flex; align-items: center; justify-content: center; gap: 18px;' +
+    '  width: 100%; box-sizing: border-box; padding: 10px 16px; margin-bottom: 12px;' +
+    '  background: #f8fafc; border-bottom: 1px solid #e2e8f0;' +
+    '  font-family: Arial, Helvetica, sans-serif;' +
+    '}' +
+    '#qen-global-header .qen-global-logo {' +
+    '  font-size: 24px; font-weight: bold; color: #551a8b !important;' +
+    '  text-decoration: none; letter-spacing: -0.3px; line-height: 1;' +
+    '}' +
+    '#qen-global-header .qen-global-logo:hover { text-decoration: none; opacity: 0.85; }' +
+    'html.dark #qen-global-header {' +
+    '  background: #0d0f13 !important; border-bottom-color: #2c313c !important;' +
+    '}' +
+    'html.dark #qen-global-header .qen-global-logo { color: #ffffff !important; }' +
+    '@media print { #qen-global-header { display: none !important; } }' +
     'html.dark, html.dark body {' +
     '  background-color: #000000 !important; color: #ffffff !important;' +
     '}' +
@@ -159,11 +175,11 @@
     '<div class="qen-chat-body" id="qen-chat-body">' +
     '  <div class="qen-msg-bot">Hi! Pick a topic below or type a keyword to find what you need on QEN.US.</div>' +
     '  <div class="qen-quick-list">' +
-    '    <a class="qen-quick-btn" href="deals-top10.html">Amazon &amp; Walmart Deals</a>' +
-    '    <a class="qen-quick-btn" href="beauty-top10.html">K-Beauty Top 10</a>' +
-    '    <a class="qen-quick-btn" href="services-top10.html">Local Services / Termite</a>' +
-    '    <a class="qen-quick-btn" href="jobs-top10.html">All 31 Jobs Top 10</a>' +
-    '    <a class="qen-quick-btn" href="cities.html">50 US States</a>' +
+    '    <a class="qen-quick-btn" href="/deals-top10.html">Amazon &amp; Walmart Deals</a>' +
+    '    <a class="qen-quick-btn" href="/beauty-top10.html">K-Beauty Top 10</a>' +
+    '    <a class="qen-quick-btn" href="/services-top10.html">Local Services / Termite</a>' +
+    '    <a class="qen-quick-btn" href="/jobs-top10.html">All 31 Jobs Top 10</a>' +
+    '    <a class="qen-quick-btn" href="/cities.html">50 US States</a>' +
     '  </div>' +
     '</div>' +
     '<form class="qen-chat-footer" id="qen-chat-form">' +
@@ -231,7 +247,7 @@
     var i, el, cs, p;
     for (i = 0; i < els.length; i++) {
       el = els[i];
-      if (SKIP_TAGS[el.tagName] || el.id === "qen-theme-toggle" || el.id === "qen-chat-btn" || (el.classList && el.classList.contains("qen-mode-btn"))) continue;
+      if (SKIP_TAGS[el.tagName] || el.id === "qen-theme-toggle" || el.id === "qen-chat-btn" || el.id === "qen-global-header" || (el.classList && (el.classList.contains("qen-mode-btn") || el.classList.contains("qen-global-logo")))) continue;
       p = parseRGB(getComputedStyle(el).backgroundColor);
       if (p && relLum(p) > 0.6) {
         remember(el);
@@ -241,7 +257,7 @@
     }
     for (i = 0; i < els.length; i++) {
       el = els[i];
-      if (SKIP_TAGS[el.tagName] || el.id === "qen-theme-toggle" || el.id === "qen-chat-btn" || (el.classList && el.classList.contains("qen-mode-btn")) || !hasOwnText(el)) continue;
+      if (SKIP_TAGS[el.tagName] || el.id === "qen-theme-toggle" || el.id === "qen-chat-btn" || el.id === "qen-global-header" || (el.classList && (el.classList.contains("qen-mode-btn") || el.classList.contains("qen-global-logo"))) || !hasOwnText(el)) continue;
       cs = getComputedStyle(el);
       p = parseRGB(cs.color);
       if (!p) continue;
@@ -270,6 +286,70 @@
   window.addEventListener("load", scheduleFix);
   window.addEventListener("popstate", scheduleFix);
   scheduleFix();
+
+  // ---- Global top header bar (Night — QEN.US — Day) & duplicate cleanup ----
+  var hasInlineModeBar = document.querySelectorAll(".qen-mode-btn[data-theme]").length > 0;
+  function isDuplicateHomeLink(a) {
+    if (!a || a.tagName !== "A") return false;
+    var href = (a.getAttribute("href") || "").trim().toLowerCase();
+    var isRoot = /^(?:\.\.\/|\.\/|\/)?(?:index\.html)?$/.test(href);
+    if (!isRoot) return false;
+    if (a.classList.contains("logo") || a.classList.contains("brand")) return true;
+    var txt = (a.textContent || "").replace(/[←‹«\s]/g, "").toLowerCase();
+    return /^(?:qen\.us|qen\.ushome|backtoqen\.us|backtoqen\.ushome|backtohome|home)$/.test(txt);
+  }
+  function hasVisibleContent(el) {
+    for (var n = el.firstChild; n; n = n.nextSibling) {
+      if (n.nodeType === 3 && n.nodeValue.trim()) return true;
+      if (n.nodeType === 1 && getComputedStyle(n).display !== "none" && n.offsetParent !== null) return true;
+    }
+    return false;
+  }
+  if (!hasInlineModeBar && !document.getElementById("qen-global-header")) {
+    var hdr = document.createElement("div");
+    hdr.id = "qen-global-header";
+    hdr.setAttribute("role", "banner");
+    hdr.innerHTML =
+      '<button type="button" class="qen-mode-btn" data-theme="dark" aria-label="Switch to Night mode">🌙 Night</button>' +
+      '<a class="qen-global-logo" href="/index.html">QEN.US</a>' +
+      '<button type="button" class="qen-mode-btn" data-theme="light" aria-label="Switch to Day mode">☀️ Day</button>';
+    document.body.insertBefore(hdr, document.body.firstChild);
+
+    // Remove duplicate top-level home/logo links (keep breadcrumbs & bottom nav)
+    var topContainers = document.querySelectorAll(".topbar, .top, .head, .crumb");
+    for (var tc = 0; tc < topContainers.length; tc++) {
+      var boxEl = topContainers[tc];
+      if (boxEl.closest && boxEl.closest("#qen-global-header")) continue;
+      var links = boxEl.querySelectorAll("a");
+      for (var li = 0; li < links.length; li++) {
+        if (isDuplicateHomeLink(links[li])) {
+          links[li].parentNode.removeChild(links[li]);
+        }
+      }
+      if (boxEl.classList.contains("crumb")) {
+        while (boxEl.firstChild && boxEl.firstChild.nodeType === 3 && /^\s*(?:>|»|›|\/)?\s*$/.test(boxEl.firstChild.nodeValue)) {
+          boxEl.removeChild(boxEl.firstChild);
+        }
+        if (boxEl.firstChild && boxEl.firstChild.nodeType === 3) {
+          boxEl.firstChild.nodeValue = boxEl.firstChild.nodeValue.replace(/^\s*(?:>|»|›|\/)\s*/, "");
+        }
+      }
+    }
+    // Standalone top back link (e.g. about.html)
+    var topBack = document.querySelectorAll("body > a.back");
+    for (var tb = 0; tb < topBack.length; tb++) {
+      if (isDuplicateHomeLink(topBack[tb])) {
+        topBack[tb].parentNode.removeChild(topBack[tb]);
+      }
+    }
+    // Hide any top bar containers left completely empty
+    var maybeEmpty = document.querySelectorAll(".topbar, .top, .head");
+    for (var me = 0; me < maybeEmpty.length; me++) {
+      if (!hasVisibleContent(maybeEmpty[me])) {
+        maybeEmpty[me].style.display = "none";
+      }
+    }
+  }
 
   var modeBtns = document.querySelectorAll(".qen-mode-btn[data-theme]");
   function syncModeBtns() {
@@ -337,23 +417,23 @@
   function resolveRoute(q) {
     var s = q.toLowerCase();
     if (/deal|amazon|walmart|shop|coupon|price/.test(s)) {
-      return { label: "Amazon & Walmart Deals", url: "deals-top10.html" };
+      return { label: "Amazon & Walmart Deals", url: "/deals-top10.html" };
     }
     if (/beauty|k-beauty|skincare|cosmetic|makeup/.test(s)) {
-      return { label: "K-Beauty Top 10", url: "beauty-top10.html" };
+      return { label: "K-Beauty Top 10", url: "/beauty-top10.html" };
     }
     if (/service|termite|pest|orkin|home|repair|local/.test(s)) {
-      return { label: "Local Services / Termite", url: "services-top10.html" };
+      return { label: "Local Services / Termite", url: "/services-top10.html" };
     }
     if (/job|career|work|hire|salary|resume/.test(s)) {
-      return { label: "All 31 Jobs Top 10", url: "jobs-top10.html" };
+      return { label: "All 31 Jobs Top 10", url: "/jobs-top10.html" };
     }
     if (/city|cities|state|states|us|map/.test(s)) {
-      return { label: "50 US States", url: "cities.html" };
+      return { label: "50 US States", url: "/cities.html" };
     }
     return {
       label: 'Search results for "' + q + '"',
-      url: "index.html?q=" + encodeURIComponent(q)
+      url: "/index.html?q=" + encodeURIComponent(q)
     };
   }
 
