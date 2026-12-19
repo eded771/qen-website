@@ -49,11 +49,38 @@
       <a class="hub-btn" href="ai-top10.html?cat=tools&amp;sub=meetings">Meetings &amp; Notes <span>Top 10 →</span></a>
       <a class="hub-btn" href="ai-top10.html?cat=tools&amp;sub=automation">Automation <span>Top 10 →</span></a>
     </div>
+    <hr class="divider" />
+    <p class="ftc-note" style="margin-top:14px;">Disclosure (#ad): Overall AI Tools Top 10 below includes verified partner links. We may earn a commission at no extra cost to you.</p>
+    <div id="list"></div>
     <div class="bottom-nav">
       <a class="back-link" href="index.html">← Back to QEN.US Home</a>
       <a href="ten.html">All lists</a>
     </div>
   </div>
+<script>
+  const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
+  fetch('./data/ai-tools/all.json', { cache: 'no-cache' })
+    .then(r => r.json())
+    .then(items => {
+      const list = Array.isArray(items) ? items.slice(0, 10) : [];
+      document.getElementById('list').innerHTML = list.map((item, idx) => {
+        const rank = idx + 1;
+        const tierCls = rank === 1 ? 'rank-1' : (rank <= 3 ? 'rank-2' : 'rank-compact');
+        const href = item.affiliate_url || item.url || '#';
+        return `
+          <div class="row ${tierCls}">
+            <div class="rank">${rank}</div>
+            <div class="medal">${medals[rank] || ''}</div>
+            <div class="info">
+              <div class="title">${item.title || item.name || ''}</div>
+              <p class="desc">${item.desc || ''}</p>
+            </div>
+            <a class="open-btn" href="${href}" target="_blank" rel="sponsored noopener noreferrer">Open ↗</a>
+          </div>
+        `;
+      }).join('');
+    });
+</script>
 <script type="text/javascript" src="https://s.skimresources.com/js/314942X1803788.skimlinks.js"></script>
 <script src="chat-widget.js"></script>
 </body>
