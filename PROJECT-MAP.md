@@ -1,100 +1,85 @@
-# QEN-AI-10 — PROJECT-MAP
+# PROJECT-MAP.md — QEN-AI-10  (https://qen.us)
+> 모든 AI(안티그래비티·클로드)는 작업 전 이 파일을 먼저 읽는다 = 단일 원본.
+> data/affiliates.json 제휴 실링크는 절대 덮어쓰지 않는다(변조 시 배포 중단).
+> 제휴 링크 삽입·관리는 대표님이 직접 한다. 안티는 구조/데이터만 만든다.
 
-> **Single Source of Truth** for `https://qen.us` (`C:\Users\eded7\dev\qen-website`).
-> Any AI agent working on this repository must read this file first and **never overwrite `data/affiliates.json`**.
+## 1. 정체성
+QEN.US = 흩어진 AI 순위·도구·정보·잡을 한 장에 모으는 "AI Top 10 메타 허브".
+- 모든 카드는 항상 정확히 10개 ("Top 10"이 브랜드). 넘치면 more.
+- AI는 글로벌 → 도시(city) 없음. (도시는 EVERYDAY LIFE 전용.)
 
----
+## 2. 두 개의 축
+- 세로축 = 동사(무엇을 하려고) → 9 근본 카테고리
+- 가로 오버레이 = 정렬 탭 + 필터 칩 (페이지 아님, 모든 카드 공통)
 
-## A. 9 Root Categories (Fixed)
+## 3. 9 근본 × 10 서브  (서브 = WHAT = 페이지)
+1. AI Tools (쓴다)        : Chatbots·Writing·Image·Video·Voice & Music·Coding·
+                            Design & Slides·Research & Search·Meetings & Notes·Automation
+2. Build with AI (만든다) : Prompts·Agents·MCP Servers·Skills·Workflows·Coding Agents·
+                            Custom GPTs·Templates·Fine-tuning·Extensions
+3. Models & Marketplace (구한다): LLMs·Image Models·Video Models·Audio Models·Model Hubs·
+                            Datasets·Prompt Markets·GPU/Compute·Embeddings·Fine-tune Platforms
+4. Services & Infra (개발한다): Model APIs·Cloud AI·Inference·Vector DB·Agent Frameworks·
+                            RAG·Observability & Eval·Guardrails·Speech/Vision APIs·Fine-tune APIs
+5. AI Rankings (비교한다) : Model Quality·Coding & Agents·Benchmarks·Speed·Price·API Usage·
+                            OSS Trending·Trending Models·New Launches·Most-Used Tools
+6. News & Media (읽는다)  : News Sites·Newsletters·Podcasts·YouTube·X/Twitter·Analysis·
+                            Research Papers·Release Trackers·Funding/Business·Forums
+7. Learn AI (배운다)      : Beginner Start·Video Courses·Structured Courses·Prompt Eng·
+                            Build Tutorials·Docs/Guides·By Language·Books·Certifications·Tutors
+8. Community (모인다)     : Reddit·Discord·GitHub·Hugging Face·Kaggle·Creator Communities·
+                            Slack·Forums·Meetups/Events·X Communities
+9. Jobs & Money (번다)    : AI Engineering·ML/Research·Data/Labeling·Prompt Work·
+                            Content/Creative·Product/PM·Freelance·Side Hustles·Remote Boards·Monetization
+(10개 넘는 서브는 more 뒤로.)
 
-| # | Root Category | Definition |
-|---|---|---|
-| 1 | **AI Tools** | Ready-to-use apps that produce results |
-| 2 | **AI Rankings** | Real-time leaderboards & rankings (the heart of QEN.US) |
-| 3 | **AI Models & Marketplace** | Model hubs, open weights, datasets, assets |
-| 4 | **AI Services & Infra** | APIs, cloud inference, vector DBs, frameworks |
-| 5 | **Build with AI** | Prompts, Skills, Agents, MCP, Workflows (promoted from `Claude Top 10`) |
-| 6 | **AI News & Media** | News, newsletters, podcasts, analysis |
-| 7 | **Learn AI** | Video courses, structured learning, tutors, docs (expanded from `learn by video`) |
-| 8 | **AI Community** | Forums, Discord, Reddit, competitions |
-| 9 | **AI Jobs & Money** | Job boards, freelance, side hustles, monetization |
+## 4. 4역할 규칙 (무한 Top 10 길들이기)
+- WHAT  (LLMs, Skills, Datasets…)      → 서브 = 페이지 ✅
+- HOW   (인기·속도·가격·최신·평점)      → 한 카드 안의 "정렬 탭" (페이지 X)
+- FILTER(claude만·무료만·초보용)         → 칩 필터 (페이지 X)
+- ENTITY(Hugging Face·ChatGPT·Llama)    → 리스트의 "항목" (페이지 X)
+→ 검색 수요 없는 슬라이스(예: "top10 .md 파일")는 만들지 않는다(버림).
+→ 속성·엔티티는 절대 페이지를 만들지 않는다. (도시만 페이지를 낳았듯, 여기선 아무것도 안 낳음)
 
-### Cross-Cut Tags (Not Root Categories)
-- `vendor`: `claude`, `openai`, `google`, `opensource`, etc.
-- `price`: `free`, `free-trial`, `under10`, `paid`
-- `user`: `beginner`, `creator`, `dev`, `business`
-- `city`: existing QEN.US city filter
-- `Claude Top 10` is preserved as a `vendor:claude` filtered view.
-- Even with 10,000+ items, each `(category × tag)` view displays only the **Top 10**.
+## 5. 네비게이션 3단계
+index 박스(인기 서브 10 + more) → 허브 페이지(전체 서브 목록) → Top10 카드
+- 서브 클릭   → ai-top10.html?cat=<root>&sub=<sub>
+- more/제목   → <root>-top10.html  (예: ai-tools-top10.html, jobs-top10.html 패턴 재사용)
 
----
+## 6. 카드 규칙 (위계)
+- 항상 정확히 10개. #1 크게(로고+행동문구+Open↗+▲) / #2-3 중간 / #4-10 한 줄.
+- 오버레이: 정렬 탭[인기·빠른·싼·최신·평점] + 필터 칩. 데이터 있는 탭만 노출.
+- 첫 배포는 prev_rank 없음 → ▲▼ 배지 숨김(가짜 변동 금지).
+- 760px 통일 카드, 데이/나이트, 모바일 1단.
 
-## B. Single JSON Schema
-
-- **Category files**: `data/<category>/<subcategory>.json` (sorted by `rank`)
-- **Affiliate lock**: `data/affiliates.json` (10 verified live affiliate URLs; collector must never overwrite)
-- **Manifest**: `data/index.json`
-
-```json
+## 7. 단일 JSON 스키마 (모든 카테고리 공통)
+data/<root>/<sub>.json = rank 정렬 배열
 {
-  "id": "elevenlabs",
-  "rank": 1,
-  "prev_rank": 3,
-  "category": "ai-tools",
-  "subcategory": "voice-audio",
-  "title": "ElevenLabs",
-  "desc": "Clone your voice in 30s · Free trial",
-  "url": "https://elevenlabs.io",
-  "affiliate_url": "https://try.elevenlabs.io/jrr934rcgkaz",
-  "is_affiliate": true,
-  "tags": ["vendor:elevenlabs", "price:free-trial", "user:creator"],
-  "source": "affiliates+curated",
-  "score": 98.5,
-  "clicks": 0,
-  "updated_at": "2026-12-19T06:00Z"
+  "id":"slug", "rank":1, "prev_rank":null,
+  "category":"ai-tools", "subcategory":"voice",
+  "title":"", "desc":"행동형 한 줄",
+  "url":"", "affiliate_url":null, "is_affiliate":false,
+  "tags":["vendor:","price:","user:"],
+  "source":"", "score":0, "clicks":0,
+  "updated_at":"ISO8601"
 }
-```
+필수: id·rank·category·subcategory·title·url·score·updated_at
+affiliate_url은 대표님 전용 필드 → 수집기가 절대 쓰지 않음.
 
-Required fields: `id`, `rank`, `category`, `title`, `url`, `score`, `updated_at`.
+## 8. 데이터 소스 (무료 우선 ✅ / 2차·수동 🔴)
+Tools: Product Hunt API ✅ + 큐레이션 seed
+Models/Services: Hugging Face API ✅·GitHub Search API ✅·OpenRouter ✅·Replicate ✅·Civitai ✅·Kaggle ✅
+Build: GitHub Search API ✅(topic: mcp, llm-agent, prompt-engineering)
+News: RSS ✅·Hacker News API ✅·Reddit JSON ✅
+Learn: YouTube Data API ✅
+Jobs: RemoteOK API ✅·Remotive API ✅
+Rankings/디렉터리(Arena·TAAFT·Futurepedia 등): 🔴 2차·수동(핵심 의존 금지)
 
----
+## 9. 외부 검수(에이전트4) — 통과해야만 배포
+1) affiliates.json 대조, 제휴 변조 0건
+2) 스키마·빈 제목/설명·중복·JSON 문법오류 0건
+3) 전체 URL 생존(200, HEAD→GET)
+4) 신선도: updated_at 유효. "24시간 이내" 규칙은 자동수집 필드에만 적용.
 
-## C. Free Data Sources (Official APIs First)
-
-- **AI Tools**: Product Hunt GraphQL API + `data/affiliates.json` + curated seed
-- **Rankings**: GitHub Search API, Hugging Face Trending API, LiveBench (GitHub raw), Chatbot Arena (HF dataset)
-- **Models & Marketplace**: Hugging Face API, Replicate, Civitai, Kaggle, OpenRouter
-- **Services & Infra**: OpenRouter API, GitHub stars
-- **Build with AI**: GitHub Search API (`topic: mcp`, `llm-agent`, `prompt-engineering`)
-- **News & Media**: Official RSS (TechCrunch, The Verge, VentureBeat, MIT) + Hacker News API
-- **Learn AI**: YouTube Data API
-- **Community**: Reddit JSON, HF, GitHub, Kaggle
-- **Jobs & Money**: RemoteOK API, Remotive API, HN "Who is hiring"
-
----
-
-## D. Independent QA Audit (Agent 4 Gate)
-
-Deployment is **blocked** unless all 4 checks pass:
-1. **Affiliate Integrity**: 0 mismatches against `data/affiliates.json`.
-2. **Schema & Data**: 0 empty titles/descriptions, 0 duplicates, valid JSON.
-3. **URL Reachability**: All URLs alive (`HTTP 200` via `HEAD` → `GET` fallback; `403`/`429` bot-blocks allowed).
-4. **Freshness**: `updated_at` must be within **24 hours** (otherwise `FAIL`).
-
----
-
-## E. Monetization & Conversion Rules
-
-- **Dual-Linking**: Item name → `affiliate_url` (if present) or `url`; Category title & `more...` → Top 10 list.
-- **Top 1–3 Priority**: Verified affiliate tools prioritized on tie-breaks.
-- **Action-Oriented Copy**: e.g. `"Clone your voice in 30s · Free trial"` instead of generic nouns.
-- **Bundles (Stacks)**: e.g. `"10-Min Shorts Stack = Systeme.io + OpusClip + ElevenLabs"`.
-- **FTC Compliance**: `#ad` disclosure always visible.
-
----
-
-## F. Living Rank Engine & SNS Loop
-
-- **Click Tracking**: `Open ↗` increments `clicks` counter (`Firestore` + `localStorage`).
-- **Weekly Re-ranking**: `clicks` drives `rank` updates and `▲` / `▼` badges.
-- **SNS Auto-Card**: On rank change, generate 760px Top 10 card image + `#ad` caption in `/sns/` for `@global.tldr`.
+## 10. 실행 단계
+P0 지도 고정 → P1 AI Tools 1개 완주 → P2 유입·클릭 측정 → P3 복제(8개) → P4 매일 자동운영
