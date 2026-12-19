@@ -10,7 +10,7 @@
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
       gap: 12px;
-      margin: 20px 0;
+      margin: 18px 0;
     }
     .hub-btn {
       display: flex;
@@ -24,7 +24,6 @@
       text-decoration: none;
       font-weight: 700;
       font-size: 16px;
-      transition: border-color 0.15s, background 0.15s;
     }
     .hub-btn:hover {
       border-color: #18181b;
@@ -41,10 +40,8 @@
       gap: 16px;
       flex-wrap: wrap;
     }
-    html.dark body, html.dark .topbar { background: #0d0f13 !important; color: #fff !important; border-color: #2c313c !important; }
-    html.dark .back-link { background: #1b2838 !important; color: #7cb3ff !important; border-color: #4a8cff !important; }
-    html.dark .hub-btn, html.dark .sheet, html.dark .card, html.dark li, html.dark .row { background: #161920 !important; color: #fff !important; border-color: #2c313c !important; }
-    html.dark .hub-btn *, html.dark .sheet *, html.dark .card *, html.dark .row * { color: #fff !important; }
+    html.dark .hub-btn { background: #1e222b !important; color: #fff !important; border-color: #353b48 !important; }
+    html.dark .hub-btn span { color: #94a3b8 !important; }
   </style>
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjE4MzI5.js?t=618329'; document.head.appendChild(script); })(); </script>
 </head>
@@ -55,7 +52,7 @@
       <a class="back-link" id="all-ai-link" href="ai-top10.html" style="display:none;">All AI Top 10</a>
     </div>
     <h1 id="page-title">AI Top 10</h1>
-    <p class="subtitle" id="page-subtitle">THE QEN 10 · TOP 10 · 24 AI categories · qen.us</p>
+    <p class="subtitle" id="page-subtitle">Only the best 10 · Updated Dec 2026 · qen.us</p>
     <hr class="divider" />
     <div id="content"></div>
     <div class="bottom-nav">
@@ -458,7 +455,7 @@
     if (group) {
       document.title = `${group.label} Top 10 — qen.us`;
       document.getElementById('page-title').textContent = `${group.label} Top 10`;
-      document.getElementById('page-subtitle').textContent = group.subtitle;
+      document.getElementById('page-subtitle').textContent = 'Only the best 10 · Updated Dec 2026 · qen.us';
       document.getElementById('all-ai-link').style.display = 'inline-block';
       contentEl.innerHTML = group.items.map(item => `
         <div class="row">
@@ -469,7 +466,7 @@
             <div class="title">${item.name}</div>
             <p class="desc">${item.desc}</p>
           </div>
-          <a class="open-btn" href="${item.url}" target="_blank" rel="noopener noreferrer">Open ↗</a>
+          <a class="open-btn" href="${item.url}" target="_blank" rel="sponsored noopener noreferrer">Open ↗</a>
         </div>
       `).join('');
     } else {

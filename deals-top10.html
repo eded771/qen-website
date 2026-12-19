@@ -29,15 +29,15 @@
   ol{margin:0;padding:0 18px;list-style:none}
   li{display:flex;gap:16px;align-items:center;padding:14px 4px;border-bottom:1px solid #e6e6e6;background:#fff}
   li:hover{background:#fafafa}
-  li .r{flex:none;width:44px;text-align:center;font-size:30px;font-weight:900;line-height:1;color:#000;font-family:"Arial Black",Arial,sans-serif;letter-spacing:-1px}
-  li .n{flex:1 1 auto;min-width:0;overflow-wrap:anywhere;font-weight:800;font-size:18px}
+  li .r{flex:none;width:52px;text-align:center;font-size:34px;font-weight:900;line-height:1;color:#000;font-family:"Arial Black",Arial,sans-serif;letter-spacing:-1px}
+  li .n{flex:1 1 auto;min-width:0;overflow-wrap:anywhere;font-weight:800;font-size:19px}
   li .x{margin-left:auto;text-align:right;white-space:nowrap;flex:none}
   li .x a.go{display:inline-block;padding:7px 16px;border-radius:999px;background:#000;color:#fff;font-weight:bold;font-size:14px;text-decoration:none;letter-spacing:.3px}
   li .x a.go:hover{background:#ffcc00;color:#000}
-  li .d{color:#666;font-size:14px;font-weight:normal;letter-spacing:0;margin-top:2px}
-  li .medal{flex:none;width:34px;text-align:center;font-size:28px;line-height:1}
+  li .d{color:#666;font-size:15px;font-weight:normal;letter-spacing:0;margin-top:2px}
+  li .medal{flex:none;width:34px;text-align:center;font-size:30px;line-height:1}
   li .mv{flex:none;width:34px;height:24px;border-radius:5px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:900}
-  li .mv.up{color:#0a7a35;background:#c9f5df}
+  li .mv.up{color:#0b57d0;background:#dbe8ff}
   li .mv.same{color:#d99a00;background:#fff1bf}
   .note{font-size:13px;color:#666;margin:12px 22px 0}
   .menu-section{margin-top:18px}
@@ -60,6 +60,10 @@
     li .medal{font-size:18px;width:24px}
     li .x a.go{padding:3px 10px;font-size:11px}
   }
+  html.dark body, html.dark .top { background: #0d0f13 !important; color: #fff !important; border-color: #2c313c !important; }
+  html.dark .sheet, html.dark .hero, html.dark .cat-btn, html.dark li { background: #161920 !important; color: #fff !important; border-color: #2c313c !important; }
+  html.dark .sheet *, html.dark .cat-btn * { color: #fff !important; }
+  html.dark .top a:first-child, html.dark .bottom-nav a.home-btn { background: #1b2838 !important; color: #7cb3ff !important; border-color: #4a8cff !important; }
 </style>
 </head>
 <body>
@@ -235,7 +239,7 @@ if (cat && DATA[cat]) {
         <div>
           <span class="tag">THE QEN 10 · TOP 10</span>
           <h1>${esc(d.store)} — ${esc(d.category)}</h1>
-          <span class="when">2026-12-18 · Only the best 10 · printable on half page</span>
+          <span class="when">Only the best 10 · Updated Dec 2026 · qen.us</span>
         </div>
       </div>
       <ol>
@@ -277,7 +281,7 @@ if (cat && DATA[cat]) {
     <div class="sheet" style="padding:22px">
       <span class="tag" style="display:block;font-size:12px;font-weight:900;letter-spacing:3px;margin-bottom:4px">THE QEN 10 · TOP 10</span>
       <h1>Amazon &amp; Walmart Top 10 Deals</h1>
-      <p class="note" style="margin:6px 0 0">Select a category below to view the printable Top 10 card (#ad).</p>
+      <p class="note" style="margin:6px 0 0">Select a category below to view the Top 10 card (#ad).</p>
       <div class="menu-section">
         <h2>🛒 Amazon Top 10</h2>
         <div class="cat-grid">

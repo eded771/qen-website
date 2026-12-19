@@ -131,7 +131,7 @@ const EMOJI=[[/health|food|nutri|grocer/i,"🥗"],[/supplement|vitamin|pharmac|m
 const pickEmoji=t=>{for(const [re,e] of EMOJI) if(re.test(t)) return e; return "⭐"};
 function sheet(title,rows,extra,note){
   const t=String(title).replace(/^(QEN 10|Top 10)\s*[·:]\s*/,"").replace(/^Top 10\s+/,"");
-  return `<div class="sheet"><div class="hero"><div><span class="tag">The QEN 10 &middot; Top 10</span><h1>${esc(t)}</h1><span class="when">Only the best 10 &middot; printable on one page &middot; qen.us</span></div></div><ol>${rows||'<li class="empty">Nothing here yet.</li>'}</ol>${extra||""}<p class="note">${note}</p></div>`;
+  return `<div class="sheet"><div class="hero"><div><span class="tag">The QEN 10 &middot; Top 10</span><h1>${esc(t)}</h1><span class="when">Only the best 10 &middot; Updated Dec 2026 &middot; qen.us</span></div></div><ol>${rows||'<li class="empty">Nothing here yet.</li>'}</ol>${extra||""}<p class="note">${note}</p></div>`;
 }
 function decorate(){
   document.querySelectorAll("#out ol > li").forEach((li,i)=>{
