@@ -19,6 +19,7 @@
   .bottom-nav a.home-btn:hover{background:#0b4fb3;color:#fff}
   .bottom-nav a:not(.home-btn){color:var(--blue);font-weight:bold;text-decoration:none;font-size:15px}
   .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:flex-end;margin-bottom:12px}
+  .bar:empty{display:none;margin:0}
   select,input,button{font-size:17px;padding:8px 14px;border-radius:999px;border:1px solid #cfd5e1;background:#fff}
   button{background:#1a7f37;color:#fff;border:0;cursor:pointer;font-weight:bold}
   button:hover{background:#15692e}
@@ -124,7 +125,7 @@ const q=new URLSearchParams(location.search);
 const fmt=p=>{const d=String(p||"").replace(/\D/g,"");const n=d.length===11&&d.startsWith("1")?d.slice(1):d;return n.length===10?`(${n.slice(0,3)}) ${n.slice(3,6)}-${n.slice(6)}`:String(p||"")};
 const telHref=p=>{const d=String(p||"").replace(/\D/g,"");if(!d)return "";if(d.length<=5)return "tel:"+d;if(d.length===10)return "tel:+1"+d;if(d.length===11&&d.startsWith("1"))return "tel:+"+d;return "tel:"+d};
 const getJSON=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()});
-const printBtn='<button onclick="window.print()">&#128424; Print (half page)</button>';
+const printBtn='';
 
 const EMOJI=[[/health|food|nutri|grocer/i,"🥗"],[/supplement|vitamin|pharmac|medical/i,"💊"],[/kitchen|cook/i,"🍳"],[/beauty|salon|nail|hair|barber|skin/i,"💄"],[/gadget|smart/i,"🔌"],[/computer|desk/i,"💻"],[/digital|tech|phone|electronic/i,"📱"],[/money|bill|tax|benefit|unclaimed|eitc/i,"💰"],[/under \$10|\$10|free stuff/i,"🏷️"],[/restaurant|eat|bakery|bakeries/i,"🍽️"],[/gas/i,"⛽"],[/laundry|clean/i,"🧺"],[/hous|rent|home|apartment|room|real estate|storage|parking/i,"🏠"],[/trend/i,"🔥"],[/job|work|hiring|employ|freelance|hustle/i,"💼"],[/moving|truck|towing/i,"🚚"],[/auto|car|tire|oil/i,"🚗"],[/repair|appliance/i,"🛠️"],[/lesson|tutor|learn|course|english|spanish|language/i,"🎓"],[/legal/i,"⚖️"],[/church/i,"⛪"],[/pet/i,"🐾"],[/event|meetup|group|community|volunteer/i,"🤝"],[/news/i,"📰"],[/ai|prompt|chat/i,"🤖"],[/sale|shop|market|furniture|cloth|baby|sport|pawn/i,"🛍️"],[/help|211|senior/i,"🆘"]];
 const pickEmoji=t=>{for(const [re,e] of EMOJI) if(re.test(t)) return e; return "⭐"};
