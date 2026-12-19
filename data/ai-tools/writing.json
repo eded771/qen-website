@@ -18,7 +18,7 @@
     "source": "curated+affiliates",
     "score": 98.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "claude",
@@ -39,7 +39,7 @@
     "source": "curated",
     "score": 97.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "chatgpt",
@@ -60,7 +60,7 @@
     "source": "curated",
     "score": 97.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "jasper",
@@ -81,7 +81,7 @@
     "source": "curated",
     "score": 95.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "copy-ai",
@@ -102,7 +102,7 @@
     "source": "curated",
     "score": 95.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "grammarly",
@@ -123,7 +123,7 @@
     "source": "curated",
     "score": 94.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "writesonic",
@@ -144,7 +144,7 @@
     "source": "curated",
     "score": 93.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "quillbot",
@@ -165,7 +165,7 @@
     "source": "curated",
     "score": 93.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "notion-ai",
@@ -186,7 +186,7 @@
     "source": "curated",
     "score": 92.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "sudowrite",
@@ -207,6 +207,6 @@
     "source": "curated",
     "score": 91.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   }
 ]

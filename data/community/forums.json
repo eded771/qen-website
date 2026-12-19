@@ -1,0 +1,212 @@
+[
+  {
+    "id": "openai-developer-forum",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "forums",
+    "title": "OpenAI Developer Forum",
+    "desc": "Official API, Assistants & ChatGPT Q&A · Free",
+    "url": "https://community.openai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-discuss",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "forums",
+    "title": "Hugging Face Discuss",
+    "desc": "Official forum for Transformers & Diffusers · Free",
+    "url": "https://discuss.huggingface.co",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "google-ai-dev-forum",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "forums",
+    "title": "Google AI Dev Forum",
+    "desc": "Official Gemini API & Gemma builder forum · Free",
+    "url": "https://discuss.ai.google.dev",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cursor-forum",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "forums",
+    "title": "Cursor Forum",
+    "desc": "Feature requests, rules & bug help for Cursor · Free",
+    "url": "https://forum.cursor.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:cursor",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "n8n-community",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "forums",
+    "title": "n8n Community",
+    "desc": "Share AI workflows, nodes & self-hosting tips · Free",
+    "url": "https://community.n8n.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "pytorch-forums",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "forums",
+    "title": "PyTorch Forums",
+    "desc": "Deep learning, CUDA & model debugging Q&A · Free",
+    "url": "https://discuss.pytorch.org",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hacker-news",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "forums",
+    "title": "Hacker News",
+    "desc": "Daily AI engineering & startup discussions · Free",
+    "url": "https://news.ycombinator.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "nvidia-developer-forums",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "forums",
+    "title": "NVIDIA Developer Forums",
+    "desc": "CUDA, TensorRT-LLM & NIM support · Free",
+    "url": "https://forums.developer.nvidia.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:nvidia",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "stack-overflow-ai",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "forums",
+    "title": "Stack Overflow (AI)",
+    "desc": "Programming Q&A for LLM & ML libraries · Free",
+    "url": "https://stackoverflow.com/questions/tagged/artificial-intelligence",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "lesswrong",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "forums",
+    "title": "LessWrong",
+    "desc": "Long-form AI safety & forecasting discussions · Free",
+    "url": "https://www.lesswrong.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

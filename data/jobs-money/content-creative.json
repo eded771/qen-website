@@ -1,0 +1,212 @@
+[
+  {
+    "id": "opusclip",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "content-creative",
+    "title": "OpusClip",
+    "desc": "Turn long videos into viral Shorts for clients · Free trial",
+    "url": "https://www.opus.pro",
+    "affiliate_url": "https://opus.pro/?via=edward46",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:opusclip",
+      "price:free-trial",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fliki",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "content-creative",
+    "title": "Fliki",
+    "desc": "Create faceless YouTube & TikTok videos fast · Free plan",
+    "url": "https://fliki.ai",
+    "affiliate_url": "https://fliki.ai?via=edward-jin",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:fliki",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "elevenlabs",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "content-creative",
+    "title": "ElevenLabs",
+    "desc": "Monetize AI voiceovers & dubbing · Free tier",
+    "url": "https://elevenlabs.io",
+    "affiliate_url": "https://try.elevenlabs.io/jrr934rcgkaz",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:elevenlabs",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "rytr",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "content-creative",
+    "title": "Rytr",
+    "desc": "Write client blogs, ads & newsletters 10x faster · Free plan",
+    "url": "https://rytr.me",
+    "affiliate_url": "https://rytr.me?via=edward-jin",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:rytr",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "aragon-ai",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "content-creative",
+    "title": "Aragon AI",
+    "desc": "Offer AI headshot packages for professionals · 15% off",
+    "url": "https://www.aragon.ai",
+    "affiliate_url": "https://www.aragon.ai/?via=edward-jin",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:aragon",
+      "price:paid",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fiverr-ai-video-art",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "content-creative",
+    "title": "Fiverr AI Video/Art",
+    "desc": "Sell AI video editing, avatars & thumbnails · Free",
+    "url": "https://www.fiverr.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "upwork-ai-content",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "content-creative",
+    "title": "Upwork AI Content",
+    "desc": "Freelance AI content & automation contracts · Free",
+    "url": "https://www.upwork.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "youtube-partner-program",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "content-creative",
+    "title": "YouTube Partner Program",
+    "desc": "Monetize AI-assisted Shorts & long-form channels · Free",
+    "url": "https://www.youtube.com/creators/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "substack",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "content-creative",
+    "title": "Substack",
+    "desc": "Launch an AI-curated paid newsletter · Free",
+    "url": "https://substack.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "behance-jobs",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "content-creative",
+    "title": "Behance Jobs",
+    "desc": "Creative & AI art direction freelance roles · Free",
+    "url": "https://www.behance.net/joblist",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:adobe",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

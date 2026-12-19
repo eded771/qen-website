@@ -18,7 +18,7 @@
     "source": "curated+affiliates",
     "score": 99.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "gamma",
@@ -39,7 +39,7 @@
     "source": "curated",
     "score": 98.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "canva-magic-studio",
@@ -60,7 +60,7 @@
     "source": "curated",
     "score": 97.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "figma-ai",
@@ -81,7 +81,7 @@
     "source": "curated",
     "score": 96.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "slidesai",
@@ -102,7 +102,7 @@
     "source": "curated",
     "score": 94.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "beautiful-ai",
@@ -123,7 +123,7 @@
     "source": "curated",
     "score": 94.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "framer-ai",
@@ -144,7 +144,7 @@
     "source": "curated",
     "score": 93.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "looka",
@@ -165,7 +165,7 @@
     "source": "curated",
     "score": 92.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "pitch",
@@ -186,7 +186,7 @@
     "source": "curated",
     "score": 92.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "relume",
@@ -207,6 +207,6 @@
     "source": "curated",
     "score": 91.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   }
 ]

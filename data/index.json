@@ -1,55 +1,500 @@
 {
-  "updated_at": "2026-12-19T15:22:30Z",
-  "ai_tools_subcategories": [
+  "updated_at": "2026-12-19T15:49:28Z",
+  "categories": [
     {
-      "id": "chatbots",
-      "count": 10,
-      "file": "data/ai-tools/chatbots.json"
+      "id": "ai-tools",
+      "subcategories": [
+        {
+          "id": "chatbots",
+          "count": 10,
+          "file": "data/ai-tools/chatbots.json"
+        },
+        {
+          "id": "writing",
+          "count": 10,
+          "file": "data/ai-tools/writing.json"
+        },
+        {
+          "id": "image",
+          "count": 10,
+          "file": "data/ai-tools/image.json"
+        },
+        {
+          "id": "video",
+          "count": 10,
+          "file": "data/ai-tools/video.json"
+        },
+        {
+          "id": "voice-music",
+          "count": 10,
+          "file": "data/ai-tools/voice-music.json"
+        },
+        {
+          "id": "coding",
+          "count": 10,
+          "file": "data/ai-tools/coding.json"
+        },
+        {
+          "id": "design",
+          "count": 10,
+          "file": "data/ai-tools/design.json"
+        },
+        {
+          "id": "research",
+          "count": 10,
+          "file": "data/ai-tools/research.json"
+        },
+        {
+          "id": "meetings",
+          "count": 10,
+          "file": "data/ai-tools/meetings.json"
+        },
+        {
+          "id": "automation",
+          "count": 10,
+          "file": "data/ai-tools/automation.json"
+        }
+      ]
     },
     {
-      "id": "writing",
-      "count": 10,
-      "file": "data/ai-tools/writing.json"
+      "id": "build-with-ai",
+      "subcategories": [
+        {
+          "id": "prompts",
+          "count": 10,
+          "file": "data/build-with-ai/prompts.json"
+        },
+        {
+          "id": "agents",
+          "count": 10,
+          "file": "data/build-with-ai/agents.json"
+        },
+        {
+          "id": "mcp-servers",
+          "count": 10,
+          "file": "data/build-with-ai/mcp-servers.json"
+        },
+        {
+          "id": "skills",
+          "count": 10,
+          "file": "data/build-with-ai/skills.json"
+        },
+        {
+          "id": "workflows",
+          "count": 10,
+          "file": "data/build-with-ai/workflows.json"
+        },
+        {
+          "id": "coding-agents",
+          "count": 10,
+          "file": "data/build-with-ai/coding-agents.json"
+        },
+        {
+          "id": "custom-gpts",
+          "count": 10,
+          "file": "data/build-with-ai/custom-gpts.json"
+        },
+        {
+          "id": "templates",
+          "count": 10,
+          "file": "data/build-with-ai/templates.json"
+        },
+        {
+          "id": "fine-tuning",
+          "count": 10,
+          "file": "data/build-with-ai/fine-tuning.json"
+        },
+        {
+          "id": "extensions",
+          "count": 10,
+          "file": "data/build-with-ai/extensions.json"
+        }
+      ]
     },
     {
-      "id": "image",
-      "count": 10,
-      "file": "data/ai-tools/image.json"
+      "id": "models-marketplace",
+      "subcategories": [
+        {
+          "id": "llms",
+          "count": 10,
+          "file": "data/models-marketplace/llms.json"
+        },
+        {
+          "id": "image-models",
+          "count": 10,
+          "file": "data/models-marketplace/image-models.json"
+        },
+        {
+          "id": "video-models",
+          "count": 10,
+          "file": "data/models-marketplace/video-models.json"
+        },
+        {
+          "id": "audio-models",
+          "count": 10,
+          "file": "data/models-marketplace/audio-models.json"
+        },
+        {
+          "id": "model-hubs",
+          "count": 10,
+          "file": "data/models-marketplace/model-hubs.json"
+        },
+        {
+          "id": "datasets",
+          "count": 10,
+          "file": "data/models-marketplace/datasets.json"
+        },
+        {
+          "id": "prompt-markets",
+          "count": 10,
+          "file": "data/models-marketplace/prompt-markets.json"
+        },
+        {
+          "id": "gpu-compute",
+          "count": 10,
+          "file": "data/models-marketplace/gpu-compute.json"
+        },
+        {
+          "id": "embeddings",
+          "count": 10,
+          "file": "data/models-marketplace/embeddings.json"
+        },
+        {
+          "id": "fine-tune-platforms",
+          "count": 10,
+          "file": "data/models-marketplace/fine-tune-platforms.json"
+        }
+      ]
     },
     {
-      "id": "video",
-      "count": 10,
-      "file": "data/ai-tools/video.json"
+      "id": "services-infra",
+      "subcategories": [
+        {
+          "id": "model-apis",
+          "count": 10,
+          "file": "data/services-infra/model-apis.json"
+        },
+        {
+          "id": "cloud-ai",
+          "count": 10,
+          "file": "data/services-infra/cloud-ai.json"
+        },
+        {
+          "id": "inference",
+          "count": 10,
+          "file": "data/services-infra/inference.json"
+        },
+        {
+          "id": "vector-db",
+          "count": 10,
+          "file": "data/services-infra/vector-db.json"
+        },
+        {
+          "id": "agent-frameworks",
+          "count": 10,
+          "file": "data/services-infra/agent-frameworks.json"
+        },
+        {
+          "id": "rag",
+          "count": 10,
+          "file": "data/services-infra/rag.json"
+        },
+        {
+          "id": "observability",
+          "count": 10,
+          "file": "data/services-infra/observability.json"
+        },
+        {
+          "id": "guardrails",
+          "count": 10,
+          "file": "data/services-infra/guardrails.json"
+        },
+        {
+          "id": "speech-vision",
+          "count": 10,
+          "file": "data/services-infra/speech-vision.json"
+        },
+        {
+          "id": "fine-tune-apis",
+          "count": 10,
+          "file": "data/services-infra/fine-tune-apis.json"
+        }
+      ]
     },
     {
-      "id": "voice-music",
-      "count": 10,
-      "file": "data/ai-tools/voice-music.json"
+      "id": "ai-rankings",
+      "subcategories": [
+        {
+          "id": "model-quality",
+          "count": 10,
+          "file": "data/ai-rankings/model-quality.json"
+        },
+        {
+          "id": "coding-agents",
+          "count": 10,
+          "file": "data/ai-rankings/coding-agents.json"
+        },
+        {
+          "id": "benchmarks",
+          "count": 10,
+          "file": "data/ai-rankings/benchmarks.json"
+        },
+        {
+          "id": "speed",
+          "count": 10,
+          "file": "data/ai-rankings/speed.json"
+        },
+        {
+          "id": "price",
+          "count": 10,
+          "file": "data/ai-rankings/price.json"
+        },
+        {
+          "id": "api-usage",
+          "count": 10,
+          "file": "data/ai-rankings/api-usage.json"
+        },
+        {
+          "id": "oss-trending",
+          "count": 10,
+          "file": "data/ai-rankings/oss-trending.json"
+        },
+        {
+          "id": "trending-models",
+          "count": 10,
+          "file": "data/ai-rankings/trending-models.json"
+        },
+        {
+          "id": "new-launches",
+          "count": 10,
+          "file": "data/ai-rankings/new-launches.json"
+        },
+        {
+          "id": "most-used",
+          "count": 10,
+          "file": "data/ai-rankings/most-used.json"
+        }
+      ]
     },
     {
-      "id": "coding",
-      "count": 10,
-      "file": "data/ai-tools/coding.json"
+      "id": "news-media",
+      "subcategories": [
+        {
+          "id": "news-sites",
+          "count": 10,
+          "file": "data/news-media/news-sites.json"
+        },
+        {
+          "id": "newsletters",
+          "count": 10,
+          "file": "data/news-media/newsletters.json"
+        },
+        {
+          "id": "podcasts",
+          "count": 10,
+          "file": "data/news-media/podcasts.json"
+        },
+        {
+          "id": "youtube",
+          "count": 10,
+          "file": "data/news-media/youtube.json"
+        },
+        {
+          "id": "x-twitter",
+          "count": 10,
+          "file": "data/news-media/x-twitter.json"
+        },
+        {
+          "id": "analysis",
+          "count": 10,
+          "file": "data/news-media/analysis.json"
+        },
+        {
+          "id": "research-papers",
+          "count": 10,
+          "file": "data/news-media/research-papers.json"
+        },
+        {
+          "id": "release-trackers",
+          "count": 10,
+          "file": "data/news-media/release-trackers.json"
+        },
+        {
+          "id": "funding",
+          "count": 10,
+          "file": "data/news-media/funding.json"
+        },
+        {
+          "id": "forums",
+          "count": 10,
+          "file": "data/news-media/forums.json"
+        }
+      ]
     },
     {
-      "id": "design",
-      "count": 10,
-      "file": "data/ai-tools/design.json"
+      "id": "learn-ai",
+      "subcategories": [
+        {
+          "id": "beginner-start",
+          "count": 10,
+          "file": "data/learn-ai/beginner-start.json"
+        },
+        {
+          "id": "video-courses",
+          "count": 10,
+          "file": "data/learn-ai/video-courses.json"
+        },
+        {
+          "id": "structured-courses",
+          "count": 10,
+          "file": "data/learn-ai/structured-courses.json"
+        },
+        {
+          "id": "prompt-eng",
+          "count": 10,
+          "file": "data/learn-ai/prompt-eng.json"
+        },
+        {
+          "id": "build-tutorials",
+          "count": 10,
+          "file": "data/learn-ai/build-tutorials.json"
+        },
+        {
+          "id": "docs-guides",
+          "count": 10,
+          "file": "data/learn-ai/docs-guides.json"
+        },
+        {
+          "id": "by-language",
+          "count": 10,
+          "file": "data/learn-ai/by-language.json"
+        },
+        {
+          "id": "books",
+          "count": 10,
+          "file": "data/learn-ai/books.json"
+        },
+        {
+          "id": "certifications",
+          "count": 10,
+          "file": "data/learn-ai/certifications.json"
+        },
+        {
+          "id": "tutors",
+          "count": 10,
+          "file": "data/learn-ai/tutors.json"
+        }
+      ]
     },
     {
-      "id": "research",
-      "count": 10,
-      "file": "data/ai-tools/research.json"
+      "id": "community",
+      "subcategories": [
+        {
+          "id": "reddit",
+          "count": 10,
+          "file": "data/community/reddit.json"
+        },
+        {
+          "id": "discord",
+          "count": 10,
+          "file": "data/community/discord.json"
+        },
+        {
+          "id": "github",
+          "count": 10,
+          "file": "data/community/github.json"
+        },
+        {
+          "id": "hugging-face",
+          "count": 10,
+          "file": "data/community/hugging-face.json"
+        },
+        {
+          "id": "kaggle",
+          "count": 10,
+          "file": "data/community/kaggle.json"
+        },
+        {
+          "id": "creators",
+          "count": 10,
+          "file": "data/community/creators.json"
+        },
+        {
+          "id": "slack",
+          "count": 10,
+          "file": "data/community/slack.json"
+        },
+        {
+          "id": "forums",
+          "count": 10,
+          "file": "data/community/forums.json"
+        },
+        {
+          "id": "meetups",
+          "count": 10,
+          "file": "data/community/meetups.json"
+        },
+        {
+          "id": "x-communities",
+          "count": 10,
+          "file": "data/community/x-communities.json"
+        }
+      ]
     },
     {
-      "id": "meetings",
-      "count": 10,
-      "file": "data/ai-tools/meetings.json"
-    },
-    {
-      "id": "automation",
-      "count": 10,
-      "file": "data/ai-tools/automation.json"
+      "id": "jobs-money",
+      "subcategories": [
+        {
+          "id": "ai-engineering",
+          "count": 10,
+          "file": "data/jobs-money/ai-engineering.json"
+        },
+        {
+          "id": "ml-research",
+          "count": 10,
+          "file": "data/jobs-money/ml-research.json"
+        },
+        {
+          "id": "data-labeling",
+          "count": 10,
+          "file": "data/jobs-money/data-labeling.json"
+        },
+        {
+          "id": "prompt-work",
+          "count": 10,
+          "file": "data/jobs-money/prompt-work.json"
+        },
+        {
+          "id": "content-creative",
+          "count": 10,
+          "file": "data/jobs-money/content-creative.json"
+        },
+        {
+          "id": "product-pm",
+          "count": 10,
+          "file": "data/jobs-money/product-pm.json"
+        },
+        {
+          "id": "freelance",
+          "count": 10,
+          "file": "data/jobs-money/freelance.json"
+        },
+        {
+          "id": "side-hustles",
+          "count": 10,
+          "file": "data/jobs-money/side-hustles.json"
+        },
+        {
+          "id": "remote-boards",
+          "count": 10,
+          "file": "data/jobs-money/remote-boards.json"
+        },
+        {
+          "id": "monetization",
+          "count": 10,
+          "file": "data/jobs-money/monetization.json"
+        }
+      ]
     }
   ]
 }

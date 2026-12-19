@@ -1,0 +1,212 @@
+[
+  {
+    "id": "hugging-face-hub",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "model-hubs",
+    "title": "Hugging Face Hub",
+    "desc": "The #1 home for open AI models, datasets & Spaces · Free",
+    "url": "https://huggingface.co/models",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openrouter",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "model-hubs",
+    "title": "OpenRouter",
+    "desc": "Unified API hub for 300+ commercial & open models · Free tier",
+    "url": "https://openrouter.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "replicate",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "model-hubs",
+    "title": "Replicate",
+    "desc": "Run & deploy open-source AI models via cloud API · Free tier",
+    "url": "https://replicate.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fal-ai",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "model-hubs",
+    "title": "Fal.ai",
+    "desc": "Fastest inference hub for Flux, video & audio models · Free tier",
+    "url": "https://fal.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ollama-library",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "model-hubs",
+    "title": "Ollama Library",
+    "desc": "Pull & run open LLMs locally with 1 command · Free",
+    "url": "https://ollama.com/library",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "civitai",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "model-hubs",
+    "title": "Civitai",
+    "desc": "Largest hub for Stable Diffusion, Flux & LoRA models · Free",
+    "url": "https://civitai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "together-ai",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "model-hubs",
+    "title": "Together AI",
+    "desc": "Cloud hub for fast open-weight model inference",
+    "url": "https://www.together.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "kaggle-models",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "model-hubs",
+    "title": "Kaggle Models",
+    "desc": "Pre-trained models integrated with free notebooks · Free",
+    "url": "https://www.kaggle.com/models",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "nvidia-nim",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "model-hubs",
+    "title": "NVIDIA NIM",
+    "desc": "Optimized enterprise AI model containers · Free trial",
+    "url": "https://build.nvidia.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:nvidia",
+      "price:free-trial",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "modelscope",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "model-hubs",
+    "title": "ModelScope",
+    "desc": "Alibaba's open-source AI model & dataset hub · Free",
+    "url": "https://modelscope.cn",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

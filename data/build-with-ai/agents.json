@@ -1,0 +1,212 @@
+[
+  {
+    "id": "claude-agent-sdk",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "agents",
+    "title": "Claude Agent SDK",
+    "desc": "Build autonomous agents with Anthropic's official SDK",
+    "url": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/sdk",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-agents-sdk",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "agents",
+    "title": "OpenAI Agents SDK",
+    "desc": "Lightweight multi-agent orchestration framework · Free",
+    "url": "https://github.com/openai/openai-agents-python",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "crewai",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "agents",
+    "title": "CrewAI",
+    "desc": "Role-playing autonomous AI agent teams in Python · Free",
+    "url": "https://www.crewai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "langgraph",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "agents",
+    "title": "LangGraph",
+    "desc": "Build stateful, multi-actor agent workflows · Free",
+    "url": "https://www.langchain.com/langgraph",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "autogen-microsoft",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "agents",
+    "title": "AutoGen (Microsoft)",
+    "desc": "Multi-agent conversation framework for complex tasks · Free",
+    "url": "https://github.com/microsoft/autogen",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:microsoft",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "n8n-ai-agents",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "agents",
+    "title": "n8n AI Agents",
+    "desc": "Visual no-code/low-code AI agent builder · Free",
+    "url": "https://n8n.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "dify",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "agents",
+    "title": "Dify",
+    "desc": "Open-source LLM app & agentic workflow platform · Free tier",
+    "url": "https://dify.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "pydanticai",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "agents",
+    "title": "PydanticAI",
+    "desc": "Type-safe Python agent framework by Pydantic · Free",
+    "url": "https://ai.pydantic.dev",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "llamaindex-workflows",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "agents",
+    "title": "LlamaIndex Workflows",
+    "desc": "Event-driven agentic RAG & document workflows · Free",
+    "url": "https://www.llamaindex.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "smolagents-hugging-face",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "agents",
+    "title": "Smolagents (Hugging Face)",
+    "desc": "Minimalist code-first AI agent library · Free",
+    "url": "https://github.com/huggingface/smolagents",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

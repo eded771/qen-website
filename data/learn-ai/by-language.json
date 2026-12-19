@@ -1,0 +1,212 @@
+[
+  {
+    "id": "duolingo-max",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "by-language",
+    "title": "Duolingo Max",
+    "desc": "AI roleplay & explain-my-answer language learning · Free tier",
+    "url": "https://www.duolingo.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "speak",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "by-language",
+    "title": "Speak",
+    "desc": "AI speaking tutor for real-time conversation",
+    "url": "https://www.speak.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free-trial",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "chatgpt-voice-mode",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "by-language",
+    "title": "ChatGPT Voice Mode",
+    "desc": "Practice 50+ languages live with natural voice · Free tier",
+    "url": "https://chatgpt.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "talkpal",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "by-language",
+    "title": "Talkpal",
+    "desc": "GPT-powered language tutor for 57+ languages · Free tier",
+    "url": "https://talkpal.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hellotalk",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "by-language",
+    "title": "HelloTalk",
+    "desc": "Practice languages with native speakers & AI tools · Free tier",
+    "url": "https://www.hellotalk.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "languatalk",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "by-language",
+    "title": "LanguaTalk",
+    "desc": "AI conversation partner + human tutors · Free trial",
+    "url": "https://languatalk.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free-trial",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "busuu",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "by-language",
+    "title": "Busuu",
+    "desc": "Structured language lessons with AI review · Free tier",
+    "url": "https://www.busuu.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "preply-live-tutors",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "by-language",
+    "title": "Preply (Live Tutors)",
+    "desc": "1-on-1 human language tutors over video",
+    "url": "https://preply.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "italki",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "by-language",
+    "title": "italki",
+    "desc": "Pay-per-lesson native language tutors worldwide",
+    "url": "https://www.italki.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "qen-learn-by-video",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "by-language",
+    "title": "QEN Learn by Video",
+    "desc": "English, Spanish & AI tutors directory on QEN.US · Free",
+    "url": "https://qen.us/tutors.html",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

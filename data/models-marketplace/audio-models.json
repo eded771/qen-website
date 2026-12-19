@@ -1,0 +1,212 @@
+[
+  {
+    "id": "elevenlabs-multilingual-v2",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "audio-models",
+    "title": "ElevenLabs Multilingual v2",
+    "desc": "Industry-standard expressive voice & dubbing · Free tier",
+    "url": "https://elevenlabs.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:elevenlabs",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "suno-v4",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "audio-models",
+    "title": "Suno v4",
+    "desc": "Full-length AI songs with vocals & lyrics · Free tier",
+    "url": "https://suno.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:suno",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "whisper-large-v3",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "audio-models",
+    "title": "Whisper Large v3",
+    "desc": "Open-source multilingual speech-to-text · Free",
+    "url": "https://huggingface.co/openai/whisper-large-v3",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "kokoro-82m",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "audio-models",
+    "title": "Kokoro-82M",
+    "desc": "Ultra-fast, lightweight open-weight TTS model · Free",
+    "url": "https://huggingface.co/hexgrad/Kokoro-82M",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cartesia-sonic",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "audio-models",
+    "title": "Cartesia Sonic",
+    "desc": "Sub-100ms streaming voice synthesis model",
+    "url": "https://www.cartesia.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:cartesia",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "udio-v1-5",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "audio-models",
+    "title": "Udio v1.5",
+    "desc": "High-fidelity AI music & stem generation · Free tier",
+    "url": "https://www.udio.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:udio",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "f5-tts",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "audio-models",
+    "title": "F5-TTS",
+    "desc": "Open-source zero-shot voice cloning model · Free",
+    "url": "https://github.com/SWivid/F5-TTS",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fish-speech",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "audio-models",
+    "title": "Fish Speech",
+    "desc": "Multilingual open-weight TTS & voice cloning · Free",
+    "url": "https://github.com/fishaudio/fish-speech",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "bark-suno",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "audio-models",
+    "title": "Bark (Suno)",
+    "desc": "Open-source text-to-audio with laughter & SFX · Free",
+    "url": "https://github.com/suno-ai/bark",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "audiocraft-meta",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "audio-models",
+    "title": "AudioCraft (Meta)",
+    "desc": "Open-source MusicGen & AudioGen models · Free",
+    "url": "https://github.com/facebookresearch/audiocraft",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

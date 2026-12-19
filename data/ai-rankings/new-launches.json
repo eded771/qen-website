@@ -1,0 +1,212 @@
+[
+  {
+    "id": "product-hunt-ai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "new-launches",
+    "title": "Product Hunt AI",
+    "desc": "Most-upvoted new AI products launched today · Free",
+    "url": "https://www.producthunt.com/topics/artificial-intelligence",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hacker-news-launches",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "new-launches",
+    "title": "Hacker News Launches",
+    "desc": "New AI startups & tools on Show HN · Free",
+    "url": "https://news.ycombinator.com/show",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "there-s-an-ai-for-that",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "new-launches",
+    "title": "There's An AI For That",
+    "desc": "Daily new AI tool launches & updates · Free",
+    "url": "https://theresanaiforthat.com/new/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "futurepedia-new",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "new-launches",
+    "title": "Futurepedia New",
+    "desc": "Recently added AI apps & utilities · Free",
+    "url": "https://www.futurepedia.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "betalist-ai",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "new-launches",
+    "title": "BetaList AI",
+    "desc": "Early-stage AI startups seeking beta users · Free",
+    "url": "https://betalist.com/topics/artificial-intelligence",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "uneed",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "new-launches",
+    "title": "Uneed",
+    "desc": "Daily curated tech & AI product launches · Free",
+    "url": "https://www.uneed.best",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "microlaunch",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "new-launches",
+    "title": "Microlaunch",
+    "desc": "Indie AI & SaaS product launchpad · Free",
+    "url": "https://microlaunch.net",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "toolify-new-ai",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "new-launches",
+    "title": "Toolify New AI",
+    "desc": "Daily tracked new AI websites & tools · Free",
+    "url": "https://www.toolify.ai/new",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "devhunt",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "new-launches",
+    "title": "DevHunt",
+    "desc": "Open-source & developer AI tool launches · Free",
+    "url": "https://devhunt.org",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "yc-launch-directory",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "new-launches",
+    "title": "YC Launch Directory",
+    "desc": "New AI startups from Y Combinator batches · Free",
+    "url": "https://www.ycombinator.com/companies",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

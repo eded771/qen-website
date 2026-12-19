@@ -1,0 +1,212 @@
+[
+  {
+    "id": "artificial-analysis-price",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "price",
+    "title": "Artificial Analysis Price",
+    "desc": "Cost per 1M tokens vs intelligence scatter chart · Free",
+    "url": "https://artificialanalysis.ai/models",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openrouter-model-pricing",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "price",
+    "title": "OpenRouter Model Pricing",
+    "desc": "Live transparent pricing across 300+ models · Free",
+    "url": "https://openrouter.ai/models",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "llm-price-check",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "price",
+    "title": "LLM Price Check",
+    "desc": "Compare OpenAI, Anthropic, Google & OSS API costs · Free",
+    "url": "https://llmpricecheck.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "vellum-cost-table",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "price",
+    "title": "Vellum Cost Table",
+    "desc": "Compare input/output & cached token pricing · Free",
+    "url": "https://www.vellum.ai/llm-leaderboard",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cloud-gpu-price-compare",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "price",
+    "title": "Cloud GPU Price Compare",
+    "desc": "Compare H100/A100 hourly rates across clouds · Free",
+    "url": "https://getdeploying.com/gpus",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "vast-ai-gpu-pricing",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "price",
+    "title": "Vast.ai GPU Pricing",
+    "desc": "Live spot market GPU pricing leaderboard · Free",
+    "url": "https://vast.ai/pricing",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "runpod-pricing",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "price",
+    "title": "RunPod Pricing",
+    "desc": "Transparent per-second serverless & pod GPU rates · Free",
+    "url": "https://www.runpod.io/pricing",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "helicone-cost-calculator",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "price",
+    "title": "Helicone Cost Calculator",
+    "desc": "Calculate monthly LLM spend by prompt volume · Free",
+    "url": "https://www.helicone.ai/llm-cost",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "docsbot-token-calculator",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "price",
+    "title": "DocsBot Token Calculator",
+    "desc": "Estimate API cost across GPT, Claude & Gemini · Free",
+    "url": "https://docsbot.ai/tools/gpt-openai-api-pricing-calculator",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "tokencost",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "price",
+    "title": "TokenCost",
+    "desc": "Open-source Python library to track token spend · Free",
+    "url": "https://github.com/AgentOps-AI/tokencost",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 91.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

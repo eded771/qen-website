@@ -1,0 +1,212 @@
+[
+  {
+    "id": "github-trending-daily",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "oss-trending",
+    "title": "GitHub Trending (Daily)",
+    "desc": "Today's fastest-growing open-source repositories · Free",
+    "url": "https://github.com/trending",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "github-trending-python",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "oss-trending",
+    "title": "GitHub Trending (Python)",
+    "desc": "Top trending Python AI & agent repos · Free",
+    "url": "https://github.com/trending/python?since=weekly",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "oss-insight",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "oss-trending",
+    "title": "OSS Insight",
+    "desc": "Real-time GitHub star velocity & contributor analytics · Free",
+    "url": "https://ossinsight.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-spaces",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "oss-trending",
+    "title": "Hugging Face Spaces",
+    "desc": "Trending open-source AI demos & web apps · Free",
+    "url": "https://huggingface.co/spaces",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "trendshift",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "oss-trending",
+    "title": "Trendshift",
+    "desc": "Daily & weekly trending GitHub repos & developers · Free",
+    "url": "https://trendshift.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "github-ai-search",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "oss-trending",
+    "title": "GitHub AI Search",
+    "desc": "Most-starred AI repositories on GitHub · Free",
+    "url": "https://github.com/search?q=ai&type=repositories",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "star-history",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "oss-trending",
+    "title": "Star History",
+    "desc": "Compare GitHub star growth curves over time · Free",
+    "url": "https://star-history.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hacker-news-show-hn",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "oss-trending",
+    "title": "Hacker News Show HN",
+    "desc": "Newly launched open-source AI projects on HN · Free",
+    "url": "https://news.ycombinator.com/show",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-localllama-top",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "oss-trending",
+    "title": "r/LocalLLaMA Top",
+    "desc": "Hottest open-weight releases & benchmarks · Free",
+    "url": "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "awesome-ai-repos",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "oss-trending",
+    "title": "Awesome AI Repos",
+    "desc": "Curated tracker of rising open-source AI tools · Free",
+    "url": "https://github.com/topics/artificial-intelligence",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

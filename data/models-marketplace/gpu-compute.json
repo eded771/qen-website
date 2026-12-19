@@ -1,0 +1,212 @@
+[
+  {
+    "id": "runpod",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "gpu-compute",
+    "title": "RunPod",
+    "desc": "On-demand cloud GPUs (H100, A100, 4090) per second",
+    "url": "https://www.runpod.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "lambda-labs",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "gpu-compute",
+    "title": "Lambda Labs",
+    "desc": "Developer-friendly NVIDIA GPU cloud for AI training",
+    "url": "https://lambdalabs.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:nvidia",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "modal",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "gpu-compute",
+    "title": "Modal",
+    "desc": "Serverless Python GPU cloud with $30/mo free credits · Free tier",
+    "url": "https://modal.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "vast-ai",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "gpu-compute",
+    "title": "Vast.ai",
+    "desc": "Low-cost peer-to-peer GPU rental marketplace",
+    "url": "https://vast.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "google-colab",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "gpu-compute",
+    "title": "Google Colab",
+    "desc": "Free browser-based Jupyter notebooks with GPUs · Free tier",
+    "url": "https://colab.research.google.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "kaggle-notebooks",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "gpu-compute",
+    "title": "Kaggle Notebooks",
+    "desc": "30 hrs/week of free P100/T4 GPU compute · Free",
+    "url": "https://www.kaggle.com/code",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "coreweave",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "gpu-compute",
+    "title": "CoreWeave",
+    "desc": "Enterprise-scale Kubernetes GPU cloud for AI labs",
+    "url": "https://www.coreweave.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:nvidia",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "lightning-ai",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "gpu-compute",
+    "title": "Lightning AI",
+    "desc": "Train & deploy PyTorch models on cloud GPUs · Free tier",
+    "url": "https://lightning.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "paperspace-digitalocean",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "gpu-compute",
+    "title": "Paperspace (DigitalOcean)",
+    "desc": "Managed notebooks & GPU clusters for ML teams",
+    "url": "https://www.paperspace.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "beam-cloud",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "gpu-compute",
+    "title": "Beam.cloud",
+    "desc": "Serverless GPU inference & training endpoints · Free tier",
+    "url": "https://www.beam.cloud",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

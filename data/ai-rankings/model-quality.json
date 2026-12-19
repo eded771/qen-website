@@ -1,0 +1,212 @@
+[
+  {
+    "id": "chatbot-arena-lmarena",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "model-quality",
+    "title": "Chatbot Arena (LMArena)",
+    "desc": "Blind human preference Elo leaderboard for LLMs · Free",
+    "url": "https://lmarena.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "artificial-analysis",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "model-quality",
+    "title": "Artificial Analysis",
+    "desc": "Independent quality, speed & price index · Free",
+    "url": "https://artificialanalysis.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "livebench",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "model-quality",
+    "title": "LiveBench",
+    "desc": "Contamination-free weekly updated LLM benchmark · Free",
+    "url": "https://livebench.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "scale-seal",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "model-quality",
+    "title": "Scale SEAL",
+    "desc": "Expert-evaluated frontier AI leaderboards · Free",
+    "url": "https://scale.com/leaderboard",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "open-llm-leaderboard",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "model-quality",
+    "title": "Open LLM Leaderboard",
+    "desc": "Hugging Face benchmark for open-weight models · Free",
+    "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "vellum-llm-leaderboard",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "model-quality",
+    "title": "Vellum LLM Leaderboard",
+    "desc": "Side-by-side quality, context & cost table · Free",
+    "url": "https://www.vellum.ai/llm-leaderboard",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "alpacaeval",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "model-quality",
+    "title": "AlpacaEval",
+    "desc": "Automated instruction-following win-rate leaderboard · Free",
+    "url": "https://tatsu-lab.github.io/alpaca_eval/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "vals-ai",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "model-quality",
+    "title": "Vals AI",
+    "desc": "Real-world enterprise legal, finance & tax evals · Free",
+    "url": "https://www.vals.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "eq-bench",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "model-quality",
+    "title": "EQ-Bench",
+    "desc": "Emotional intelligence & creative writing benchmark · Free",
+    "url": "https://eqbench.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "simplebench",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "model-quality",
+    "title": "SimpleBench",
+    "desc": "Common-sense reasoning benchmark humans ace · Free",
+    "url": "https://simple-bench.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

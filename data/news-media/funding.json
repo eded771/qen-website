@@ -1,0 +1,212 @@
+[
+  {
+    "id": "techcrunch-venture-ai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "funding",
+    "title": "TechCrunch Venture/AI",
+    "desc": "Daily AI startup funding rounds & acquisitions · Free",
+    "url": "https://techcrunch.com/category/venture/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "crunchbase-ai",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "funding",
+    "title": "Crunchbase AI",
+    "desc": "Track AI startup funding, investors & valuations · Free tier",
+    "url": "https://www.crunchbase.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cb-insights-ai-100",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "funding",
+    "title": "CB Insights AI 100",
+    "desc": "Annual ranking & market maps of top AI startups · Free tier",
+    "url": "https://www.cbinsights.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "pitchbook",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "funding",
+    "title": "PitchBook",
+    "desc": "Private market intelligence on AI VC deals",
+    "url": "https://pitchbook.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "the-information-ai",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "funding",
+    "title": "The Information AI",
+    "desc": "Exclusive reporting on OpenAI, Anthropic & Nvidia",
+    "url": "https://www.theinformation.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "y-combinator-ai",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "funding",
+    "title": "Y Combinator AI",
+    "desc": "Directory of YC-backed AI startups · Free",
+    "url": "https://www.ycombinator.com/companies?industry=AI",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "strictlyvc",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "funding",
+    "title": "StrictlyVC",
+    "desc": "Daily newsletter on venture capital & AI deals · Free",
+    "url": "https://strictlyvc.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "term-sheet-fortune",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "funding",
+    "title": "Term Sheet (Fortune)",
+    "desc": "Daily deal-making & AI investment newsletter · Free",
+    "url": "https://fortune.com/tag/term-sheet/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "a16z-ai-news",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "funding",
+    "title": "a16z AI News",
+    "desc": "Andreessen Horowitz AI thesis & portfolio news · Free",
+    "url": "https://a16z.com/ai/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "forbes-ai-50",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "funding",
+    "title": "Forbes AI 50",
+    "desc": "Annual list of promising private AI companies · Free",
+    "url": "https://www.forbes.com/lists/ai50/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

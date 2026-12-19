@@ -1,0 +1,212 @@
+[
+  {
+    "id": "wellfound-ai-pm",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "product-pm",
+    "title": "Wellfound AI PM",
+    "desc": "AI Product Manager roles at fast-growing startups · Free",
+    "url": "https://wellfound.com/role/product-manager",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "lenny-s-job-board",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "product-pm",
+    "title": "Lenny's Job Board",
+    "desc": "Curated PM & AI product leadership roles · Free",
+    "url": "https://www.lennysjobs.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "product-hunt-jobs",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "product-pm",
+    "title": "Product Hunt Jobs",
+    "desc": "Product & growth roles at new AI companies · Free",
+    "url": "https://www.producthunt.com/jobs",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "y-combinator-pm",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "product-pm",
+    "title": "Y Combinator PM",
+    "desc": "Founding PM roles at YC AI startups · Free",
+    "url": "https://www.workatastartup.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "linkedin-ai-pm",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "product-pm",
+    "title": "LinkedIn AI PM",
+    "desc": "Enterprise AI Product Manager openings · Free",
+    "url": "https://www.linkedin.com/jobs/ai-product-manager-jobs",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "built-in-product",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "product-pm",
+    "title": "Built In Product",
+    "desc": "US tech hub AI product & strategy roles · Free",
+    "url": "https://builtin.com/jobs/product",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mind-the-product",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "product-pm",
+    "title": "Mind the Product",
+    "desc": "Global product management job board · Free",
+    "url": "https://www.mindtheproduct.com/jobs/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "anthropic-pm",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "product-pm",
+    "title": "Anthropic PM",
+    "desc": "Product roles shaping Claude & enterprise AI · Free",
+    "url": "https://www.anthropic.com/careers",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-product",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "product-pm",
+    "title": "OpenAI Product",
+    "desc": "Build ChatGPT & developer platform products · Free",
+    "url": "https://openai.com/careers/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "a16z-talent",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "product-pm",
+    "title": "a16z Talent",
+    "desc": "PM roles across a16z AI portfolio companies · Free",
+    "url": "https://jobs.a16z.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

@@ -461,26 +461,59 @@
     };
 
     const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
+    const ROOT_LABELS = {
+      'ai-tools': 'AI Tools',
+      tools: 'AI Tools',
+      'build-with-ai': 'Build with AI',
+      'models-marketplace': 'Models & Marketplace',
+      'services-infra': 'Services & Infra',
+      'ai-rankings': 'AI Rankings',
+      'news-media': 'News & Media',
+      'learn-ai': 'Learn AI',
+      community: 'Community',
+      'jobs-money': 'Jobs & Money'
+    };
     const SUB_LABELS = {
-      chatbots: 'AI Chatbots',
-      writing: 'AI Writing',
-      image: 'AI Image',
-      video: 'AI Video',
-      'voice-music': 'AI Voice & Music',
-      coding: 'AI Coding',
-      design: 'AI Design & Slides',
-      research: 'AI Research & Search',
-      meetings: 'AI Meetings & Notes',
-      automation: 'AI Automation'
+      chatbots: 'AI Chatbots', writing: 'AI Writing', image: 'AI Image', video: 'AI Video',
+      'voice-music': 'AI Voice & Music', coding: 'AI Coding', design: 'AI Design & Slides',
+      research: 'AI Research & Search', meetings: 'AI Meetings & Notes', automation: 'AI Automation',
+      prompts: 'Prompts', agents: 'Agents', 'mcp-servers': 'MCP Servers', skills: 'Skills',
+      workflows: 'Workflows', 'coding-agents': 'Coding Agents', 'custom-gpts': 'Custom GPTs',
+      templates: 'Templates', 'fine-tuning': 'Fine-tuning', extensions: 'Extensions',
+      llms: 'Open LLMs', 'image-models': 'Image Models', 'video-models': 'Video Models',
+      'audio-models': 'Audio Models', 'model-hubs': 'Model Hubs', datasets: 'Datasets',
+      'prompt-markets': 'Prompt Markets', 'gpu-compute': 'GPU / Compute', embeddings: 'Embeddings',
+      'fine-tune-platforms': 'Fine-tune Platforms', 'model-apis': 'Model APIs', 'cloud-ai': 'Cloud AI',
+      inference: 'Inference', 'vector-db': 'Vector DB', 'agent-frameworks': 'Agent Frameworks',
+      rag: 'RAG', observability: 'Observability & Eval', guardrails: 'Guardrails',
+      'speech-vision': 'Speech & Vision APIs', 'fine-tune-apis': 'Fine-tune APIs',
+      'model-quality': 'Model Quality (Elo)', benchmarks: 'Benchmarks', speed: 'Speed',
+      price: 'Price', 'api-usage': 'API Usage', 'oss-trending': 'OSS Trending',
+      'trending-models': 'Trending Models', 'new-launches': 'New Launches', 'most-used': 'Most-Used Tools',
+      'news-sites': 'News Sites', newsletters: 'Newsletters', podcasts: 'Podcasts',
+      youtube: 'YouTube', 'x-twitter': 'X / Twitter', analysis: 'Analysis',
+      'research-papers': 'Research Papers', 'release-trackers': 'Release Trackers',
+      funding: 'Funding & Business', forums: 'Forums',
+      'beginner-start': 'Beginner Start', 'video-courses': 'Video Courses',
+      'structured-courses': 'Structured Courses', 'prompt-eng': 'Prompt Engineering',
+      'build-tutorials': 'Build Tutorials', 'docs-guides': 'Docs & Guides',
+      'by-language': 'By Language', books: 'Books', certifications: 'Certifications', tutors: 'Tutors',
+      reddit: 'Reddit', discord: 'Discord', github: 'GitHub', 'hugging-face': 'Hugging Face',
+      kaggle: 'Kaggle', creators: 'Creator Communities', slack: 'Slack', meetups: 'Meetups & Events',
+      'x-communities': 'X Communities', 'ai-engineering': 'AI Engineering', 'ml-research': 'ML / Research',
+      'data-labeling': 'Data & Labeling', 'prompt-work': 'Prompt Work', 'content-creative': 'Content & Creative',
+      'product-pm': 'Product / PM', freelance: 'Freelance', 'side-hustles': 'Side Hustles',
+      'remote-boards': 'Remote Boards', monetization: 'Monetization'
     };
     const params = new URLSearchParams(location.search);
     const cat = params.get('cat');
     const sub = params.get('sub');
-    const group = cat && AI_GROUPS[cat];
+    const dataCat = cat === 'tools' ? 'ai-tools' : cat;
+    const group = (cat && AI_GROUPS[cat]) || (ROOT_LABELS[dataCat] ? { label: ROOT_LABELS[dataCat], items: [] } : null);
     const contentEl = document.getElementById('content');
 
     if (group) {
-      const subTitle = (cat === 'tools' && sub && SUB_LABELS[sub]) ? SUB_LABELS[sub] : group.label;
+      const subTitle = (sub && SUB_LABELS[sub]) ? SUB_LABELS[sub] : group.label;
       document.title = `${subTitle} Top 10 — qen.us`;
       document.getElementById('page-title').textContent = `${subTitle} Top 10`;
       document.getElementById('page-subtitle').textContent = 'Only the best 10 · Updated Dec 2026 · qen.us';
@@ -566,9 +599,16 @@
       baseItems = group.items;
       applyOverlay();
 
-      if (cat === 'tools') {
-        const jsonUrl = (sub && SUB_LABELS[sub]) ? `./data/ai-tools/${sub}.json` : './data/ai-tools/all.json';
-        fetch(jsonUrl, { cache: 'no-cache' })
+      if (ROOT_LABELS[dataCat] && sub && SUB_LABELS[sub]) {
+        fetch(`./data/${dataCat}/${sub}.json`, { cache: 'no-cache' })
+          .then(r => r.ok ? r.json() : null)
+          .then(data => {
+            const list = Array.isArray(data) ? data : (data && Array.isArray(data.items) ? data.items : null);
+            if (list && list.length) { baseItems = list; applyOverlay(); }
+          })
+          .catch(() => {});
+      } else if (cat === 'tools') {
+        fetch('./data/ai-tools/all.json', { cache: 'no-cache' })
           .then(r => r.ok ? r.json() : null)
           .then(data => {
             const list = Array.isArray(data) ? data : (data && Array.isArray(data.items) ? data.items : null);

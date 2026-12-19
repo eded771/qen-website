@@ -1,0 +1,212 @@
+[
+  {
+    "id": "andrej-karpathy-zero-to-hero",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "video-courses",
+    "title": "Andrej Karpathy Zero to Hero",
+    "desc": "Build GPT from scratch in Python on YouTube · Free",
+    "url": "https://karpathy.ai/zero-to-hero.html",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "3blue1brown-deep-learning",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "video-courses",
+    "title": "3Blue1Brown Deep Learning",
+    "desc": "Best visual explanation of neural nets · Free",
+    "url": "https://www.3blue1brown.com/topics/neural-networks",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fast-ai-practical-deep-learning",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "video-courses",
+    "title": "fast.ai Practical Deep Learning",
+    "desc": "Top-down coding-first ML video course · Free",
+    "url": "https://course.fast.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "deeplearning-ai-short-courses",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "video-courses",
+    "title": "DeepLearning.AI Short Courses",
+    "desc": "1-hour hands-on video courses with OpenAI/Anthropic · Free",
+    "url": "https://www.deeplearning.ai/short-courses/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mit-6-s191",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "video-courses",
+    "title": "MIT 6.S191",
+    "desc": "MIT's annual intro to deep learning lectures · Free",
+    "url": "https://introtodeeplearning.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "stanford-cs229--cs224n",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "video-courses",
+    "title": "Stanford CS229 / CS224N",
+    "desc": "Classic university ML & NLP video lectures · Free",
+    "url": "https://www.youtube.com/@stanfordonline",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "freecodecamp-ai",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "video-courses",
+    "title": "freeCodeCamp AI",
+    "desc": "Full-length Python, LangChain & RAG video courses · Free",
+    "url": "https://www.youtube.com/@freecodecamp",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-courses",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "video-courses",
+    "title": "Hugging Face Courses",
+    "desc": "Video + code courses on NLP, agents & RL · Free",
+    "url": "https://huggingface.co/learn",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "statquest",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "video-courses",
+    "title": "StatQuest",
+    "desc": "Clear visual stats & ML foundations on YouTube · Free",
+    "url": "https://www.youtube.com/@statquest",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "sentdex",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "video-courses",
+    "title": "Sentdex",
+    "desc": "Practical Python & neural network tutorials · Free",
+    "url": "https://www.youtube.com/@sentdex",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

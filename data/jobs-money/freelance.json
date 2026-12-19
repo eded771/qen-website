@@ -1,0 +1,212 @@
+[
+  {
+    "id": "upwork",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "freelance",
+    "title": "Upwork",
+    "desc": "Largest global marketplace for AI & automation gigs · Free",
+    "url": "https://www.upwork.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fiverr",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "freelance",
+    "title": "Fiverr",
+    "desc": "Productized AI services: chatbots, video & SEO · Free",
+    "url": "https://www.fiverr.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "contra",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "freelance",
+    "title": "Contra",
+    "desc": "Zero-fee freelance network for AI builders & designers · Free",
+    "url": "https://contra.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "toptal",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "freelance",
+    "title": "Toptal",
+    "desc": "Top 3% vetted freelance AI & ML engineers · Free",
+    "url": "https://www.toptal.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "braintrust",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "freelance",
+    "title": "Braintrust",
+    "desc": "User-owned talent network for enterprise AI contracts · Free",
+    "url": "https://www.usebraintrust.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "marketerhire",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "freelance",
+    "title": "MarketerHire",
+    "desc": "Vetted freelance AI growth & SEO specialists · Free",
+    "url": "https://marketerhire.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "gun-io",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "freelance",
+    "title": "Gun.io",
+    "desc": "Senior freelance software & AI engineers · Free",
+    "url": "https://gun.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "arc-dev",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "freelance",
+    "title": "Arc.dev",
+    "desc": "Remote freelance & full-time AI developer jobs · Free",
+    "url": "https://arc.dev",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "guru",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "freelance",
+    "title": "Guru",
+    "desc": "Flexible freelance tech & writing contracts · Free",
+    "url": "https://www.guru.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "freelancer-com",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "freelance",
+    "title": "Freelancer.com",
+    "desc": "Global project bidding for AI & web builds · Free",
+    "url": "https://www.freelancer.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

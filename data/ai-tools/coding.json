@@ -18,7 +18,7 @@
     "source": "curated",
     "score": 99.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "claude-code",
@@ -39,7 +39,7 @@
     "source": "curated",
     "score": 98.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "github-copilot",
@@ -60,7 +60,7 @@
     "source": "curated",
     "score": 97.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "windsurf",
@@ -81,7 +81,7 @@
     "source": "curated",
     "score": 96.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "v0-by-vercel",
@@ -102,7 +102,7 @@
     "source": "curated",
     "score": 95.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "bolt-new",
@@ -123,7 +123,7 @@
     "source": "curated",
     "score": 95.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "lovable",
@@ -144,7 +144,7 @@
     "source": "curated",
     "score": 94.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "replit-agent",
@@ -165,7 +165,7 @@
     "source": "curated",
     "score": 93.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "aider",
@@ -186,7 +186,7 @@
     "source": "curated",
     "score": 92.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "cline",
@@ -207,6 +207,6 @@
     "source": "curated",
     "score": 92.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   }
 ]

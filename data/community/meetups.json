@@ -1,0 +1,212 @@
+[
+  {
+    "id": "luma-ai-events",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "meetups",
+    "title": "Luma AI Events",
+    "desc": "Discover local & virtual AI meetups & hackathons · Free",
+    "url": "https://lu.ma/ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ai-engineer-summit",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "meetups",
+    "title": "AI Engineer Summit",
+    "desc": "Leading conference for AI engineers & builders",
+    "url": "https://www.ai.engineer",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "neurips",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "meetups",
+    "title": "NeurIPS",
+    "desc": "Premier annual machine learning research conference",
+    "url": "https://neurips.cc",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "icml",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "meetups",
+    "title": "ICML",
+    "desc": "International Conference on Machine Learning",
+    "url": "https://icml.cc",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "nvidia-gtc",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "meetups",
+    "title": "NVIDIA GTC",
+    "desc": "Global AI & GPU developer conference · Free virtual",
+    "url": "https://www.nvidia.com/gtc/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:nvidia",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "meetup-com-ai-groups",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "meetups",
+    "title": "Meetup.com AI Groups",
+    "desc": "Local city AI & data science meetup groups · Free",
+    "url": "https://www.meetup.com/topics/artificial-intelligence/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cerebral-valley",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "meetups",
+    "title": "Cerebral Valley",
+    "desc": "SF & global AI founder/builder events · Free",
+    "url": "https://cerebralvalley.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "lablab-ai-hackathons",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "meetups",
+    "title": "Lablab.ai Hackathons",
+    "desc": "Weekend online AI hackathons with prizes · Free",
+    "url": "https://lablab.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "devpost-ai-hackathons",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "meetups",
+    "title": "Devpost AI Hackathons",
+    "desc": "Global online AI coding hackathons · Free",
+    "url": "https://devpost.com/hackathons?themes[]=Machine%20Learning%2FAI",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ted-ai",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "meetups",
+    "title": "TED AI",
+    "desc": "Annual conference on AI's impact on humanity",
+    "url": "https://tedai-sanfrancisco.ted.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

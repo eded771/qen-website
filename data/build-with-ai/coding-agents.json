@@ -1,0 +1,212 @@
+[
+  {
+    "id": "claude-code",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "coding-agents",
+    "title": "Claude Code",
+    "desc": "Anthropic's agentic CLI that edits entire codebases",
+    "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cursor-agent",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "coding-agents",
+    "title": "Cursor Agent",
+    "desc": "AI IDE with multi-file Composer & terminal agent · Free tier",
+    "url": "https://www.cursor.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:cursor",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "github-copilot-workspace",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "coding-agents",
+    "title": "GitHub Copilot Workspace",
+    "desc": "Plan, code & open PRs from GitHub issues · Free tier",
+    "url": "https://github.com/features/copilot",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:github",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "windsurf-cascade",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "coding-agents",
+    "title": "Windsurf Cascade",
+    "desc": "Agentic IDE with deep codebase context · Free tier",
+    "url": "https://windsurf.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:windsurf",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-codex-cli",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "coding-agents",
+    "title": "OpenAI Codex CLI",
+    "desc": "Open-source terminal coding agent by OpenAI · Free",
+    "url": "https://github.com/openai/codex",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "aider",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "coding-agents",
+    "title": "Aider",
+    "desc": "Git-aware AI pair programmer in your terminal · Free",
+    "url": "https://aider.chat",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cline",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "coding-agents",
+    "title": "Cline",
+    "desc": "Autonomous VS Code coding agent with MCP support · Free",
+    "url": "https://cline.bot",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "roo-code",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "coding-agents",
+    "title": "Roo Code",
+    "desc": "Customizable multi-mode VS Code coding agent · Free",
+    "url": "https://roocode.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openhands-all-hands",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "coding-agents",
+    "title": "OpenHands (All Hands)",
+    "desc": "Open-source autonomous software engineering agent · Free",
+    "url": "https://www.all-hands.dev",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "devin",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "coding-agents",
+    "title": "Devin",
+    "desc": "Autonomous cloud AI software engineer for teams",
+    "url": "https://devin.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:cognition",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

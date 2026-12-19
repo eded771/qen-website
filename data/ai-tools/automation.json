@@ -18,7 +18,7 @@
     "source": "curated+affiliates",
     "score": 99.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "mangools",
@@ -39,7 +39,7 @@
     "source": "curated+affiliates",
     "score": 98.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "emailoctopus",
@@ -60,7 +60,7 @@
     "source": "curated+affiliates",
     "score": 97.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "n8n",
@@ -81,7 +81,7 @@
     "source": "curated",
     "score": 96.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "make",
@@ -102,7 +102,7 @@
     "source": "curated",
     "score": 96.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "zapier",
@@ -123,7 +123,7 @@
     "source": "curated",
     "score": 95.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "activepieces",
@@ -144,7 +144,7 @@
     "source": "curated",
     "score": 94.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "bardeen",
@@ -165,7 +165,7 @@
     "source": "curated",
     "score": 93.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "relay-app",
@@ -186,7 +186,7 @@
     "source": "curated",
     "score": 92.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "lindy",
@@ -207,6 +207,6 @@
     "source": "curated",
     "score": 91.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   }
 ]

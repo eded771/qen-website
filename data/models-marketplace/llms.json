@@ -1,0 +1,212 @@
+[
+  {
+    "id": "llama-3-3--4-meta",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "llms",
+    "title": "Llama 3.3 / 4 (Meta)",
+    "desc": "Leading open-weight general & reasoning LLMs · Free",
+    "url": "https://llama.meta.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "deepseek-r1--v3",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "llms",
+    "title": "DeepSeek-R1 / V3",
+    "desc": "Frontier-grade open-weight reasoning & coding models · Free",
+    "url": "https://huggingface.co/deepseek-ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "qwen-2-5--3-alibaba",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "llms",
+    "title": "Qwen 2.5 / 3 (Alibaba)",
+    "desc": "Top multilingual & coding open-weight model family · Free",
+    "url": "https://huggingface.co/Qwen",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mistral--mixtral",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "llms",
+    "title": "Mistral / Mixtral",
+    "desc": "Fast, efficient European open-weight LLMs · Free",
+    "url": "https://mistral.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "gemma-3-google",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "llms",
+    "title": "Gemma 3 (Google)",
+    "desc": "Lightweight open models built from Gemini tech · Free",
+    "url": "https://ai.google.dev/gemma",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "phi-4-microsoft",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "llms",
+    "title": "Phi-4 (Microsoft)",
+    "desc": "Compact high-reasoning small language models · Free",
+    "url": "https://huggingface.co/microsoft",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:microsoft",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "command-r--cohere",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "llms",
+    "title": "Command R+ (Cohere)",
+    "desc": "Enterprise RAG & tool-use open-weight model",
+    "url": "https://cohere.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "yi-01-ai",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "llms",
+    "title": "Yi (01.AI)",
+    "desc": "High-performing bilingual open-weight models · Free",
+    "url": "https://huggingface.co/01-ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "falcon-tii",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "llms",
+    "title": "Falcon (TII)",
+    "desc": "Apache-2.0 open-weight foundation models · Free",
+    "url": "https://huggingface.co/tiiuae",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "olmo-ai2",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "llms",
+    "title": "OLMo (AI2)",
+    "desc": "Fully open data, code & weights research LLM · Free",
+    "url": "https://allenai.org/olmo",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

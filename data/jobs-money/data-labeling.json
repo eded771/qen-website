@@ -1,0 +1,212 @@
+[
+  {
+    "id": "scale-ai--outlier",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "data-labeling",
+    "title": "Scale AI / Outlier",
+    "desc": "Remote AI training, coding & domain evaluation · Free",
+    "url": "https://outlier.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "dataannotation-tech",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "data-labeling",
+    "title": "DataAnnotation.tech",
+    "desc": "Flexible remote AI response & code rating · Free",
+    "url": "https://www.dataannotation.tech",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mercor",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "data-labeling",
+    "title": "Mercor",
+    "desc": "High-paying domain expert AI evaluation roles · Free",
+    "url": "https://mercor.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "alignerr-labelbox",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "data-labeling",
+    "title": "Alignerr (Labelbox)",
+    "desc": "Remote AI data & RLHF specialist work · Free",
+    "url": "https://www.alignerr.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "appen",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "data-labeling",
+    "title": "Appen",
+    "desc": "Global crowd data collection & annotation · Free",
+    "url": "https://appen.com/jobs/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "telus-international-ai",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "data-labeling",
+    "title": "TELUS International AI",
+    "desc": "Remote search, ad & AI quality rater jobs · Free",
+    "url": "https://www.telusinternational.com/careers/ai-community",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "welocalize",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "data-labeling",
+    "title": "Welocalize",
+    "desc": "Multilingual AI search & language quality roles · Free",
+    "url": "https://www.welocalize.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "surge-ai",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "data-labeling",
+    "title": "Surge AI",
+    "desc": "High-quality RLHF & coding annotation platform · Free",
+    "url": "https://www.surgehq.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "remotasks",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "data-labeling",
+    "title": "Remotasks",
+    "desc": "Micro-tasks for computer vision & text AI · Free",
+    "url": "https://www.remotasks.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "clickworker",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "data-labeling",
+    "title": "Clickworker",
+    "desc": "Flexible AI training & data micro-jobs · Free",
+    "url": "https://www.clickworker.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

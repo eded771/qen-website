@@ -1,0 +1,212 @@
+[
+  {
+    "id": "deeplearning-ai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "structured-courses",
+    "title": "DeepLearning.AI",
+    "desc": "Industry-leading AI specializations & short courses · Free tier",
+    "url": "https://www.deeplearning.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "coursera-machine-learning",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "structured-courses",
+    "title": "Coursera Machine Learning",
+    "desc": "Andrew Ng's flagship ML specialization · Free audit",
+    "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fast-ai",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "structured-courses",
+    "title": "fast.ai",
+    "desc": "Practical deep learning for coders · Free",
+    "url": "https://www.fast.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-learn",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "structured-courses",
+    "title": "Hugging Face Learn",
+    "desc": "Structured tracks for LLMs, Audio, Vision & Agents · Free",
+    "url": "https://huggingface.co/learn",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "google-cloud-skills-boost",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "structured-courses",
+    "title": "Google Cloud Skills Boost",
+    "desc": "Structured generative AI learning paths · Free tier",
+    "url": "https://www.cloudskillsboost.google",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "kaggle-learn",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "structured-courses",
+    "title": "Kaggle Learn",
+    "desc": "Bite-sized interactive Python & ML micro-courses · Free",
+    "url": "https://www.kaggle.com/learn",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "edx-ai-courses",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "structured-courses",
+    "title": "edX AI Courses",
+    "desc": "University-level AI programs from MIT & Harvard · Free audit",
+    "url": "https://www.edx.org/learn/artificial-intelligence",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "udacity-ai-nanodegrees",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "structured-courses",
+    "title": "Udacity AI Nanodegrees",
+    "desc": "Project-based AI & gen-AI engineering programs",
+    "url": "https://www.udacity.com/school-of-ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "datacamp-ai",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "structured-courses",
+    "title": "DataCamp AI",
+    "desc": "Interactive browser-based Python & AI tracks · Free tier",
+    "url": "https://www.datacamp.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "microsoft-learn-ai",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "structured-courses",
+    "title": "Microsoft Learn AI",
+    "desc": "Structured Azure & generative AI modules · Free",
+    "url": "https://learn.microsoft.com/en-us/training/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:microsoft",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

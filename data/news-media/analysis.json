@@ -1,0 +1,212 @@
+[
+  {
+    "id": "stratechery",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "analysis",
+    "title": "Stratechery",
+    "desc": "Ben Thompson's strategy analysis on AI & tech · Free tier",
+    "url": "https://stratechery.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "semianalysis",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "analysis",
+    "title": "SemiAnalysis",
+    "desc": "Deep-dive on AI chips, GPUs & data centers · Free tier",
+    "url": "https://semianalysis.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:nvidia",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "simon-willison-s-weblog",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "analysis",
+    "title": "Simon Willison's Weblog",
+    "desc": "Daily practical notes on LLMs, MCP & tools · Free",
+    "url": "https://simonwillison.net",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "epoch-ai",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "analysis",
+    "title": "Epoch AI",
+    "desc": "Data-driven research on AI compute & scaling · Free",
+    "url": "https://epoch.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "one-useful-thing",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "analysis",
+    "title": "One Useful Thing",
+    "desc": "Ethan Mollick on AI in business & education · Free",
+    "url": "https://www.oneusefulthing.org",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "interconnects",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "analysis",
+    "title": "Interconnects",
+    "desc": "Nathan Lambert on RLHF, open models & evals · Free",
+    "url": "https://www.interconnects.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "lil-log-lilian-weng",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "analysis",
+    "title": "Lil'Log (Lilian Weng)",
+    "desc": "Clear technical posts on agents & diffusion · Free",
+    "url": "https://lilianweng.github.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "latent-space-blog",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "analysis",
+    "title": "Latent Space Blog",
+    "desc": "AI engineering architecture & industry essays · Free",
+    "url": "https://www.latent.space",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "a16z-ai-canon",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "analysis",
+    "title": "a16z AI Canon",
+    "desc": "Curated foundational readings on generative AI · Free",
+    "url": "https://a16z.com/ai-canon/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "sequoia-ai-ascent",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "analysis",
+    "title": "Sequoia AI Ascent",
+    "desc": "Market maps & enterprise AI adoption analysis · Free",
+    "url": "https://www.sequoiacap.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

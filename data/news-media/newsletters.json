@@ -1,0 +1,212 @@
+[
+  {
+    "id": "tldr-ai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "newsletters",
+    "title": "TLDR AI",
+    "desc": "5-minute daily summary of AI news & papers · Free",
+    "url": "https://tldr.tech/ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "the-rundown-ai",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "newsletters",
+    "title": "The Rundown AI",
+    "desc": "Daily AI tools, news & tutorials for 1M+ readers · Free",
+    "url": "https://www.therundown.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "the-batch-deeplearning-ai",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "newsletters",
+    "title": "The Batch (DeepLearning.AI)",
+    "desc": "Andrew Ng's weekly AI news & perspective · Free",
+    "url": "https://www.deeplearning.ai/the-batch/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ben-s-bites",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "newsletters",
+    "title": "Ben's Bites",
+    "desc": "Practical daily AI product & startup digest · Free",
+    "url": "https://www.bensbites.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "import-ai-jack-clark",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "newsletters",
+    "title": "Import AI (Jack Clark)",
+    "desc": "Weekly technical & policy analysis by Anthropic co-founder · Free",
+    "url": "https://importai.substack.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "superhuman-ai",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "newsletters",
+    "title": "Superhuman AI",
+    "desc": "Daily 3-minute AI productivity & tool tips · Free",
+    "url": "https://www.superhuman.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "the-neuron",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "newsletters",
+    "title": "The Neuron",
+    "desc": "Witty daily AI news for business & creators · Free",
+    "url": "https://www.theneurondaily.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ahead-of-ai",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "newsletters",
+    "title": "Ahead of AI",
+    "desc": "Sebastian Raschka's deep-dive on LLM research · Free",
+    "url": "https://magazine.sebastianraschka.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "alphasignal",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "newsletters",
+    "title": "AlphaSignal",
+    "desc": "Weekly top AI papers, repos & industry moves · Free",
+    "url": "https://alphasignal.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mindstream",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "newsletters",
+    "title": "Mindstream",
+    "desc": "Beginner-friendly daily AI news & prompts · Free",
+    "url": "https://www.mindstream.news",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

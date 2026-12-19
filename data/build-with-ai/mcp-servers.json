@@ -1,0 +1,212 @@
+[
+  {
+    "id": "model-context-protocol",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "mcp-servers",
+    "title": "Model Context Protocol",
+    "desc": "Official MCP specification, SDKs & reference servers · Free",
+    "url": "https://modelcontextprotocol.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mcp-servers-official",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "mcp-servers",
+    "title": "MCP Servers (Official)",
+    "desc": "Official reference MCP servers for GitHub, Slack & DBs · Free",
+    "url": "https://github.com/modelcontextprotocol/servers",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "awesome-mcp-servers",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "mcp-servers",
+    "title": "Awesome MCP Servers",
+    "desc": "Curated directory of community MCP integrations · Free",
+    "url": "https://github.com/punkpeye/awesome-mcp-servers",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "smithery-ai",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "mcp-servers",
+    "title": "Smithery.ai",
+    "desc": "Registry to discover & install MCP servers in 1 click · Free",
+    "url": "https://smithery.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "pulsemcp",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "mcp-servers",
+    "title": "PulseMCP",
+    "desc": "Daily updated directory of MCP servers & clients · Free",
+    "url": "https://www.pulsemcp.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mcp-so",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "mcp-servers",
+    "title": "MCP.so",
+    "desc": "Searchable marketplace of community MCP servers · Free",
+    "url": "https://mcp.so",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "playwright-mcp",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "mcp-servers",
+    "title": "Playwright MCP",
+    "desc": "Official Microsoft browser automation MCP server · Free",
+    "url": "https://github.com/microsoft/playwright-mcp",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:microsoft",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "context7-mcp",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "mcp-servers",
+    "title": "Context7 MCP",
+    "desc": "Up-to-date library docs injected into coding agents · Free",
+    "url": "https://context7.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "supabase-mcp",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "mcp-servers",
+    "title": "Supabase MCP",
+    "desc": "Connect AI agents directly to Postgres & Supabase · Free",
+    "url": "https://supabase.com/docs/guides/getting-started/mcp",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fastmcp",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "mcp-servers",
+    "title": "FastMCP",
+    "desc": "Pythonic framework to build custom MCP servers fast · Free",
+    "url": "https://github.com/jlowin/fastmcp",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

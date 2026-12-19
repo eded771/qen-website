@@ -1,0 +1,212 @@
+[
+  {
+    "id": "hugging-face-models",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "hugging-face",
+    "title": "Hugging Face Models",
+    "desc": "1M+ open-weight AI models with cards & weights · Free",
+    "url": "https://huggingface.co/models",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-spaces",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "hugging-face",
+    "title": "Hugging Face Spaces",
+    "desc": "Run thousands of live AI web demos free · Free",
+    "url": "https://huggingface.co/spaces",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-datasets",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "hugging-face",
+    "title": "Hugging Face Datasets",
+    "desc": "250k+ open datasets for training & evals · Free",
+    "url": "https://huggingface.co/datasets",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hf-daily-papers",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "hugging-face",
+    "title": "HF Daily Papers",
+    "desc": "Community-curated AI papers with code links · Free",
+    "url": "https://huggingface.co/papers",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hf-open-llm-leaderboard",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "hugging-face",
+    "title": "HF Open LLM Leaderboard",
+    "desc": "Standardized open-weight LLM evaluation · Free",
+    "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hf-learn",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "hugging-face",
+    "title": "HF Learn",
+    "desc": "Free interactive courses on NLP, agents & RL · Free",
+    "url": "https://huggingface.co/learn",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hf-forums",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "hugging-face",
+    "title": "HF Forums",
+    "desc": "Q&A community for Transformers & Diffusers · Free",
+    "url": "https://discuss.huggingface.co",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "huggingchat",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "hugging-face",
+    "title": "HuggingChat",
+    "desc": "Free open-source AI chat web interface · Free",
+    "url": "https://huggingface.co/chat",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hf-blog",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "hugging-face",
+    "title": "HF Blog",
+    "desc": "Deep technical releases & open-source guides · Free",
+    "url": "https://huggingface.co/blog",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hf-inference-providers",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "hugging-face",
+    "title": "HF Inference Providers",
+    "desc": "Run open models via serverless partner APIs · Free tier",
+    "url": "https://huggingface.co/docs/inference-providers",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

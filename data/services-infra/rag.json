@@ -1,0 +1,212 @@
+[
+  {
+    "id": "llamaindex",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "rag",
+    "title": "LlamaIndex",
+    "desc": "Leading framework for indexing & querying private data · Free",
+    "url": "https://www.llamaindex.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "unstructured",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "rag",
+    "title": "Unstructured",
+    "desc": "Parse PDFs, HTML & docs into clean RAG chunks · Free tier",
+    "url": "https://unstructured.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "firecrawl",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "rag",
+    "title": "Firecrawl",
+    "desc": "Turn any website into LLM-ready markdown · Free tier",
+    "url": "https://www.firecrawl.dev",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "docling-ibm",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "rag",
+    "title": "Docling (IBM)",
+    "desc": "Open-source PDF & table parser for generative AI · Free",
+    "url": "https://github.com/DS4SD/docling",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "jina-reader",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "rag",
+    "title": "Jina Reader",
+    "desc": "Convert any URL to clean markdown via r.jina.ai · Free tier",
+    "url": "https://jina.ai/reader/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "graphrag-microsoft",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "rag",
+    "title": "GraphRAG (Microsoft)",
+    "desc": "Knowledge-graph-powered RAG for global queries · Free",
+    "url": "https://github.com/microsoft/graphrag",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:microsoft",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cohere-rerank",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "rag",
+    "title": "Cohere Rerank",
+    "desc": "Boost RAG accuracy with 1-line semantic reranking · Free tier",
+    "url": "https://cohere.com/rerank",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ragflow",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "rag",
+    "title": "RAGFlow",
+    "desc": "Open-source deep document understanding RAG engine · Free",
+    "url": "https://ragflow.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "llamaparse",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "rag",
+    "title": "LlamaParse",
+    "desc": "GenAI-native PDF & table parser by LlamaIndex · Free tier",
+    "url": "https://cloud.llamaindex.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "lightrag",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "rag",
+    "title": "LightRAG",
+    "desc": "Fast, lightweight graph-based RAG framework · Free",
+    "url": "https://github.com/HKUDS/LightRAG",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

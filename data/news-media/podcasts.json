@@ -1,0 +1,212 @@
+[
+  {
+    "id": "latent-space",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "podcasts",
+    "title": "Latent Space",
+    "desc": "Top podcast for AI engineers & founders · Free",
+    "url": "https://www.latent.space/podcast",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "lex-fridman-podcast",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "podcasts",
+    "title": "Lex Fridman Podcast",
+    "desc": "Long-form interviews with frontier AI leaders · Free",
+    "url": "https://lexfridman.com/podcast/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "no-priors",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "podcasts",
+    "title": "No Priors",
+    "desc": "AI founders & VCs on what's next · Free",
+    "url": "https://www.youtube.com/@NoPriorsPodcast",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "dwarkesh-podcast",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "podcasts",
+    "title": "Dwarkesh Podcast",
+    "desc": "Deep technical & AGI interviews · Free",
+    "url": "https://www.dwarkesh.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "practical-ai",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "podcasts",
+    "title": "Practical AI",
+    "desc": "Making AI practical & accessible for builders · Free",
+    "url": "https://changelog.com/practicalai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "the-twiml-ai-podcast",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "podcasts",
+    "title": "The TWIML AI Podcast",
+    "desc": "Machine learning & enterprise AI interviews · Free",
+    "url": "https://twimlai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ai-daily-brief",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "podcasts",
+    "title": "AI Daily Brief",
+    "desc": "15-minute daily breakdown of AI headlines · Free",
+    "url": "https://www.youtube.com/@AIDailyBrief",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hard-fork-nyt",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "podcasts",
+    "title": "Hard Fork (NYT)",
+    "desc": "Weekly tech & AI culture podcast · Free",
+    "url": "https://www.nytimes.com/column/hard-fork",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "machine-learning-street-talk",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "podcasts",
+    "title": "Machine Learning Street Talk",
+    "desc": "Deep academic & philosophical AI debates · Free",
+    "url": "https://www.youtube.com/@MachineLearningStreetTalk",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cognitive-revolution",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "podcasts",
+    "title": "Cognitive Revolution",
+    "desc": "How AI is transforming industries & science · Free",
+    "url": "https://www.cognitiverevolution.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

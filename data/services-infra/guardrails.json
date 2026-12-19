@@ -1,0 +1,212 @@
+[
+  {
+    "id": "nvidia-nemo-guardrails",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "guardrails",
+    "title": "NVIDIA NeMo Guardrails",
+    "desc": "Open-source programmable rails for LLM safety · Free",
+    "url": "https://github.com/NVIDIA/NeMo-Guardrails",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:nvidia",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "guardrails-ai",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "guardrails",
+    "title": "Guardrails AI",
+    "desc": "Validate & structure LLM outputs with Python · Free",
+    "url": "https://github.com/guardrails-ai/guardrails",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "lakera-guard",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "guardrails",
+    "title": "Lakera Guard",
+    "desc": "Real-time prompt injection & PII defense API · Free tier",
+    "url": "https://www.lakera.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "llama-guard-meta",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "guardrails",
+    "title": "Llama Guard (Meta)",
+    "desc": "Open-weight input/output safety classifier · Free",
+    "url": "https://huggingface.co/meta-llama/Llama-Guard-3-8B",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "microsoft-presidio",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "guardrails",
+    "title": "Microsoft Presidio",
+    "desc": "Open-source PII detection & anonymization · Free",
+    "url": "https://microsoft.github.io/presidio/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:microsoft",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "promptfoo-red-team",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "guardrails",
+    "title": "Promptfoo Red Team",
+    "desc": "Automated vulnerability scanning for AI apps · Free",
+    "url": "https://www.promptfoo.dev/docs/red-team/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "garak-nvidia",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "guardrails",
+    "title": "Garak (NVIDIA)",
+    "desc": "LLM vulnerability scanner & probing toolkit · Free",
+    "url": "https://github.com/NVIDIA/garak",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:nvidia",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "llm-guard-protect-ai",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "guardrails",
+    "title": "LLM Guard (Protect AI)",
+    "desc": "Open-source security toolkit for LLM prompts · Free",
+    "url": "https://github.com/protectai/llm-guard",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "patronus-ai",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "guardrails",
+    "title": "Patronus AI",
+    "desc": "Automated AI evaluation & hallucination detection",
+    "url": "https://www.patronus.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "arthur-shield",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "guardrails",
+    "title": "Arthur Shield",
+    "desc": "Enterprise firewall for hallucinations & toxicity",
+    "url": "https://www.arthur.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 91.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

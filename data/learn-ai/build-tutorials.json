@@ -1,0 +1,212 @@
+[
+  {
+    "id": "hugging-face-agents-course",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "build-tutorials",
+    "title": "Hugging Face Agents Course",
+    "desc": "Build & evaluate AI agents step by step · Free",
+    "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "anthropic-cookbook",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "build-tutorials",
+    "title": "Anthropic Cookbook",
+    "desc": "Copy-paste Jupyter notebooks for Claude & RAG · Free",
+    "url": "https://github.com/anthropics/anthropic-cookbook",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-cookbook",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "build-tutorials",
+    "title": "OpenAI Cookbook",
+    "desc": "Official examples for Assistants, evals & RAG · Free",
+    "url": "https://cookbook.openai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "full-stack-deep-learning",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "build-tutorials",
+    "title": "Full Stack Deep Learning",
+    "desc": "End-to-end LLM app engineering tutorials · Free",
+    "url": "https://fullstackdeeplearning.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "langchain-tutorials",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "build-tutorials",
+    "title": "LangChain Tutorials",
+    "desc": "Official RAG, agent & tool-use build guides · Free",
+    "url": "https://python.langchain.com/docs/tutorials/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "vercel-ai-sdk-guides",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "build-tutorials",
+    "title": "Vercel AI SDK Guides",
+    "desc": "Build streaming AI chat & UIs in Next.js · Free",
+    "url": "https://sdk.vercel.ai/docs/guides",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:vercel",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "build-a-large-language-model",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "build-tutorials",
+    "title": "Build a Large Language Model",
+    "desc": "Sebastian Raschka's step-by-step LLM repo · Free",
+    "url": "https://github.com/rasbt/LLMs-from-scratch",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "n8n-ai-tutorials",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "build-tutorials",
+    "title": "n8n AI Tutorials",
+    "desc": "Build no-code AI workflows & Telegram bots · Free",
+    "url": "https://docs.n8n.io/advanced-ai/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "supabase-ai--vector-docs",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "build-tutorials",
+    "title": "Supabase AI & Vector Docs",
+    "desc": "Build semantic search & RAG with Postgres · Free",
+    "url": "https://supabase.com/docs/guides/ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "made-with-ml",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "build-tutorials",
+    "title": "Made With ML",
+    "desc": "Design, develop & deploy ML systems · Free",
+    "url": "https://madewithml.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

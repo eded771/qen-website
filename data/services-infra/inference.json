@@ -1,0 +1,212 @@
+[
+  {
+    "id": "groq",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "inference",
+    "title": "Groq",
+    "desc": "Fastest LPU token-per-second LLM inference · Free tier",
+    "url": "https://groq.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cerebras-inference",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "inference",
+    "title": "Cerebras Inference",
+    "desc": "Wafer-scale 2,000+ tokens/sec LLM inference · Free tier",
+    "url": "https://cerebras.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fireworks-ai",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "inference",
+    "title": "Fireworks AI",
+    "desc": "Ultra-fast production inference for text & vision",
+    "url": "https://fireworks.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "together-ai",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "inference",
+    "title": "Together AI",
+    "desc": "High-throughput open-source model inference",
+    "url": "https://www.together.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "vllm",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "inference",
+    "title": "vLLM",
+    "desc": "Open-source PagedAttention serving engine · Free",
+    "url": "https://docs.vllm.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "sglang",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "inference",
+    "title": "SGLang",
+    "desc": "Fast structured-generation serving runtime · Free",
+    "url": "https://github.com/sgl-project/sglang",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "baseten",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "inference",
+    "title": "Baseten",
+    "desc": "Deploy custom ML & diffusion models with autoscale",
+    "url": "https://www.baseten.co",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "deepinfra",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "inference",
+    "title": "DeepInfra",
+    "desc": "Pay-per-token serverless inference for open models",
+    "url": "https://deepinfra.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "sambanova-cloud",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "inference",
+    "title": "SambaNova Cloud",
+    "desc": "Fast RDU inference for Llama & DeepSeek · Free tier",
+    "url": "https://cloud.sambanova.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "tensorrt-llm",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "inference",
+    "title": "TensorRT-LLM",
+    "desc": "NVIDIA's high-performance GPU inference library · Free",
+    "url": "https://github.com/NVIDIA/TensorRT-LLM",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:nvidia",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

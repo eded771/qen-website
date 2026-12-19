@@ -1,0 +1,212 @@
+[
+  {
+    "id": "n8n-workflows",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "workflows",
+    "title": "n8n Workflows",
+    "desc": "1,000+ free AI & automation workflow templates · Free",
+    "url": "https://n8n.io/workflows/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "systeme-io",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "workflows",
+    "title": "Systeme.io",
+    "desc": "Build automated sales funnels & email workflows · Free plan",
+    "url": "https://systeme.io",
+    "affiliate_url": "https://systeme.io/?sa=sa028919073041d7837e7da26668730d8c727eeb71&sc=45974053144e88efaab2ed6553ed56ee16cf77b92",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:systeme",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated+affiliates",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "make-templates",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "workflows",
+    "title": "Make Templates",
+    "desc": "Visual AI automation scenarios ready to clone · Free tier",
+    "url": "https://www.make.com/en/templates",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:make",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "zapier-templates",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "workflows",
+    "title": "Zapier Templates",
+    "desc": "7,000+ app integrations with AI workflow steps · Free tier",
+    "url": "https://zapier.com/templates",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:zapier",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "dify-workflows",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "workflows",
+    "title": "Dify Workflows",
+    "desc": "Visual LLM pipeline & chatbot workflow builder · Free tier",
+    "url": "https://dify.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "flowise",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "workflows",
+    "title": "Flowise",
+    "desc": "Drag-and-drop UI to build LangChain workflows · Free",
+    "url": "https://github.com/FlowiseAI/Flowise",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "langflow",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "workflows",
+    "title": "Langflow",
+    "desc": "Visual low-code builder for multi-agent RAG · Free",
+    "url": "https://www.langflow.org",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "activepieces",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "workflows",
+    "title": "Activepieces",
+    "desc": "Open-source Zapier alternative with AI pieces · Free",
+    "url": "https://www.activepieces.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "pipedream",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "workflows",
+    "title": "Pipedream",
+    "desc": "Developer-first API & AI workflow automation · Free tier",
+    "url": "https://pipedream.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "gumloop",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "workflows",
+    "title": "Gumloop",
+    "desc": "No-code AI workflow builder for marketing & ops · Free tier",
+    "url": "https://www.gumloop.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

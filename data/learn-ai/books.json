@@ -1,0 +1,212 @@
+[
+  {
+    "id": "ai-engineering-chip-huyen",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "books",
+    "title": "AI Engineering (Chip Huyen)",
+    "desc": "Practical guide to building apps with foundation models",
+    "url": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hands-on-large-language-models",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "books",
+    "title": "Hands-On Large Language Models",
+    "desc": "Illustrated guide to LLMs, RAG & fine-tuning",
+    "url": "https://www.llm-book.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "build-a-large-language-model",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "books",
+    "title": "Build a Large Language Model",
+    "desc": "Sebastian Raschka's from-scratch LLM guide",
+    "url": "https://www.manning.com/books/build-a-large-language-model-from-scratch",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "deep-learning-goodfellow",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "books",
+    "title": "Deep Learning (Goodfellow)",
+    "desc": "Classic foundational textbook · Free online",
+    "url": "https://www.deeplearningbook.org",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "co-intelligence-ethan-mollick",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "books",
+    "title": "Co-Intelligence (Ethan Mollick)",
+    "desc": "Living & working with AI for non-technical readers",
+    "url": "https://www.penguinrandomhouse.com/books/741805/co-intelligence-by-ethan-mollick/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "designing-machine-learning-systems",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "books",
+    "title": "Designing Machine Learning Systems",
+    "desc": "Chip Huyen's guide to production ML",
+    "url": "https://www.oreilly.com/library/view/designing-machine-learning/9781098107956/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "dive-into-deep-learning-d2l-ai",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "books",
+    "title": "Dive into Deep Learning (d2l.ai)",
+    "desc": "Interactive deep learning book with PyTorch code · Free",
+    "url": "https://d2l.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "understanding-deep-learning",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "books",
+    "title": "Understanding Deep Learning",
+    "desc": "Simon Prince's modern visual DL textbook · Free PDF",
+    "url": "https://udlbook.github.io/udlbook/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "prompt-engineering-for-llms",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "books",
+    "title": "Prompt Engineering for LLMs",
+    "desc": "O'Reilly guide to reliable production prompts",
+    "url": "https://www.oreilly.com/library/view/prompt-engineering-for/9781098156145/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "the-alignment-problem",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "books",
+    "title": "The Alignment Problem",
+    "desc": "Brian Christian on AI safety & human values",
+    "url": "https://brianchristian.org/the-alignment-problem/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "a16z-top-100-genai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "most-used",
+    "title": "a16z Top 100 GenAI",
+    "desc": "Consumer & enterprise AI traffic rankings · Free",
+    "url": "https://a16z.com/100-gen-ai-apps/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "there-s-an-ai-for-that",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "most-used",
+    "title": "There's An AI For That",
+    "desc": "Most-clicked & saved AI tools worldwide · Free",
+    "url": "https://theresanaiforthat.com/most-saved/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "toolify-most-visited",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "most-used",
+    "title": "Toolify Most Visited",
+    "desc": "AI websites ranked by monthly web traffic · Free",
+    "url": "https://www.toolify.ai/Best-trending-AI-Tools",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "similarweb-ai-traffic",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "most-used",
+    "title": "Similarweb AI Traffic",
+    "desc": "Global web traffic share of top AI platforms · Free",
+    "url": "https://www.similarweb.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openrouter-top-apps",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "most-used",
+    "title": "OpenRouter Top Apps",
+    "desc": "Apps driving the highest live LLM API traffic · Free",
+    "url": "https://openrouter.ai/rankings",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "g2-ai-software",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "most-used",
+    "title": "G2 AI Software",
+    "desc": "Top-rated business AI tools by verified reviews · Free",
+    "url": "https://www.g2.com/categories/ai-writing-assistant",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "futuretools",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "most-used",
+    "title": "FutureTools",
+    "desc": "Matt Wolfe's curated most-popular AI tools · Free",
+    "url": "https://www.futuretools.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ai-valley",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "most-used",
+    "title": "AI Valley",
+    "desc": "Popular AI tools & prompts by category · Free",
+    "url": "https://aivalley.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "topai-tools",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "most-used",
+    "title": "TopAI.tools",
+    "desc": "Traffic-ranked directory of everyday AI apps · Free",
+    "url": "https://topai.tools",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "qen-ai-tools-top-10",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "most-used",
+    "title": "QEN AI Tools Top 10",
+    "desc": "QEN.US curated & affiliate-verified Top 10 · Free",
+    "url": "https://qen.us/ai-tools-top10.html",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

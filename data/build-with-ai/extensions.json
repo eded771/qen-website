@@ -1,0 +1,212 @@
+[
+  {
+    "id": "harpa-ai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "extensions",
+    "title": "Harpa AI",
+    "desc": "Chrome AI agent for web automation & summaries · Free tier",
+    "url": "https://harpa.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "sider",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "extensions",
+    "title": "Sider",
+    "desc": "ChatGPT/Claude/Gemini sidebar on every webpage · Free tier",
+    "url": "https://sider.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "monica",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "extensions",
+    "title": "Monica",
+    "desc": "All-in-one browser AI assistant & translator · Free tier",
+    "url": "https://monica.im",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "perplexity-extension",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "extensions",
+    "title": "Perplexity Extension",
+    "desc": "Instant AI search & page summary in Chrome · Free",
+    "url": "https://www.perplexity.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:perplexity",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "grammarly-extension",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "extensions",
+    "title": "Grammarly Extension",
+    "desc": "Real-time AI writing & tone checker everywhere · Free",
+    "url": "https://www.grammarly.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:grammarly",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "merlin",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "extensions",
+    "title": "Merlin",
+    "desc": "1-click AI summary for YouTube, PDFs & Gmail · Free tier",
+    "url": "https://www.getmerlin.in",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "continue-dev",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "extensions",
+    "title": "Continue.dev",
+    "desc": "Open-source AI code assistant for VS Code & JetBrains · Free",
+    "url": "https://www.continue.dev",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "glasp",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "extensions",
+    "title": "Glasp",
+    "desc": "Highlight web articles & generate AI summaries · Free",
+    "url": "https://glasp.co",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "perplexity-comet",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "extensions",
+    "title": "Perplexity Comet",
+    "desc": "AI-native browser & research assistant · Free",
+    "url": "https://www.perplexity.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:perplexity",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "maxai-me",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "extensions",
+    "title": "MaxAI.me",
+    "desc": "Use top AI models on any selected text · Free tier",
+    "url": "https://www.maxai.me",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

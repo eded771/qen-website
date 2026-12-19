@@ -1,0 +1,212 @@
+[
+  {
+    "id": "anthropic-prompt-guide",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "prompt-eng",
+    "title": "Anthropic Prompt Guide",
+    "desc": "XML tags, chain-of-thought & Claude best practices · Free",
+    "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-prompt-guide",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "prompt-eng",
+    "title": "OpenAI Prompt Guide",
+    "desc": "Official strategies for reliable GPT outputs · Free",
+    "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "prompting-guide-dair-ai",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "prompt-eng",
+    "title": "Prompting Guide (DAIR.AI)",
+    "desc": "Zero-shot, few-shot, CoT & ReAct tutorials · Free",
+    "url": "https://www.promptingguide.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "learn-prompting",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "prompt-eng",
+    "title": "Learn Prompting",
+    "desc": "Interactive prompt engineering course · Free",
+    "url": "https://learnprompting.org",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "deeplearning-ai-prompting",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "prompt-eng",
+    "title": "DeepLearning.AI Prompting",
+    "desc": "ChatGPT Prompt Engineering for Developers · Free",
+    "url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "google-gemini-prompting",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "prompt-eng",
+    "title": "Google Gemini Prompting",
+    "desc": "Multimodal prompting guide for text, image & video · Free",
+    "url": "https://ai.google.dev/gemini-api/docs/prompting-intro",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "brex-s-prompt-guide",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "prompt-eng",
+    "title": "Brex's Prompt Guide",
+    "desc": "Real-world production prompt engineering lessons · Free",
+    "url": "https://github.com/brexhq/prompt-engineering",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "lil-log-prompt-eng",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "prompt-eng",
+    "title": "Lil'Log Prompt Eng",
+    "desc": "Academic survey of prompting techniques · Free",
+    "url": "https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "vanderbilt-prompt-course",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "prompt-eng",
+    "title": "Vanderbilt Prompt Course",
+    "desc": "Popular Coursera prompt engineering course · Free audit",
+    "url": "https://www.coursera.org/learn/prompt-engineering",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "prompt-engineering-org",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "prompt-eng",
+    "title": "Prompt Engineering Org",
+    "desc": "Community guides & prompt patterns · Free",
+    "url": "https://promptengineering.org",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

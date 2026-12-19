@@ -1,0 +1,212 @@
+[
+  {
+    "id": "mlops-community",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "slack",
+    "title": "MLOps Community",
+    "desc": "25k+ ML engineers discussing production AI · Free",
+    "url": "https://mlops.community",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "dbt-community-slack",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "slack",
+    "title": "dbt Community Slack",
+    "desc": "Data & AI analytics engineering community · Free",
+    "url": "https://www.getdbt.com/community/join-the-community",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "datatalks-club",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "slack",
+    "title": "DataTalks.Club",
+    "desc": "Free ML, MLOps & LLM Zoomcamp Slack · Free",
+    "url": "https://datatalks.club",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "weights--biases-slack",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "slack",
+    "title": "Weights & Biases Slack",
+    "desc": "ML experiment tracking & evals community · Free",
+    "url": "https://wandb.ai/community",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "airbyte-community",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "slack",
+    "title": "Airbyte Community",
+    "desc": "Data pipelines for RAG & AI apps · Free",
+    "url": "https://airbyte.com/community",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ray--anyscale-slack",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "slack",
+    "title": "Ray / Anyscale Slack",
+    "desc": "Distributed Python & LLM scaling community · Free",
+    "url": "https://www.ray.io/join-slack",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "kubeflow-slack",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "slack",
+    "title": "Kubeflow Slack",
+    "desc": "Kubernetes ML & serving community · Free",
+    "url": "https://www.kubeflow.org/docs/about/community/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "feast-feature-store",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "slack",
+    "title": "Feast Feature Store",
+    "desc": "Open-source feature store for ML/AI · Free",
+    "url": "https://feast.dev",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "prefect-slack",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "slack",
+    "title": "Prefect Slack",
+    "desc": "Python workflow & AI pipeline orchestration · Free",
+    "url": "https://www.prefect.io/slack",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "n8n-community-forum",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "slack",
+    "title": "n8n Community Forum",
+    "desc": "Official workflow & AI node support · Free",
+    "url": "https://community.n8n.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

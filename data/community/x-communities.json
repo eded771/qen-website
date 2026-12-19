@@ -1,0 +1,212 @@
+[
+  {
+    "id": "ai-builders-on-x",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "x-communities",
+    "title": "AI Builders on X",
+    "desc": "Follow indie hackers shipping AI apps daily · Free",
+    "url": "https://x.com/i/communities",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "localllama-on-x",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "x-communities",
+    "title": "LocalLLaMA on X",
+    "desc": "Open-weight model drops & benchmarks · Free",
+    "url": "https://x.com/search?q=LocalLLaMA",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "claude--mcp-community",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "x-communities",
+    "title": "Claude & MCP Community",
+    "desc": "Claude Code tips, MCP servers & skills · Free",
+    "url": "https://x.com/search?q=ClaudeCode%20OR%20MCP",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ai-art--video-on-x",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "x-communities",
+    "title": "AI Art & Video on X",
+    "desc": "Flux, Midjourney, Runway & Kling showcases · Free",
+    "url": "https://x.com/search?q=AIArt%20OR%20AIVideo",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "build-in-public-ai",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "x-communities",
+    "title": "Build in Public (AI)",
+    "desc": "Founders sharing MRR & AI product launches · Free",
+    "url": "https://x.com/search?q=%23buildinpublic%20AI",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ai-papers-daily",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "x-communities",
+    "title": "AI Papers Daily",
+    "desc": "Quick visual threads on new arXiv papers · Free",
+    "url": "https://x.com/search?q=arxiv%20AI",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "n8n--automation-x",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "x-communities",
+    "title": "n8n & Automation X",
+    "desc": "No-code AI workflow templates & demos · Free",
+    "url": "https://x.com/search?q=n8n%20AI",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cursor-ai-tips",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "x-communities",
+    "title": "Cursor AI Tips",
+    "desc": "Daily Cursor rules & coding workflows · Free",
+    "url": "https://x.com/search?q=cursor%20ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:cursor",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-daily",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "x-communities",
+    "title": "Hugging Face Daily",
+    "desc": "Trending Spaces & open models on X · Free",
+    "url": "https://x.com/huggingface",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "qen-global-tldr",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "x-communities",
+    "title": "QEN Global TLDR",
+    "desc": "Curated global news & AI highlights · Free",
+    "url": "https://www.instagram.com/global.tldr/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

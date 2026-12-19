@@ -1,0 +1,212 @@
+[
+  {
+    "id": "google-ai-essentials",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "certifications",
+    "title": "Google AI Essentials",
+    "desc": "Recognized beginner AI certificate on Coursera",
+    "url": "https://grow.google/certificates/ai-essentials/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:paid",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "aws-certified-ai-practitioner",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "certifications",
+    "title": "AWS Certified AI Practitioner",
+    "desc": "Foundational AWS cloud & generative AI certification",
+    "url": "https://aws.amazon.com/certification/certified-ai-practitioner/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:aws",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "aws-ml-engineer-associate",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "certifications",
+    "title": "AWS ML Engineer Associate",
+    "desc": "Production ML & Bedrock engineering credential",
+    "url": "https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:aws",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "microsoft-azure-ai-engineer",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "certifications",
+    "title": "Microsoft Azure AI Engineer",
+    "desc": "AI-102 certification for Azure AI services",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:microsoft",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "google-cloud-ml-engineer",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "certifications",
+    "title": "Google Cloud ML Engineer",
+    "desc": "Professional ML & Vertex AI certification",
+    "url": "https://cloud.google.com/learn/certification/machine-learning-engineer",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "nvidia-deep-learning-cert",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "certifications",
+    "title": "NVIDIA Deep Learning Cert",
+    "desc": "Official NVIDIA DLI generative AI certifications",
+    "url": "https://www.nvidia.com/en-us/learn/certification/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:nvidia",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "deeplearning-ai-certificates",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "certifications",
+    "title": "DeepLearning.AI Certificates",
+    "desc": "Verified certificates for GenAI & ML specializations",
+    "url": "https://www.coursera.org/deeplearning-ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ibm-ai-engineering",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "certifications",
+    "title": "IBM AI Engineering",
+    "desc": "Professional certificate on Coursera",
+    "url": "https://www.coursera.org/professional-certificates/ai-engineer",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "databricks-genai-engineer",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "certifications",
+    "title": "Databricks GenAI Engineer",
+    "desc": "Associate certification for RAG & agent apps",
+    "url": "https://www.databricks.com/learn/certification/genai-engineer-associate",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-course-certs",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "certifications",
+    "title": "Hugging Face Course Certs",
+    "desc": "Free completion certificates for HF courses · Free",
+    "url": "https://huggingface.co/learn",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

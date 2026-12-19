@@ -1,0 +1,212 @@
+[
+  {
+    "id": "artificial-analysis",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "benchmarks",
+    "title": "Artificial Analysis",
+    "desc": "Composite intelligence index across major evals · Free",
+    "url": "https://artificialanalysis.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "epoch-ai-benchmarks",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "benchmarks",
+    "title": "Epoch AI Benchmarks",
+    "desc": "Frontier math, GPQA & compute trend tracking · Free",
+    "url": "https://epoch.ai/benchmarks",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "humanity-s-last-exam",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "benchmarks",
+    "title": "Humanity's Last Exam",
+    "desc": "Expert-level frontier reasoning benchmark · Free",
+    "url": "https://agi.safe.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "arc-agi",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "benchmarks",
+    "title": "ARC-AGI",
+    "desc": "Abstract reasoning & fluid intelligence benchmark · Free",
+    "url": "https://arcprize.org/leaderboard",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "livebench",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "benchmarks",
+    "title": "LiveBench",
+    "desc": "Monthly refreshed math, reasoning & data evals · Free",
+    "url": "https://livebench.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "papers-with-code",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "benchmarks",
+    "title": "Papers with Code",
+    "desc": "SOTA leaderboards across 1,000+ ML tasks · Free",
+    "url": "https://paperswithcode.com/sota",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "helm-stanford",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "benchmarks",
+    "title": "HELM (Stanford)",
+    "desc": "Holistic evaluation of transparency & fairness · Free",
+    "url": "https://crfm.stanford.edu/helm/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mmmu",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "benchmarks",
+    "title": "MMMU",
+    "desc": "College-level multimodal understanding benchmark · Free",
+    "url": "https://mmmu-benchmark.github.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mteb-embeddings",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "benchmarks",
+    "title": "MTEB (Embeddings)",
+    "desc": "Hugging Face massive text embedding leaderboard · Free",
+    "url": "https://huggingface.co/spaces/mteb/leaderboard",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "bfcl-berkeley",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "benchmarks",
+    "title": "BFCL (Berkeley)",
+    "desc": "Function-calling & tool-use accuracy leaderboard · Free",
+    "url": "https://gorilla.cs.berkeley.edu/leaderboard.html",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

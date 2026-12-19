@@ -1,0 +1,212 @@
+[
+  {
+    "id": "unsloth",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "fine-tuning",
+    "title": "Unsloth",
+    "desc": "2x faster, 70% less VRAM LLM fine-tuning · Free",
+    "url": "https://unsloth.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-autotrain",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "fine-tuning",
+    "title": "Hugging Face AutoTrain",
+    "desc": "No-code model fine-tuning on your datasets · Free tier",
+    "url": "https://huggingface.co/autotrain",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-fine-tuning",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "fine-tuning",
+    "title": "OpenAI Fine-Tuning",
+    "desc": "Customize GPT models on your own JSONL data",
+    "url": "https://platform.openai.com/docs/guides/fine-tuning",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "axolotl",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "fine-tuning",
+    "title": "Axolotl",
+    "desc": "Open-source YAML-driven LLM fine-tuning tool · Free",
+    "url": "https://github.com/axolotl-ai-cloud/axolotl",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "llama-factory",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "fine-tuning",
+    "title": "LLaMA-Factory",
+    "desc": "Unified WebUI for fine-tuning 100+ open LLMs · Free",
+    "url": "https://github.com/hiyouga/LLaMA-Factory",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "together-fine-tuning",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "fine-tuning",
+    "title": "Together Fine-Tuning",
+    "desc": "Serverless LoRA & full fine-tuning for open models",
+    "url": "https://www.together.ai/fine-tuning",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fireworks-fine-tuning",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "fine-tuning",
+    "title": "Fireworks Fine-Tuning",
+    "desc": "Fast LoRA fine-tuning & instant deployment",
+    "url": "https://fireworks.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "modal",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "fine-tuning",
+    "title": "Modal",
+    "desc": "Serverless GPU containers for custom training jobs · Free tier",
+    "url": "https://modal.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "weights--biases",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "fine-tuning",
+    "title": "Weights & Biases",
+    "desc": "Track training runs, loss curves & evals · Free tier",
+    "url": "https://wandb.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "trl-hugging-face",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "fine-tuning",
+    "title": "TRL (Hugging Face)",
+    "desc": "Transformer reinforcement learning & SFT library · Free",
+    "url": "https://github.com/huggingface/trl",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 91.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

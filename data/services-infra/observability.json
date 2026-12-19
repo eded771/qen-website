@@ -1,0 +1,212 @@
+[
+  {
+    "id": "langsmith",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "observability",
+    "title": "LangSmith",
+    "desc": "Trace, debug & evaluate LLM apps by LangChain · Free tier",
+    "url": "https://www.langchain.com/langsmith",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "langfuse",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "observability",
+    "title": "Langfuse",
+    "desc": "Open-source LLM engineering, tracing & prompt mgmt · Free tier",
+    "url": "https://langfuse.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "weights--biases-weave",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "observability",
+    "title": "Weights & Biases Weave",
+    "desc": "Track LLM traces, evals & costs · Free tier",
+    "url": "https://wandb.ai/site/weave",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "braintrust",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "observability",
+    "title": "Braintrust",
+    "desc": "End-to-end AI evals, prompt playground & logging · Free tier",
+    "url": "https://www.braintrust.dev",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "arize-phoenix",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "observability",
+    "title": "Arize Phoenix",
+    "desc": "Open-source AI observability & RAG evaluation · Free",
+    "url": "https://phoenix.arize.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "helicone",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "observability",
+    "title": "Helicone",
+    "desc": "1-line proxy for LLM cost, latency & caching · Free tier",
+    "url": "https://www.helicone.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "promptfoo",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "observability",
+    "title": "Promptfoo",
+    "desc": "Open-source CLI to test & red-team LLM prompts · Free",
+    "url": "https://www.promptfoo.dev",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ragas",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "observability",
+    "title": "Ragas",
+    "desc": "Open-source framework for evaluating RAG pipelines · Free",
+    "url": "https://docs.ragas.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "opik-comet",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "observability",
+    "title": "Opik (Comet)",
+    "desc": "Open-source LLM evaluation & tracing platform · Free tier",
+    "url": "https://www.comet.com/site/products/opik/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "deepeval",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "observability",
+    "title": "DeepEval",
+    "desc": "Pytest-style unit testing framework for LLMs · Free",
+    "url": "https://docs.confident-ai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

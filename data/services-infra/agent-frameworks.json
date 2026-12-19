@@ -1,0 +1,212 @@
+[
+  {
+    "id": "langgraph",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "agent-frameworks",
+    "title": "LangGraph",
+    "desc": "Stateful, cyclic multi-agent orchestration · Free",
+    "url": "https://www.langchain.com/langgraph",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "crewai",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "agent-frameworks",
+    "title": "CrewAI",
+    "desc": "Collaborative role-based AI agent framework · Free",
+    "url": "https://www.crewai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-agents-sdk",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "agent-frameworks",
+    "title": "OpenAI Agents SDK",
+    "desc": "Official Python SDK for handoffs & guardrails · Free",
+    "url": "https://github.com/openai/openai-agents-python",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "llamaindex",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "agent-frameworks",
+    "title": "LlamaIndex",
+    "desc": "Data & agent framework for enterprise RAG · Free",
+    "url": "https://www.llamaindex.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "autogen",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "agent-frameworks",
+    "title": "AutoGen",
+    "desc": "Microsoft's event-driven multi-agent framework · Free",
+    "url": "https://github.com/microsoft/autogen",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:microsoft",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "pydanticai",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "agent-frameworks",
+    "title": "PydanticAI",
+    "desc": "Production Python agent framework with validation · Free",
+    "url": "https://ai.pydantic.dev",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mastra",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "agent-frameworks",
+    "title": "Mastra",
+    "desc": "TypeScript AI agent & workflow framework · Free",
+    "url": "https://mastra.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "vercel-ai-sdk",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "agent-frameworks",
+    "title": "Vercel AI SDK",
+    "desc": "TypeScript toolkit for streaming UIs & tool calls · Free",
+    "url": "https://sdk.vercel.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:vercel",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "haystack-deepset",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "agent-frameworks",
+    "title": "Haystack (deepset)",
+    "desc": "Modular Python framework for production pipelines · Free",
+    "url": "https://haystack.deepset.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "agno-phidata",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "agent-frameworks",
+    "title": "Agno (Phidata)",
+    "desc": "Fast multimodal agent runtime with memory · Free",
+    "url": "https://github.com/agno-agi/agno",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

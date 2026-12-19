@@ -1,0 +1,212 @@
+[
+  {
+    "id": "openai-api",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "model-apis",
+    "title": "OpenAI API",
+    "desc": "GPT-4o, o3 & Realtime APIs for production apps",
+    "url": "https://platform.openai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "anthropic-claude-api",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "model-apis",
+    "title": "Anthropic Claude API",
+    "desc": "Claude 3.7 / 4 API with prompt caching & tool use",
+    "url": "https://console.anthropic.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "google-gemini-api",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "model-apis",
+    "title": "Google Gemini API",
+    "desc": "Long-context multimodal API with generous free tier · Free tier",
+    "url": "https://ai.google.dev",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openrouter-api",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "model-apis",
+    "title": "OpenRouter API",
+    "desc": "Single API key for 300+ models with auto-fallback · Free tier",
+    "url": "https://openrouter.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "groq-api",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "model-apis",
+    "title": "Groq API",
+    "desc": "Ultra-fast LPU inference for Llama & Whisper · Free tier",
+    "url": "https://groq.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mistral-la-plateforme",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "model-apis",
+    "title": "Mistral La Plateforme",
+    "desc": "API for Mistral Large, Codestral & Pixtral · Free tier",
+    "url": "https://console.mistral.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cohere-api",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "model-apis",
+    "title": "Cohere API",
+    "desc": "Enterprise chat, embed & rerank APIs · Free tier",
+    "url": "https://cohere.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "xai-grok-api",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "model-apis",
+    "title": "xAI Grok API",
+    "desc": "API access to Grok models with OpenAI SDK compatibility",
+    "url": "https://x.ai/api",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:xai",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "deepseek-api",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "model-apis",
+    "title": "DeepSeek API",
+    "desc": "Low-cost reasoning & coding API",
+    "url": "https://platform.deepseek.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "perplexity-sonar-api",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "services-infra",
+    "subcategory": "model-apis",
+    "title": "Perplexity Sonar API",
+    "desc": "Real-time web-grounded search API",
+    "url": "https://docs.perplexity.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:perplexity",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

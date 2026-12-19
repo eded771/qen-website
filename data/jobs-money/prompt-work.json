@@ -1,0 +1,212 @@
+[
+  {
+    "id": "dataannotation-tech",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "prompt-work",
+    "title": "DataAnnotation.tech",
+    "desc": "Paid prompt writing & model evaluation · Free",
+    "url": "https://www.dataannotation.tech",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "outlier-ai",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "prompt-work",
+    "title": "Outlier AI",
+    "desc": "Craft & grade complex prompts in your expertise · Free",
+    "url": "https://outlier.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "upwork-prompt-eng",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "prompt-work",
+    "title": "Upwork Prompt Eng",
+    "desc": "Freelance prompt engineering & GPT setup gigs · Free",
+    "url": "https://www.upwork.com/freelance-jobs/prompt-engineering/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fiverr-ai-prompts",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "prompt-work",
+    "title": "Fiverr AI Prompts",
+    "desc": "Sell custom prompt & GPT automation services · Free",
+    "url": "https://www.fiverr.com/categories/programming-tech/ai-services",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "promptbase",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "prompt-work",
+    "title": "PromptBase",
+    "desc": "Sell tested Midjourney, Flux & GPT prompts · Free",
+    "url": "https://promptbase.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "toptal-ai",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "prompt-work",
+    "title": "Toptal AI",
+    "desc": "Vetted freelance AI & prompt engineering contracts · Free",
+    "url": "https://www.toptal.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "indeed-prompt-jobs",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "prompt-work",
+    "title": "Indeed Prompt Jobs",
+    "desc": "Full-time & contract prompt engineer listings · Free",
+    "url": "https://www.indeed.com/jobs?q=prompt+engineer",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "linkedin-prompt-jobs",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "prompt-work",
+    "title": "LinkedIn Prompt Jobs",
+    "desc": "Corporate AI trainer & prompt designer roles · Free",
+    "url": "https://www.linkedin.com/jobs/prompt-engineer-jobs",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "braintrust-ai",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "prompt-work",
+    "title": "Braintrust AI",
+    "desc": "Vetted freelance AI & prompt engineering contracts · Free",
+    "url": "https://www.usebraintrust.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "contra",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "prompt-work",
+    "title": "Contra",
+    "desc": "Commission-free freelance AI & creative projects · Free",
+    "url": "https://contra.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

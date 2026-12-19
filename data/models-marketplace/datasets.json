@@ -1,0 +1,212 @@
+[
+  {
+    "id": "hugging-face-datasets",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "datasets",
+    "title": "Hugging Face Datasets",
+    "desc": "250,000+ open ML & LLM training datasets · Free",
+    "url": "https://huggingface.co/datasets",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "kaggle-datasets",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "datasets",
+    "title": "Kaggle Datasets",
+    "desc": "Community-curated datasets for ML & competitions · Free",
+    "url": "https://www.kaggle.com/datasets",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "common-crawl",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "datasets",
+    "title": "Common Crawl",
+    "desc": "Petabytes of open web crawl data for LLM pretraining · Free",
+    "url": "https://commoncrawl.org",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fineweb-hugging-face",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "datasets",
+    "title": "FineWeb (Hugging Face)",
+    "desc": "15-trillion-token cleaned web dataset for LLMs · Free",
+    "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "laion",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "datasets",
+    "title": "LAION",
+    "desc": "Large-scale open image-text multimodal datasets · Free",
+    "url": "https://laion.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "google-dataset-search",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "datasets",
+    "title": "Google Dataset Search",
+    "desc": "Search engine for 25M+ public scientific datasets · Free",
+    "url": "https://datasetsearch.research.google.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "roboflow-universe",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "datasets",
+    "title": "Roboflow Universe",
+    "desc": "500,000+ labeled computer vision datasets · Free tier",
+    "url": "https://universe.roboflow.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "uci-ml-repository",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "datasets",
+    "title": "UCI ML Repository",
+    "desc": "Classic benchmark datasets for machine learning · Free",
+    "url": "https://archive.ics.uci.edu",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "the-stack-bigcode",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "datasets",
+    "title": "The Stack (BigCode)",
+    "desc": "Permissively licensed source code dataset for LLMs · Free",
+    "url": "https://huggingface.co/datasets/bigcode/the-stack",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openassistant",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "datasets",
+    "title": "OpenAssistant",
+    "desc": "Open-source human-annotated chat alignment dataset · Free",
+    "url": "https://huggingface.co/datasets/OpenAssistant/oasst1",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

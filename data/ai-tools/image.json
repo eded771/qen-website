@@ -18,7 +18,7 @@
     "source": "curated+affiliates",
     "score": 98.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "midjourney",
@@ -39,7 +39,7 @@
     "source": "curated",
     "score": 98.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "chatgpt-images",
@@ -60,7 +60,7 @@
     "source": "curated",
     "score": 97.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "leonardo-ai",
@@ -81,7 +81,7 @@
     "source": "curated",
     "score": 96.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "ideogram",
@@ -102,7 +102,7 @@
     "source": "curated",
     "score": 95.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "flux-black-forest",
@@ -123,7 +123,7 @@
     "source": "curated",
     "score": 95.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "adobe-firefly",
@@ -144,7 +144,7 @@
     "source": "curated",
     "score": 94.0,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "canva-magic-media",
@@ -165,7 +165,7 @@
     "source": "curated",
     "score": 93.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "remove-bg",
@@ -186,7 +186,7 @@
     "source": "curated",
     "score": 92.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   },
   {
     "id": "playground-ai",
@@ -207,6 +207,6 @@
     "source": "curated",
     "score": 91.5,
     "clicks": 0,
-    "updated_at": "2026-12-19T15:22:30Z"
+    "updated_at": "2026-12-19T15:49:28Z"
   }
 ]

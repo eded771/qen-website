@@ -1,0 +1,212 @@
+[
+  {
+    "id": "civitai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "creators",
+    "title": "Civitai",
+    "desc": "Largest AI art, LoRA & video creator hub · Free",
+    "url": "https://civitai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "opusclip-creators",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "creators",
+    "title": "OpusClip Creators",
+    "desc": "Turn long videos into viral Shorts · Free trial",
+    "url": "https://www.opus.pro",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:opusclip",
+      "price:free-trial",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "elevenlabs-creators",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "creators",
+    "title": "ElevenLabs Creators",
+    "desc": "Voice cloning & dubbing creator community · Free tier",
+    "url": "https://elevenlabs.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:elevenlabs",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "runway-studios",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "creators",
+    "title": "Runway Studios",
+    "desc": "AI filmmaking community & Gen-4 showcases · Free tier",
+    "url": "https://runwayml.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:runway",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "midjourney-showcase",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "creators",
+    "title": "Midjourney Showcase",
+    "desc": "Explore top daily community AI art & prompts · Free tier",
+    "url": "https://www.midjourney.com/explore",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:midjourney",
+      "price:paid",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "suno-community",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "creators",
+    "title": "Suno Community",
+    "desc": "Listen & remix trending AI songs · Free",
+    "url": "https://suno.com/explore",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:suno",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "curious-refuge",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "creators",
+    "title": "Curious Refuge",
+    "desc": "Global community for AI filmmakers & storytellers · Free tier",
+    "url": "https://curiousrefuge.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openart",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "creators",
+    "title": "OpenArt",
+    "desc": "Share workflows, LoRAs & AI art challenges · Free tier",
+    "url": "https://openart.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "kling-ai-community",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "creators",
+    "title": "Kling AI Community",
+    "desc": "Trending AI video creations & prompts · Free tier",
+    "url": "https://klingai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:kling",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fliki-creators",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "creators",
+    "title": "Fliki Creators",
+    "desc": "Faceless video & voiceover creator community · Free plan",
+    "url": "https://fliki.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:fliki",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

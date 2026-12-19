@@ -1,0 +1,212 @@
+[
+  {
+    "id": "aijobs-net",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "ai-engineering",
+    "title": "AIJobs.net",
+    "desc": "Dedicated job board for AI & LLM engineers · Free",
+    "url": "https://aijobs.net",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "wellfound-angellist",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "ai-engineering",
+    "title": "Wellfound (AngelList)",
+    "desc": "AI startup engineering jobs with salary & equity · Free",
+    "url": "https://wellfound.com/jobs",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "built-in-ai-jobs",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "ai-engineering",
+    "title": "Built In AI Jobs",
+    "desc": "US tech hub AI & software engineering roles · Free",
+    "url": "https://builtin.com/jobs/dev-engineering",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "y-combinator-jobs",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "ai-engineering",
+    "title": "Y Combinator Jobs",
+    "desc": "Work at YC-backed AI startups · Free",
+    "url": "https://www.workatastartup.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-jobs",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "ai-engineering",
+    "title": "Hugging Face Jobs",
+    "desc": "Open-source ML & AI engineering roles · Free",
+    "url": "https://huggingface.co/jobs",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "anthropic-careers",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "ai-engineering",
+    "title": "Anthropic Careers",
+    "desc": "Engineering & research roles at Anthropic · Free",
+    "url": "https://www.anthropic.com/careers",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-careers",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "ai-engineering",
+    "title": "OpenAI Careers",
+    "desc": "Build frontier models & ChatGPT products · Free",
+    "url": "https://openai.com/careers/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "linkedin-ai-jobs",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "ai-engineering",
+    "title": "LinkedIn AI Jobs",
+    "desc": "Global & US AI engineer openings · Free",
+    "url": "https://www.linkedin.com/jobs/ai-engineer-jobs",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "dice-ai-jobs",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "ai-engineering",
+    "title": "Dice AI Jobs",
+    "desc": "Tech & enterprise AI engineering roles · Free",
+    "url": "https://www.dice.com/jobs?q=AI+Engineer",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "levels-fyi-jobs",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "ai-engineering",
+    "title": "Levels.fyi Jobs",
+    "desc": "Verified compensation & AI engineering roles · Free",
+    "url": "https://www.levels.fyi/jobs",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

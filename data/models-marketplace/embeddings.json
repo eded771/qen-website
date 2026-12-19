@@ -1,0 +1,212 @@
+[
+  {
+    "id": "openai-text-embedding-3",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "embeddings",
+    "title": "OpenAI text-embedding-3",
+    "desc": "High-accuracy, low-cost text embeddings API",
+    "url": "https://platform.openai.com/docs/guides/embeddings",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cohere-embed-v3",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "embeddings",
+    "title": "Cohere Embed v3",
+    "desc": "Multilingual & multimodal search embeddings · Free tier",
+    "url": "https://cohere.com/embed",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "voyage-ai",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "embeddings",
+    "title": "Voyage AI",
+    "desc": "Top-ranked retrieval embeddings for code & legal · Free tier",
+    "url": "https://www.voyageai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "bge-m3-baai",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "embeddings",
+    "title": "BGE-M3 (BAAI)",
+    "desc": "Leading open-source multilingual embedding model · Free",
+    "url": "https://huggingface.co/BAAI/bge-m3",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "jina-embeddings-v3",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "embeddings",
+    "title": "Jina Embeddings v3",
+    "desc": "8K-context multilingual open embeddings · Free tier",
+    "url": "https://jina.ai/embeddings/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "nomic-embed",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "embeddings",
+    "title": "Nomic Embed",
+    "desc": "Fully open-source, auditable 8K text embeddings · Free",
+    "url": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "clip-openai",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "embeddings",
+    "title": "CLIP (OpenAI)",
+    "desc": "Open-source image + text joint embeddings · Free",
+    "url": "https://github.com/openai/CLIP",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "siglip-google",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "embeddings",
+    "title": "SigLIP (Google)",
+    "desc": "Improved open-weight vision-language embeddings · Free",
+    "url": "https://huggingface.co/google/siglip-so400m-patch14-384",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "colpali",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "embeddings",
+    "title": "ColPali",
+    "desc": "Vision-based PDF & document retrieval embeddings · Free",
+    "url": "https://huggingface.co/vidore/colpali",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "e5-mistral-7b",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "embeddings",
+    "title": "E5-Mistral-7B",
+    "desc": "Instruction-tuned open-weight embedding model · Free",
+    "url": "https://huggingface.co/intfloat/e5-mistral-7b-instruct",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

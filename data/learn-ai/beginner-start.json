@@ -1,0 +1,212 @@
+[
+  {
+    "id": "elements-of-ai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "beginner-start",
+    "title": "Elements of AI",
+    "desc": "Free university-backed intro to AI for everyone · Free",
+    "url": "https://www.elementsofai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ai-for-everyone-coursera",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "beginner-start",
+    "title": "AI for Everyone (Coursera)",
+    "desc": "Andrew Ng's non-technical guide to AI · Free audit",
+    "url": "https://www.coursera.org/learn/ai-for-everyone",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "google-ai-essentials",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "beginner-start",
+    "title": "Google AI Essentials",
+    "desc": "Practical beginner course on using AI at work · Free tier",
+    "url": "https://grow.google/ai/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-academy",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "beginner-start",
+    "title": "OpenAI Academy",
+    "desc": "Free practical AI literacy & prompt workshops · Free",
+    "url": "https://academy.openai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "anthropic-courses",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "beginner-start",
+    "title": "Anthropic Courses",
+    "desc": "Official free courses on Claude & prompting · Free",
+    "url": "https://www.anthropic.com/learn",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "microsoft-ai-for-beginners",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "beginner-start",
+    "title": "Microsoft AI for Beginners",
+    "desc": "12-week open-source AI curriculum on GitHub · Free",
+    "url": "https://microsoft.github.io/AI-For-Beginners/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:microsoft",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "khanmigo--khan-academy",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "beginner-start",
+    "title": "Khanmigo / Khan Academy",
+    "desc": "Beginner-friendly AI learning guides · Free",
+    "url": "https://www.khanacademy.org",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "learn-prompting",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "beginner-start",
+    "title": "Learn Prompting",
+    "desc": "Step-by-step free guide for AI beginners · Free",
+    "url": "https://learnprompting.org",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "harvard-cs50-ai",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "beginner-start",
+    "title": "Harvard CS50 AI",
+    "desc": "Free Harvard intro to AI programming · Free",
+    "url": "https://cs50.harvard.edu/ai/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "qen-seniors--beginners",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "beginner-start",
+    "title": "QEN Seniors & Beginners",
+    "desc": "Plain-English AI guides for everyday life · Free",
+    "url": "https://qen.us/seniors-top10.html",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

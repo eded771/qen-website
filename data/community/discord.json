@@ -1,0 +1,212 @@
+[
+  {
+    "id": "midjourney-discord",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "discord",
+    "title": "Midjourney Discord",
+    "desc": "20M+ member AI image generation community · Free",
+    "url": "https://discord.gg/midjourney",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:midjourney",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-discord",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "discord",
+    "title": "Hugging Face Discord",
+    "desc": "Open-source ML researchers & Space builders · Free",
+    "url": "https://huggingface.co/join/discord",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "latent-space-discord",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "discord",
+    "title": "Latent Space Discord",
+    "desc": "AI engineers, founders & paper reading club · Free",
+    "url": "https://www.latent.space",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-discord",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "discord",
+    "title": "OpenAI Discord",
+    "desc": "Official community for ChatGPT & API builders · Free",
+    "url": "https://discord.com/invite/openai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "eleutherai-discord",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "discord",
+    "title": "EleutherAI Discord",
+    "desc": "Open-source LLM research & alignment community · Free",
+    "url": "https://www.eleuther.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "elevenlabs-discord",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "discord",
+    "title": "ElevenLabs Discord",
+    "desc": "AI voice creators, dubbing & API developers · Free",
+    "url": "https://discord.gg/elevenlabs",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:elevenlabs",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "unsloth-discord",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "discord",
+    "title": "Unsloth Discord",
+    "desc": "Fast local LLM fine-tuning help & benchmarks · Free",
+    "url": "https://discord.gg/unsloth",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "langchain-discord",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "discord",
+    "title": "LangChain Discord",
+    "desc": "RAG, LangGraph & agent builders community · Free",
+    "url": "https://discord.gg/langchain",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "cursor-discord",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "discord",
+    "title": "Cursor Discord",
+    "desc": "Tips, rules & workflows for Cursor AI IDE · Free",
+    "url": "https://www.cursor.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:cursor",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "suno-discord",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "discord",
+    "title": "Suno Discord",
+    "desc": "AI music creators sharing tracks & prompts · Free",
+    "url": "https://discord.gg/suno",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:suno",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

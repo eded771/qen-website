@@ -1,0 +1,212 @@
+[
+  {
+    "id": "techcrunch-ai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "news-sites",
+    "title": "TechCrunch AI",
+    "desc": "Breaking news on AI startups, models & policy · Free",
+    "url": "https://techcrunch.com/category/artificial-intelligence/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "the-verge-ai",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "news-sites",
+    "title": "The Verge AI",
+    "desc": "Consumer AI, hardware & big-tech coverage · Free",
+    "url": "https://www.theverge.com/ai-artificial-intelligence",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "venturebeat-ai",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "news-sites",
+    "title": "VentureBeat AI",
+    "desc": "Enterprise AI, agents & infrastructure news · Free",
+    "url": "https://venturebeat.com/category/ai/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mit-tech-review",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "news-sites",
+    "title": "MIT Tech Review",
+    "desc": "In-depth reporting on AI research & society · Free tier",
+    "url": "https://www.technologyreview.com/topic/artificial-intelligence/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ars-technica-ai",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "news-sites",
+    "title": "Ars Technica AI",
+    "desc": "Technical deep-dives on AI models & hardware · Free",
+    "url": "https://arstechnica.com/ai/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "wired-ai",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "news-sites",
+    "title": "Wired AI",
+    "desc": "Long-form stories on AI culture & power · Free tier",
+    "url": "https://www.wired.com/tag/artificial-intelligence/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "the-decoder",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "news-sites",
+    "title": "The Decoder",
+    "desc": "Daily European & global AI model news · Free",
+    "url": "https://the-decoder.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "siliconangle-ai",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "news-sites",
+    "title": "SiliconANGLE AI",
+    "desc": "Cloud, data & enterprise AI coverage · Free",
+    "url": "https://siliconangle.com/category/ai/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ieee-spectrum-ai",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "news-sites",
+    "title": "IEEE Spectrum AI",
+    "desc": "Engineering & global AI technology reporting · Free",
+    "url": "https://spectrum.ieee.org/topic/artificial-intelligence/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hacker-news",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "news-sites",
+    "title": "Hacker News",
+    "desc": "Real-time developer discussion on AI launches · Free",
+    "url": "https://news.ycombinator.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

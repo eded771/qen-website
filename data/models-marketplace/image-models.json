@@ -1,0 +1,212 @@
+[
+  {
+    "id": "flux-1-black-forest",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "image-models",
+    "title": "FLUX.1 (Black Forest)",
+    "desc": "State-of-the-art open-weight image generation · Free",
+    "url": "https://blackforestlabs.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "stable-diffusion-3-5",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "image-models",
+    "title": "Stable Diffusion 3.5",
+    "desc": "Customizable open-weight image & LoRA ecosystem · Free",
+    "url": "https://stability.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "midjourney-v6-1--v7",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "image-models",
+    "title": "Midjourney v6.1 / v7",
+    "desc": "Industry-leading aesthetic image generation model",
+    "url": "https://www.midjourney.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:midjourney",
+      "price:paid",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "gpt-image-1",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "image-models",
+    "title": "GPT Image 1",
+    "desc": "High-instruction-following image & text rendering",
+    "url": "https://openai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:paid",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ideogram-3",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "image-models",
+    "title": "Ideogram 3",
+    "desc": "Best-in-class typography & graphic design model · Free tier",
+    "url": "https://ideogram.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:ideogram",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "recraft-v3",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "image-models",
+    "title": "Recraft V3",
+    "desc": "Vector art, icons & brand-consistent image model · Free tier",
+    "url": "https://www.recraft.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "imagen-3-google",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "image-models",
+    "title": "Imagen 3 (Google)",
+    "desc": "Photorealistic text-to-image model by Google · Free tier",
+    "url": "https://deepmind.google/technologies/imagen-3/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "sdxl-stability",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "image-models",
+    "title": "SDXL (Stability)",
+    "desc": "Most widely supported open image model for LoRAs · Free",
+    "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "kolors-kwai",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "image-models",
+    "title": "Kolors (Kwai)",
+    "desc": "Photorealistic bilingual open-weight image model · Free",
+    "url": "https://github.com/Kwai-Kolors/Kolors",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "playground-v2-5",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "image-models",
+    "title": "Playground v2.5",
+    "desc": "Aesthetic-tuned open-weight image model · Free",
+    "url": "https://huggingface.co/playgroundai/playground-v2.5-1024px-aesthetic",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

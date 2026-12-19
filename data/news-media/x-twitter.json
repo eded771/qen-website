@@ -1,0 +1,212 @@
+[
+  {
+    "id": "andrej-karpathy--karpathy",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "x-twitter",
+    "title": "Andrej Karpathy (@karpathy)",
+    "desc": "LLM insights, coding & AI education · Free",
+    "url": "https://x.com/karpathy",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "anthropic--anthropicai",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "x-twitter",
+    "title": "Anthropic (@AnthropicAI)",
+    "desc": "Official Claude releases & safety research · Free",
+    "url": "https://x.com/AnthropicAI",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai--openai",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "x-twitter",
+    "title": "OpenAI (@OpenAI)",
+    "desc": "Official ChatGPT, Sora & API updates · Free",
+    "url": "https://x.com/OpenAI",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face--huggingface",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "x-twitter",
+    "title": "Hugging Face (@huggingface)",
+    "desc": "Daily open-source models & Spaces highlights · Free",
+    "url": "https://x.com/huggingface",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "simon-willison--simonw",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "x-twitter",
+    "title": "Simon Willison (@simonw)",
+    "desc": "Hands-on LLM experiments & security notes · Free",
+    "url": "https://x.com/simonw",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ethan-mollick--emollick",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "x-twitter",
+    "title": "Ethan Mollick (@emollick)",
+    "desc": "Practical AI for work, education & research · Free",
+    "url": "https://x.com/emollick",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "rowan-cheung--rowancheung",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "x-twitter",
+    "title": "Rowan Cheung (@rowancheung)",
+    "desc": "Fast daily AI tool & news threads · Free",
+    "url": "https://x.com/rowancheung",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "swyx--swyx",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "x-twitter",
+    "title": "Swyx (@swyx)",
+    "desc": "AI engineering patterns & Latent Space · Free",
+    "url": "https://x.com/swyx",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "dr-jim-fan--drjimfan",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "x-twitter",
+    "title": "Dr. Jim Fan (@DrJimFan)",
+    "desc": "NVIDIA robotics & foundation model insights · Free",
+    "url": "https://x.com/DrJimFan",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:nvidia",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "linus-ekenstam--linusekenstam",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "x-twitter",
+    "title": "Linus Ekenstam (@LinusEkenstam)",
+    "desc": "AI design, UX & creative workflows · Free",
+    "url": "https://x.com/LinusEkenstam",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

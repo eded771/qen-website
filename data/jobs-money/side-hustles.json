@@ -1,0 +1,212 @@
+[
+  {
+    "id": "systeme-io",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "side-hustles",
+    "title": "Systeme.io",
+    "desc": "Launch free funnels, courses & affiliate pages · Free plan",
+    "url": "https://systeme.io",
+    "affiliate_url": "https://systeme.io/?sa=sa028919073041d7837e7da26668730d8c727eeb71&sc=45974053144e88efaab2ed6553ed56ee16cf77b92",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:systeme",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "decktopus",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "side-hustles",
+    "title": "Decktopus",
+    "desc": "Sell AI pitch decks & client presentations fast",
+    "url": "https://www.decktopus.com",
+    "affiliate_url": "https://www.decktopus.com?via=edward-jin",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:decktopus",
+      "price:paid",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mangools",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "side-hustles",
+    "title": "Mangools",
+    "desc": "Build niche SEO blogs & affiliate sites",
+    "url": "https://mangools.com",
+    "affiliate_url": "https://mangools.com#a6b25d88e6aee08392a540eb8",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:mangools",
+      "price:free-trial",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "emailoctopus",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "side-hustles",
+    "title": "EmailOctopus",
+    "desc": "Grow & monetize a newsletter free up to 2,500 subs",
+    "url": "https://emailoctopus.com",
+    "affiliate_url": "https://emailoctopus.com/?ref=edward",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:emailoctopus",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "customgpt-ai",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "side-hustles",
+    "title": "CustomGPT.ai",
+    "desc": "Sell custom AI chatbots to local businesses",
+    "url": "https://customgpt.ai",
+    "affiliate_url": "https://customgpt.ai/?fpr=edward-b34185",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:customgpt",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated+affiliates",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "gumroad",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "side-hustles",
+    "title": "Gumroad",
+    "desc": "Sell AI prompts, templates & digital guides · Free",
+    "url": "https://gumroad.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "etsy-digital",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "side-hustles",
+    "title": "Etsy Digital",
+    "desc": "Sell AI-assisted printables & templates · Free",
+    "url": "https://www.etsy.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "amazon-kdp",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "side-hustles",
+    "title": "Amazon KDP",
+    "desc": "Self-publish illustrated books & guides · Free",
+    "url": "https://kdp.amazon.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "whop",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "side-hustles",
+    "title": "Whop",
+    "desc": "Sell AI communities, bots & digital access · Free",
+    "url": "https://whop.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "shopify",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "side-hustles",
+    "title": "Shopify",
+    "desc": "Launch an AI-powered niche e-commerce store · Free trial",
+    "url": "https://www.shopify.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free-trial",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

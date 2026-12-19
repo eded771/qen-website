@@ -1,0 +1,212 @@
+[
+  {
+    "id": "r-localllama",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "reddit",
+    "title": "r/LocalLLaMA",
+    "desc": "400k+ builders running open-weight LLMs locally · Free",
+    "url": "https://www.reddit.com/r/LocalLLaMA/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-machinelearning",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "reddit",
+    "title": "r/MachineLearning",
+    "desc": "3M+ members discussing ML research & careers · Free",
+    "url": "https://www.reddit.com/r/MachineLearning/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-chatgpt",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "reddit",
+    "title": "r/ChatGPT",
+    "desc": "Largest general ChatGPT & prompt community · Free",
+    "url": "https://www.reddit.com/r/ChatGPT/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-claudeai",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "reddit",
+    "title": "r/ClaudeAI",
+    "desc": "Claude, Claude Code & MCP workflows community · Free",
+    "url": "https://www.reddit.com/r/ClaudeAI/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-singularity",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "reddit",
+    "title": "r/singularity",
+    "desc": "Fast-moving AGI & AI breakthrough discussions · Free",
+    "url": "https://www.reddit.com/r/singularity/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-stablediffusion",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "reddit",
+    "title": "r/StableDiffusion",
+    "desc": "Open-source image & video generation workflows · Free",
+    "url": "https://www.reddit.com/r/StableDiffusion/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-artificialinteligence",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "reddit",
+    "title": "r/ArtificialInteligence",
+    "desc": "Broad AI news, ethics & everyday use cases · Free",
+    "url": "https://www.reddit.com/r/ArtificialInteligence/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-promptengineering",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "reddit",
+    "title": "r/PromptEngineering",
+    "desc": "Share & critique system prompts and techniques · Free",
+    "url": "https://www.reddit.com/r/PromptEngineering/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-n8n",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "reddit",
+    "title": "r/n8n",
+    "desc": "No-code AI automation & workflow builders · Free",
+    "url": "https://www.reddit.com/r/n8n/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-midjourney",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "reddit",
+    "title": "r/midjourney",
+    "desc": "Showcase & prompt tips for Midjourney creators · Free",
+    "url": "https://www.reddit.com/r/midjourney/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:midjourney",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

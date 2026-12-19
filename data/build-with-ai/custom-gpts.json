@@ -1,0 +1,212 @@
+[
+  {
+    "id": "customgpt-ai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "custom-gpts",
+    "title": "CustomGPT.ai",
+    "desc": "Train a custom AI chatbot on your docs & site · No code",
+    "url": "https://customgpt.ai",
+    "affiliate_url": "https://customgpt.ai/?fpr=edward-b34185",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:customgpt",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated+affiliates",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-gpt-store",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "custom-gpts",
+    "title": "OpenAI GPT Store",
+    "desc": "Browse & build custom ChatGPT assistants · Free tier",
+    "url": "https://chatgpt.com/gpts",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "google-gems",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "custom-gpts",
+    "title": "Google Gems",
+    "desc": "Create custom Gemini experts for any workflow · Free tier",
+    "url": "https://gemini.google.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "claude-projects",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "custom-gpts",
+    "title": "Claude Projects",
+    "desc": "Attach docs & custom instructions to Claude · Free tier",
+    "url": "https://claude.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "chatbase",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "custom-gpts",
+    "title": "Chatbase",
+    "desc": "Build & embed custom AI support bots on your site · Free tier",
+    "url": "https://www.chatbase.co",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "botpress",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "custom-gpts",
+    "title": "Botpress",
+    "desc": "Visual AI agent & custom chatbot builder · Free tier",
+    "url": "https://botpress.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "voiceflow",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "custom-gpts",
+    "title": "Voiceflow",
+    "desc": "Design, test & launch custom AI chat/voice agents · Free tier",
+    "url": "https://www.voiceflow.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "poe-bots",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "custom-gpts",
+    "title": "Poe Bots",
+    "desc": "Create & monetize custom multi-model bots · Free tier",
+    "url": "https://poe.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:poe",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "pickaxe",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "custom-gpts",
+    "title": "Pickaxe",
+    "desc": "Turn prompts into embeddable AI web tools · Free tier",
+    "url": "https://pickaxe.co",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "dante-ai",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "custom-gpts",
+    "title": "Dante AI",
+    "desc": "No-code custom GPTs trained on PDFs & URLs · Free tier",
+    "url": "https://www.dante-ai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 91.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "github-ai-topics",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "github",
+    "title": "GitHub AI Topics",
+    "desc": "Explore top open-source AI projects by topic · Free",
+    "url": "https://github.com/topics/artificial-intelligence",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-org",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "github",
+    "title": "Hugging Face Org",
+    "desc": "Transformers, Diffusers & TRL open-source code · Free",
+    "url": "https://github.com/huggingface",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ollama",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "github",
+    "title": "Ollama",
+    "desc": "Run Llama, DeepSeek & Qwen locally · Free",
+    "url": "https://github.com/ollama/ollama",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "n8n-io-n8n",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "github",
+    "title": "n8n-io/n8n",
+    "desc": "Fair-code workflow automation with AI nodes · Free",
+    "url": "https://github.com/n8n-io/n8n",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "langchain",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "github",
+    "title": "LangChain",
+    "desc": "Open-source framework for context-aware AI apps · Free",
+    "url": "https://github.com/langchain-ai/langchain",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "open-webui",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "github",
+    "title": "Open WebUI",
+    "desc": "Self-hosted ChatGPT-style UI for local LLMs · Free",
+    "url": "https://github.com/open-webui/open-webui",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "comfyui",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "github",
+    "title": "ComfyUI",
+    "desc": "Modular node-based GUI for image & video AI · Free",
+    "url": "https://github.com/comfyanonymous/ComfyUI",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "vllm",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "github",
+    "title": "vLLM",
+    "desc": "High-throughput LLM inference & serving engine · Free",
+    "url": "https://github.com/vllm-project/vllm",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "dify",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "github",
+    "title": "Dify",
+    "desc": "Open-source LLM app & workflow studio · Free",
+    "url": "https://github.com/langgenius/dify",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "anthropic-github",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "github",
+    "title": "Anthropic GitHub",
+    "desc": "Official Claude SDKs, cookbook & MCP repos · Free",
+    "url": "https://github.com/anthropics",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

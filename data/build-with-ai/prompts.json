@@ -1,0 +1,212 @@
+[
+  {
+    "id": "anthropic-prompt-library",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "prompts",
+    "title": "Anthropic Prompt Library",
+    "desc": "Official Claude prompt templates for coding, writing & analysis · Free",
+    "url": "https://docs.anthropic.com/en/prompt-library/library",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-prompt-engineering",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "prompts",
+    "title": "OpenAI Prompt Engineering",
+    "desc": "Official guide & patterns for GPT prompting · Free",
+    "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "awesome-chatgpt-prompts",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "prompts",
+    "title": "Awesome ChatGPT Prompts",
+    "desc": "Most-starred community prompt collection on GitHub · Free",
+    "url": "https://github.com/f/awesome-chatgpt-prompts",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "promptbase",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "prompts",
+    "title": "PromptBase",
+    "desc": "Marketplace to buy & sell tested AI prompts",
+    "url": "https://promptbase.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "learn-prompting",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "prompts",
+    "title": "Learn Prompting",
+    "desc": "Free open-source course on prompt engineering · Free",
+    "url": "https://learnprompting.org",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "langchain-hub",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "prompts",
+    "title": "LangChain Hub",
+    "desc": "Browse & pull versioned prompts for LLM apps · Free tier",
+    "url": "https://smith.langchain.com/hub",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "prompting-guide-dair-ai",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "prompts",
+    "title": "Prompting Guide (DAIR.AI)",
+    "desc": "Comprehensive research-backed prompting handbook · Free",
+    "url": "https://www.promptingguide.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fabric-daniel-miessler",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "prompts",
+    "title": "Fabric (Daniel Miessler)",
+    "desc": "Open-source framework for augmenting humans with AI prompts · Free",
+    "url": "https://github.com/danielmiessler/fabric",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "google-ai-studio-prompts",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "prompts",
+    "title": "Google AI Studio Prompts",
+    "desc": "Test & export Gemini system prompts in browser · Free",
+    "url": "https://aistudio.google.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "system-prompts-leaks",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "prompts",
+    "title": "System Prompts Leaks",
+    "desc": "Study real-world system prompts from top AI tools · Free",
+    "url": "https://github.com/asgeirtj/system_prompts_leaks",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "openrouter-rankings",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "api-usage",
+    "title": "OpenRouter Rankings",
+    "desc": "Real-world token volume & top apps by usage · Free",
+    "url": "https://openrouter.ai/rankings",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-downloads",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "api-usage",
+    "title": "Hugging Face Downloads",
+    "desc": "Most-downloaded open models in the last 30 days · Free",
+    "url": "https://huggingface.co/models?sort=downloads",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ollama-top-pulls",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "api-usage",
+    "title": "Ollama Top Pulls",
+    "desc": "Most-pulled local LLMs by developers · Free",
+    "url": "https://ollama.com/library?sort=popular",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "npm-ai-sdk-downloads",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "api-usage",
+    "title": "npm AI SDK Downloads",
+    "desc": "Weekly installs of Vercel AI, OpenAI & LangChain · Free",
+    "url": "https://npmtrends.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "pypi-stats-ai",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "api-usage",
+    "title": "PyPI Stats (AI)",
+    "desc": "Python package download rankings for ML/AI · Free",
+    "url": "https://pypistats.org",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "vs-code-ai-installs",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "api-usage",
+    "title": "VS Code AI Installs",
+    "desc": "Most-installed AI coding extensions · Free",
+    "url": "https://marketplace.visualstudio.com/search?term=ai&target=VSCode&sortBy=Installs",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "chrome-web-store-ai",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "api-usage",
+    "title": "Chrome Web Store AI",
+    "desc": "Top-rated & most-used AI browser extensions · Free",
+    "url": "https://chromewebstore.google.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "replicate-popular-models",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "api-usage",
+    "title": "Replicate Popular Models",
+    "desc": "Most-run cloud AI models by API calls · Free",
+    "url": "https://replicate.com/explore",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "civitai-most-downloaded",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "api-usage",
+    "title": "Civitai Most Downloaded",
+    "desc": "Top community image models & LoRAs by downloads · Free",
+    "url": "https://civitai.com/models",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "smithery-mcp-usage",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "api-usage",
+    "title": "Smithery MCP Usage",
+    "desc": "Most-installed MCP servers by tool calls · Free",
+    "url": "https://smithery.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

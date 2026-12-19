@@ -1,0 +1,212 @@
+[
+  {
+    "id": "hugging-face-autotrain",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "fine-tune-platforms",
+    "title": "Hugging Face AutoTrain",
+    "desc": "Train & deploy custom models in clicks · Free tier",
+    "url": "https://huggingface.co/autotrain",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "together-ai",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "fine-tune-platforms",
+    "title": "Together AI",
+    "desc": "Full & LoRA fine-tuning for Llama, Qwen & Mistral",
+    "url": "https://www.together.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-fine-tuning",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "fine-tune-platforms",
+    "title": "OpenAI Fine-Tuning",
+    "desc": "Fine-tune GPT-4o & GPT-4o-mini via UI or API",
+    "url": "https://platform.openai.com/finetune",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "amazon-bedrock",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "fine-tune-platforms",
+    "title": "Amazon Bedrock",
+    "desc": "Private model customization inside your AWS VPC",
+    "url": "https://aws.amazon.com/bedrock/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:aws",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "google-vertex-ai",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "fine-tune-platforms",
+    "title": "Google Vertex AI",
+    "desc": "Fine-tune Gemini & open models on Google Cloud",
+    "url": "https://cloud.google.com/vertex-ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "fireworks-ai",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "fine-tune-platforms",
+    "title": "Fireworks AI",
+    "desc": "Fast LoRA fine-tuning with zero cold-start serving",
+    "url": "https://fireworks.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "anyscale-ray",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "fine-tune-platforms",
+    "title": "Anyscale (Ray)",
+    "desc": "Distributed fine-tuning & RLHF on Ray clusters",
+    "url": "https://www.anyscale.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "replicate-training",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "fine-tune-platforms",
+    "title": "Replicate Training",
+    "desc": "Fine-tune Flux & Llama models on cloud GPUs",
+    "url": "https://replicate.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openpipe",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "fine-tune-platforms",
+    "title": "OpenPipe",
+    "desc": "Turn production logs into fine-tuned small models",
+    "url": "https://openpipe.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free-trial",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "scale-ai",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "models-marketplace",
+    "subcategory": "fine-tune-platforms",
+    "title": "Scale AI",
+    "desc": "Enterprise RLHF & custom model post-training",
+    "url": "https://scale.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

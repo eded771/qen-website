@@ -1,0 +1,212 @@
+[
+  {
+    "id": "hacker-news",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "forums",
+    "title": "Hacker News",
+    "desc": "High-signal tech & AI founder discussions · Free",
+    "url": "https://news.ycombinator.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-localllama",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "forums",
+    "title": "r/LocalLLaMA",
+    "desc": "400k+ builders running & testing open LLMs · Free",
+    "url": "https://www.reddit.com/r/LocalLLaMA/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-machinelearning",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "forums",
+    "title": "r/MachineLearning",
+    "desc": "Research papers, careers & ML discussions · Free",
+    "url": "https://www.reddit.com/r/MachineLearning/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-singularity",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "forums",
+    "title": "r/singularity",
+    "desc": "Fast-moving discussions on AGI & AI news · Free",
+    "url": "https://www.reddit.com/r/singularity/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-developer-forum",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "forums",
+    "title": "OpenAI Developer Forum",
+    "desc": "Official Q&A for ChatGPT & API builders · Free",
+    "url": "https://community.openai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-forums",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "forums",
+    "title": "Hugging Face Forums",
+    "desc": "Help with transformers, diffusers & Spaces · Free",
+    "url": "https://discuss.huggingface.co",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-chatgpt",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "forums",
+    "title": "r/ChatGPT",
+    "desc": "Tips, prompts & creative uses from millions · Free",
+    "url": "https://www.reddit.com/r/ChatGPT/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "r-claudeai",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "forums",
+    "title": "r/ClaudeAI",
+    "desc": "Claude Code, MCP & prompt workflows community · Free",
+    "url": "https://www.reddit.com/r/ClaudeAI/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "lesswrong-ai",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "forums",
+    "title": "LessWrong (AI)",
+    "desc": "Deep discussions on AI alignment & forecasting · Free",
+    "url": "https://www.lesswrong.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "lobsters-ai",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "forums",
+    "title": "Lobsters (AI)",
+    "desc": "Computing-focused link & discussion community · Free",
+    "url": "https://lobste.rs",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]
