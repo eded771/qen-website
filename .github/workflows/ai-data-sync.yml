@@ -1,0 +1,36 @@
+name: AI Data Sync & QA
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-ai-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run 4-stage AI data pipeline (Collect -> Curate -> Audit -> Publish)
+        run: python scripts/ai_pipeline.py
+
+      - name: Commit and push updated AI JSONs
+        run: |
+          git config user.name "qen-ai-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/ai/
+          if git diff --staged --quiet; then
+            echo "No AI data changes."
+          else
+            git commit -m "Auto-update AI Top 10 data (QA passed)"
+            git push
+          fi

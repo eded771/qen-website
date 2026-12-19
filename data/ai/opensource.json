@@ -1,0 +1,86 @@
+{
+  "updated": "2026-12-19T12:18:43Z",
+  "category": "opensource",
+  "items": [
+    {
+      "rank": 1,
+      "name": "rea",
+      "desc": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://",
+      "url": "https://github.com/morluto/rea",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 2,
+      "name": "openclaw",
+      "desc": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
+      "url": "https://github.com/openclaw/openclaw",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 3,
+      "name": "superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "url": "https://github.com/obra/superpowers",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 4,
+      "name": "hermes-agent",
+      "desc": "The agent that grows with you",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 5,
+      "name": "firecrawl",
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 6,
+      "name": "n8n",
+      "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integ",
+      "url": "https://github.com/n8n-io/n8n",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 7,
+      "name": "AutoGPT",
+      "desc": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own inf",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 8,
+      "name": "prompts.chat",
+      "desc": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organizat",
+      "url": "https://github.com/f/prompts.chat",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 9,
+      "name": "stable-diffusion-webui",
+      "desc": "Stable Diffusion web UI",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 10,
+      "name": "dify",
+      "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-ho",
+      "url": "https://github.com/langgenius/dify",
+      "isAffiliate": false,
+      "promoCode": ""
+    }
+  ]
+}
