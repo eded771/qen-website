@@ -1,0 +1,212 @@
+[
+  {
+    "id": "aijobs-net",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "ai-engineering",
+    "title": "AIJobs.net",
+    "desc": "Dedicated job board for AI & LLM engineers · Free",
+    "url": "https://aijobs.net",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-jobs",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "ml-research",
+    "title": "Hugging Face Jobs",
+    "desc": "Research scientist & open-weight ML roles · Free",
+    "url": "https://huggingface.co/jobs",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "scale-ai--outlier",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "data-labeling",
+    "title": "Scale AI / Outlier",
+    "desc": "Remote AI training, coding & domain evaluation · Free",
+    "url": "https://outlier.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "dataannotation-tech",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "prompt-work",
+    "title": "DataAnnotation.tech",
+    "desc": "Paid prompt writing & model evaluation · Free",
+    "url": "https://www.dataannotation.tech",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "opusclip",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "content-creative",
+    "title": "OpusClip",
+    "desc": "Turn long videos into viral Shorts for clients · Free trial",
+    "url": "https://www.opus.pro",
+    "affiliate_url": "https://opus.pro/?via=edward46",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:opusclip",
+      "price:free-trial",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "wellfound-ai-pm",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "product-pm",
+    "title": "Wellfound AI PM",
+    "desc": "AI Product Manager roles at fast-growing startups · Free",
+    "url": "https://wellfound.com/role/product-manager",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "upwork",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "freelance",
+    "title": "Upwork",
+    "desc": "Largest global marketplace for AI & automation gigs · Free",
+    "url": "https://www.upwork.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "systeme-io",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "side-hustles",
+    "title": "Systeme.io",
+    "desc": "Launch free funnels, courses & affiliate pages · Free plan",
+    "url": "https://systeme.io",
+    "affiliate_url": "https://systeme.io/?sa=sa028919073041d7837e7da26668730d8c727eeb71&sc=45974053144e88efaab2ed6553ed56ee16cf77b92",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:systeme",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "remoteok-ai",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "remote-boards",
+    "title": "RemoteOK AI",
+    "desc": "Live remote AI & engineering jobs worldwide · Free",
+    "url": "https://remoteok.com/remote-ai-jobs",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "systeme-io-60-lifetime",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "jobs-money",
+    "subcategory": "monetization",
+    "title": "Systeme.io (60% Lifetime)",
+    "desc": "All-in-one funnels & email · 60% lifetime affiliate",
+    "url": "https://systeme.io",
+    "affiliate_url": "https://systeme.io/?sa=sa028919073041d7837e7da26668730d8c727eeb71&sc=45974053144e88efaab2ed6553ed56ee16cf77b92",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:systeme",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

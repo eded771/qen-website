@@ -1,0 +1,212 @@
+[
+  {
+    "id": "elements-of-ai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "beginner-start",
+    "title": "Elements of AI",
+    "desc": "Free university-backed intro to AI for everyone · Free",
+    "url": "https://www.elementsofai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "andrej-karpathy-zero-to-hero",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "video-courses",
+    "title": "Andrej Karpathy Zero to Hero",
+    "desc": "Build GPT from scratch in Python on YouTube · Free",
+    "url": "https://karpathy.ai/zero-to-hero.html",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "deeplearning-ai",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "structured-courses",
+    "title": "DeepLearning.AI",
+    "desc": "Industry-leading AI specializations & short courses · Free tier",
+    "url": "https://www.deeplearning.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "anthropic-prompt-guide",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "prompt-eng",
+    "title": "Anthropic Prompt Guide",
+    "desc": "XML tags, chain-of-thought & Claude best practices · Free",
+    "url": "https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering/overview",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-agents-course",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "build-tutorials",
+    "title": "Hugging Face Agents Course",
+    "desc": "Build & evaluate AI agents step by step · Free",
+    "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "anthropic-docs",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "docs-guides",
+    "title": "Anthropic Docs",
+    "desc": "Official documentation for Claude & MCP · Free",
+    "url": "https://docs.anthropic.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "duolingo-max",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "by-language",
+    "title": "Duolingo Max",
+    "desc": "AI roleplay & explain-my-answer language learning · Free tier",
+    "url": "https://www.duolingo.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ai-engineering-chip-huyen",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "books",
+    "title": "AI Engineering (Chip Huyen)",
+    "desc": "Practical guide to building apps with foundation models",
+    "url": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "google-ai-essentials",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "certifications",
+    "title": "Google AI Essentials",
+    "desc": "Recognized beginner AI certificate on Coursera",
+    "url": "https://grow.google/certificates/ai-essentials/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:paid",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "chatgpt-study-mode",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "learn-ai",
+    "subcategory": "tutors",
+    "title": "ChatGPT Study Mode",
+    "desc": "Step-by-step interactive AI tutor for any subject · Free tier",
+    "url": "https://chatgpt.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

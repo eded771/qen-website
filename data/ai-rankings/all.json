@@ -1,0 +1,212 @@
+[
+  {
+    "id": "chatbot-arena-lmarena",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "model-quality",
+    "title": "Chatbot Arena (LMArena)",
+    "desc": "Blind human preference Elo leaderboard for LLMs · Free",
+    "url": "https://lmarena.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "swe-bench",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "coding-agents",
+    "title": "SWE-bench",
+    "desc": "Real-world GitHub issue resolution leaderboard · Free",
+    "url": "https://www.swebench.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "artificial-analysis",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "benchmarks",
+    "title": "Artificial Analysis",
+    "desc": "Composite intelligence index across major evals · Free",
+    "url": "https://artificialanalysis.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "artificial-analysis-speed",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "speed",
+    "title": "Artificial Analysis Speed",
+    "desc": "Tokens/sec & time-to-first-token by provider · Free",
+    "url": "https://artificialanalysis.ai/leaderboards/providers",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "artificial-analysis-price",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "price",
+    "title": "Artificial Analysis Price",
+    "desc": "Cost per 1M tokens vs intelligence scatter chart · Free",
+    "url": "https://artificialanalysis.ai/models",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openrouter-rankings",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "api-usage",
+    "title": "OpenRouter Rankings",
+    "desc": "Real-world token volume & top apps by usage · Free",
+    "url": "https://openrouter.ai/rankings",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "github-trending-daily",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "oss-trending",
+    "title": "GitHub Trending (Daily)",
+    "desc": "Today's fastest-growing open-source repositories · Free",
+    "url": "https://github.com/trending",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-trending",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "trending-models",
+    "title": "Hugging Face Trending",
+    "desc": "Models gaining likes fastest right now · Free",
+    "url": "https://huggingface.co/models?sort=trending",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "product-hunt-ai",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "new-launches",
+    "title": "Product Hunt AI",
+    "desc": "Most-upvoted new AI products launched today · Free",
+    "url": "https://www.producthunt.com/topics/artificial-intelligence",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "a16z-top-100-genai",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-rankings",
+    "subcategory": "most-used",
+    "title": "a16z Top 100 GenAI",
+    "desc": "Consumer & enterprise AI traffic rankings · Free",
+    "url": "https://a16z.com/100-gen-ai-apps/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

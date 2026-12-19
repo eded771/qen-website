@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Jobs & Money Top 10 — qen.us</title>
+  <link rel="stylesheet" href="./top10-list.css" />
+  <style>
+    .hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; padding: 16px 22px 22px; }
+    .hub-btn { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; border: 1px solid #d4d4d8; border-radius: 8px; background: #ffffff; color: #111111; text-decoration: none; font-weight: 700; font-size: 15px; }
+    .hub-btn:hover { border-color: #000000; background: #f8fafc; }
+    .hub-btn span { font-size: 12px; font-weight: 600; color: #0b57d0; }
+    html.dark .hub-btn { background: #1e222b !important; color: #ffffff !important; border-color: #353b48 !important; }
+    html.dark .hub-btn span { color: #7cb3ff !important; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>All Jobs & Money Top 10</h1>
+    <p class="subtitle">Pick a category to view its Top 10 · Updated Dec 2026 · qen.us</p>
+    <hr class="divider" />
+    <div class="hub-grid">
+      <a class="hub-btn" href="ai-top10.html?cat=jobs-money&amp;sub=ai-engineering">AI Engineering <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=jobs-money&amp;sub=ml-research">ML / Research <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=jobs-money&amp;sub=data-labeling">Data / Labeling <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=jobs-money&amp;sub=prompt-work">Prompt Work <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=jobs-money&amp;sub=content-creative">Content / Creative <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=jobs-money&amp;sub=product-pm">Product / PM <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=jobs-money&amp;sub=freelance">Freelance <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=jobs-money&amp;sub=side-hustles">Side Hustles <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=jobs-money&amp;sub=remote-boards">Remote Boards <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=jobs-money&amp;sub=monetization">Monetization <span>Top 10 →</span></a>
+    </div>
+    <hr class="divider" />
+    <div id="list"></div>
+    <div class="bottom-nav">
+      <a class="back-link" href="index.html">← Back to QEN.US Home</a>
+      <a href="ten.html">All lists</a>
+    </div>
+  </div>
+<script>
+  const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
+  fetch('./data/jobs-money/all.json', { cache: 'no-cache' })
+    .then(r => r.json())
+    .then(items => {
+      const list = Array.isArray(items) ? items.slice(0, 10) : [];
+      document.getElementById('list').innerHTML = list.map((item, idx) => {
+        const rank = idx + 1;
+        const tierCls = rank === 1 ? 'rank-1' : (rank <= 3 ? 'rank-2' : 'rank-compact');
+        const href = item.affiliate_url || item.url || '#';
+        return '<div class="row ' + tierCls + '"><div class="rank">' + rank + '</div><div class="medal">' + (medals[rank] || '') + '</div><div class="info"><div class="title">' + (item.title || item.name || '') + '</div><p class="desc">' + (item.desc || '') + '</p></div><a class="open-btn" data-id="' + (item.id || item.title || '') + '" href="' + href + '" target="_blank" rel="sponsored noopener noreferrer">Open ↗</a></div>';
+      }).join('');
+      document.querySelectorAll('#list .open-btn[data-id]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.id; if (!id) return;
+          const listKey = 'ai:jobs-money:all';
+          const month = new Date().toISOString().slice(0, 7);
+          const dedupeKey = 'qc:' + listKey + ':' + id;
+          try { if (localStorage.getItem(dedupeKey) === month) return; localStorage.setItem(dedupeKey, month); } catch (e) {}
+          let h = 5381; for (const c of id) h = ((h * 33) ^ c.codePointAt(0)) >>> 0;
+          const docId = (month + '__' + listKey + '__' + h.toString(36)).replace(/[/:]/g, '_');
+          const root = 'projects/qent-39136/databases/(default)/documents';
+          const body = { writes: [{ update: { name: root + '/clicks/' + docId, fields: { list: { stringValue: listKey }, month: { stringValue: month }, item: { stringValue: id } } }, updateMask: { fieldPaths: ['list', 'month', 'item'] }, updateTransforms: [{ fieldPath: 'n', increment: { integerValue: '1' } }] }] };
+          try { fetch('https://firestore.googleapis.com/v1/' + root + ':commit', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).catch(() => {}); } catch (e) {}
+        });
+      });
+    });
+</script>
+<script src="chat-widget.js"></script>
+</body>
+</html>

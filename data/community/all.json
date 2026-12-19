@@ -1,0 +1,212 @@
+[
+  {
+    "id": "r-localllama",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "reddit",
+    "title": "r/LocalLLaMA",
+    "desc": "400k+ builders running open-weight LLMs locally · Free",
+    "url": "https://www.reddit.com/r/LocalLLaMA/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "midjourney-discord",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "discord",
+    "title": "Midjourney Discord",
+    "desc": "20M+ member AI image generation community · Free",
+    "url": "https://discord.gg/midjourney",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:midjourney",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "github-ai-topics",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "github",
+    "title": "GitHub AI Topics",
+    "desc": "Explore top open-source AI projects by topic · Free",
+    "url": "https://github.com/topics/artificial-intelligence",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hugging-face-models",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "hugging-face",
+    "title": "Hugging Face Models",
+    "desc": "1M+ open-weight AI models with cards & weights · Free",
+    "url": "https://huggingface.co/models",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "kaggle-competitions",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "kaggle",
+    "title": "Kaggle Competitions",
+    "desc": "Compete in real ML & AI challenges for prizes · Free",
+    "url": "https://www.kaggle.com/competitions",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "civitai",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "creators",
+    "title": "Civitai",
+    "desc": "Largest AI art, LoRA & video creator hub · Free",
+    "url": "https://civitai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "mlops-community",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "slack",
+    "title": "MLOps Community",
+    "desc": "25k+ ML engineers discussing production AI · Free",
+    "url": "https://mlops.community",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-developer-forum",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "forums",
+    "title": "OpenAI Developer Forum",
+    "desc": "Official API, Assistants & ChatGPT Q&A · Free",
+    "url": "https://community.openai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "luma-ai-events",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "meetups",
+    "title": "Luma AI Events",
+    "desc": "Discover local & virtual AI meetups & hackathons · Free",
+    "url": "https://lu.ma/ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "ai-builders-on-x",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "community",
+    "subcategory": "x-communities",
+    "title": "AI Builders on X",
+    "desc": "Follow indie hackers shipping AI apps daily · Free",
+    "url": "https://x.com/i/communities",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

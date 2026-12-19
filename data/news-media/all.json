@@ -1,0 +1,212 @@
+[
+  {
+    "id": "techcrunch-ai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "news-sites",
+    "title": "TechCrunch AI",
+    "desc": "Breaking news on AI startups, models & policy · Free",
+    "url": "https://techcrunch.com/category/artificial-intelligence/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "tldr-ai",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "newsletters",
+    "title": "TLDR AI",
+    "desc": "5-minute daily summary of AI news & papers · Free",
+    "url": "https://tldr.tech/ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "latent-space",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "podcasts",
+    "title": "Latent Space",
+    "desc": "Top podcast for AI engineers & founders · Free",
+    "url": "https://www.latent.space/podcast",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "two-minute-papers",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "youtube",
+    "title": "Two Minute Papers",
+    "desc": "Exciting visual breakdowns of new AI papers · Free",
+    "url": "https://www.youtube.com/@TwoMinutePapers",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "andrej-karpathy--karpathy",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "x-twitter",
+    "title": "Andrej Karpathy (@karpathy)",
+    "desc": "LLM insights, coding & AI education · Free",
+    "url": "https://x.com/karpathy",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "stratechery",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "analysis",
+    "title": "Stratechery",
+    "desc": "Ben Thompson's strategy analysis on AI & tech · Free tier",
+    "url": "https://stratechery.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "arxiv-cs-ai",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "research-papers",
+    "title": "arXiv cs.AI",
+    "desc": "Daily preprints in Artificial Intelligence · Free",
+    "url": "https://arxiv.org/list/cs.AI/recent",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "openai-changelog",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "release-trackers",
+    "title": "OpenAI Changelog",
+    "desc": "Official API & ChatGPT model release notes · Free",
+    "url": "https://platform.openai.com/docs/changelog",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "techcrunch-venture-ai",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "funding",
+    "title": "TechCrunch Venture/AI",
+    "desc": "Daily AI startup funding rounds & acquisitions · Free",
+    "url": "https://techcrunch.com/category/venture/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "hacker-news",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "news-media",
+    "subcategory": "forums",
+    "title": "Hacker News",
+    "desc": "High-signal tech & AI founder discussions · Free",
+    "url": "https://news.ycombinator.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]

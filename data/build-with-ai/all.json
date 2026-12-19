@@ -1,0 +1,212 @@
+[
+  {
+    "id": "anthropic-prompt-library",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "prompts",
+    "title": "Anthropic Prompt Library",
+    "desc": "Official Claude prompt templates for coding, writing & analysis · Free",
+    "url": "https://docs.anthropic.com/en/prompt-library/library",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "claude-agent-sdk",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "agents",
+    "title": "Claude Agent SDK",
+    "desc": "Build autonomous agents with Anthropic's official SDK",
+    "url": "https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/sdk",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "model-context-protocol",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "mcp-servers",
+    "title": "Model Context Protocol",
+    "desc": "Official MCP specification, SDKs & reference servers · Free",
+    "url": "https://modelcontextprotocol.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "claude-code-skills",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "skills",
+    "title": "Claude Code Skills",
+    "desc": "Official reusable skill packs for Claude Code · Free",
+    "url": "https://docs.anthropic.com/en/docs/claude-code/skills",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "n8n-workflows",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "workflows",
+    "title": "n8n Workflows",
+    "desc": "1,000+ free AI & automation workflow templates · Free",
+    "url": "https://n8n.io/workflows/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "claude-code",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "coding-agents",
+    "title": "Claude Code",
+    "desc": "Anthropic's agentic CLI that edits entire codebases",
+    "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "customgpt-ai",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "custom-gpts",
+    "title": "CustomGPT.ai",
+    "desc": "Train a custom AI chatbot on your docs & site · No code",
+    "url": "https://customgpt.ai",
+    "affiliate_url": "https://customgpt.ai/?fpr=edward-b34185",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:customgpt",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated+affiliates",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "vercel-ai-templates",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "templates",
+    "title": "Vercel AI Templates",
+    "desc": "Next.js & AI SDK starter repos ready to deploy · Free",
+    "url": "https://vercel.com/templates/ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:vercel",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "unsloth",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "fine-tuning",
+    "title": "Unsloth",
+    "desc": "2x faster, 70% less VRAM LLM fine-tuning · Free",
+    "url": "https://unsloth.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  },
+  {
+    "id": "harpa-ai",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "build-with-ai",
+    "subcategory": "extensions",
+    "title": "Harpa AI",
+    "desc": "Chrome AI agent for web automation & summaries · Free tier",
+    "url": "https://harpa.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:49:28Z"
+  }
+]
