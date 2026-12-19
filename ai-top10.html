@@ -586,12 +586,23 @@
         });
         contentEl.querySelectorAll('.open-btn[data-id]').forEach(btn => {
           btn.addEventListener('click', () => {
+            const id = btn.dataset.id;
+            const listKey = `ai:${cat}:${sub || 'all'}`;
+            const month = new Date().toISOString().slice(0, 7);
+            const dedupeKey = `qc:${listKey}:${id}`;
             try {
               const key = `qen_clicks_${cat}_${sub || 'all'}`;
               const map = JSON.parse(localStorage.getItem(key) || '{}');
-              map[btn.dataset.id] = (map[btn.dataset.id] || 0) + 1;
+              map[id] = (map[id] || 0) + 1;
               localStorage.setItem(key, JSON.stringify(map));
+              if (localStorage.getItem(dedupeKey) === month) return;
+              localStorage.setItem(dedupeKey, month);
             } catch (e) {}
+            let h = 5381; for (const c of id) h = ((h * 33) ^ c.codePointAt(0)) >>> 0;
+            const docId = `${month}__${listKey}__${h.toString(36)}`.replace(/[/:]/g, '_');
+            const root = 'projects/qent-39136/databases/(default)/documents';
+            const body = { writes: [{ update: { name: `${root}/clicks/${docId}`, fields: { list: { stringValue: listKey }, month: { stringValue: month }, item: { stringValue: id } } }, updateMask: { fieldPaths: ['list', 'month', 'item'] }, updateTransforms: [{ fieldPath: 'n', increment: { integerValue: '1' } }] }] };
+            try { fetch(`https://firestore.googleapis.com/v1/${root}:commit`, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).catch(() => {}); } catch (e) {}
           });
         });
       };

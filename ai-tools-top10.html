@@ -75,10 +75,25 @@
               <div class="title">${item.title || item.name || ''}</div>
               <p class="desc">${item.desc || ''}</p>
             </div>
-            <a class="open-btn" href="${href}" target="_blank" rel="sponsored noopener noreferrer">Open ↗</a>
+            <a class="open-btn" data-id="${item.id || item.title || ''}" href="${href}" target="_blank" rel="sponsored noopener noreferrer">Open ↗</a>
           </div>
         `;
       }).join('');
+      document.querySelectorAll('#list .open-btn[data-id]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.id;
+          if (!id) return;
+          const listKey = 'ai:ai-tools:all';
+          const month = new Date().toISOString().slice(0, 7);
+          const dedupeKey = `qc:${listKey}:${id}`;
+          try { if (localStorage.getItem(dedupeKey) === month) return; localStorage.setItem(dedupeKey, month); } catch (e) {}
+          let h = 5381; for (const c of id) h = ((h * 33) ^ c.codePointAt(0)) >>> 0;
+          const docId = `${month}__${listKey}__${h.toString(36)}`.replace(/[/:]/g, '_');
+          const root = 'projects/qent-39136/databases/(default)/documents';
+          const body = { writes: [{ update: { name: `${root}/clicks/${docId}`, fields: { list: { stringValue: listKey }, month: { stringValue: month }, item: { stringValue: id } } }, updateMask: { fieldPaths: ['list', 'month', 'item'] }, updateTransforms: [{ fieldPath: 'n', increment: { integerValue: '1' } }] }] };
+          try { fetch(`https://firestore.googleapis.com/v1/${root}:commit`, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).catch(() => {}); } catch (e) {}
+        });
+      });
     });
 </script>
 <script type="text/javascript" src="https://s.skimresources.com/js/314942X1803788.skimlinks.js"></script>
