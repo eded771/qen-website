@@ -131,6 +131,22 @@ h1::before {
 .row:hover {
   background: #fafafa;
 }
+.row.rank-1 {
+  padding: 18px 8px;
+  background: #f8fafc;
+}
+.row.rank-1 .rank { font-size: 40px; }
+.row.rank-1 .title { font-size: 21px; }
+.row.rank-2, .row.rank-3 {
+  padding: 15px 6px;
+}
+.row.rank-compact {
+  padding: 10px 4px;
+}
+.row.rank-compact .rank { font-size: 26px; }
+.row.rank-compact .title { font-size: 17px; }
+.row.rank-compact .desc { font-size: 14px; }
+html.dark .row.rank-1 { background: #1c222d !important; }
 .rank {
   flex: none;
   width: 52px;

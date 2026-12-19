@@ -1,0 +1,212 @@
+[
+  {
+    "id": "opusclip",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "video",
+    "title": "OpusClip",
+    "desc": "Turn 1 long video into 10 viral Shorts with auto-captions",
+    "url": "https://www.opus.pro",
+    "affiliate_url": "https://opus.pro/?via=edward46",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:opusclip",
+      "price:free-trial",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "fliki",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "video",
+    "title": "Fliki",
+    "desc": "Turn blog posts into narrated videos in 2 minutes · Free plan",
+    "url": "https://fliki.ai",
+    "affiliate_url": "https://fliki.ai?via=edward-jin",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:fliki",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "runway",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "video",
+    "title": "Runway",
+    "desc": "Gen-3/Gen-4 AI video generation & studio editing · Free tier",
+    "url": "https://runwayml.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:runway",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "kling-ai",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "video",
+    "title": "Kling AI",
+    "desc": "High-motion cinematic AI video generator · Free tier",
+    "url": "https://klingai.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:kling",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "sora",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "video",
+    "title": "Sora",
+    "desc": "OpenAI text-to-video model for realistic scenes",
+    "url": "https://sora.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:paid",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "heygen",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "video",
+    "title": "HeyGen",
+    "desc": "Lifelike AI avatar videos & 1-click translation · Free tier",
+    "url": "https://www.heygen.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:heygen",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "synthesia",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "video",
+    "title": "Synthesia",
+    "desc": "Enterprise AI training videos with studio avatars",
+    "url": "https://www.synthesia.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:synthesia",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "invideo",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "video",
+    "title": "InVideo",
+    "desc": "Generate full YouTube & Shorts videos from text · Free tier",
+    "url": "https://invideo.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:invideo",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "luma-dream-machine",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "video",
+    "title": "Luma Dream Machine",
+    "desc": "Fast, realistic AI video from text & images · Free tier",
+    "url": "https://lumalabs.ai/dream-machine",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:luma",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "descript",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "video",
+    "title": "Descript",
+    "desc": "Edit video & podcasts just by editing text · Free tier",
+    "url": "https://www.descript.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:descript",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  }
+]

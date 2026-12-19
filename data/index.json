@@ -1,11 +1,55 @@
 {
-  "updated_at": "2026-12-19T14:07:05Z",
-  "categories": [
+  "updated_at": "2026-12-19T15:22:30Z",
+  "ai_tools_subcategories": [
     {
-      "id": "ai-tools",
-      "name": "AI Tools",
-      "file": "data/ai-tools/all.json",
-      "count": 10
+      "id": "chatbots",
+      "count": 10,
+      "file": "data/ai-tools/chatbots.json"
+    },
+    {
+      "id": "writing",
+      "count": 10,
+      "file": "data/ai-tools/writing.json"
+    },
+    {
+      "id": "image",
+      "count": 10,
+      "file": "data/ai-tools/image.json"
+    },
+    {
+      "id": "video",
+      "count": 10,
+      "file": "data/ai-tools/video.json"
+    },
+    {
+      "id": "voice-music",
+      "count": 10,
+      "file": "data/ai-tools/voice-music.json"
+    },
+    {
+      "id": "coding",
+      "count": 10,
+      "file": "data/ai-tools/coding.json"
+    },
+    {
+      "id": "design",
+      "count": 10,
+      "file": "data/ai-tools/design.json"
+    },
+    {
+      "id": "research",
+      "count": 10,
+      "file": "data/ai-tools/research.json"
+    },
+    {
+      "id": "meetings",
+      "count": 10,
+      "file": "data/ai-tools/meetings.json"
+    },
+    {
+      "id": "automation",
+      "count": 10,
+      "file": "data/ai-tools/automation.json"
     }
   ]
 }

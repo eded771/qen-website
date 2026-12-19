@@ -1,0 +1,212 @@
+[
+  {
+    "id": "perplexity",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "research",
+    "title": "Perplexity",
+    "desc": "Live web search with cited, verifiable answers · Free tier",
+    "url": "https://www.perplexity.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:perplexity",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "google-gemini",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "research",
+    "title": "Google Gemini",
+    "desc": "Deep Research across web & Google Workspace · Free tier",
+    "url": "https://gemini.google.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "chatgpt-search",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "research",
+    "title": "ChatGPT Search",
+    "desc": "Conversational web search with source links · Free tier",
+    "url": "https://chatgpt.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "elicit",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "research",
+    "title": "Elicit",
+    "desc": "Analyze research papers & extract findings fast · Free tier",
+    "url": "https://elicit.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:elicit",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "consensus",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "research",
+    "title": "Consensus",
+    "desc": "Evidence-based answers from peer-reviewed papers · Free tier",
+    "url": "https://consensus.app",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:consensus",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "notebooklm",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "research",
+    "title": "NotebookLM",
+    "desc": "Upload PDFs & turn them into grounded Q&A + audio · Free",
+    "url": "https://notebooklm.google.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "scite",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "research",
+    "title": "Scite",
+    "desc": "Check how scientific papers are cited & supported",
+    "url": "https://scite.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:scite",
+      "price:free-trial",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "you-com",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "research",
+    "title": "You.com",
+    "desc": "Multi-model AI search & research assistant · Free tier",
+    "url": "https://you.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:you",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "phind",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "research",
+    "title": "Phind",
+    "desc": "AI search engine built for developers & code · Free tier",
+    "url": "https://www.phind.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:phind",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "semantic-scholar",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "research",
+    "title": "Semantic Scholar",
+    "desc": "AI-powered academic paper discovery · Free",
+    "url": "https://www.semanticscholar.org",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 91.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "rytr",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "writing",
+    "title": "Rytr",
+    "desc": "Write blogs, ads & emails 10x faster · Free plan available",
+    "url": "https://rytr.me",
+    "affiliate_url": "https://rytr.me?via=edward-jin",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:rytr",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "claude",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "writing",
+    "title": "Claude",
+    "desc": "Long-form writing & editing with natural tone · Free tier",
+    "url": "https://claude.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "chatgpt",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "writing",
+    "title": "ChatGPT",
+    "desc": "Draft articles, scripts & emails from any prompt · Free tier",
+    "url": "https://chatgpt.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "jasper",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "writing",
+    "title": "Jasper",
+    "desc": "Enterprise marketing copy & brand voice platform",
+    "url": "https://www.jasper.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:jasper",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "copy-ai",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "writing",
+    "title": "Copy.ai",
+    "desc": "GTM AI platform for marketing copy & sales workflows",
+    "url": "https://www.copy.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:copyai",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "grammarly",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "writing",
+    "title": "Grammarly",
+    "desc": "Fix grammar, tone & clarity across every app · Free tier",
+    "url": "https://www.grammarly.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:grammarly",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "writesonic",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "writing",
+    "title": "Writesonic",
+    "desc": "SEO articles & AI marketing content generator · Free trial",
+    "url": "https://writesonic.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:writesonic",
+      "price:free-trial",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "quillbot",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "writing",
+    "title": "QuillBot",
+    "desc": "Paraphrase, summarize & polish writing fast · Free tier",
+    "url": "https://quillbot.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:quillbot",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "notion-ai",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "writing",
+    "title": "Notion AI",
+    "desc": "Write, summarize & organize notes inside Notion",
+    "url": "https://www.notion.com/product/ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:notion",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "sudowrite",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "writing",
+    "title": "Sudowrite",
+    "desc": "AI story & fiction writing partner for authors",
+    "url": "https://www.sudowrite.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:sudowrite",
+      "price:paid",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 91.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  }
+]

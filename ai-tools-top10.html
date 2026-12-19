@@ -3,42 +3,57 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Tools Top 10 — qen.us</title>
+  <title>All AI Tools Top 10 — qen.us</title>
   <link rel="stylesheet" href="./top10-list.css" />
+  <style>
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 10px;
+      padding: 16px 22px 22px;
+    }
+    .hub-btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      border: 1px solid #d4d4d8;
+      border-radius: 8px;
+      background: #ffffff;
+      color: #111111;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+    }
+    .hub-btn:hover { border-color: #000000; background: #f8fafc; }
+    .hub-btn span { font-size: 12px; font-weight: 600; color: #0b57d0; }
+    html.dark .hub-btn { background: #1e222b !important; color: #ffffff !important; border-color: #353b48 !important; }
+    html.dark .hub-btn span { color: #7cb3ff !important; }
+  </style>
 <script nowprocket data-noptimize="1" data-cfasync="false" data-wpfc-render="false" seraph-accel-crit="1" data-no-defer="1" data-cmp-ab="2"> (function () { var script = document.createElement("script"); script.async = 1; script.setAttribute("data-cmp-ab","2"); script.src = 'https://tp-em.com/NjE4MzI5.js?t=618329'; document.head.appendChild(script); })(); </script>
 </head>
 <body>
   <div class="wrap">
-    <h1>AI Tools Top 10</h1>
-    <p class="subtitle">Only the best 10 · Updated Dec 2026 · qen.us</p>
+    <h1>All AI Tools Top 10</h1>
+    <p class="subtitle">Pick a category to view its Top 10 · Updated Dec 2026 · qen.us</p>
     <hr class="divider" />
-    <div id="list"></div>
+    <div class="hub-grid">
+      <a class="hub-btn" href="ai-top10.html?cat=tools&amp;sub=chatbots">Chatbots <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=tools&amp;sub=writing">Writing <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=tools&amp;sub=image">Image <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=tools&amp;sub=video">Video <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=tools&amp;sub=voice-music">Voice &amp; Music <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=tools&amp;sub=coding">Coding <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=tools&amp;sub=design">Design &amp; Slides <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=tools&amp;sub=research">Research &amp; Search <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=tools&amp;sub=meetings">Meetings &amp; Notes <span>Top 10 →</span></a>
+      <a class="hub-btn" href="ai-top10.html?cat=tools&amp;sub=automation">Automation <span>Top 10 →</span></a>
+    </div>
     <div class="bottom-nav">
       <a class="back-link" href="index.html">← Back to QEN.US Home</a>
       <a href="ten.html">All lists</a>
     </div>
   </div>
-  <script>
-    const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
-    fetch('./ai-tools-top10.json')
-      .then(r => r.json())
-      .then(items => {
-        document.getElementById('list').innerHTML = (Array.isArray(items) ? items : []).map(item => `
-          <div class="row">
-            <div class="rank">${item.rank}</div>
-            <span class="trend ${item.rank <= 3 ? 'up' : 'flat'}">${item.rank <= 3 ? '▲' : '◀'}</span>
-            <div class="medal">${medals[item.rank] || ''}</div>
-            <div class="info">
-              <div class="title">${item.name}</div>
-              <p class="desc">${item.desc}</p>
-            </div>
-            ${item.url
-              ? `<a class="open-btn" href="${item.url}" target="_blank" rel="noopener noreferrer">Open ↗</a>`
-              : `<span class="open-btn disabled">Soon</span>`}
-          </div>
-        `).join('');
-      });
-  </script>
 <script type="text/javascript" src="https://s.skimresources.com/js/314942X1803788.skimlinks.js"></script>
 <script src="chat-widget.js"></script>
 </body>

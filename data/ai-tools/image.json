@@ -1,0 +1,212 @@
+[
+  {
+    "id": "aragon-ai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "image",
+    "title": "Aragon AI",
+    "desc": "Turn selfies into studio headshots · 15% off code: STJNVIXX",
+    "url": "https://www.aragon.ai",
+    "affiliate_url": "https://www.aragon.ai/?via=edward-jin",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:aragon",
+      "price:paid",
+      "user:beginner"
+    ],
+    "source": "curated+affiliates",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "midjourney",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "image",
+    "title": "Midjourney",
+    "desc": "Create photorealistic & artistic AI images on web",
+    "url": "https://www.midjourney.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:midjourney",
+      "price:paid",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "chatgpt-images",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "image",
+    "title": "ChatGPT Images",
+    "desc": "Generate & edit images directly in chat · Free tier",
+    "url": "https://chatgpt.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "leonardo-ai",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "image",
+    "title": "Leonardo AI",
+    "desc": "Game assets, concept art & product visuals · Free tier",
+    "url": "https://leonardo.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:leonardo",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "ideogram",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "image",
+    "title": "Ideogram",
+    "desc": "Best AI image generator for clean text & logos · Free tier",
+    "url": "https://ideogram.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:ideogram",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "flux-black-forest",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "image",
+    "title": "Flux (Black Forest)",
+    "desc": "High-detail open-weight image generation",
+    "url": "https://blackforestlabs.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "adobe-firefly",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "image",
+    "title": "Adobe Firefly",
+    "desc": "Commercially safe AI image & generative fill · Free tier",
+    "url": "https://www.adobe.com/products/firefly.html",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:adobe",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "canva-magic-media",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "image",
+    "title": "Canva Magic Media",
+    "desc": "Turn text into images inside Canva designs · Free tier",
+    "url": "https://www.canva.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:canva",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "remove-bg",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "image",
+    "title": "Remove.bg",
+    "desc": "Remove image backgrounds in 5 seconds · Free tier",
+    "url": "https://www.remove.bg",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:removebg",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "playground-ai",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "image",
+    "title": "Playground AI",
+    "desc": "Create & remix graphics, posters & social visuals · Free tier",
+    "url": "https://playground.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:playground",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  }
+]

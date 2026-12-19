@@ -1,0 +1,212 @@
+[
+  {
+    "id": "chatgpt",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "chatbots",
+    "title": "ChatGPT",
+    "desc": "Ask, write, code & analyze anything in seconds · Free tier",
+    "url": "https://chatgpt.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:openai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "claude",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "chatbots",
+    "title": "Claude",
+    "desc": "Deep reasoning, long docs & clean code · Free tier",
+    "url": "https://claude.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "google-gemini",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "chatbots",
+    "title": "Google Gemini",
+    "desc": "Multimodal AI integrated with Search & Workspace · Free tier",
+    "url": "https://gemini.google.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:google",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "customgpt-ai",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "chatbots",
+    "title": "CustomGPT.ai",
+    "desc": "Train a custom AI chatbot on your own docs & site · No code",
+    "url": "https://customgpt.ai",
+    "affiliate_url": "https://customgpt.ai/?fpr=edward-b34185",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:customgpt",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated+affiliates",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "perplexity",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "chatbots",
+    "title": "Perplexity",
+    "desc": "Real-time answers with live web citations · Free tier",
+    "url": "https://www.perplexity.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:perplexity",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "microsoft-copilot",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "chatbots",
+    "title": "Microsoft Copilot",
+    "desc": "AI assistant built into Windows & Microsoft 365 · Free tier",
+    "url": "https://copilot.microsoft.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:microsoft",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "poe",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "chatbots",
+    "title": "Poe",
+    "desc": "Chat with multiple top AI models in one place · Free tier",
+    "url": "https://poe.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:poe",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "deepseek-chat",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "chatbots",
+    "title": "DeepSeek Chat",
+    "desc": "Fast open-weight reasoning & coding chat · Free",
+    "url": "https://chat.deepseek.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "grok",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "chatbots",
+    "title": "Grok",
+    "desc": "Real-time AI assistant with X/web context · Free tier",
+    "url": "https://grok.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:xai",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "huggingchat",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "chatbots",
+    "title": "HuggingChat",
+    "desc": "Open-source AI chat powered by top open models · Free",
+    "url": "https://huggingface.co/chat",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "decktopus",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "design",
+    "title": "Decktopus",
+    "desc": "Generate pitch decks & slides in 60s · No design skills needed",
+    "url": "https://www.decktopus.com",
+    "affiliate_url": "https://www.decktopus.com?via=edward-jin",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:decktopus",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated+affiliates",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "gamma",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "design",
+    "title": "Gamma",
+    "desc": "Create presentations, docs & webpages in seconds · Free tier",
+    "url": "https://gamma.app",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:gamma",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "canva-magic-studio",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "design",
+    "title": "Canva Magic Studio",
+    "desc": "All-in-one AI design, social posts & decks · Free tier",
+    "url": "https://www.canva.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:canva",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "figma-ai",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "design",
+    "title": "Figma AI",
+    "desc": "Generate UI layouts, prototypes & copy in Figma · Free tier",
+    "url": "https://www.figma.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:figma",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "slidesai",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "design",
+    "title": "SlidesAI",
+    "desc": "Turn text into Google Slides & PowerPoint decks · Free tier",
+    "url": "https://www.slidesai.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:slidesai",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "beautiful-ai",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "design",
+    "title": "Beautiful.ai",
+    "desc": "Smart slide templates that auto-format as you type",
+    "url": "https://www.beautiful.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:beautifulai",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "framer-ai",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "design",
+    "title": "Framer AI",
+    "desc": "Design & publish responsive websites with AI · Free tier",
+    "url": "https://www.framer.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:framer",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "looka",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "design",
+    "title": "Looka",
+    "desc": "Design a custom logo & brand kit in minutes",
+    "url": "https://looka.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:looka",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "pitch",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "design",
+    "title": "Pitch",
+    "desc": "Collaborative presentation software with AI drafts · Free tier",
+    "url": "https://pitch.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:pitch",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "relume",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "design",
+    "title": "Relume",
+    "desc": "Generate sitemaps & wireframes for websites fast · Free tier",
+    "url": "https://www.relume.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:relume",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 91.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  }
+]

@@ -461,31 +461,81 @@
     };
 
     const medals = { 1: '🥇', 2: '🥈', 3: '🥉' };
-    const cat = new URLSearchParams(location.search).get('cat');
+    const SUB_LABELS = {
+      chatbots: 'AI Chatbots',
+      writing: 'AI Writing',
+      image: 'AI Image',
+      video: 'AI Video',
+      'voice-music': 'AI Voice & Music',
+      coding: 'AI Coding',
+      design: 'AI Design & Slides',
+      research: 'AI Research & Search',
+      meetings: 'AI Meetings & Notes',
+      automation: 'AI Automation'
+    };
+    const params = new URLSearchParams(location.search);
+    const cat = params.get('cat');
+    const sub = params.get('sub');
     const group = cat && AI_GROUPS[cat];
     const contentEl = document.getElementById('content');
 
     if (group) {
-      document.title = `${group.label} Top 10 — qen.us`;
-      document.getElementById('page-title').textContent = `${group.label} Top 10`;
+      const subTitle = (cat === 'tools' && sub && SUB_LABELS[sub]) ? SUB_LABELS[sub] : group.label;
+      document.title = `${subTitle} Top 10 — qen.us`;
+      document.getElementById('page-title').textContent = `${subTitle} Top 10`;
       document.getElementById('page-subtitle').textContent = 'Only the best 10 · Updated Dec 2026 · qen.us';
-      const renderItems = (items, showAd) => {
-        const adNote = showAd
-          ? '<p class="ftc-note">Disclosure (#ad): We may earn a commission when you sign up through partner links below at no extra cost to you.</p>'
+
+      let baseItems = [];
+      let activeSort = 'popular';
+      let activeFilter = 'all';
+
+      const applyOverlay = () => {
+        let list = baseItems.slice();
+        if (activeFilter !== 'all') {
+          const filtered = list.filter(it => Array.isArray(it.tags) && it.tags.includes(activeFilter));
+          if (filtered.length) list = filtered;
+        }
+        if (activeSort === 'free') {
+          list.sort((a, b) => ((b.tags || []).includes('price:free') ? 1 : 0) - ((a.tags || []).includes('price:free') ? 1 : 0) || a.rank - b.rank);
+        } else if (activeSort === 'score') {
+          list.sort((a, b) => (b.score || 0) - (a.score || 0));
+        }
+        list = list.slice(0, 10);
+
+        const hasAff = list.some(it => it.is_affiliate || it.affiliate_url);
+        const adNote = hasAff
+          ? '<p class="ftc-note">Disclosure (#ad): Some links below are partner links. We may earn a commission at no extra cost to you.</p>'
           : '';
-        contentEl.innerHTML = adNote + items.map(item => {
+        const hasTags = baseItems.some(it => Array.isArray(it.tags) && it.tags.length);
+        const overlayHtml = hasTags ? `
+          <div class="tabs" style="padding:10px 0 8px;">
+            <a class="tab ${activeSort === 'popular' ? 'active' : ''}" href="#" data-sort="popular">Popular</a>
+            <a class="tab ${activeSort === 'score' ? 'active' : ''}" href="#" data-sort="score">Top Rated</a>
+            <a class="tab ${activeSort === 'free' ? 'active' : ''}" href="#" data-sort="free">Free First</a>
+            <a class="tab ${activeFilter === 'all' ? 'active' : ''}" href="#" data-filter="all">All</a>
+            <a class="tab ${activeFilter === 'price:free' ? 'active' : ''}" href="#" data-filter="price:free">Free</a>
+            <a class="tab ${activeFilter === 'user:creator' ? 'active' : ''}" href="#" data-filter="user:creator">Creator</a>
+            <a class="tab ${activeFilter === 'user:dev' ? 'active' : ''}" href="#" data-filter="user:dev">Dev</a>
+            <a class="tab ${activeFilter === 'user:business' ? 'active' : ''}" href="#" data-filter="user:business">Business</a>
+          </div>
+        ` : '';
+
+        contentEl.innerHTML = overlayHtml + adNote + list.map((item, idx) => {
+          const displayRank = idx + 1;
           const title = item.title || item.name || '';
           const href = item.affiliate_url || item.url || '#';
-          const prev = typeof item.prev_rank === 'number' ? item.prev_rank : item.rank;
-          const isUp = prev > item.rank || item.rank <= 3;
-          const isDown = prev < item.rank;
-          const trendCls = isDown ? 'flat' : (isUp ? 'up' : 'flat');
-          const trendSym = isDown ? '▼' : (isUp ? '▲' : '◀');
+          const hasDelta = typeof item.prev_rank === 'number' && item.prev_rank !== item.rank;
+          const isUp = hasDelta && item.prev_rank > item.rank;
+          const isDown = hasDelta && item.prev_rank < item.rank;
+          const trendHtml = hasDelta
+            ? `<span class="trend ${isDown ? 'flat' : 'up'}">${isDown ? '▼' : '▲'}</span>`
+            : '';
+          const tierCls = displayRank === 1 ? 'rank-1' : (displayRank <= 3 ? 'rank-2' : 'rank-compact');
           return `
-            <div class="row">
-              <div class="rank">${item.rank}</div>
-              <span class="trend ${trendCls}">${trendSym}</span>
-              <div class="medal">${medals[item.rank] || ''}</div>
+            <div class="row ${tierCls}">
+              <div class="rank">${displayRank}</div>
+              ${trendHtml}
+              <div class="medal">${medals[displayRank] || ''}</div>
               <div class="info">
                 <div class="title">${title}</div>
                 <p class="desc">${item.desc || ''}</p>
@@ -494,31 +544,41 @@
             </div>
           `;
         }).join('');
+
+        contentEl.querySelectorAll('[data-sort]').forEach(el => {
+          el.addEventListener('click', e => { e.preventDefault(); activeSort = el.dataset.sort; applyOverlay(); });
+        });
+        contentEl.querySelectorAll('[data-filter]').forEach(el => {
+          el.addEventListener('click', e => { e.preventDefault(); activeFilter = el.dataset.filter; applyOverlay(); });
+        });
         contentEl.querySelectorAll('.open-btn[data-id]').forEach(btn => {
           btn.addEventListener('click', () => {
-            const id = btn.dataset.id;
             try {
-              const key = 'qen_clicks_' + cat;
+              const key = `qen_clicks_${cat}_${sub || 'all'}`;
               const map = JSON.parse(localStorage.getItem(key) || '{}');
-              map[id] = (map[id] || 0) + 1;
+              map[btn.dataset.id] = (map[btn.dataset.id] || 0) + 1;
               localStorage.setItem(key, JSON.stringify(map));
             } catch (e) {}
           });
         });
       };
-      renderItems(group.items, cat === 'tools');
+
+      baseItems = group.items;
+      applyOverlay();
+
       if (cat === 'tools') {
-        fetch('./data/ai-tools/all.json', { cache: 'no-cache' })
+        const jsonUrl = (sub && SUB_LABELS[sub]) ? `./data/ai-tools/${sub}.json` : './data/ai-tools/all.json';
+        fetch(jsonUrl, { cache: 'no-cache' })
           .then(r => r.ok ? r.json() : null)
           .then(data => {
             const list = Array.isArray(data) ? data : (data && Array.isArray(data.items) ? data.items : null);
-            if (list && list.length) renderItems(list, true);
+            if (list && list.length) { baseItems = list; applyOverlay(); }
           })
           .catch(() => {});
       } else if (['models', 'news', 'opensource'].includes(cat)) {
         fetch(`./data/ai/${cat}.json`, { cache: 'no-cache' })
           .then(r => r.ok ? r.json() : null)
-          .then(data => { if (data && Array.isArray(data.items) && data.items.length) renderItems(data.items, false); })
+          .then(data => { if (data && Array.isArray(data.items) && data.items.length) { baseItems = data.items; applyOverlay(); } })
           .catch(() => {});
       }
     } else {

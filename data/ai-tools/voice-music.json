@@ -1,0 +1,212 @@
+[
+  {
+    "id": "elevenlabs",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "voice-music",
+    "title": "ElevenLabs",
+    "desc": "Clone your voice in 30s & dub videos in 29 languages · Free tier",
+    "url": "https://elevenlabs.io",
+    "affiliate_url": "https://try.elevenlabs.io/jrr934rcgkaz",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:elevenlabs",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated+affiliates",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "suno",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "voice-music",
+    "title": "Suno",
+    "desc": "Create full songs with vocals from a text prompt · Free tier",
+    "url": "https://suno.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:suno",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "udio",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "voice-music",
+    "title": "Udio",
+    "desc": "Studio-quality AI music & soundtrack generator · Free tier",
+    "url": "https://www.udio.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:udio",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "murf-ai",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "voice-music",
+    "title": "Murf AI",
+    "desc": "Studio AI voiceovers for videos & presentations · Free tier",
+    "url": "https://murf.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:murf",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "cartesia",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "voice-music",
+    "title": "Cartesia",
+    "desc": "Ultra-low-latency streaming voice AI for apps",
+    "url": "https://www.cartesia.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:cartesia",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "resemble-ai",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "voice-music",
+    "title": "Resemble AI",
+    "desc": "Realistic AI voice cloning & speech synthesis · Free trial",
+    "url": "https://www.resemble.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:resemble",
+      "price:free-trial",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "speechify",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "voice-music",
+    "title": "Speechify",
+    "desc": "Listen to PDFs, articles & books with AI voices · Free tier",
+    "url": "https://speechify.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:speechify",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "descript",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "voice-music",
+    "title": "Descript",
+    "desc": "Overdub voice & clean studio audio in one click · Free tier",
+    "url": "https://www.descript.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:descript",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "whisper-openai",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "voice-music",
+    "title": "Whisper (OpenAI)",
+    "desc": "Open-source speech-to-text transcription · Free",
+    "url": "https://openai.com/index/whisper/",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "aiva",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "voice-music",
+    "title": "AIVA",
+    "desc": "AI music composition assistant for creators · Free tier",
+    "url": "https://www.aiva.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:aiva",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 91.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  }
+]

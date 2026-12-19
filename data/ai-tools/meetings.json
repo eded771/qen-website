@@ -1,0 +1,212 @@
+[
+  {
+    "id": "otter-ai",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "meetings",
+    "title": "Otter.ai",
+    "desc": "Real-time meeting transcription & action items · Free tier",
+    "url": "https://otter.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:otter",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "fireflies-ai",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "meetings",
+    "title": "Fireflies.ai",
+    "desc": "Record, transcribe & search Zoom/Meet calls · Free tier",
+    "url": "https://fireflies.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:fireflies",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 98.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "fathom",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "meetings",
+    "title": "Fathom",
+    "desc": "Free AI meeting recorder & instant summaries · Free",
+    "url": "https://fathom.video",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:fathom",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 97.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "granola",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "meetings",
+    "title": "Granola",
+    "desc": "AI notepad that enhances your own meeting notes · Free tier",
+    "url": "https://www.granola.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:granola",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "tl-dv",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "meetings",
+    "title": "tl;dv",
+    "desc": "Record & clip key moments from Google Meet & Zoom · Free tier",
+    "url": "https://tldv.io",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:tldv",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "krisp",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "meetings",
+    "title": "Krisp",
+    "desc": "Remove background noise & transcribe calls · Free tier",
+    "url": "https://krisp.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:krisp",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "notion-ai",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "meetings",
+    "title": "Notion AI",
+    "desc": "Turn messy meeting notes into clean action lists",
+    "url": "https://www.notion.com/product/ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:notion",
+      "price:paid",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "read-ai",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "meetings",
+    "title": "Read AI",
+    "desc": "Automated meeting recaps & engagement metrics · Free tier",
+    "url": "https://www.read.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:readai",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "avoma",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "meetings",
+    "title": "Avoma",
+    "desc": "AI meeting assistant for sales & customer teams",
+    "url": "https://www.avoma.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:avoma",
+      "price:free-trial",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "supernormal",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "meetings",
+    "title": "Supernormal",
+    "desc": "Instant Google Meet & Zoom notes · Free tier",
+    "url": "https://www.supernormal.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:supernormal",
+      "price:free",
+      "user:business"
+    ],
+    "source": "curated",
+    "score": 91.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  }
+]

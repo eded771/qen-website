@@ -1,0 +1,212 @@
+[
+  {
+    "id": "cursor",
+    "rank": 1,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "coding",
+    "title": "Cursor",
+    "desc": "AI-first code editor that writes & refactors whole features · Free tier",
+    "url": "https://www.cursor.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:cursor",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "claude-code",
+    "rank": 2,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "coding",
+    "title": "Claude Code",
+    "desc": "Terminal coding agent for entire codebases",
+    "url": "https://claude.ai",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:claude",
+      "price:paid",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 98.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "github-copilot",
+    "rank": 3,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "coding",
+    "title": "GitHub Copilot",
+    "desc": "AI pair programmer inside VS Code & JetBrains · Free tier",
+    "url": "https://github.com/features/copilot",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:github",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "windsurf",
+    "rank": 4,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "coding",
+    "title": "Windsurf",
+    "desc": "Agentic AI IDE built for fast full-stack coding · Free tier",
+    "url": "https://windsurf.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:windsurf",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 96.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "v0-by-vercel",
+    "rank": 5,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "coding",
+    "title": "v0 by Vercel",
+    "desc": "Generate React & Tailwind UIs from prompts · Free tier",
+    "url": "https://v0.dev",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:vercel",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 95.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "bolt-new",
+    "rank": 6,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "coding",
+    "title": "Bolt.new",
+    "desc": "Build & deploy full-stack web apps in browser · Free tier",
+    "url": "https://bolt.new",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:stackblitz",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "lovable",
+    "rank": 7,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "coding",
+    "title": "Lovable",
+    "desc": "Turn plain English into working web apps · Free tier",
+    "url": "https://lovable.dev",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:lovable",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 94.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "replit-agent",
+    "rank": 8,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "coding",
+    "title": "Replit Agent",
+    "desc": "Build, host & ship apps from a prompt · Free tier",
+    "url": "https://replit.com",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:replit",
+      "price:free",
+      "user:beginner"
+    ],
+    "source": "curated",
+    "score": 93.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "aider",
+    "rank": 9,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "coding",
+    "title": "Aider",
+    "desc": "Open-source AI pair programming in your terminal · Free",
+    "url": "https://aider.chat",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  },
+  {
+    "id": "cline",
+    "rank": 10,
+    "prev_rank": null,
+    "category": "ai-tools",
+    "subcategory": "coding",
+    "title": "Cline",
+    "desc": "Autonomous coding agent extension for VS Code · Free",
+    "url": "https://cline.bot",
+    "affiliate_url": null,
+    "is_affiliate": false,
+    "tags": [
+      "vendor:oss",
+      "price:free",
+      "user:dev"
+    ],
+    "source": "curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T15:22:30Z"
+  }
+]
