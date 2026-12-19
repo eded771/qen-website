@@ -1,0 +1,11 @@
+{
+  "updated_at": "2026-12-19T14:07:05Z",
+  "categories": [
+    {
+      "id": "ai-tools",
+      "name": "AI Tools",
+      "file": "data/ai-tools/all.json",
+      "count": 10
+    }
+  ]
+}

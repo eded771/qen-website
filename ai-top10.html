@@ -469,25 +469,56 @@
       document.title = `${group.label} Top 10 — qen.us`;
       document.getElementById('page-title').textContent = `${group.label} Top 10`;
       document.getElementById('page-subtitle').textContent = 'Only the best 10 · Updated Dec 2026 · qen.us';
-      const renderItems = (items) => {
-        contentEl.innerHTML = items.map(item => `
-          <div class="row">
-            <div class="rank">${item.rank}</div>
-            <span class="trend ${item.rank <= 3 ? 'up' : 'flat'}">${item.rank <= 3 ? '▲' : '◀'}</span>
-            <div class="medal">${medals[item.rank] || ''}</div>
-            <div class="info">
-              <div class="title">${item.name}</div>
-              <p class="desc">${item.desc}</p>
+      const renderItems = (items, showAd) => {
+        const adNote = showAd
+          ? '<p class="ftc-note">Disclosure (#ad): We may earn a commission when you sign up through partner links below at no extra cost to you.</p>'
+          : '';
+        contentEl.innerHTML = adNote + items.map(item => {
+          const title = item.title || item.name || '';
+          const href = item.affiliate_url || item.url || '#';
+          const prev = typeof item.prev_rank === 'number' ? item.prev_rank : item.rank;
+          const isUp = prev > item.rank || item.rank <= 3;
+          const isDown = prev < item.rank;
+          const trendCls = isDown ? 'flat' : (isUp ? 'up' : 'flat');
+          const trendSym = isDown ? '▼' : (isUp ? '▲' : '◀');
+          return `
+            <div class="row">
+              <div class="rank">${item.rank}</div>
+              <span class="trend ${trendCls}">${trendSym}</span>
+              <div class="medal">${medals[item.rank] || ''}</div>
+              <div class="info">
+                <div class="title">${title}</div>
+                <p class="desc">${item.desc || ''}</p>
+              </div>
+              <a class="open-btn" data-id="${item.id || title}" href="${href}" target="_blank" rel="sponsored noopener noreferrer">Open ↗</a>
             </div>
-            <a class="open-btn" href="${item.url}" target="_blank" rel="sponsored noopener noreferrer">Open ↗</a>
-          </div>
-        `).join('');
+          `;
+        }).join('');
+        contentEl.querySelectorAll('.open-btn[data-id]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const id = btn.dataset.id;
+            try {
+              const key = 'qen_clicks_' + cat;
+              const map = JSON.parse(localStorage.getItem(key) || '{}');
+              map[id] = (map[id] || 0) + 1;
+              localStorage.setItem(key, JSON.stringify(map));
+            } catch (e) {}
+          });
+        });
       };
-      renderItems(group.items);
-      if (['tools', 'models', 'news', 'opensource'].includes(cat)) {
+      renderItems(group.items, cat === 'tools');
+      if (cat === 'tools') {
+        fetch('./data/ai-tools/all.json', { cache: 'no-cache' })
+          .then(r => r.ok ? r.json() : null)
+          .then(data => {
+            const list = Array.isArray(data) ? data : (data && Array.isArray(data.items) ? data.items : null);
+            if (list && list.length) renderItems(list, true);
+          })
+          .catch(() => {});
+      } else if (['models', 'news', 'opensource'].includes(cat)) {
         fetch(`./data/ai/${cat}.json`, { cache: 'no-cache' })
           .then(r => r.ok ? r.json() : null)
-          .then(data => { if (data && Array.isArray(data.items) && data.items.length) renderItems(data.items); })
+          .then(data => { if (data && Array.isArray(data.items) && data.items.length) renderItems(data.items, false); })
           .catch(() => {});
       }
     } else {

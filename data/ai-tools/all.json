@@ -1,0 +1,220 @@
+[
+  {
+    "id": "systeme-io",
+    "rank": 1,
+    "prev_rank": 1,
+    "category": "ai-tools",
+    "subcategory": "marketing-seo",
+    "title": "Systeme.io",
+    "desc": "Build sales funnels & email lists free · 1-click templates",
+    "url": "https://systeme.io",
+    "affiliate_url": "https://systeme.io/?sa=sa028919073041d7837e7da26668730d8c727eeb71&sc=45974053144e88efaab2ed6553ed56ee16cf77b92",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:systeme",
+      "price:free",
+      "user:creator",
+      "user:business"
+    ],
+    "source": "affiliates+curated",
+    "score": 99.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T14:07:05Z"
+  },
+  {
+    "id": "decktopus",
+    "rank": 2,
+    "prev_rank": 2,
+    "category": "ai-tools",
+    "subcategory": "design",
+    "title": "Decktopus",
+    "desc": "Generate pitch decks & slides in 60s · No design skills needed",
+    "url": "https://www.decktopus.com",
+    "affiliate_url": "https://www.decktopus.com?via=edward-jin",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:decktopus",
+      "price:paid",
+      "user:business",
+      "user:creator"
+    ],
+    "source": "affiliates+curated",
+    "score": 97.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T14:07:05Z"
+  },
+  {
+    "id": "mangools",
+    "rank": 3,
+    "prev_rank": 3,
+    "category": "ai-tools",
+    "subcategory": "marketing-seo",
+    "title": "Mangools",
+    "desc": "Find low-competition keywords & track Google rankings fast",
+    "url": "https://mangools.com",
+    "affiliate_url": "https://mangools.com#a6b25d88e6aee08392a540eb8",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:mangools",
+      "price:free-trial",
+      "user:business",
+      "user:creator"
+    ],
+    "source": "affiliates+curated",
+    "score": 96.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T14:07:05Z"
+  },
+  {
+    "id": "aragon-ai",
+    "rank": 4,
+    "prev_rank": 5,
+    "category": "ai-tools",
+    "subcategory": "image",
+    "title": "Aragon AI",
+    "desc": "Turn selfies into studio headshots · 15% off code: STJNVIXX",
+    "url": "https://www.aragon.ai",
+    "affiliate_url": "https://www.aragon.ai/?via=edward-jin",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:aragon",
+      "price:paid",
+      "user:beginner",
+      "user:business"
+    ],
+    "source": "affiliates+curated",
+    "score": 95.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T14:07:05Z"
+  },
+  {
+    "id": "fliki",
+    "rank": 5,
+    "prev_rank": 4,
+    "category": "ai-tools",
+    "subcategory": "video",
+    "title": "Fliki",
+    "desc": "Turn blog posts into narrated videos in 2 minutes · Free plan",
+    "url": "https://fliki.ai",
+    "affiliate_url": "https://fliki.ai?via=edward-jin",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:fliki",
+      "price:free",
+      "user:creator"
+    ],
+    "source": "affiliates+curated",
+    "score": 94.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T14:07:05Z"
+  },
+  {
+    "id": "rytr",
+    "rank": 6,
+    "prev_rank": 6,
+    "category": "ai-tools",
+    "subcategory": "writing-content",
+    "title": "Rytr",
+    "desc": "Write blogs, ads & emails 10x faster · Free plan available",
+    "url": "https://rytr.me",
+    "affiliate_url": "https://rytr.me?via=edward-jin",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:rytr",
+      "price:free",
+      "user:creator",
+      "user:business"
+    ],
+    "source": "affiliates+curated",
+    "score": 93.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T14:07:05Z"
+  },
+  {
+    "id": "emailoctopus",
+    "rank": 7,
+    "prev_rank": 7,
+    "category": "ai-tools",
+    "subcategory": "marketing-seo",
+    "title": "EmailOctopus",
+    "desc": "Send newsletters & automations for free up to 2,500 subscribers",
+    "url": "https://emailoctopus.com",
+    "affiliate_url": "https://emailoctopus.com/?ref=edward",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:emailoctopus",
+      "price:free",
+      "user:business",
+      "user:creator"
+    ],
+    "source": "affiliates+curated",
+    "score": 92.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T14:07:05Z"
+  },
+  {
+    "id": "opusclip",
+    "rank": 8,
+    "prev_rank": 9,
+    "category": "ai-tools",
+    "subcategory": "video",
+    "title": "OpusClip",
+    "desc": "Turn 1 long video into 10 viral Shorts with auto-captions",
+    "url": "https://www.opus.pro",
+    "affiliate_url": "https://opus.pro/?via=edward46",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:opusclip",
+      "price:free-trial",
+      "user:creator"
+    ],
+    "source": "affiliates+curated",
+    "score": 91.5,
+    "clicks": 0,
+    "updated_at": "2026-12-19T14:07:05Z"
+  },
+  {
+    "id": "elevenlabs",
+    "rank": 9,
+    "prev_rank": 8,
+    "category": "ai-tools",
+    "subcategory": "voice-audio",
+    "title": "ElevenLabs",
+    "desc": "Clone your voice in 30s & dub videos in 29 languages · Free tier",
+    "url": "https://elevenlabs.io",
+    "affiliate_url": "https://try.elevenlabs.io/jrr934rcgkaz",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:elevenlabs",
+      "price:free",
+      "user:creator",
+      "user:dev"
+    ],
+    "source": "affiliates+curated",
+    "score": 91.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T14:07:05Z"
+  },
+  {
+    "id": "customgpt-ai",
+    "rank": 10,
+    "prev_rank": 10,
+    "category": "ai-tools",
+    "subcategory": "chatbots",
+    "title": "CustomGPT.ai",
+    "desc": "Train a custom AI chatbot on your own docs & website · No code",
+    "url": "https://customgpt.ai",
+    "affiliate_url": "https://customgpt.ai/?fpr=edward-b34185",
+    "is_affiliate": true,
+    "tags": [
+      "vendor:customgpt",
+      "price:paid",
+      "user:business",
+      "user:dev"
+    ],
+    "source": "affiliates+curated",
+    "score": 90.0,
+    "clicks": 0,
+    "updated_at": "2026-12-19T14:07:05Z"
+  }
+]
