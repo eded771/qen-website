@@ -90,6 +90,22 @@
     'html.dark #qen-theme-toggle {' +
     '  background: #111111 !important; color: #ffffff !important; border-color: #333333 !important;' +
     '}' +
+    '.qen-mode-btn {' +
+    '  background: #f1f5f9; color: #0f172a; border: 1px solid #cbd5e1; border-radius: 9999px;' +
+    '  padding: 6px 14px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;' +
+    '  font-size: 13px; font-weight: 600; cursor: pointer; line-height: 1.2;' +
+    '  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;' +
+    '}' +
+    '.qen-mode-btn:hover { opacity: 0.9; }' +
+    '.qen-mode-btn[aria-pressed="true"] {' +
+    '  background: #1a56db !important; color: #ffffff !important; border-color: #1a56db !important;' +
+    '}' +
+    'html.dark .qen-mode-btn {' +
+    '  background: #161920 !important; color: #e2e8f0 !important; border-color: #334155 !important;' +
+    '}' +
+    'html.dark .qen-mode-btn[aria-pressed="true"] {' +
+    '  background: #2563eb !important; color: #ffffff !important; border-color: #3b82f6 !important;' +
+    '}' +
     'html.dark, html.dark body {' +
     '  background-color: #000000 !important; color: #ffffff !important;' +
     '}' +
@@ -215,7 +231,7 @@
     var i, el, cs, p;
     for (i = 0; i < els.length; i++) {
       el = els[i];
-      if (SKIP_TAGS[el.tagName] || el.id === "qen-theme-toggle" || el.id === "qen-chat-btn") continue;
+      if (SKIP_TAGS[el.tagName] || el.id === "qen-theme-toggle" || el.id === "qen-chat-btn" || (el.classList && el.classList.contains("qen-mode-btn"))) continue;
       p = parseRGB(getComputedStyle(el).backgroundColor);
       if (p && relLum(p) > 0.6) {
         remember(el);
@@ -225,7 +241,7 @@
     }
     for (i = 0; i < els.length; i++) {
       el = els[i];
-      if (SKIP_TAGS[el.tagName] || el.id === "qen-theme-toggle" || el.id === "qen-chat-btn" || !hasOwnText(el)) continue;
+      if (SKIP_TAGS[el.tagName] || el.id === "qen-theme-toggle" || el.id === "qen-chat-btn" || (el.classList && el.classList.contains("qen-mode-btn")) || !hasOwnText(el)) continue;
       cs = getComputedStyle(el);
       p = parseRGB(cs.color);
       if (!p) continue;
@@ -255,30 +271,53 @@
   window.addEventListener("popstate", scheduleFix);
   scheduleFix();
 
-  themeBtn.addEventListener("click", function () {
-    var isDark = document.documentElement.classList.toggle("dark");
+  var modeBtns = document.querySelectorAll(".qen-mode-btn[data-theme]");
+  function syncModeBtns() {
+    var isDark = document.documentElement.classList.contains("dark");
+    for (var i = 0; i < modeBtns.length; i++) {
+      var isActive = (modeBtns[i].getAttribute("data-theme") === "dark") === isDark;
+      modeBtns[i].setAttribute("aria-pressed", isActive ? "true" : "false");
+    }
+  }
+  function applyTheme(mode) {
+    var isDark = mode === "dark";
+    document.documentElement.classList.toggle("dark", isDark);
     try {
       localStorage.setItem(THEME_KEY, isDark ? "dark" : "light");
     } catch (e) {}
     syncThemeLabel();
+    syncModeBtns();
     if (isDark) {
       fixContrast();
       setTimeout(fixContrast, 250);
     } else {
       clearContrast();
     }
+  }
+  syncModeBtns();
+  for (var m = 0; m < modeBtns.length; m++) {
+    modeBtns[m].addEventListener("click", function () {
+      applyTheme(this.getAttribute("data-theme"));
+    });
+  }
+
+  themeBtn.addEventListener("click", function () {
+    var next = document.documentElement.classList.contains("dark") ? "light" : "dark";
+    applyTheme(next);
   });
 
-  var acctBar = document.querySelector(".acct");
-  if (acctBar) {
-    var sep = document.createElement("span");
-    sep.className = "sep";
-    sep.textContent = "|";
-    acctBar.appendChild(sep);
-    acctBar.appendChild(themeBtn);
-  } else {
-    themeBtn.className = "qen-theme-fixed";
-    document.body.appendChild(themeBtn);
+  if (modeBtns.length === 0) {
+    var acctBar = document.querySelector(".acct");
+    if (acctBar) {
+      var sep = document.createElement("span");
+      sep.className = "sep";
+      sep.textContent = "|";
+      acctBar.appendChild(sep);
+      acctBar.appendChild(themeBtn);
+    } else {
+      themeBtn.className = "qen-theme-fixed";
+      document.body.appendChild(themeBtn);
+    }
   }
 
   var closeBtn = document.getElementById("qen-chat-close");

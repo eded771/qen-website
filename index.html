@@ -106,7 +106,11 @@
   </div>
 
   <!-- left -->
-  <a class="logo" href="index.html" style="grid-column:1/-1;text-align:center;font-size:36px;margin:18px 0 6px;">QEN.US</a>
+  <div class="logo-row" style="grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:20px;margin:18px 0 6px;">
+    <button type="button" class="qen-mode-btn" id="qen-night-btn" data-theme="dark" aria-label="Switch to Night mode">🌙 Night</button>
+    <a class="logo" href="index.html" style="font-size:36px;margin:0;">QEN.US</a>
+    <button type="button" class="qen-mode-btn" id="qen-day-btn" data-theme="light" aria-label="Switch to Day mode">☀️ Day</button>
+  </div>
   <aside class="left">
     <a class="big ten" id="btnTen" href="ten.html" target="_blank" rel="noopener noreferrer">QEN.us Top 10</a>
     <a class="post" href="ai.html">AI tools directory</a>
