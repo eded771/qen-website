@@ -240,6 +240,15 @@ details {
   justify-content: space-between;
   gap: 10px;
 }
+.bottom-nav a:not(.back-link) {
+  color: var(--blue);
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 15px;
+}
+.bottom-nav a:not(.back-link):hover {
+  text-decoration: underline;
+}
 
 /* Dark mode parity with ten.html */
 html.dark body {
