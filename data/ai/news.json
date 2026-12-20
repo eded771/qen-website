@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-19T12:18:43Z",
+  "updated": "2026-12-20T11:52:27Z",
   "category": "news",
   "items": [
     {
       "rank": 1,
+      "name": "The year AI got better, and the backlash got worse",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 2,
+      "name": "Of course AI can’t make GTA VI",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 3,
+      "name": "Our favorite Installer things of 2026",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 4,
       "name": "ChatGPT’s Skydive voice control is now on Windows",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
@@ -11,7 +35,7 @@
       "promoCode": ""
     },
     {
-      "rank": 2,
+      "rank": 5,
       "name": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
@@ -19,34 +43,10 @@
       "promoCode": ""
     },
     {
-      "rank": 3,
+      "rank": 6,
       "name": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 4,
-      "name": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 5,
-      "name": "Congress found a guy they’re madder at than Jensen Huang",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 6,
-      "name": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
       "isAffiliate": false,
       "promoCode": ""
     }
