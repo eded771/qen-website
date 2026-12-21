@@ -83,6 +83,53 @@ soundToggle.addEventListener("click", () => {
   }
 });
 
+/* gentle shooting-star glide + sparkle as the star arcs across the sky */
+function playShootingStarSfx() {
+  if (isMuted) return;
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    const ac = new AC();
+    const master = ac.createGain();
+    master.gain.value = 0.9;
+    master.connect(ac.destination);
+    const now = ac.currentTime + 0.02;
+
+    /* soft falling sine glide ("whoosh" arc) */
+    const glide = ac.createOscillator();
+    const gg = ac.createGain();
+    glide.type = "sine";
+    glide.frequency.setValueAtTime(1760, now);
+    glide.frequency.exponentialRampToValueAtTime(880, now + 0.56);
+    gg.gain.setValueAtTime(0.0001, now);
+    gg.gain.exponentialRampToValueAtTime(0.18, now + 0.07);
+    gg.gain.exponentialRampToValueAtTime(0.0007, now + 0.64);
+    glide.connect(gg).connect(master);
+    glide.start(now);
+    glide.stop(now + 0.7);
+
+    /* two gentle high sine chimes ("sparkle" on arrival) */
+    [
+      { f: 1567.98, dt: 0.42, peak: 0.16, dur: 0.7 },
+      { f: 2093.0, dt: 0.56, peak: 0.13, dur: 0.78 }
+    ].forEach((n) => {
+      const t = now + n.dt;
+      const osc = ac.createOscillator();
+      const g = ac.createGain();
+      osc.type = "sine";
+      osc.frequency.value = n.f;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(n.peak, t + 0.015);
+      g.gain.exponentialRampToValueAtTime(0.0007, t + n.dur);
+      osc.connect(g).connect(master);
+      osc.start(t);
+      osc.stop(t + n.dur + 0.08);
+    });
+
+    setTimeout(() => { try { ac.close(); } catch (e) {} }, 1600);
+  } catch (e) {}
+}
+
 /* gentle top-to-bottom twinkle chime as the tree lights up (soft sine bells, not harsh) */
 function playLightupChime() {
   if (isMuted) return;
@@ -182,6 +229,7 @@ function getTreeImgRect() {
 
 function fireShootingStar() {
   if (!CONFIG.shootingStar) return;
+  playShootingStarSfx();
   const rect = getTreeImgRect();
   const targetX = rect.x + rect.w * 0.502;
   const targetY = rect.y + rect.h * ((CONFIG.starTopPct || 28.9) / 100);
