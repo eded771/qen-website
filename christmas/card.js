@@ -44,6 +44,7 @@ let isStudioMode = params.get("make") === "1";
 
 /* ================= Audio: Clean BGM only (no harsh synth beeps) ================= */
 const bgm = $("bgm");
+bgm.loop = true;
 const soundToggle = $("soundToggle");
 let isMuted = false;
 let bgmStarted = false;
@@ -66,9 +67,9 @@ function startBgm(songId) {
     clearInterval(bgmFadeTimer);
     let v = 0.02;
     bgmFadeTimer = setInterval(() => {
-      v = Math.min(0.45, v + 0.025);
+      v = Math.min(0.8, v + 0.03);
       bgm.volume = v;
-      if (v >= 0.45) clearInterval(bgmFadeTimer);
+      if (v >= 0.8) clearInterval(bgmFadeTimer);
     }, 100);
   }).catch(() => {});
 }
@@ -81,6 +82,83 @@ soundToggle.addEventListener("click", () => {
     bgm.play().catch(() => {});
   }
 });
+
+/* gentle shooting-star glide + sparkle as the star arcs across the sky */
+function playShootingStarSfx() {
+  if (isMuted) return;
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    const ac = new AC();
+    const master = ac.createGain();
+    master.gain.value = 0.9;
+    master.connect(ac.destination);
+    const now = ac.currentTime + 0.02;
+
+    /* soft falling sine glide ("whoosh" arc) */
+    const glide = ac.createOscillator();
+    const gg = ac.createGain();
+    glide.type = "sine";
+    glide.frequency.setValueAtTime(1760, now);
+    glide.frequency.exponentialRampToValueAtTime(880, now + 0.56);
+    gg.gain.setValueAtTime(0.0001, now);
+    gg.gain.exponentialRampToValueAtTime(0.18, now + 0.07);
+    gg.gain.exponentialRampToValueAtTime(0.0007, now + 0.64);
+    glide.connect(gg).connect(master);
+    glide.start(now);
+    glide.stop(now + 0.7);
+
+    /* two gentle high sine chimes ("sparkle" on arrival) */
+    [
+      { f: 1567.98, dt: 0.42, peak: 0.16, dur: 0.7 },
+      { f: 2093.0, dt: 0.56, peak: 0.13, dur: 0.78 }
+    ].forEach((n) => {
+      const t = now + n.dt;
+      const osc = ac.createOscillator();
+      const g = ac.createGain();
+      osc.type = "sine";
+      osc.frequency.value = n.f;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(n.peak, t + 0.015);
+      g.gain.exponentialRampToValueAtTime(0.0007, t + n.dur);
+      osc.connect(g).connect(master);
+      osc.start(t);
+      osc.stop(t + n.dur + 0.08);
+    });
+
+    setTimeout(() => { try { ac.close(); } catch (e) {} }, 1600);
+  } catch (e) {}
+}
+
+/* gentle top-to-bottom twinkle chime as the tree lights up (soft sine bells, not harsh) */
+function playLightupChime() {
+  if (isMuted) return;
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    const ac = new AC();
+    const master = ac.createGain();
+    master.gain.value = 0.9;
+    master.connect(ac.destination);
+    const notes = [1046.5, 1318.5, 1567.98, 2093, 1760, 1318.5];
+    const now = ac.currentTime + 0.05;
+    const step = Math.max(0.12, (SWEEP_MS / 1000) / (notes.length + 1));
+    notes.forEach((f, i) => {
+      const t = now + i * step;
+      const osc = ac.createOscillator();
+      const g = ac.createGain();
+      osc.type = "sine";
+      osc.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.16, t + 0.012);
+      g.gain.exponentialRampToValueAtTime(0.0007, t + 0.85);
+      osc.connect(g).connect(master);
+      osc.start(t);
+      osc.stop(t + 0.95);
+    });
+    setTimeout(() => { try { ac.close(); } catch (e) {} }, SWEEP_MS + 1400);
+  } catch (e) {}
+}
 
 /* ================= Canvas particles & crisp star glints ================= */
 const cv = $("fx"), ctx = cv.getContext("2d");
@@ -114,13 +192,13 @@ const dotWarm = sprite("rgba(255,248,220,1)");
 let snow = [], embers = [], glints = [], shoot = null;
 let embersOn = false;
 let sweepActive = false, sweepStart = 0;
-const SWEEP_MS = reduceMotion ? 300 : 1950;
+const SWEEP_MS = reduceMotion ? 300 : 3400;
 
 function initParticles() {
   resize();
-  const n = reduceMotion ? 70 : 165;
+  const n = reduceMotion ? 150 : 340;
   snow = Array.from({ length: n }, () => {
-    const big = Math.random() < 0.22;
+    const big = Math.random() < 0.3;
     return {
       x: Math.random() * W,
       y: Math.random() * H,
@@ -133,20 +211,25 @@ function initParticles() {
 }
 
 function getTreeImgRect() {
+  const Z = 1.2; /* tree zoom — keep in sync with .bg-layer size (120%) in card.css */
+  const SY = 0.04; /* downward shift — keep in sync with .bg-layer top */
   const ratio = 1080 / 1920;
   const viewRatio = W / H;
+  let x, y, w, h;
   if (viewRatio > ratio) {
-    const imgW = W;
-    const imgH = W / ratio;
-    return { x: 0, y: (H - imgH) / 2, w: imgW, h: imgH };
+    w = W; h = W / ratio; x = 0; y = (H - h) / 2;
+  } else {
+    h = H; w = H * ratio; x = (W - w) / 2; y = 0;
   }
-  const imgH = H;
-  const imgW = H * ratio;
-  return { x: (W - imgW) / 2, y: 0, w: imgW, h: imgH };
+  const cx = W / 2, cy = H / 2;
+  x = cx - (cx - x) * Z;
+  y = cy - (cy - y) * Z + SY * H;
+  return { x, y, w: w * Z, h: h * Z };
 }
 
 function fireShootingStar() {
   if (!CONFIG.shootingStar) return;
+  playShootingStarSfx();
   const rect = getTreeImgRect();
   const targetX = rect.x + rect.w * 0.502;
   const targetY = rect.y + rect.h * ((CONFIG.starTopPct || 28.9) / 100);
@@ -244,6 +327,21 @@ function draw(t) {
     ctx.drawImage(dotWhite, f.x - f.r, f.y - f.r, f.r * 2, f.r * 2);
   }
 
+  /* cozy settled snow glow building along the bottom & corners */
+  {
+    const bankH = H * 0.17;
+    const by = H - bankH;
+    const g = ctx.createLinearGradient(0, by, 0, H);
+    g.addColorStop(0, "rgba(255,255,255,0)");
+    g.addColorStop(1, "rgba(246,251,255,0.30)");
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = g;
+    ctx.fillRect(0, by, W, bankH);
+    ctx.fillStyle = "rgba(255,255,255,0.20)";
+    ctx.beginPath(); ctx.ellipse(W * 0.08, H * 1.03, W * 0.62, H * 0.11, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(W * 0.92, H * 1.03, W * 0.62, H * 0.11, 0, 0, Math.PI * 2); ctx.fill();
+  }
+
   /* subtle rising embers after reveal */
   if (embersOn) {
     if (embers.length < (reduceMotion ? 10 : 24) && Math.random() < 0.25) {
@@ -276,12 +374,13 @@ function draw(t) {
 
     const fade = shoot.p > 0.85 ? Math.max(0, (1 - shoot.p) / 0.15) : 1;
     for (let i = 0; i < shoot.trail.length; i++) {
-      const pt = shoot.trail[i], a = (i / shoot.trail.length) * fade * 0.8;
+      const pt = shoot.trail[i], a = (i / shoot.trail.length) * fade * 0.7;
       ctx.globalAlpha = a;
-      ctx.drawImage(dotGold, pt.x - 5, pt.y - 5, 10, 10);
+      ctx.drawImage(dotGold, pt.x - 3, pt.y - 3, 6, 6);
     }
     ctx.globalAlpha = fade;
-    ctx.drawImage(dotWarm, shoot.x - 14, shoot.y - 14, 28, 28);
+    ctx.drawImage(dotWarm, shoot.x - 9, shoot.y - 9, 18, 18);
+    drawGlint(shoot.x, shoot.y, 9, fade);
     if (shoot.p >= 1) shoot = null;
   }
 
@@ -329,7 +428,11 @@ function applyCardContent() {
   $("signature").textContent = CONFIG.signature.replace("{name}", fromName);
   $("backHome").href = CONFIG.homeUrl || "../index.html";
 
-  star.style.top = (CONFIG.starTopPct || 28.9) + "%";
+  const _tr = getTreeImgRect();
+  const _ax = _tr.x + _tr.w * 0.502;
+  const _ay = _tr.y + _tr.h * ((CONFIG.starTopPct || 28.9) / 100);
+  star.style.left = (_ax / W * 100).toFixed(2) + "%";
+  star.style.top = (_ay / H * 100).toFixed(2) + "%";
 }
 
 function resetExperienceToIntro() {
@@ -384,17 +487,18 @@ function toRevealed() {
   hint.style.display = "none";
 
   startPhotoSweep();
+  playLightupChime();
   embersOn = true;
 
   setTimeout(() => {
     card.classList.add("show");
     card.setAttribute("aria-hidden", "false");
-  }, reduceMotion ? 250 : 1950);
+  }, reduceMotion ? 250 : 3400);
 
   setTimeout(() => {
     share.classList.add("show");
     share.setAttribute("aria-hidden", "false");
-  }, reduceMotion ? 600 : 2550);
+  }, reduceMotion ? 600 : 3950);
 }
 
 trigger.addEventListener("click", toStarFalling);
@@ -494,7 +598,7 @@ function renderSongList() {
         stopPreviewAudio();
       } else {
         previewAudio.src = s.file;
-        previewAudio.volume = 0.5;
+        previewAudio.volume = 0.8;
         previewingId = String(s.id);
         previewAudio.play().catch(() => {});
         renderSongList();

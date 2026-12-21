@@ -5,14 +5,13 @@
   "backgroundOff": "assets/bg_off.jpg",
   "ogImage": "assets/og.jpg",
   "songs": [
-    { "id": "1", "label": "Silent Night (Piano)", "file": "assets/song1.mp3" },
-    { "id": "2", "label": "Warm Glow (Ambient)", "file": "assets/song2.mp3" },
-    { "id": "3", "label": "Winter Hope (Strings)", "file": "assets/song3.mp3" }
+    { "id": "1", "label": "Song 1", "file": "assets/song1.mp3" },
+    { "id": "2", "label": "Song 2", "file": "assets/song2.mp3" }
   ],
   "palette": { "base": "#0a1430", "accent1": "#2ec4b6", "gold": "#ffd54a", "text": "#eaf2ff" },
   "trigger": { "object": "gift", "hint": "Tap the gift" },
   "secondTrigger": { "object": "star", "hint": "Tap the star to light the tree" },
-  "starTopPct": 28.9,
+  "starTopPct": 22.5,
   "lightUp": true,
   "particles": ["bokeh-snow", "gold-embers"],
   "shootingStar": true,
