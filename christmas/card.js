@@ -46,9 +46,20 @@ let isStudioMode = params.get("make") === "1";
 const bgm = $("bgm");
 bgm.loop = true;
 const soundToggle = $("soundToggle");
+const replayBtn = $("replayBtn");
 let isMuted = false;
 let bgmStarted = false;
 let bgmFadeTimer = null;
+let stateTimers = [];
+
+function addStateTimer(fn, ms) {
+  const id = setTimeout(fn, ms);
+  stateTimers.push(id);
+  return id;
+}
+function clearStateTimers() {
+  while (stateTimers.length) clearTimeout(stateTimers.pop());
+}
 
 function getSongObj(id) {
   return (CONFIG.songs || []).find((s) => s.id === String(id)) || (CONFIG.songs && CONFIG.songs[0]);
@@ -436,8 +447,15 @@ function applyCardContent() {
 }
 
 function resetExperienceToIntro() {
+  clearStateTimers();
+  clearInterval(bgmFadeTimer);
+  bgm.pause();
+  bgm.currentTime = 0;
+  bgmStarted = false;
+
   state = "intro";
   embersOn = false;
+  embers = [];
   sweepActive = false;
   glints = [];
   shoot = null;
@@ -450,6 +468,7 @@ function resetExperienceToIntro() {
   senderTop.classList.remove("hide");
   senderTop.classList.add("show");
 
+  replayBtn.hidden = true;
   trigger.style.display = "";
   star.hidden = true;
   star.style.display = "";
@@ -466,6 +485,7 @@ function resetExperienceToIntro() {
 function toStarFalling() {
   if (state !== "intro") return;
   state = "starFalling";
+  replayBtn.hidden = false;
   trigger.style.display = "none";
   senderTop.classList.add("hide");
 
@@ -473,7 +493,7 @@ function toStarFalling() {
   fireShootingStar();
 
   hint.textContent = "";
-  setTimeout(() => {
+  addStateTimer(() => {
     star.hidden = false;
     hint.classList.add("star-hint");
     hint.textContent = CONFIG.secondTrigger.hint;
@@ -483,6 +503,7 @@ function toStarFalling() {
 function toRevealed() {
   if (state !== "starFalling") return;
   state = "revealed";
+  replayBtn.hidden = false;
   star.style.display = "none";
   hint.style.display = "none";
 
@@ -490,12 +511,12 @@ function toRevealed() {
   playLightupChime();
   embersOn = true;
 
-  setTimeout(() => {
+  addStateTimer(() => {
     card.classList.add("show");
     card.setAttribute("aria-hidden", "false");
   }, reduceMotion ? 250 : 3400);
 
-  setTimeout(() => {
+  addStateTimer(() => {
     share.classList.add("show");
     share.setAttribute("aria-hidden", "false");
   }, reduceMotion ? 600 : 3950);
@@ -503,6 +524,7 @@ function toRevealed() {
 
 trigger.addEventListener("click", toStarFalling);
 star.addEventListener("click", toRevealed);
+replayBtn.addEventListener("click", resetExperienceToIntro);
 
 /* ================= URL Builder & Share ================= */
 function buildCardUrl(nameVal, msgVal, songVal) {
@@ -612,6 +634,7 @@ function renderSongList() {
 
 function openStudio() {
   isStudioMode = true;
+  replayBtn.hidden = true;
   studio.hidden = false;
   studio.setAttribute("aria-hidden", "false");
   if (params.get("from")) $("stName").value = clean(params.get("from"), CONFIG.maxName);

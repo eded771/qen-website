@@ -56,6 +56,9 @@ body{
   transition:transform .2s ease,background .2s ease;
 }
 .sound-btn:hover{transform:scale(1.06);background:rgba(16,28,60,.8)}
+.sound-btn[hidden]{display:none}
+.replay-btn{width:auto;padding:0 12px;font-size:13px;font-weight:700;gap:5px;display:inline-flex;align-items:center}
+.replay-btn::after{content:"Replay"}
 
 /* top sender line (placed cleanly in sky above tree) */
 .sender-top{
