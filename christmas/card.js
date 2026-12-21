@@ -83,6 +83,36 @@ soundToggle.addEventListener("click", () => {
   }
 });
 
+/* gentle top-to-bottom twinkle chime as the tree lights up (soft sine bells, not harsh) */
+function playLightupChime() {
+  if (isMuted) return;
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    const ac = new AC();
+    const master = ac.createGain();
+    master.gain.value = 0.9;
+    master.connect(ac.destination);
+    const notes = [1046.5, 1318.5, 1567.98, 2093, 1760, 1318.5];
+    const now = ac.currentTime + 0.05;
+    const step = Math.max(0.12, (SWEEP_MS / 1000) / (notes.length + 1));
+    notes.forEach((f, i) => {
+      const t = now + i * step;
+      const osc = ac.createOscillator();
+      const g = ac.createGain();
+      osc.type = "sine";
+      osc.frequency.value = f;
+      g.gain.setValueAtTime(0.0001, t);
+      g.gain.exponentialRampToValueAtTime(0.16, t + 0.012);
+      g.gain.exponentialRampToValueAtTime(0.0007, t + 0.85);
+      osc.connect(g).connect(master);
+      osc.start(t);
+      osc.stop(t + 0.95);
+    });
+    setTimeout(() => { try { ac.close(); } catch (e) {} }, SWEEP_MS + 1400);
+  } catch (e) {}
+}
+
 /* ================= Canvas particles & crisp star glints ================= */
 const cv = $("fx"), ctx = cv.getContext("2d");
 let W = 390, H = 844, dpr = 1;
@@ -115,7 +145,7 @@ const dotWarm = sprite("rgba(255,248,220,1)");
 let snow = [], embers = [], glints = [], shoot = null;
 let embersOn = false;
 let sweepActive = false, sweepStart = 0;
-const SWEEP_MS = reduceMotion ? 300 : 1950;
+const SWEEP_MS = reduceMotion ? 300 : 3400;
 
 function initParticles() {
   resize();
@@ -409,17 +439,18 @@ function toRevealed() {
   hint.style.display = "none";
 
   startPhotoSweep();
+  playLightupChime();
   embersOn = true;
 
   setTimeout(() => {
     card.classList.add("show");
     card.setAttribute("aria-hidden", "false");
-  }, reduceMotion ? 250 : 1950);
+  }, reduceMotion ? 250 : 3400);
 
   setTimeout(() => {
     share.classList.add("show");
     share.setAttribute("aria-hidden", "false");
-  }, reduceMotion ? 600 : 2550);
+  }, reduceMotion ? 600 : 3950);
 }
 
 trigger.addEventListener("click", toStarFalling);

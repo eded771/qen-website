@@ -11,7 +11,7 @@
   "palette": { "base": "#0a1430", "accent1": "#2ec4b6", "gold": "#ffd54a", "text": "#eaf2ff" },
   "trigger": { "object": "gift", "hint": "Tap the gift" },
   "secondTrigger": { "object": "star", "hint": "Tap the star to light the tree" },
-  "starTopPct": 28.9,
+  "starTopPct": 22.5,
   "lightUp": true,
   "particles": ["bokeh-snow", "gold-embers"],
   "shootingStar": true,
