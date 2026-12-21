@@ -44,6 +44,7 @@ let isStudioMode = params.get("make") === "1";
 
 /* ================= Audio: Clean BGM only (no harsh synth beeps) ================= */
 const bgm = $("bgm");
+bgm.loop = true;
 const soundToggle = $("soundToggle");
 let isMuted = false;
 let bgmStarted = false;
@@ -66,9 +67,9 @@ function startBgm(songId) {
     clearInterval(bgmFadeTimer);
     let v = 0.02;
     bgmFadeTimer = setInterval(() => {
-      v = Math.min(0.45, v + 0.025);
+      v = Math.min(0.8, v + 0.03);
       bgm.volume = v;
-      if (v >= 0.45) clearInterval(bgmFadeTimer);
+      if (v >= 0.8) clearInterval(bgmFadeTimer);
     }, 100);
   }).catch(() => {});
 }
@@ -118,9 +119,9 @@ const SWEEP_MS = reduceMotion ? 300 : 1950;
 
 function initParticles() {
   resize();
-  const n = reduceMotion ? 70 : 165;
+  const n = reduceMotion ? 150 : 340;
   snow = Array.from({ length: n }, () => {
-    const big = Math.random() < 0.22;
+    const big = Math.random() < 0.3;
     return {
       x: Math.random() * W,
       y: Math.random() * H,
@@ -133,16 +134,20 @@ function initParticles() {
 }
 
 function getTreeImgRect() {
+  const Z = 1.2; /* tree zoom — keep in sync with .bg-layer size (120%) in card.css */
+  const SY = 0.04; /* downward shift — keep in sync with .bg-layer top */
   const ratio = 1080 / 1920;
   const viewRatio = W / H;
+  let x, y, w, h;
   if (viewRatio > ratio) {
-    const imgW = W;
-    const imgH = W / ratio;
-    return { x: 0, y: (H - imgH) / 2, w: imgW, h: imgH };
+    w = W; h = W / ratio; x = 0; y = (H - h) / 2;
+  } else {
+    h = H; w = H * ratio; x = (W - w) / 2; y = 0;
   }
-  const imgH = H;
-  const imgW = H * ratio;
-  return { x: (W - imgW) / 2, y: 0, w: imgW, h: imgH };
+  const cx = W / 2, cy = H / 2;
+  x = cx - (cx - x) * Z;
+  y = cy - (cy - y) * Z + SY * H;
+  return { x, y, w: w * Z, h: h * Z };
 }
 
 function fireShootingStar() {
@@ -244,6 +249,21 @@ function draw(t) {
     ctx.drawImage(dotWhite, f.x - f.r, f.y - f.r, f.r * 2, f.r * 2);
   }
 
+  /* cozy settled snow glow building along the bottom & corners */
+  {
+    const bankH = H * 0.17;
+    const by = H - bankH;
+    const g = ctx.createLinearGradient(0, by, 0, H);
+    g.addColorStop(0, "rgba(255,255,255,0)");
+    g.addColorStop(1, "rgba(246,251,255,0.30)");
+    ctx.globalAlpha = 1;
+    ctx.fillStyle = g;
+    ctx.fillRect(0, by, W, bankH);
+    ctx.fillStyle = "rgba(255,255,255,0.20)";
+    ctx.beginPath(); ctx.ellipse(W * 0.08, H * 1.03, W * 0.62, H * 0.11, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.ellipse(W * 0.92, H * 1.03, W * 0.62, H * 0.11, 0, 0, Math.PI * 2); ctx.fill();
+  }
+
   /* subtle rising embers after reveal */
   if (embersOn) {
     if (embers.length < (reduceMotion ? 10 : 24) && Math.random() < 0.25) {
@@ -276,12 +296,13 @@ function draw(t) {
 
     const fade = shoot.p > 0.85 ? Math.max(0, (1 - shoot.p) / 0.15) : 1;
     for (let i = 0; i < shoot.trail.length; i++) {
-      const pt = shoot.trail[i], a = (i / shoot.trail.length) * fade * 0.8;
+      const pt = shoot.trail[i], a = (i / shoot.trail.length) * fade * 0.7;
       ctx.globalAlpha = a;
-      ctx.drawImage(dotGold, pt.x - 5, pt.y - 5, 10, 10);
+      ctx.drawImage(dotGold, pt.x - 3, pt.y - 3, 6, 6);
     }
     ctx.globalAlpha = fade;
-    ctx.drawImage(dotWarm, shoot.x - 14, shoot.y - 14, 28, 28);
+    ctx.drawImage(dotWarm, shoot.x - 9, shoot.y - 9, 18, 18);
+    drawGlint(shoot.x, shoot.y, 9, fade);
     if (shoot.p >= 1) shoot = null;
   }
 
@@ -329,7 +350,11 @@ function applyCardContent() {
   $("signature").textContent = CONFIG.signature.replace("{name}", fromName);
   $("backHome").href = CONFIG.homeUrl || "../index.html";
 
-  star.style.top = (CONFIG.starTopPct || 28.9) + "%";
+  const _tr = getTreeImgRect();
+  const _ax = _tr.x + _tr.w * 0.502;
+  const _ay = _tr.y + _tr.h * ((CONFIG.starTopPct || 28.9) / 100);
+  star.style.left = (_ax / W * 100).toFixed(2) + "%";
+  star.style.top = (_ay / H * 100).toFixed(2) + "%";
 }
 
 function resetExperienceToIntro() {
@@ -494,7 +519,7 @@ function renderSongList() {
         stopPreviewAudio();
       } else {
         previewAudio.src = s.file;
-        previewAudio.volume = 0.5;
+        previewAudio.volume = 0.8;
         previewingId = String(s.id);
         previewAudio.play().catch(() => {});
         renderSongList();
