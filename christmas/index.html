@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Merry Christmas &amp; Happy New Year 2027 | qen.us</title>
+
+  <!-- ===== OG / SNS preview (REPLACE urls per deploy; crawlers do NOT run JS) ===== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="A Christmas card just for you" />
+  <meta property="og:description" content="Tap to light up the tree and open your personal Christmas blessing." />
+  <meta property="og:image" content="https://qen.us/christmas/assets/og.jpg" />
+  <meta property="og:url" content="https://qen.us/christmas/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="stylesheet" href="card.css" />
+</head>
+<body>
+  <div class="viewport">
+  <!-- L0: real photo background (unlit base + lit reveal layer) -->
+  <img id="bgOff" class="bg-layer" alt="" />
+  <img id="bgOn" class="bg-layer bg-on" alt="" />
+
+  <!-- L1: 2D particle & cascade-light canvas -->
+  <canvas id="fx"></canvas>
+
+  <!-- cinematic overlays -->
+  <div class="legibility"></div>
+  <div class="vignette"></div>
+  <div class="grain"></div>
+
+  <!-- L2: UI stage -->
+  <main class="stage">
+    <!-- Top bar: mute toggle -->
+    <div class="top-controls">
+      <button id="soundToggle" class="sound-btn" type="button" aria-label="Toggle sound" title="Sound">🔊</button>
+    </div>
+
+    <p id="senderTop" class="sender-top"></p>
+
+    <!-- step hint -->
+    <p id="hint" class="hint"></p>
+
+    <!-- step 1 trigger: the gift (bottom, thumb reach) with luminous ring -->
+    <button id="trigger" class="trigger" type="button" aria-label="Open gift">
+      <span class="pulse-ring" aria-hidden="true"></span>
+      <span class="trigger-icon" aria-hidden="true">🎁</span>
+    </button>
+
+    <!-- step 2 trigger: the star (hidden until gift tapped) with luminous ring -->
+    <button id="star" class="star" type="button" aria-label="Tap the star" hidden>
+      <span class="pulse-ring star-ring" aria-hidden="true"></span>
+      <span class="star-icon" aria-hidden="true">⭐</span>
+    </button>
+
+    <!-- Flex stack prevents overlap between reveal card & quick-share panel -->
+    <div class="reveal-stack">
+      <section id="card" class="card" aria-hidden="true">
+        <h1 id="title" class="foil"></h1>
+        <p id="blessing" class="blessing"></p>
+        <p id="signature" class="signature"></p>
+      </section>
+
+      <!-- Quick share inside received card: Name only (fast 2-sec loop) + link to qen.us studio -->
+      <section id="share" class="share" aria-hidden="true">
+        <p class="share-head">Send it with your name</p>
+        <div class="quick-row">
+          <input id="nameInput" class="name-input" type="text" maxlength="20" placeholder="Your name" autocomplete="off" />
+          <button id="create" class="btn-create" type="button">Create</button>
+        </div>
+        <div id="shareBtns" class="share-btns" hidden>
+          <button id="shareBtn" class="btn-share" type="button">Share</button>
+          <button id="copyBtn" class="btn-copy" type="button">Copy link</button>
+        </div>
+        <p id="toast" class="toast" hidden></p>
+        <a id="openStudio" class="create-own" href="?make=1">Pick music &amp; write your own message on qen.us &rarr;</a>
+        <p class="privacy">Your name appears in the link. Avoid sensitive info.</p>
+      </section>
+    </div>
+
+    <!-- Full Card Maker Studio (?make=1): all options unlocked on qen.us -->
+    <section id="studio" class="studio" hidden aria-hidden="true">
+      <div class="studio-head">
+        <a id="backHome" class="back-home" href="../index.html">&larr; QEN.US</a>
+        <span class="studio-badge">Card Studio</span>
+      </div>
+      <h2 class="studio-title">Create Your Holiday Card</h2>
+      <p class="studio-sub">Choose your song and write a personal blessing in any language.</p>
+
+      <label class="st-label" for="stName">Your name</label>
+      <input id="stName" class="st-input" type="text" maxlength="20" placeholder="e.g. Sarah" autocomplete="off" />
+
+      <div class="st-label-row">
+        <label class="st-label" for="stMsg">Personal blessing (optional, any language)</label>
+        <span id="stCount" class="st-count">0/60</span>
+      </div>
+      <textarea id="stMsg" class="st-textarea" maxlength="60" rows="2" placeholder="Leave blank for default English blessing"></textarea>
+
+      <span class="st-label">Choose Christmas music</span>
+      <div id="songList" class="song-list" role="radiogroup" aria-label="Christmas music"></div>
+
+      <div class="studio-actions">
+        <button id="stPreview" class="btn-preview" type="button">&#9654; Preview Card</button>
+        <button id="stCreate" class="btn-create st-main-btn" type="button">Create Share Link</button>
+      </div>
+
+      <div id="stShareBtns" class="share-btns" hidden>
+        <button id="stShareBtn" class="btn-share" type="button">Share</button>
+        <button id="stCopyBtn" class="btn-copy" type="button">Copy link</button>
+      </div>
+      <p id="stToast" class="toast" hidden></p>
+      <p class="privacy">Name &amp; message are embedded in the link. Avoid sensitive info.</p>
+    </section>
+  </main>
+  </div><!-- /.viewport -->
+
+  <audio id="bgm" preload="none" loop></audio>
+  <script src="card.js"></script>
+</body>
+</html>

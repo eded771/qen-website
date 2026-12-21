@@ -1,0 +1,27 @@
+{
+  "occasion": "christmas",
+  "route": "/christmas",
+  "background": "assets/bg.jpg",
+  "backgroundOff": "assets/bg_off.jpg",
+  "ogImage": "assets/og.jpg",
+  "songs": [
+    { "id": "1", "label": "Silent Night (Piano)", "file": "assets/song1.mp3" },
+    { "id": "2", "label": "Warm Glow (Ambient)", "file": "assets/song2.mp3" },
+    { "id": "3", "label": "Winter Hope (Strings)", "file": "assets/song3.mp3" }
+  ],
+  "palette": { "base": "#0a1430", "accent1": "#2ec4b6", "gold": "#ffd54a", "text": "#eaf2ff" },
+  "trigger": { "object": "gift", "hint": "Tap the gift" },
+  "secondTrigger": { "object": "star", "hint": "Tap the star to light the tree" },
+  "starTopPct": 28.9,
+  "lightUp": true,
+  "particles": ["bokeh-snow", "gold-embers"],
+  "shootingStar": true,
+  "title": "Merry Christmas & Happy New Year 2027",
+  "blessingDefault": "Wishing you a season overflowing with joy, blessed with Christ by your side.",
+  "signature": "With love, {name}",
+  "maxName": 20,
+  "maxMsg": 60,
+  "siteBrand": "qen.us",
+  "homeUrl": "../index.html",
+  "createYourOwnUrl": "https://qen.us/christmas/?make=1"
+}
