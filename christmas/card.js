@@ -42,7 +42,7 @@ let customMsg = clean(params.get("msg"), DEFAULT_CONFIG.maxMsg);
 let selectedSongId = params.get("song") || "1";
 let isStudioMode = params.get("make") === "1";
 
-/* ================= Audio: Clean BGM only (no harsh synth beeps) ================= */
+/* ================= Audio: Clean BGM + 3 soft bell SFX ================= */
 const bgm = $("bgm");
 bgm.loop = true;
 const soundToggle = $("soundToggle");
@@ -51,6 +51,9 @@ let isMuted = false;
 let bgmStarted = false;
 let bgmFadeTimer = null;
 let stateTimers = [];
+let hasGesture = false;
+let sfxAc = null;
+let sfxMaster = null;
 
 function addStateTimer(fn, ms) {
   const id = setTimeout(fn, ms);
@@ -59,6 +62,52 @@ function addStateTimer(fn, ms) {
 }
 function clearStateTimers() {
   while (stateTimers.length) clearTimeout(stateTimers.pop());
+}
+
+function getSfxCtx() {
+  if (isMuted) return null;
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    if (!sfxAc || sfxAc.state === "closed") {
+      sfxAc = new AC();
+      sfxMaster = sfxAc.createGain();
+      sfxMaster.gain.value = isMuted ? 0 : 1.0;
+      sfxMaster.connect(sfxAc.destination);
+    }
+    if (sfxAc.state === "suspended") {
+      sfxAc.resume().catch(() => {});
+    }
+    return { ac: sfxAc, master: sfxMaster };
+  } catch (e) {
+    return null;
+  }
+}
+
+function playBellNote(ctxObj, freq, startTime, peak, dur) {
+  const { ac, master } = ctxObj;
+  const osc = ac.createOscillator();
+  const g = ac.createGain();
+  osc.type = "sine";
+  osc.frequency.value = freq;
+  g.gain.setValueAtTime(0.0001, startTime);
+  g.gain.exponentialRampToValueAtTime(peak, startTime + 0.014);
+  g.gain.exponentialRampToValueAtTime(0.0007, startTime + dur);
+  osc.connect(g).connect(master);
+  osc.start(startTime);
+  osc.stop(startTime + dur + 0.06);
+
+  /* subtle octave shimmer so soft sine bells remain clear over BGM */
+  const over = ac.createOscillator();
+  const og = ac.createGain();
+  over.type = "sine";
+  over.frequency.value = freq * 2;
+  og.gain.setValueAtTime(0.0001, startTime);
+  og.gain.exponentialRampToValueAtTime(peak * 0.22, startTime + 0.012);
+  og.gain.exponentialRampToValueAtTime(0.0005, startTime + dur * 0.55);
+  over.connect(og).connect(master);
+  over.start(startTime);
+  over.stop(startTime + dur * 0.65);
 }
 
 function getSongObj(id) {
@@ -86,89 +135,66 @@ function startBgm(songId) {
 }
 
 soundToggle.addEventListener("click", () => {
+  hasGesture = true;
   isMuted = !isMuted;
   soundToggle.textContent = isMuted ? "🔇" : "🔊";
   bgm.muted = isMuted;
+  if (sfxMaster && sfxAc) {
+    sfxMaster.gain.setTargetAtTime(isMuted ? 0 : 1.0, sfxAc.currentTime, 0.02);
+  }
   if (!isMuted && bgmStarted && bgm.paused) {
     bgm.play().catch(() => {});
   }
 });
 
-/* gentle shooting-star glide + sparkle as the star arcs across the sky */
-function playShootingStarSfx() {
+/* 1) gentle chime when the gift appears (plays after user gesture / replay / preview) */
+function playGiftAppearSfx() {
   if (isMuted) return;
-  try {
-    const AC = window.AudioContext || window.webkitAudioContext;
-    if (!AC) return;
-    const ac = new AC();
-    const master = ac.createGain();
-    master.gain.value = 0.9;
-    master.connect(ac.destination);
-    const now = ac.currentTime + 0.02;
-
-    /* soft falling sine glide ("whoosh" arc) */
-    const glide = ac.createOscillator();
-    const gg = ac.createGain();
-    glide.type = "sine";
-    glide.frequency.setValueAtTime(1760, now);
-    glide.frequency.exponentialRampToValueAtTime(880, now + 0.56);
-    gg.gain.setValueAtTime(0.0001, now);
-    gg.gain.exponentialRampToValueAtTime(0.18, now + 0.07);
-    gg.gain.exponentialRampToValueAtTime(0.0007, now + 0.64);
-    glide.connect(gg).connect(master);
-    glide.start(now);
-    glide.stop(now + 0.7);
-
-    /* two gentle high sine chimes ("sparkle" on arrival) */
-    [
-      { f: 1567.98, dt: 0.42, peak: 0.16, dur: 0.7 },
-      { f: 2093.0, dt: 0.56, peak: 0.13, dur: 0.78 }
-    ].forEach((n) => {
-      const t = now + n.dt;
-      const osc = ac.createOscillator();
-      const g = ac.createGain();
-      osc.type = "sine";
-      osc.frequency.value = n.f;
-      g.gain.setValueAtTime(0.0001, t);
-      g.gain.exponentialRampToValueAtTime(n.peak, t + 0.015);
-      g.gain.exponentialRampToValueAtTime(0.0007, t + n.dur);
-      osc.connect(g).connect(master);
-      osc.start(t);
-      osc.stop(t + n.dur + 0.08);
-    });
-
-    setTimeout(() => { try { ac.close(); } catch (e) {} }, 1600);
-  } catch (e) {}
+  if (!hasGesture && !(navigator.userActivation && navigator.userActivation.hasBeenActive)) return;
+  const ctxObj = getSfxCtx();
+  if (!ctxObj) return;
+  const now = ctxObj.ac.currentTime + 0.02;
+  playBellNote(ctxObj, 1046.5, now, 0.25, 0.52);
+  playBellNote(ctxObj, 1567.98, now + 0.12, 0.23, 0.68);
 }
 
-/* gentle top-to-bottom twinkle chime as the tree lights up (soft sine bells, not harsh) */
+/* 2) gentle shooting-star glide + sparkle as the star arcs across the sky */
+function playShootingStarSfx() {
+  if (isMuted) return;
+  const ctxObj = getSfxCtx();
+  if (!ctxObj) return;
+  const { ac, master } = ctxObj;
+  const now = ac.currentTime + 0.02;
+
+  /* soft falling sine glide ("whoosh" arc) */
+  const glide = ac.createOscillator();
+  const gg = ac.createGain();
+  glide.type = "sine";
+  glide.frequency.setValueAtTime(1760, now);
+  glide.frequency.exponentialRampToValueAtTime(880, now + 0.56);
+  gg.gain.setValueAtTime(0.0001, now);
+  gg.gain.exponentialRampToValueAtTime(0.28, now + 0.07);
+  gg.gain.exponentialRampToValueAtTime(0.0007, now + 0.64);
+  glide.connect(gg).connect(master);
+  glide.start(now);
+  glide.stop(now + 0.72);
+
+  /* two gentle high sine chimes ("sparkle" on arrival) */
+  playBellNote(ctxObj, 1567.98, now + 0.42, 0.26, 0.72);
+  playBellNote(ctxObj, 2093.0, now + 0.56, 0.22, 0.80);
+}
+
+/* 3) gentle top-to-bottom twinkle chime as the tree lights up (soft sine bells, not harsh) */
 function playLightupChime() {
   if (isMuted) return;
-  try {
-    const AC = window.AudioContext || window.webkitAudioContext;
-    if (!AC) return;
-    const ac = new AC();
-    const master = ac.createGain();
-    master.gain.value = 0.9;
-    master.connect(ac.destination);
-    const notes = [1046.5, 1318.5, 1567.98, 2093, 1760, 1318.5];
-    const now = ac.currentTime + 0.05;
-    const step = Math.max(0.12, (SWEEP_MS / 1000) / (notes.length + 1));
-    notes.forEach((f, i) => {
-      const t = now + i * step;
-      const osc = ac.createOscillator();
-      const g = ac.createGain();
-      osc.type = "sine";
-      osc.frequency.value = f;
-      g.gain.setValueAtTime(0.0001, t);
-      g.gain.exponentialRampToValueAtTime(0.16, t + 0.012);
-      g.gain.exponentialRampToValueAtTime(0.0007, t + 0.85);
-      osc.connect(g).connect(master);
-      osc.start(t);
-      osc.stop(t + 0.95);
-    });
-    setTimeout(() => { try { ac.close(); } catch (e) {} }, SWEEP_MS + 1400);
-  } catch (e) {}
+  const ctxObj = getSfxCtx();
+  if (!ctxObj) return;
+  const notes = [1046.5, 1318.5, 1567.98, 2093, 1760, 1318.5];
+  const now = ctxObj.ac.currentTime + 0.05;
+  const step = Math.max(0.12, (SWEEP_MS / 1000) / (notes.length + 1));
+  notes.forEach((f, i) => {
+    playBellNote(ctxObj, f, now + i * step, 0.26, 0.90);
+  });
 }
 
 /* ================= Canvas particles & crisp star glints ================= */
@@ -480,10 +506,15 @@ function resetExperienceToIntro() {
   card.setAttribute("aria-hidden", "true");
   share.classList.remove("show");
   share.setAttribute("aria-hidden", "true");
+
+  if (!isStudioMode) {
+    playGiftAppearSfx();
+  }
 }
 
 function toStarFalling() {
   if (state !== "intro") return;
+  hasGesture = true;
   state = "starFalling";
   replayBtn.hidden = false;
   trigger.style.display = "none";
@@ -502,6 +533,7 @@ function toStarFalling() {
 
 function toRevealed() {
   if (state !== "starFalling") return;
+  hasGesture = true;
   state = "revealed";
   replayBtn.hidden = false;
   star.style.display = "none";
@@ -524,7 +556,10 @@ function toRevealed() {
 
 trigger.addEventListener("click", toStarFalling);
 star.addEventListener("click", toRevealed);
-replayBtn.addEventListener("click", resetExperienceToIntro);
+replayBtn.addEventListener("click", () => {
+  hasGesture = true;
+  resetExperienceToIntro();
+});
 
 /* ================= URL Builder & Share ================= */
 function buildCardUrl(nameVal, msgVal, songVal) {
@@ -661,6 +696,7 @@ $("openStudio").addEventListener("click", (e) => {
 });
 
 $("stPreview").addEventListener("click", () => {
+  hasGesture = true;
   fromName = clean($("stName").value, CONFIG.maxName) || "Friend";
   customMsg = clean($("stMsg").value, CONFIG.maxMsg);
   closeStudio();
