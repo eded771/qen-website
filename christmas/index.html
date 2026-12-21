@@ -62,20 +62,21 @@
         <p id="signature" class="signature"></p>
       </section>
 
-      <!-- Quick share inside received card: Name only (fast 2-sec loop) + link to qen.us studio -->
+      <!-- Quick share inside received card: Name only (wide & slim so tree/snow stay clear) -->
       <section id="share" class="share" aria-hidden="true">
-        <p class="share-head">Send it with your name</p>
         <div class="quick-row">
-          <input id="nameInput" class="name-input" type="text" maxlength="20" placeholder="Your name" autocomplete="off" />
-          <button id="create" class="btn-create" type="button">Create</button>
+          <input id="nameInput" class="name-input" type="text" maxlength="20" placeholder="Your name to send this card..." autocomplete="off" />
+          <button id="create" class="btn-create" type="button">Send</button>
         </div>
         <div id="shareBtns" class="share-btns" hidden>
           <button id="shareBtn" class="btn-share" type="button">Share</button>
           <button id="copyBtn" class="btn-copy" type="button">Copy link</button>
         </div>
         <p id="toast" class="toast" hidden></p>
-        <a id="openStudio" class="create-own" href="?make=1">Pick music &amp; write your own message on qen.us &rarr;</a>
-        <p class="privacy">Your name appears in the link. Avoid sensitive info.</p>
+        <div class="share-foot">
+          <a id="openStudio" class="create-own" href="?make=1">Music &amp; custom message on qen.us &rarr;</a>
+          <span class="privacy">Public link; no sensitive info</span>
+        </div>
       </section>
     </div>
 
