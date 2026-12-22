@@ -1,52 +1,52 @@
 {
-  "updated": "2026-12-21T14:44:13Z",
+  "updated": "2026-12-22T13:46:09Z",
   "category": "news",
   "items": [
     {
       "rank": 1,
-      "name": "Instinct is the first AI agent given access to Amazon listings",
+      "name": "Google admits AI search is making ‘far fewer people’ visit websites",
       "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "isAffiliate": false,
       "promoCode": ""
     },
     {
       "rank": 2,
-      "name": "When we look at AI all we see is ourselves",
+      "name": "Meta Muses can now talk to each other",
       "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
       "isAffiliate": false,
       "promoCode": ""
     },
     {
       "rank": 3,
-      "name": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "name": "Nvidia scandal propels Congress to crack down on chip exports",
       "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
       "isAffiliate": false,
       "promoCode": ""
     },
     {
       "rank": 4,
-      "name": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "name": "Anthropic debuts new models with controversial restrictions on AI research",
       "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
       "isAffiliate": false,
       "promoCode": ""
     },
     {
       "rank": 5,
-      "name": "The year AI got better, and the backlash got worse",
+      "name": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
       "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
       "isAffiliate": false,
       "promoCode": ""
     },
     {
       "rank": 6,
-      "name": "Of course AI can’t make GTA VI",
+      "name": "Instinct is the first AI agent given access to Amazon listings",
       "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
       "isAffiliate": false,
       "promoCode": ""
     }
