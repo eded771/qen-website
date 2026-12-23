@@ -89,6 +89,12 @@ def check_static():
                 attrs, code = m.group(1), m.group(2)
                 if "src=" in attrs.lower() or not code.strip():
                     continue
+                if "application/ld+json" in attrs.lower():
+                    try:
+                        json.loads(code)
+                    except Exception as exc:
+                        errors.append(f"[JSON_LD] {rel}#script{idx + 1}: {exc}")
+                    continue
                 ext = ".mjs" if "module" in attrs.lower() else ".js"
                 with tempfile.NamedTemporaryFile("w", suffix=ext, delete=False, encoding="utf-8") as tf:
                     tf.write(code)

@@ -1,0 +1,30 @@
+{
+  "occasion": "newyear",
+  "route": "/newyear",
+  "introVideo": "assets/intro.mp4",
+  "introPoster": "assets/intro_poster.jpg",
+  "fireworksVideo": "assets/fireworks.mp4",
+  "background": "assets/bg.jpg",
+  "backgroundOff": "assets/bg_off.jpg",
+  "ogImage": "assets/og.jpg",
+  "songs": [
+    { "id": "1", "label": "Midnight Piano", "file": "assets/song1.mp3" },
+    { "id": "2", "label": "Grand Orchestra", "file": "assets/song2.mp3" },
+    { "id": "3", "label": "Golden Chimes", "file": "assets/song3.mp3" }
+  ],
+  "palette": { "base": "#070b18", "accent1": "#8cb4ff", "gold": "#ffd54a", "text": "#fff6df" },
+  "trigger": { "object": "fireworks", "hint": "Tap to count down" },
+  "secondTrigger": { "object": "spark", "hint": "Tap the spark to burst the fireworks!" },
+  "sparkTopPct": 41.0,
+  "lightUp": true,
+  "particles": ["bokeh-gold", "gold-embers"],
+  "shootingStar": true,
+  "title": "Happy New Year 2027",
+  "blessingDefault": "Wishing you a year of peace, joy, and bright new beginnings.",
+  "signature": "With love, {name}",
+  "maxName": 20,
+  "maxMsg": 60,
+  "siteBrand": "qen.us",
+  "homeUrl": "../index.html",
+  "createYourOwnUrl": "https://qen.us/newyear/?make=1"
+}
