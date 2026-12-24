@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-VDWD86R36J"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-VDWD86R36J');
+  gtag('config', 'G-1GTK609H1M');
+</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Happy Birthday | qen.us</title>
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="A Birthday card just for you" />
+  <meta property="og:description" content="Tap to light the birthday candles and open your personal birthday wish." />
+  <meta property="og:image" content="https://qen.us/birthday/assets/og.jpg" />
+  <meta property="og:url" content="https://qen.us/birthday/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="stylesheet" href="card.css?v=20261224a" />
+</head>
+<body>
+  <div class="viewport">
+    <!-- L0: real photo background (cool twilight base + lit candlelight reveal) -->
+    <img id="bgOff" class="bg-layer" alt="" />
+    <img id="bgOn" class="bg-layer bg-on" alt="" />
+
+    <!-- L1: 2D bokeh, wish spark, and candle glint canvas -->
+    <canvas id="fx"></canvas>
+
+    <!-- cinematic overlays -->
+    <div class="legibility"></div>
+    <div class="vignette"></div>
+    <div class="grain"></div>
+
+    <!-- L2: UI stage -->
+    <main class="stage">
+      <div class="top-controls">
+        <button id="replayBtn" class="sound-btn replay-btn" type="button" aria-label="Replay card" title="Replay" hidden>&#8635;</button>
+        <button id="soundToggle" class="sound-btn" type="button" aria-label="Toggle sound" title="Sound">&#128266;</button>
+      </div>
+
+      <p id="senderTop" class="sender-top"></p>
+
+      <!-- step hint -->
+      <p id="hint" class="hint"></p>
+
+      <!-- step 1 trigger: gift box -->
+      <button id="trigger" class="trigger" type="button" aria-label="Open birthday gift">
+        <span class="pulse-ring" aria-hidden="true"></span>
+        <span class="trigger-icon" aria-hidden="true">&#127873;</span>
+      </button>
+
+      <!-- step 2 trigger: wish spark above center candle -->
+      <button id="star" class="star" type="button" aria-label="Light the birthday candles" hidden>
+        <span class="pulse-ring star-ring" aria-hidden="true"></span>
+        <span class="star-icon" aria-hidden="true">&#10024;</span>
+      </button>
+
+      <!-- prominent entry CTA to customize and send -->
+      <button id="makeOwnBtn" class="make-own-btn" type="button">Make Your Own Card</button>
+
+      <!-- Flex stack keeps top message card & bottom share bar clear of center cake -->
+      <div class="reveal-stack">
+        <section id="card" class="card" aria-hidden="true">
+          <h1 id="title" class="foil"></h1>
+          <p id="blessing" class="blessing"></p>
+          <p id="signature" class="signature"></p>
+        </section>
+
+        <section id="share" class="share" aria-hidden="true">
+          <div class="quick-row">
+            <input id="nameInput" class="name-input" type="text" maxlength="20" placeholder="Your name to send this card..." autocomplete="off" />
+            <button id="create" class="btn-create" type="button">Send</button>
+          </div>
+          <div id="shareBtns" class="share-btns" hidden>
+            <button id="shareBtn" class="btn-share" type="button">Share</button>
+            <button id="copyBtn" class="btn-copy" type="button">Copy link</button>
+          </div>
+          <p id="toast" class="toast" hidden></p>
+          <div class="share-foot">
+            <a id="openStudio" class="create-own" href="?make=1">Music &amp; custom message on qen.us &rarr;</a>
+            <span class="privacy">Public link; no sensitive info</span>
+          </div>
+        </section>
+      </div>
+
+      <!-- Full Card Maker Studio (?make=1) -->
+      <div id="studioBackdrop" class="studio-backdrop" hidden aria-hidden="true">
+        <section id="studio" class="studio" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="studioTitle">
+          <div class="studio-head">
+            <a id="backHome" class="back-home" href="../index.html">&larr; QEN.US</a>
+            <div class="studio-head-right">
+              <span class="studio-badge">Card Studio</span>
+              <button id="studioClose" class="studio-close" type="button" aria-label="Close and return to card">&times; Back to Card</button>
+            </div>
+          </div>
+          <h2 id="studioTitle" class="studio-title">Create Your Birthday Card</h2>
+          <p class="studio-sub">Choose your music and write a personal birthday wish in any language.</p>
+
+          <label class="st-label" for="stName">Your name</label>
+          <input id="stName" class="st-input" type="text" maxlength="20" placeholder="e.g. Sarah" autocomplete="off" />
+
+          <div class="st-label-row">
+            <label class="st-label" for="stMsg">Personal wish (optional, any language)</label>
+            <span id="stCount" class="st-count">0/60</span>
+          </div>
+          <textarea id="stMsg" class="st-textarea" maxlength="60" rows="2" placeholder="Leave blank for default English wish"></textarea>
+
+          <span class="st-label">Choose birthday music</span>
+          <div id="songList" class="song-list" role="radiogroup" aria-label="Birthday music"></div>
+
+          <div class="studio-actions">
+            <button id="stPreview" class="btn-preview" type="button">&#9654; Preview Card</button>
+            <button id="stCreate" class="btn-create st-main-btn" type="button">Create Share Link</button>
+          </div>
+
+          <div id="stShareBtns" class="share-btns" hidden>
+            <button id="stShareBtn" class="btn-share" type="button">Share</button>
+            <button id="stCopyBtn" class="btn-copy" type="button">Copy link</button>
+          </div>
+          <p id="stToast" class="toast" hidden></p>
+          <p class="privacy">Name &amp; message are embedded in the link. Avoid sensitive info.</p>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <audio id="bgm" preload="none" loop></audio>
+  <script src="card.js?v=20261224a"></script>
+</body>
+</html>

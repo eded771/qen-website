@@ -1,0 +1,27 @@
+{
+  "occasion": "birthday",
+  "route": "/birthday",
+  "background": "assets/bg.jpg",
+  "backgroundOff": "assets/bg_off.jpg",
+  "ogImage": "assets/og.jpg",
+  "songs": [
+    { "id": "1", "label": "Candlelight Music Box", "file": "assets/song1.mp3" },
+    { "id": "2", "label": "Midnight Velvet Piano", "file": "assets/song2.mp3" },
+    { "id": "3", "label": "Golden Celebration Chimes", "file": "assets/song3.mp3" }
+  ],
+  "palette": { "base": "#120b24", "accent1": "#ff7aa2", "gold": "#ffd54a", "text": "#fff6fb" },
+  "trigger": { "object": "gift", "hint": "Tap the gift to open" },
+  "secondTrigger": { "object": "spark", "hint": "Tap the spark to light the candles" },
+  "starTopPct": 33.5,
+  "lightUp": true,
+  "particles": ["bokeh-gold", "gold-embers"],
+  "shootingStar": true,
+  "title": "Happy Birthday",
+  "blessingDefault": "Wishing you a year filled with joy, laughter, and bright moments.",
+  "signature": "With love, {name}",
+  "maxName": 20,
+  "maxMsg": 60,
+  "siteBrand": "qen.us",
+  "homeUrl": "../index.html",
+  "createYourOwnUrl": "https://qen.us/birthday/?make=1"
+}
