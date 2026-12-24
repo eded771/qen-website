@@ -39,6 +39,43 @@ function clean(v, max) {
   return s;
 }
 
+function trackEvent(name, eventParams) {
+  if (typeof gtag === "function") {
+    gtag("event", name, eventParams || {});
+  }
+}
+
+function detectMsgLang(msg) {
+  const s = (msg || "").trim();
+  if (!s) return "default_en";
+  if (/[\uac00-\ud7af\u3131-\u318e]/.test(s)) return "ko";
+  if (/[\u3040-\u30ff]/.test(s)) return "ja";
+  if (/[\u4e00-\u9fff]/.test(s)) return "zh";
+  if (/[\u0600-\u06ff]/.test(s)) return "ar";
+  if (/[\u0400-\u04ff]/.test(s)) return "cyrillic";
+  if (/[\u0900-\u097f]/.test(s)) return "hi";
+  return "latin_custom";
+}
+
+function getCardBaseParams(songIdVal, msgVal) {
+  const sid = String(songIdVal || "1");
+  const songObj = getSongObj(sid);
+  const cleanedMsg = clean(msgVal, CONFIG.maxMsg);
+  return {
+    occasion: CONFIG.occasion || "newyear",
+    song_id: sid,
+    song_label: songObj ? songObj.label : "Song " + sid,
+    msg_lang: detectMsgLang(cleanedMsg),
+    has_custom_msg: Boolean(cleanedMsg),
+    ui_lang: (navigator.language || "unknown").slice(0, 10)
+  };
+}
+
+function getStudioEventParams() {
+  const msgEl = $("stMsg");
+  return getCardBaseParams(selectedSongId, msgEl ? msgEl.value : "");
+}
+
 const params = new URLSearchParams(location.search);
 let fromName = clean(params.get("from"), DEFAULT_CONFIG.maxName) || "Friend";
 let customMsg = clean(params.get("msg"), DEFAULT_CONFIG.maxMsg);
@@ -756,6 +793,10 @@ function toStarFalling() {
   isMuted = userMuted;
   soundToggle.textContent = isMuted ? "🔇" : "🔊";
   state = "starFalling";
+  trackEvent("card_open", {
+    ...getCardBaseParams(selectedSongId, customMsg),
+    has_from_name: Boolean(params.get("from"))
+  });
   replayBtn.hidden = false;
   trigger.style.display = "none";
   senderTop.classList.add("hide");
@@ -893,6 +934,10 @@ $("create").addEventListener("click", () => {
   }
   $("shareBtns").hidden = false;
   showToast($("toast"), "Your card link is ready below.");
+  trackEvent("card_share", {
+    method: "quick_send",
+    ...getCardBaseParams("1", "")
+  });
 });
 
 async function handleShare(url, toastEl) {
@@ -909,11 +954,19 @@ async function handleShare(url, toastEl) {
 $("shareBtn").addEventListener("click", () => {
   hasGesture = true;
   playTapSfx();
+  trackEvent("card_share", {
+    method: "quick_share",
+    ...getCardBaseParams("1", "")
+  });
   handleShare(buildCardUrl($("nameInput").value, "", "1"), $("toast"));
 });
 $("copyBtn").addEventListener("click", async () => {
   hasGesture = true;
   playTapSfx();
+  trackEvent("card_share", {
+    method: "quick_copy",
+    ...getCardBaseParams("1", "")
+  });
   await navigator.clipboard.writeText(buildCardUrl($("nameInput").value, "", "1"));
   showToast($("toast"), "Link copied! Paste it anywhere.");
 });
@@ -1033,16 +1086,33 @@ $("stCreate").addEventListener("click", () => {
   }
   $("stShareBtns").hidden = false;
   showToast($("stToast"), "Your custom card link is ready below.");
+  trackEvent("card_create", {
+    action: "create_link",
+    ...getStudioEventParams()
+  });
 });
 
 $("stShareBtn").addEventListener("click", () => {
   hasGesture = true;
   playTapSfx();
+  trackEvent("card_share", {
+    method: "studio_share",
+    ...getStudioEventParams()
+  });
   handleShare(buildCardUrl($("stName").value, $("stMsg").value, selectedSongId), $("stToast"));
 });
 $("stCopyBtn").addEventListener("click", async () => {
   hasGesture = true;
   playTapSfx();
+  const studioParams = getStudioEventParams();
+  trackEvent("card_create", {
+    action: "copy_link",
+    ...studioParams
+  });
+  trackEvent("card_share", {
+    method: "studio_copy",
+    ...studioParams
+  });
   await navigator.clipboard.writeText(buildCardUrl($("stName").value, $("stMsg").value, selectedSongId));
   showToast($("stToast"), "Link copied! Paste it anywhere.");
 });
