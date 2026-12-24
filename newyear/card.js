@@ -666,7 +666,8 @@ function draw(t) {
 /* ================= State machine ================= */
 let state = "intro";
 const card = $("card"), share = $("share"), hint = $("hint"), trigger = $("trigger"), star = $("star");
-const senderTop = $("senderTop"), studio = $("studio"), yearFlip = $("yearFlip");
+const senderTop = $("senderTop"), studio = $("studio"), studioBackdrop = $("studioBackdrop"), yearFlip = $("yearFlip");
+const makeOwnBtn = $("makeOwnBtn"), studioClose = $("studioClose");
 
 function applyCardContent() {
   document.documentElement.style.setProperty("--base", CONFIG.palette.base);
@@ -772,6 +773,7 @@ function resetExperienceToIntro() {
 
   replayBtn.hidden = true;
   trigger.style.display = "";
+  if (makeOwnBtn) makeOwnBtn.hidden = false;
   star.hidden = true;
   star.style.display = "";
   hint.classList.remove("star-hint");
@@ -799,6 +801,7 @@ function toStarFalling() {
   });
   replayBtn.hidden = false;
   trigger.style.display = "none";
+  if (makeOwnBtn) makeOwnBtn.hidden = true;
   senderTop.classList.add("hide");
 
   if (introVideo) {
@@ -866,6 +869,7 @@ function toRevealed() {
   state = "revealed";
   replayBtn.hidden = false;
   star.style.display = "none";
+  if (makeOwnBtn) makeOwnBtn.hidden = true;
   hint.style.display = "none";
   yearFlip.classList.add("hide");
   addStateTimer(() => { yearFlip.hidden = true; }, 480);
@@ -1039,6 +1043,10 @@ function openStudio() {
   if (introVideo) introVideo.pause();
   if (fwVideo) fwVideo.pause();
   replayBtn.hidden = true;
+  if (studioBackdrop) {
+    studioBackdrop.hidden = false;
+    studioBackdrop.setAttribute("aria-hidden", "false");
+  }
   studio.hidden = false;
   studio.setAttribute("aria-hidden", "false");
   if (params.get("from")) $("stName").value = clean(params.get("from"), CONFIG.maxName);
@@ -1047,15 +1055,63 @@ function openStudio() {
   renderSongList();
 }
 
-function closeStudio() {
+function closeStudio(resumeCard) {
   stopPreviewAudio();
   isStudioMode = false;
+  if (studioBackdrop) {
+    studioBackdrop.hidden = true;
+    studioBackdrop.setAttribute("aria-hidden", "true");
+  }
   studio.hidden = true;
   studio.setAttribute("aria-hidden", "true");
+  if (resumeCard) {
+    if (state === "intro") {
+      resetExperienceToIntro();
+    } else if (state === "revealed") {
+      replayBtn.hidden = false;
+      if (fwVideo && fwVideo.classList.contains("show")) {
+        fwVideo.play().catch(() => {});
+      }
+    }
+  }
 }
 
 $("stMsg").addEventListener("input", () => {
   $("stCount").textContent = $("stMsg").value.length + "/" + CONFIG.maxMsg;
+});
+
+if (makeOwnBtn) {
+  makeOwnBtn.addEventListener("click", () => {
+    hasGesture = true;
+    playTapSfx();
+    bgm.pause();
+    openStudio();
+  });
+}
+
+if (studioClose) {
+  studioClose.addEventListener("click", () => {
+    hasGesture = true;
+    playTapSfx();
+    closeStudio(true);
+  });
+}
+
+if (studioBackdrop) {
+  studioBackdrop.addEventListener("click", (e) => {
+    if (e.target === studioBackdrop) {
+      hasGesture = true;
+      playTapSfx();
+      closeStudio(true);
+    }
+  });
+}
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && isStudioMode) {
+    playTapSfx();
+    closeStudio(true);
+  }
 });
 
 $("openStudio").addEventListener("click", (e) => {
@@ -1071,7 +1127,7 @@ $("stPreview").addEventListener("click", () => {
   playTapSfx();
   fromName = clean($("stName").value, CONFIG.maxName) || "Friend";
   customMsg = clean($("stMsg").value, CONFIG.maxMsg);
-  closeStudio();
+  closeStudio(false);
   resetExperienceToIntro();
 });
 

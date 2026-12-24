@@ -142,7 +142,7 @@ body{
 
 /* hint */
 .hint{
-  position:absolute;bottom:23%;left:0;right:0;text-align:center;z-index:6;padding:0 20px;
+  position:absolute;bottom:27%;left:0;right:0;text-align:center;z-index:6;padding:0 20px;
   font-size:clamp(14px,3.5vw,19px);font-weight:700;color:#fff6d8;
   text-shadow:0 0 12px rgba(255,210,100,.85),0 2px 10px rgba(0,0,0,.85);
   animation:bob 1.8s ease-in-out infinite;pointer-events:none;
@@ -163,16 +163,16 @@ body{
   100%{transform:scale(1.45);opacity:0}
 }
 
-/* step 1 trigger (bottom) */
+/* step 1 trigger (bottom, stacked cleanly above Make Your Own Card CTA) */
 .trigger{
-  position:absolute;bottom:9.5%;left:50%;transform:translateX(-50%);z-index:7;
-  width:76px;height:76px;border-radius:999px;display:grid;place-items:center;
+  position:absolute;bottom:13%;left:50%;transform:translateX(-50%);z-index:7;
+  width:74px;height:74px;border-radius:999px;display:grid;place-items:center;
   color:var(--gold);background:rgba(7,11,24,.58);backdrop-filter:blur(6px);
   border:1px solid rgba(255,213,74,.42);cursor:pointer;line-height:1;
   box-shadow:0 10px 26px rgba(0,0,0,.6),0 0 22px rgba(255,213,74,.18);
 }
 .trigger.video-mode{
-  bottom:12px;width:auto;height:auto;padding:9px 18px;
+  bottom:62px;width:auto;height:auto;padding:9px 18px;
   display:inline-flex;align-items:center;gap:8px;
   background:rgba(7,11,24,.82);border:1px solid rgba(255,213,74,.65);
   box-shadow:0 8px 24px rgba(0,0,0,.7),0 0 20px rgba(255,213,74,.28);
@@ -189,6 +189,19 @@ body{
 .trigger-icon{animation:pulse 1.6s ease-in-out infinite;display:grid;place-items:center}
 .trigger-svg{display:block;filter:drop-shadow(0 0 8px rgba(255,213,74,.7))}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+
+/* prominent Make Your Own Card CTA at bottom of default intro view */
+.make-own-btn{
+  position:absolute;bottom:12px;left:50%;transform:translateX(-50%);z-index:9;
+  padding:9px 20px;border-radius:999px;cursor:pointer;
+  border:1px solid rgba(255,224,130,.92);
+  background:linear-gradient(135deg,#ffe794,#ffd54a);
+  color:#1f1500;font-size:13.5px;font-weight:800;letter-spacing:.2px;white-space:nowrap;
+  box-shadow:0 8px 22px rgba(0,0,0,.65),0 0 20px rgba(255,213,74,.34);
+  transition:transform .2s ease,opacity .35s var(--ease);
+}
+.make-own-btn:hover{transform:translateX(-50%) scale(1.03)}
+.make-own-btn[hidden]{display:none}
 
 /* step 2 trigger positioned at sky burst center */
 .star{
@@ -266,17 +279,26 @@ body{
 .create-own:hover{text-decoration:underline}
 .privacy{font-size:10px;color:rgba(255,255,255,.54);white-space:nowrap}
 
-/* Full Card Maker Studio (?make=1) */
+/* Full Card Maker Studio (?make=1) with full-screen dark backdrop above top-controls */
+.studio-backdrop{
+  position:fixed;inset:0;z-index:40;
+  display:flex;align-items:center;justify-content:center;
+  padding:14px;
+  background:rgba(4,7,18,.86);
+  backdrop-filter:blur(10px);
+}
+.studio-backdrop[hidden]{display:none}
 .studio{
-  position:absolute;left:14px;right:14px;top:50%;transform:translateY(-50%);z-index:15;
-  max-height:calc(100% - 28px);overflow-y:auto;
+  position:relative;z-index:1;width:100%;max-width:410px;
+  max-height:calc(100svh - 28px);overflow-y:auto;
   padding:18px 18px 16px;border-radius:22px;
-  background:rgba(7,11,24,.88);backdrop-filter:blur(12px);
-  border:1px solid rgba(255,214,90,.38);box-shadow:0 24px 60px rgba(0,0,0,.68);
+  background:rgba(10,16,36,.97);
+  border:1px solid rgba(255,214,90,.42);box-shadow:0 24px 64px rgba(0,0,0,.85);
   display:flex;flex-direction:column;gap:8px;
 }
 .studio[hidden]{display:none}
-.studio-head{display:flex;justify-content:space-between;align-items:center;padding-right:44px}
+.studio-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.studio-head-right{display:flex;align-items:center;gap:8px}
 .back-home{color:#dce7ff;text-decoration:none;font-size:13px;font-weight:700}
 .back-home:hover{text-decoration:underline}
 .studio-badge{
@@ -284,6 +306,13 @@ body{
   color:var(--gold);border:1px solid rgba(255,213,74,.45);
   padding:3px 9px;border-radius:999px;background:rgba(255,213,74,.1);
 }
+.studio-close{
+  padding:5px 11px;border-radius:999px;
+  border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.1);
+  color:#fff6df;font-size:12px;font-weight:700;cursor:pointer;line-height:1.2;white-space:nowrap;
+  transition:background .2s ease;
+}
+.studio-close:hover{background:rgba(255,255,255,.22)}
 .studio-title{font-family:Georgia,"Times New Roman",serif;font-size:22px;color:#ffe494;margin-top:2px}
 .studio-sub{font-size:13px;color:#dce7ff;line-height:1.4;margin-bottom:4px}
 .st-label-row{display:flex;justify-content:space-between;align-items:center}

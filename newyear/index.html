@@ -21,7 +21,7 @@
   <meta property="og:url" content="https://qen.us/newyear/" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="stylesheet" href="card.css?v=20261223e" />
+  <link rel="stylesheet" href="card.css?v=20261224a" />
 </head>
 <body>
   <div class="viewport">
@@ -86,6 +86,9 @@
         <span class="star-icon" aria-hidden="true">✨</span>
       </button>
 
+      <!-- prominent default entry CTA to open Card Studio -->
+      <button id="makeOwnBtn" class="make-own-btn" type="button">Make Your Own Card</button>
+
       <!-- Flex stack keeps top card & bottom quick-share clear of center fireworks -->
       <div class="reveal-stack">
         <section id="card" class="card" aria-hidden="true">
@@ -112,42 +115,47 @@
       </div>
 
       <!-- Full Card Maker Studio (?make=1) -->
-      <section id="studio" class="studio" hidden aria-hidden="true">
-        <div class="studio-head">
-          <a id="backHome" class="back-home" href="../index.html">&larr; QEN.US</a>
-          <span class="studio-badge">Card Studio</span>
-        </div>
-        <h2 class="studio-title">Create Your 2027 Card</h2>
-        <p class="studio-sub">Choose your music and write a personal New Year wish in any language.</p>
+      <div id="studioBackdrop" class="studio-backdrop" hidden aria-hidden="true">
+        <section id="studio" class="studio" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="studioTitle">
+          <div class="studio-head">
+            <a id="backHome" class="back-home" href="../index.html">&larr; QEN.US</a>
+            <div class="studio-head-right">
+              <span class="studio-badge">Card Studio</span>
+              <button id="studioClose" class="studio-close" type="button" aria-label="Close and return to card">&times; Back to Card</button>
+            </div>
+          </div>
+          <h2 id="studioTitle" class="studio-title">Create Your 2027 Card</h2>
+          <p class="studio-sub">Choose your music and write a personal New Year wish in any language.</p>
 
-        <label class="st-label" for="stName">Your name</label>
-        <input id="stName" class="st-input" type="text" maxlength="20" placeholder="e.g. Sarah" autocomplete="off" />
+          <label class="st-label" for="stName">Your name</label>
+          <input id="stName" class="st-input" type="text" maxlength="20" placeholder="e.g. Sarah" autocomplete="off" />
 
-        <div class="st-label-row">
-          <label class="st-label" for="stMsg">Personal wish (optional, any language)</label>
-          <span id="stCount" class="st-count">0/60</span>
-        </div>
-        <textarea id="stMsg" class="st-textarea" maxlength="60" rows="2" placeholder="Leave blank for default English wish"></textarea>
+          <div class="st-label-row">
+            <label class="st-label" for="stMsg">Personal wish (optional, any language)</label>
+            <span id="stCount" class="st-count">0/60</span>
+          </div>
+          <textarea id="stMsg" class="st-textarea" maxlength="60" rows="2" placeholder="Leave blank for default English wish"></textarea>
 
-        <span class="st-label">Choose New Year music</span>
-        <div id="songList" class="song-list" role="radiogroup" aria-label="New Year music"></div>
+          <span class="st-label">Choose New Year music</span>
+          <div id="songList" class="song-list" role="radiogroup" aria-label="New Year music"></div>
 
-        <div class="studio-actions">
-          <button id="stPreview" class="btn-preview" type="button">&#9654; Preview Card</button>
-          <button id="stCreate" class="btn-create st-main-btn" type="button">Create Share Link</button>
-        </div>
+          <div class="studio-actions">
+            <button id="stPreview" class="btn-preview" type="button">&#9654; Preview Card</button>
+            <button id="stCreate" class="btn-create st-main-btn" type="button">Create Share Link</button>
+          </div>
 
-        <div id="stShareBtns" class="share-btns" hidden>
-          <button id="stShareBtn" class="btn-share" type="button">Share</button>
-          <button id="stCopyBtn" class="btn-copy" type="button">Copy link</button>
-        </div>
-        <p id="stToast" class="toast" hidden></p>
-        <p class="privacy">Name &amp; message are embedded in the link. Avoid sensitive info.</p>
-      </section>
+          <div id="stShareBtns" class="share-btns" hidden>
+            <button id="stShareBtn" class="btn-share" type="button">Share</button>
+            <button id="stCopyBtn" class="btn-copy" type="button">Copy link</button>
+          </div>
+          <p id="stToast" class="toast" hidden></p>
+          <p class="privacy">Name &amp; message are embedded in the link. Avoid sensitive info.</p>
+        </section>
+      </div>
     </main>
   </div>
 
   <audio id="bgm" preload="none" loop></audio>
-  <script src="card.js?v=20261223e"></script>
+  <script src="card.js?v=20261224a"></script>
 </body>
 </html>
