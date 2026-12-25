@@ -1,26 +1,31 @@
 /* qen.us Birthday Greeting Card — logic (US English only; no Korean hardcoded in file).
-   User runtime input (?from name, ?msg blessing) may be any language; rendered via textContent only. */
+   User runtime input (?from, ?to, ?msg) may be any language; rendered via textContent only. */
 'use strict';
 
 const DEFAULT_CONFIG = {
   occasion: "birthday",
+  introVideo: "assets/intro.mp4",
+  openVideo: "assets/open.mp4",
+  finaleVideo: "assets/finale.mp4",
+  openPauseAt: 3.2,
   background: "assets/bg.jpg",
   backgroundOff: "assets/bg_off.jpg",
   songs: [
-    { id: "1", label: "Candlelight Music Box", file: "assets/song1.mp3" },
-    { id: "2", label: "Midnight Velvet Piano", file: "assets/song2.mp3" },
-    { id: "3", label: "Golden Celebration Chimes", file: "assets/song3.mp3" }
+    { id: "1", label: "Candlelight Music Box", file: "assets/song1.mp3?v=20261224c" },
+    { id: "2", label: "Midnight Velvet Piano", file: "assets/song2.mp3?v=20261224c" },
+    { id: "3", label: "Golden Celebration Chimes", file: "assets/song3.mp3?v=20261224c" }
   ],
-  palette: { base: "#120b24", accent1: "#ff7aa2", gold: "#ffd54a", text: "#fff6fb" },
+  palette: { base: "#12091d", accent1: "#ff7aa2", gold: "#ffd54a", text: "#fff7f0" },
   trigger: { object: "gift", hint: "Tap the gift to open" },
-  secondTrigger: { object: "spark", hint: "Tap the spark to light the candles" },
-  starTopPct: 33.5,
+  secondTrigger: { object: "spark", hint: "Tap the spark to make a wish!" },
+  starTopPct: 30.0,
   lightUp: true,
   shootingStar: true,
-  title: "Happy Birthday",
+  title: "Happy Birthday!",
   blessingDefault: "Wishing you a year filled with joy, laughter, and bright moments.",
   signature: "With love, {name}",
   maxName: 20,
+  maxTo: 20,
   maxMsg: 60,
   homeUrl: "../index.html"
 };
@@ -73,16 +78,21 @@ function getStudioEventParams() {
 
 const params = new URLSearchParams(location.search);
 let fromName = clean(params.get("from"), DEFAULT_CONFIG.maxName) || "Friend";
+let toName = clean(params.get("to"), DEFAULT_CONFIG.maxTo);
 let customMsg = clean(params.get("msg"), DEFAULT_CONFIG.maxMsg);
 let selectedSongId = params.get("song") || "1";
 let isStudioMode = params.get("make") === "1";
 
-/* ================= Audio: BGM + Web Audio Bell/Candle SFX ================= */
+/* ================= Audio: BGM + Web Audio Celebration SFX ================= */
 const bgm = $("bgm");
 bgm.loop = true;
+const introVideo = $("introVideo");
+const openVideo = $("openVideo");
+const finaleVideo = $("finaleVideo");
 const soundToggle = $("soundToggle");
 const replayBtn = $("replayBtn");
 const makeOwnBtn = $("makeOwnBtn");
+
 let isMuted = false;
 let bgmStarted = false;
 let bgmFadeTimer = null;
@@ -138,7 +148,7 @@ function playBellNote(ctxObj, freq, startTime, peak, dur) {
   over.type = "sine";
   over.frequency.value = freq * 2;
   og.gain.setValueAtTime(0.0001, startTime);
-  og.gain.exponentialRampToValueAtTime(peak * 0.22, startTime + 0.012);
+  og.gain.exponentialRampToValueAtTime(peak * 0.24, startTime + 0.012);
   og.gain.exponentialRampToValueAtTime(0.0005, startTime + dur * 0.55);
   over.connect(og).connect(master);
   over.start(startTime);
@@ -152,16 +162,16 @@ function startBgm(songId) {
     bgm.src = s.file;
   }
   if (isMuted) return;
-  bgm.volume = 0.02;
+  bgm.volume = 0.04;
   bgm.play().then(() => {
     bgmStarted = true;
     clearInterval(bgmFadeTimer);
-    let v = 0.02;
+    let v = 0.04;
     bgmFadeTimer = setInterval(() => {
-      v = Math.min(0.8, v + 0.03);
+      v = Math.min(0.76, v + 0.04);
       bgm.volume = v;
-      if (v >= 0.8) clearInterval(bgmFadeTimer);
-    }, 100);
+      if (v >= 0.76) clearInterval(bgmFadeTimer);
+    }, 90);
   }).catch(() => {});
 }
 
@@ -173,53 +183,72 @@ soundToggle.addEventListener("click", () => {
   if (sfxMaster && sfxAc) {
     sfxMaster.gain.setTargetAtTime(isMuted ? 0 : 1.0, sfxAc.currentTime, 0.02);
   }
-  if (!isMuted && bgmStarted && bgm.paused) {
-    bgm.play().catch(() => {});
+  if (!isMuted) {
+    playTapSfx();
+    if (bgmStarted && bgm.paused) bgm.play().catch(() => {});
   }
 });
 
-function playGiftAppearSfx() {
+function playTapSfx() {
   if (isMuted) return;
-  if (!hasGesture && !(navigator.userActivation && navigator.userActivation.hasBeenActive)) return;
+  const ctxObj = getSfxCtx();
+  if (!ctxObj) return;
+  const now = ctxObj.ac.currentTime + 0.005;
+  playBellNote(ctxObj, 1174.66, now, 0.24, 0.14);
+  playBellNote(ctxObj, 1567.98, now + 0.045, 0.20, 0.18);
+}
+
+function playGiftOpenSfx() {
+  if (isMuted) return;
   const ctxObj = getSfxCtx();
   if (!ctxObj) return;
   const now = ctxObj.ac.currentTime + 0.02;
-  playBellNote(ctxObj, 880, now, 0.22, 0.5);
-  playBellNote(ctxObj, 1318.5, now + 0.12, 0.22, 0.66);
+  const notes = [523.25, 659.25, 783.99, 1046.5];
+  notes.forEach((f, i) => {
+    playBellNote(ctxObj, f, now + i * 0.11, 0.22, 0.65);
+  });
 }
 
-function playShootingStarSfx() {
+function playSparkReadySfx() {
+  if (isMuted) return;
+  const ctxObj = getSfxCtx();
+  if (!ctxObj) return;
+  const now = ctxObj.ac.currentTime + 0.01;
+  playBellNote(ctxObj, 1318.51, now, 0.26, 0.55);
+  playBellNote(ctxObj, 1760.0, now + 0.10, 0.26, 0.72);
+}
+
+function playWishSparkSfx() {
   if (isMuted) return;
   const ctxObj = getSfxCtx();
   if (!ctxObj) return;
   const { ac, master } = ctxObj;
-  const now = ac.currentTime + 0.02;
+  const now = ac.currentTime + 0.01;
 
   const glide = ac.createOscillator();
   const gg = ac.createGain();
   glide.type = "sine";
-  glide.frequency.setValueAtTime(1568, now);
-  glide.frequency.exponentialRampToValueAtTime(784, now + 0.54);
+  glide.frequency.setValueAtTime(660, now);
+  glide.frequency.exponentialRampToValueAtTime(1760, now + 0.45);
   gg.gain.setValueAtTime(0.0001, now);
-  gg.gain.exponentialRampToValueAtTime(0.24, now + 0.07);
-  gg.gain.exponentialRampToValueAtTime(0.0007, now + 0.62);
+  gg.gain.exponentialRampToValueAtTime(0.24, now + 0.06);
+  gg.gain.exponentialRampToValueAtTime(0.0007, now + 0.52);
   glide.connect(gg).connect(master);
   glide.start(now);
-  glide.stop(now + 0.7);
+  glide.stop(now + 0.58);
 
-  playBellNote(ctxObj, 1318.5, now + 0.4, 0.24, 0.68);
-  playBellNote(ctxObj, 1760, now + 0.54, 0.2, 0.76);
+  playBellNote(ctxObj, 1567.98, now + 0.32, 0.25, 0.70);
+  playBellNote(ctxObj, 2093.0, now + 0.44, 0.24, 0.85);
 }
 
-function playLightupChime() {
+function playCelebrateSfx() {
   if (isMuted) return;
   const ctxObj = getSfxCtx();
   if (!ctxObj) return;
-  const notes = [880, 1046.5, 1318.5, 1567.98, 1760, 2093];
-  const now = ctxObj.ac.currentTime + 0.05;
-  const step = Math.max(0.11, (SWEEP_MS / 1000) / (notes.length + 1));
-  notes.forEach((f, i) => {
-    playBellNote(ctxObj, f, now + i * step, 0.25, 0.88);
+  const now = ctxObj.ac.currentTime + 0.02;
+  const chord = [783.99, 987.77, 1174.66, 1567.98, 1975.53, 2093.0];
+  chord.forEach((f, i) => {
+    playBellNote(ctxObj, f, now + i * 0.12, 0.24, 0.95);
   });
 }
 
@@ -255,29 +284,27 @@ const dotWarm = sprite("rgba(255,248,220,1)");
 let bokeh = [], embers = [], glints = [], shoot = null;
 let embersOn = false;
 let sweepActive = false, sweepStart = 0;
-const SWEEP_MS = reduceMotion ? 300 : 2800;
+const SWEEP_MS = reduceMotion ? 300 : 2200;
 
 function initParticles() {
   resize();
-  const n = reduceMotion ? 40 : 90;
+  const n = reduceMotion ? 34 : 76;
   bokeh = Array.from({ length: n }, () => {
-    const big = Math.random() < 0.35;
+    const big = Math.random() < 0.34;
     return {
       x: Math.random() * W,
       y: Math.random() * H,
       r: big ? 6 + Math.random() * 10 : 1.4 + Math.random() * 2.4,
-      o: big ? 0.08 + Math.random() * 0.1 : 0.25 + Math.random() * 0.35,
-      vy: -(0.14 + Math.random() * 0.32),
+      o: big ? 0.08 + Math.random() * 0.1 : 0.24 + Math.random() * 0.34,
+      vy: -(0.14 + Math.random() * 0.3),
       vx: (Math.random() - 0.5) * 0.2,
-      rose: Math.random() < 0.32
+      rose: Math.random() < 0.34
     };
   });
 }
 
 function getBgImgRect() {
-  const Z = 1.08; /* keep in sync with .bg-layer size (108%) */
-  const SY = 0.02;
-  const ratio = 1080 / 1920;
+  const ratio = 9 / 16;
   const viewRatio = W / H;
   let x, y, w, h;
   if (viewRatio > ratio) {
@@ -285,20 +312,16 @@ function getBgImgRect() {
   } else {
     h = H; w = H * ratio; x = (W - w) / 2; y = 0;
   }
-  const cx = W / 2, cy = H / 2;
-  x = cx - (cx - x) * Z;
-  y = cy - (cy - y) * Z + SY * H;
-  return { x, y, w: w * Z, h: h * Z };
+  return { x, y, w, h };
 }
 
 function fireShootingStar() {
   if (!CONFIG.shootingStar) return;
-  playShootingStarSfx();
   const rect = getBgImgRect();
   const targetX = rect.x + rect.w * 0.50;
-  const targetY = rect.y + rect.h * ((CONFIG.starTopPct || 33.5) / 100);
-  const startX = W * 0.88;
-  const startY = H * 0.06;
+  const targetY = rect.y + rect.h * 0.34;
+  const startX = W * 0.50;
+  const startY = H * 0.29;
   shoot = {
     x: startX, y: startY,
     sx: startX, sy: startY,
@@ -331,13 +354,12 @@ function drawGlint(x, y, size, alpha) {
 function scheduleCandleGlints() {
   glints = [];
   const rect = getBgImgRect();
-  /* 5 candle flame spots across center cake */
   const candleSpots = [
-    { xn: 0.34, yn: 0.365, d: 180, s: 11 },
-    { xn: 0.405, yn: 0.382, d: 340, s: 12 },
-    { xn: 0.502, yn: 0.348, d: 60, s: 15 },
-    { xn: 0.598, yn: 0.380, d: 280, s: 12 },
-    { xn: 0.662, yn: 0.366, d: 440, s: 11 }
+    { xn: 0.36, yn: 0.39, d: 140, s: 11 },
+    { xn: 0.43, yn: 0.38, d: 280, s: 12 },
+    { xn: 0.50, yn: 0.36, d: 60, s: 15 },
+    { xn: 0.58, yn: 0.38, d: 240, s: 12 },
+    { xn: 0.65, yn: 0.39, d: 390, s: 11 }
   ];
   candleSpots.forEach((c) => {
     glints.push({
@@ -347,11 +369,11 @@ function scheduleCandleGlints() {
       size: c.s
     });
   });
-  for (let i = 0; i < 12; i++) {
+  for (let i = 0; i < 10; i++) {
     glints.push({
-      x: rect.x + rect.w * (0.28 + Math.random() * 0.44),
-      y: rect.y + rect.h * (0.45 + Math.random() * 0.18),
-      triggerT: 650 + i * 110,
+      x: rect.x + rect.w * (0.26 + Math.random() * 0.48),
+      y: rect.y + rect.h * (0.20 + Math.random() * 0.32),
+      triggerT: 500 + i * 110,
       size: 4 + Math.random() * 4.5
     });
   }
@@ -364,7 +386,7 @@ function startPhotoSweep() {
     return;
   }
   bgOn.classList.remove("full");
-  bgOn.style.setProperty("--sweep", "24%");
+  bgOn.style.setProperty("--sweep", "20%");
   bgOn.classList.add("lit");
   sweepStart = performance.now();
   sweepActive = true;
@@ -378,7 +400,7 @@ function draw(t) {
     const elapsed = performance.now() - sweepStart;
     const raw = Math.min(1, elapsed / SWEEP_MS);
     const eased = 1 - Math.pow(1 - raw, 1.85);
-    const pct = 24 + eased * 88;
+    const pct = 20 + eased * 92;
     $("bgOn").style.setProperty("--sweep", pct.toFixed(2) + "%");
     if (raw >= 1) {
       sweepActive = false;
@@ -391,19 +413,19 @@ function draw(t) {
     f.y += f.vy;
     f.x += f.vx + Math.sin((t + f.y) / 1100) * 0.12;
     if (f.y < -24) { f.y = H + 24; f.x = Math.random() * W; }
-    ctx.globalAlpha = f.o * (embersOn ? 1.35 : 0.75);
+    ctx.globalAlpha = f.o * (embersOn ? 1.25 : 0.72);
     const img = f.rose ? dotRose : dotGold;
     ctx.drawImage(img, f.x - f.r, f.y - f.r, f.r * 2, f.r * 2);
   }
 
   /* warm candle embers rising after reveal */
   if (embersOn) {
-    if (embers.length < (reduceMotion ? 10 : 28) && Math.random() < 0.28) {
+    if (embers.length < (reduceMotion ? 8 : 24) && Math.random() < 0.26) {
       embers.push({
-        x: W * 0.5 + (Math.random() - 0.5) * W * 0.42,
-        y: H * 0.46 + Math.random() * H * 0.18,
-        r: 1.6 + Math.random() * 2.2,
-        o: 0.48 + Math.random() * 0.35,
+        x: W * 0.5 + (Math.random() - 0.5) * W * 0.44,
+        y: H * 0.48 + Math.random() * H * 0.16,
+        r: 1.5 + Math.random() * 2.1,
+        o: 0.46 + Math.random() * 0.34,
         vy: 0.28 + Math.random() * 0.42
       });
     }
@@ -417,14 +439,14 @@ function draw(t) {
     }
   }
 
-  /* shooting wish spark gliding to center candle */
+  /* wish spark gliding to center candle */
   if (shoot) {
-    shoot.p += 0.024;
+    shoot.p += 0.032;
     const ease = 1 - Math.pow(1 - Math.min(1, shoot.p), 3);
-    shoot.x = shoot.sx + (shoot.tx - shoot.sx) * ease;
-    shoot.y = shoot.sy + (shoot.ty - shoot.sy) * ease - Math.sin(ease * Math.PI) * 26;
+    shoot.x = shoot.sx + (shoot.tx - shoot.sx) * ease + Math.sin(ease * Math.PI) * 12;
+    shoot.y = shoot.sy + (shoot.ty - shoot.sy) * ease;
     shoot.trail.push({ x: shoot.x, y: shoot.y });
-    if (shoot.trail.length > 20) shoot.trail.shift();
+    if (shoot.trail.length > 16) shoot.trail.shift();
 
     const fade = shoot.p > 0.85 ? Math.max(0, (1 - shoot.p) / 0.15) : 1;
     for (let i = 0; i < shoot.trail.length; i++) {
@@ -459,6 +481,11 @@ function draw(t) {
 
 /* ================= State machine ================= */
 let state = "intro";
+let starShown = false;
+let finaleShown = false;
+let openFailed = false;
+let finaleFailed = false;
+
 const card = $("card"), share = $("share"), hint = $("hint"), trigger = $("trigger"), star = $("star");
 const senderTop = $("senderTop"), studio = $("studio"), studioBackdrop = $("studioBackdrop");
 
@@ -475,18 +502,113 @@ function applyCardContent() {
   bgOff.src = CONFIG.backgroundOff || CONFIG.background;
   bgOn.src = CONFIG.background;
 
-  senderTop.textContent = fromName + " sent you a birthday card";
+  senderTop.textContent = toName
+    ? fromName + " sent " + toName + " a birthday card"
+    : fromName + " sent you a birthday card";
   hint.textContent = CONFIG.trigger.hint;
-  $("title").textContent = CONFIG.title;
+  $("title").textContent = toName ? "Happy Birthday, " + toName + "!" : CONFIG.title;
   $("blessing").textContent = customMsg || CONFIG.blessingDefault;
   $("signature").textContent = CONFIG.signature.replace("{name}", fromName);
   $("backHome").href = CONFIG.homeUrl || "../index.html";
 
+  if (introVideo && CONFIG.introVideo) {
+    if (CONFIG.backgroundOff) introVideo.poster = CONFIG.backgroundOff;
+    if (!isStudioMode && introVideo.getAttribute("src") !== CONFIG.introVideo) {
+      introVideo.src = CONFIG.introVideo;
+    }
+    introVideo.onerror = () => { introVideo.style.display = "none"; };
+  }
+  if (openVideo && CONFIG.openVideo) {
+    if (CONFIG.backgroundOff) openVideo.poster = CONFIG.backgroundOff;
+    if (!isStudioMode && openVideo.getAttribute("src") !== CONFIG.openVideo) {
+      openVideo.src = CONFIG.openVideo;
+    }
+    openVideo.onerror = () => {
+      openFailed = true;
+      openVideo.style.display = "none";
+    };
+  }
+  if (finaleVideo && CONFIG.finaleVideo) {
+    if (CONFIG.background) finaleVideo.poster = CONFIG.background;
+    if (!isStudioMode && finaleVideo.getAttribute("src") !== CONFIG.finaleVideo) {
+      finaleVideo.src = CONFIG.finaleVideo;
+    }
+    finaleVideo.onerror = () => {
+      finaleFailed = true;
+      finaleVideo.style.display = "none";
+    };
+  }
+
   const rect = getBgImgRect();
   const ax = rect.x + rect.w * 0.50;
-  const ay = rect.y + rect.h * ((CONFIG.starTopPct || 33.5) / 100);
+  const ay = rect.y + rect.h * ((CONFIG.starTopPct || 30.0) / 100);
   star.style.left = (ax / W * 100).toFixed(2) + "%";
   star.style.top = (ay / H * 100).toFixed(2) + "%";
+}
+
+function showSparkTrigger() {
+  if (state !== "starFalling" || starShown) return;
+  starShown = true;
+  if (openVideo && !openFailed) {
+    try { openVideo.pause(); } catch (e) {}
+  }
+  playSparkReadySfx();
+  star.hidden = false;
+  hint.classList.add("star-hint");
+  hint.textContent = CONFIG.secondTrigger.hint;
+}
+
+function enterFinaleReveal() {
+  if (state !== "revealed" || finaleShown) return;
+  finaleShown = true;
+
+  if (finaleVideo && CONFIG.finaleVideo && !finaleFailed && finaleVideo.style.display !== "none") {
+    try { finaleVideo.currentTime = 0; } catch (e) {}
+    finaleVideo.muted = true;
+    finaleVideo.play().catch(() => {});
+    finaleVideo.classList.add("show");
+  }
+
+  if (openVideo) {
+    addStateTimer(() => {
+      if (state === "revealed") {
+        openVideo.classList.remove("show");
+        try { openVideo.pause(); } catch (e) {}
+      }
+    }, 650);
+  }
+
+  startPhotoSweep();
+  playCelebrateSfx();
+  embersOn = true;
+
+  addStateTimer(() => {
+    if (state !== "revealed") return;
+    card.classList.add("show");
+    card.setAttribute("aria-hidden", "false");
+  }, reduceMotion ? 150 : 350);
+
+  addStateTimer(() => {
+    if (state !== "revealed") return;
+    share.classList.add("show");
+    share.setAttribute("aria-hidden", "false");
+  }, reduceMotion ? 350 : 800);
+}
+
+if (openVideo) {
+  openVideo.addEventListener("timeupdate", () => {
+    if (state === "starFalling" && !starShown) {
+      const pauseAt = Number(CONFIG.openPauseAt) || 3.2;
+      if (openVideo.currentTime >= pauseAt) {
+        showSparkTrigger();
+      }
+    }
+  });
+  openVideo.addEventListener("ended", () => {
+    if (state === "revealed" && !finaleShown) {
+      enterFinaleReveal();
+    }
+  });
 }
 
 function resetExperienceToIntro() {
@@ -497,6 +619,8 @@ function resetExperienceToIntro() {
   bgmStarted = false;
 
   state = "intro";
+  starShown = false;
+  finaleShown = false;
   embersOn = false;
   embers = [];
   sweepActive = false;
@@ -507,6 +631,20 @@ function resetExperienceToIntro() {
   const bgOn = $("bgOn");
   bgOn.classList.remove("lit", "full");
   bgOn.style.setProperty("--sweep", "-12%");
+
+  if (introVideo && introVideo.style.display !== "none") {
+    introVideo.classList.remove("hide");
+    try { introVideo.currentTime = 0; } catch (e) {}
+    if (!isStudioMode) introVideo.play().catch(() => {});
+  }
+  if (openVideo) {
+    openVideo.classList.remove("show");
+    try { openVideo.pause(); openVideo.currentTime = 0; } catch (e) {}
+  }
+  if (finaleVideo) {
+    finaleVideo.classList.remove("show");
+    try { finaleVideo.pause(); finaleVideo.currentTime = 0; } catch (e) {}
+  }
 
   senderTop.classList.remove("hide");
   senderTop.classList.add("show");
@@ -524,79 +662,117 @@ function resetExperienceToIntro() {
   card.setAttribute("aria-hidden", "true");
   share.classList.remove("show");
   share.setAttribute("aria-hidden", "true");
-
-  if (!isStudioMode) {
-    playGiftAppearSfx();
-  }
 }
 
 function toStarFalling() {
   if (state !== "intro") return;
   hasGesture = true;
   state = "starFalling";
+  starShown = false;
+
   trackEvent("card_open", {
     occasion: CONFIG.occasion || "birthday",
     song_id: String(selectedSongId || "1"),
     has_custom_msg: Boolean(customMsg),
     has_from_name: Boolean(params.get("from"))
   });
+
   replayBtn.hidden = false;
   makeOwnBtn.hidden = true;
   trigger.style.display = "none";
   senderTop.classList.add("hide");
+  hint.textContent = "";
 
   startBgm(selectedSongId);
-  fireShootingStar();
+  playTapSfx();
+  playGiftOpenSfx();
 
-  hint.textContent = "";
-  addStateTimer(() => {
-    star.hidden = false;
-    hint.classList.add("star-hint");
-    hint.textContent = CONFIG.secondTrigger.hint;
-  }, reduceMotion ? 200 : 850);
+  if (introVideo) {
+    introVideo.classList.add("hide");
+    addStateTimer(() => { if (state !== "intro") introVideo.pause(); }, 550);
+  }
+
+  const canPlayOpen = openVideo && CONFIG.openVideo && !openFailed && openVideo.style.display !== "none" && !reduceMotion;
+  if (canPlayOpen) {
+    if (openVideo.getAttribute("src") !== CONFIG.openVideo) {
+      openVideo.src = CONFIG.openVideo;
+    }
+    try { openVideo.currentTime = 0; } catch (e) {}
+    openVideo.muted = true;
+    openVideo.classList.add("show");
+    openVideo.play().catch(() => {
+      addStateTimer(showSparkTrigger, 900);
+    });
+    /* Safety fallback in case timeupdate stalls */
+    addStateTimer(() => {
+      if (state === "starFalling" && !starShown) showSparkTrigger();
+    }, 3900);
+  } else {
+    addStateTimer(showSparkTrigger, reduceMotion ? 200 : 850);
+  }
 }
 
 function toRevealed() {
   if (state !== "starFalling") return;
   hasGesture = true;
   state = "revealed";
+  finaleShown = false;
+
   trackEvent("card_candles_lit", {
     occasion: CONFIG.occasion || "birthday",
     song_id: String(selectedSongId || "1")
   });
+
   replayBtn.hidden = false;
   makeOwnBtn.hidden = true;
   star.style.display = "none";
   hint.style.display = "none";
 
-  startPhotoSweep();
-  playLightupChime();
-  embersOn = true;
+  playTapSfx();
+  playWishSparkSfx();
+  fireShootingStar();
 
-  addStateTimer(() => {
-    card.classList.add("show");
-    card.setAttribute("aria-hidden", "false");
-  }, reduceMotion ? 250 : 2800);
+  if (finaleVideo && CONFIG.finaleVideo && !finaleFailed) {
+    if (finaleVideo.getAttribute("src") !== CONFIG.finaleVideo) {
+      finaleVideo.src = CONFIG.finaleVideo;
+    }
+    finaleVideo.load();
+  }
 
-  addStateTimer(() => {
-    share.classList.add("show");
-    share.setAttribute("aria-hidden", "false");
-  }, reduceMotion ? 600 : 3350);
+  const canFinishOpen = openVideo && !openFailed && openVideo.style.display !== "none" && !reduceMotion;
+  if (canFinishOpen) {
+    const pauseAt = Number(CONFIG.openPauseAt) || 3.2;
+    if (openVideo.currentTime < pauseAt - 0.15) {
+      try { openVideo.currentTime = pauseAt; } catch (e) {}
+    }
+    openVideo.play().catch(() => {
+      enterFinaleReveal();
+    });
+    /* Fallback timer if ended event does not fire */
+    addStateTimer(() => {
+      if (state === "revealed" && !finaleShown) enterFinaleReveal();
+    }, 4300);
+  } else {
+    addStateTimer(enterFinaleReveal, reduceMotion ? 200 : 750);
+  }
 }
 
 trigger.addEventListener("click", toStarFalling);
 star.addEventListener("click", toRevealed);
 replayBtn.addEventListener("click", () => {
   hasGesture = true;
+  playTapSfx();
   resetExperienceToIntro();
 });
 
 /* ================= URL Builder & Share ================= */
-function buildCardUrl(nameVal, msgVal, songVal) {
+function buildCardUrl(nameVal, msgVal, songVal, toVal) {
   const name = clean(nameVal, CONFIG.maxName);
+  const to = clean(toVal, CONFIG.maxTo);
   const msg = clean(msgVal, CONFIG.maxMsg);
   const u = new URL(location.origin + location.pathname);
   if (name) u.searchParams.set("from", name);
+  if (to) u.searchParams.set("to", to);
   if (msg) u.searchParams.set("msg", msg);
   if (songVal && String(songVal) !== "1") u.searchParams.set("song", String(songVal));
   return u.toString();
@@ -608,6 +784,8 @@ function showToast(el, txt) {
 }
 
 $("create").addEventListener("click", () => {
+  hasGesture = true;
+  playTapSfx();
   const val = clean($("nameInput").value, CONFIG.maxName);
   if (!val) {
     $("nameInput").focus();
@@ -635,20 +813,24 @@ async function handleShare(url, toastEl) {
 }
 
 $("shareBtn").addEventListener("click", () => {
+  hasGesture = true;
+  playTapSfx();
   trackEvent("card_share", {
     occasion: CONFIG.occasion || "birthday",
     method: "quick_share",
     song_id: "1"
   });
-  handleShare(buildCardUrl($("nameInput").value, "", "1"), $("toast"));
+  handleShare(buildCardUrl($("nameInput").value, "", "1", ""), $("toast"));
 });
 $("copyBtn").addEventListener("click", async () => {
+  hasGesture = true;
+  playTapSfx();
   trackEvent("card_share", {
     occasion: CONFIG.occasion || "birthday",
     method: "quick_copy",
     song_id: "1"
   });
-  await navigator.clipboard.writeText(buildCardUrl($("nameInput").value, "", "1"));
+  await navigator.clipboard.writeText(buildCardUrl($("nameInput").value, "", "1", ""));
   showToast($("toast"), "Link copied! Paste it anywhere.");
 });
 
@@ -683,6 +865,8 @@ function renderSongList() {
     pickBtn.append(dot, lbl);
 
     pickBtn.addEventListener("click", () => {
+      hasGesture = true;
+      playTapSfx();
       selectedSongId = String(s.id);
       renderSongList();
     });
@@ -694,6 +878,8 @@ function renderSongList() {
     playBtn.textContent = isPlaying ? "Stop" : "Listen";
     playBtn.addEventListener("click", (e) => {
       e.stopPropagation();
+      hasGesture = true;
+      playTapSfx();
       selectedSongId = String(s.id);
       if (isPlaying) {
         stopPreviewAudio();
@@ -713,12 +899,16 @@ function renderSongList() {
 
 function openStudio() {
   isStudioMode = true;
+  if (introVideo) introVideo.pause();
+  if (openVideo) openVideo.pause();
+  if (finaleVideo) finaleVideo.pause();
   replayBtn.hidden = true;
   studioBackdrop.hidden = false;
   studioBackdrop.setAttribute("aria-hidden", "false");
   studio.hidden = false;
   studio.setAttribute("aria-hidden", "false");
   if (params.get("from")) $("stName").value = clean(params.get("from"), CONFIG.maxName);
+  if (params.get("to")) $("stTo").value = clean(params.get("to"), CONFIG.maxTo);
   if (params.get("msg")) $("stMsg").value = clean(params.get("msg"), CONFIG.maxMsg);
   $("stCount").textContent = ($("stMsg").value.length) + "/" + CONFIG.maxMsg;
   renderSongList();
@@ -731,6 +921,9 @@ function closeStudio() {
   studioBackdrop.setAttribute("aria-hidden", "true");
   studio.hidden = true;
   studio.setAttribute("aria-hidden", "true");
+  if (state === "intro" && introVideo && introVideo.style.display !== "none") {
+    introVideo.play().catch(() => {});
+  }
 }
 
 $("stMsg").addEventListener("input", () => {
@@ -739,33 +932,45 @@ $("stMsg").addEventListener("input", () => {
 
 $("openStudio").addEventListener("click", (e) => {
   e.preventDefault();
+  hasGesture = true;
+  playTapSfx();
   bgm.pause();
   openStudio();
 });
 
 makeOwnBtn.addEventListener("click", () => {
   hasGesture = true;
+  playTapSfx();
   bgm.pause();
   openStudio();
 });
 
 $("studioClose").addEventListener("click", () => {
+  hasGesture = true;
+  playTapSfx();
   closeStudio();
 });
 
 studioBackdrop.addEventListener("click", (e) => {
-  if (e.target === studioBackdrop) closeStudio();
+  if (e.target === studioBackdrop) {
+    hasGesture = true;
+    closeStudio();
+  }
 });
 
 $("stPreview").addEventListener("click", () => {
   hasGesture = true;
+  playTapSfx();
   fromName = clean($("stName").value, CONFIG.maxName) || "Friend";
+  toName = clean($("stTo").value, CONFIG.maxTo);
   customMsg = clean($("stMsg").value, CONFIG.maxMsg);
   closeStudio();
   resetExperienceToIntro();
 });
 
 $("stCreate").addEventListener("click", () => {
+  hasGesture = true;
+  playTapSfx();
   const val = clean($("stName").value, CONFIG.maxName);
   if (!val) {
     $("stName").focus();
@@ -781,13 +986,17 @@ $("stCreate").addEventListener("click", () => {
 });
 
 $("stShareBtn").addEventListener("click", () => {
+  hasGesture = true;
+  playTapSfx();
   trackEvent("card_share", {
     method: "studio_share",
     ...getStudioEventParams()
   });
-  handleShare(buildCardUrl($("stName").value, $("stMsg").value, selectedSongId), $("stToast"));
+  handleShare(buildCardUrl($("stName").value, $("stMsg").value, selectedSongId, $("stTo").value), $("stToast"));
 });
 $("stCopyBtn").addEventListener("click", async () => {
+  hasGesture = true;
+  playTapSfx();
   const studioParams = getStudioEventParams();
   trackEvent("card_create", {
     action: "copy_link",
@@ -797,18 +1006,19 @@ $("stCopyBtn").addEventListener("click", async () => {
     method: "studio_copy",
     ...studioParams
   });
-  await navigator.clipboard.writeText(buildCardUrl($("stName").value, $("stMsg").value, selectedSongId));
+  await navigator.clipboard.writeText(buildCardUrl($("stName").value, $("stMsg").value, selectedSongId, $("stTo").value));
   showToast($("stToast"), "Link copied! Paste it anywhere.");
 });
 
 /* ================= Boot ================= */
 async function boot() {
   try {
-    const res = await fetch("config.json", { cache: "no-cache" });
+    const res = await fetch("config.json?v=20261224c", { cache: "no-cache" });
     if (res.ok) {
       const loaded = await res.json();
       CONFIG = { ...DEFAULT_CONFIG, ...loaded, palette: { ...DEFAULT_CONFIG.palette, ...(loaded.palette || {}) } };
       fromName = clean(params.get("from"), CONFIG.maxName) || "Friend";
+      toName = clean(params.get("to"), CONFIG.maxTo);
       customMsg = clean(params.get("msg"), CONFIG.maxMsg);
     }
   } catch (e) { /* file:// fallback uses DEFAULT_CONFIG */ }

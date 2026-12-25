@@ -16,18 +16,21 @@
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="A Birthday card just for you" />
-  <meta property="og:description" content="Tap to light the birthday candles and open your personal birthday wish." />
+  <meta property="og:description" content="Tap to open your gift, make a wish on the candles, and celebrate your special day." />
   <meta property="og:image" content="https://qen.us/birthday/assets/og.jpg" />
   <meta property="og:url" content="https://qen.us/birthday/" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="stylesheet" href="card.css?v=20261224a" />
+  <link rel="stylesheet" href="card.css?v=20261224c" />
 </head>
 <body>
   <div class="viewport">
-    <!-- L0: real photo background (cool twilight base + lit candlelight reveal) -->
+    <!-- L0: fallback stills + synced intro, gift-unboxing, and Google Flow celebration loop videos -->
     <img id="bgOff" class="bg-layer" alt="" />
     <img id="bgOn" class="bg-layer bg-on" alt="" />
+    <video id="introVideo" class="scene-video intro-video" autoplay muted playsinline loop preload="auto" poster="assets/bg_off.jpg"></video>
+    <video id="openVideo" class="scene-video open-video" muted playsinline preload="auto" poster="assets/bg_off.jpg"></video>
+    <video id="finaleVideo" class="scene-video finale-video" muted playsinline loop preload="auto" poster="assets/bg.jpg"></video>
 
     <!-- L1: 2D bokeh, wish spark, and candle glint canvas -->
     <canvas id="fx"></canvas>
@@ -56,7 +59,7 @@
       </button>
 
       <!-- step 2 trigger: wish spark above center candle -->
-      <button id="star" class="star" type="button" aria-label="Light the birthday candles" hidden>
+      <button id="star" class="star" type="button" aria-label="Make a wish on the birthday candles" hidden>
         <span class="pulse-ring star-ring" aria-hidden="true"></span>
         <span class="star-icon" aria-hidden="true">&#10024;</span>
       </button>
@@ -64,7 +67,7 @@
       <!-- prominent entry CTA to customize and send -->
       <button id="makeOwnBtn" class="make-own-btn" type="button">Make Your Own Card</button>
 
-      <!-- Flex stack keeps top message card & bottom share bar clear of center cake -->
+      <!-- Flex stack keeps top message card & bottom share bar clear of center cake & calligraphy -->
       <div class="reveal-stack">
         <section id="card" class="card" aria-hidden="true">
           <h1 id="title" class="foil"></h1>
@@ -102,8 +105,16 @@
           <h2 id="studioTitle" class="studio-title">Create Your Birthday Card</h2>
           <p class="studio-sub">Choose your music and write a personal birthday wish in any language.</p>
 
-          <label class="st-label" for="stName">Your name</label>
-          <input id="stName" class="st-input" type="text" maxlength="20" placeholder="e.g. Sarah" autocomplete="off" />
+          <div class="st-grid">
+            <div>
+              <label class="st-label" for="stName">Your name</label>
+              <input id="stName" class="st-input" type="text" maxlength="20" placeholder="e.g. Sarah" autocomplete="off" />
+            </div>
+            <div>
+              <label class="st-label" for="stTo">Recipient (optional)</label>
+              <input id="stTo" class="st-input" type="text" maxlength="20" placeholder="e.g. Alex" autocomplete="off" />
+            </div>
+          </div>
 
           <div class="st-label-row">
             <label class="st-label" for="stMsg">Personal wish (optional, any language)</label>
@@ -131,6 +142,6 @@
   </div>
 
   <audio id="bgm" preload="none" loop></audio>
-  <script src="card.js?v=20261224a"></script>
+  <script src="card.js?v=20261224c"></script>
 </body>
 </html>
