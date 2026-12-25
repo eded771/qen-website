@@ -4,7 +4,10 @@
 
 const DEFAULT_CONFIG = {
   occasion: "birthday",
-  introVideo: "assets/intro.mp4",
+  introVideo: "assets/intro.mp4?v=20261224d",
+  introPoster: "assets/intro_poster.jpg?v=20261224d",
+  introLoopStart: 1.45,
+  introLoopEnd: 3.60,
   openVideo: "assets/open.mp4",
   finaleVideo: "assets/finale.mp4",
   openPauseAt: 3.2,
@@ -512,14 +515,18 @@ function applyCardContent() {
   $("backHome").href = CONFIG.homeUrl || "../index.html";
 
   if (introVideo && CONFIG.introVideo) {
-    if (CONFIG.backgroundOff) introVideo.poster = CONFIG.backgroundOff;
+    if (CONFIG.introPoster || CONFIG.backgroundOff) {
+      introVideo.poster = CONFIG.introPoster || CONFIG.backgroundOff;
+    }
     if (!isStudioMode && introVideo.getAttribute("src") !== CONFIG.introVideo) {
       introVideo.src = CONFIG.introVideo;
     }
     introVideo.onerror = () => { introVideo.style.display = "none"; };
   }
   if (openVideo && CONFIG.openVideo) {
-    if (CONFIG.backgroundOff) openVideo.poster = CONFIG.backgroundOff;
+    if (CONFIG.introPoster || CONFIG.backgroundOff) {
+      openVideo.poster = CONFIG.introPoster || CONFIG.backgroundOff;
+    }
     if (!isStudioMode && openVideo.getAttribute("src") !== CONFIG.openVideo) {
       openVideo.src = CONFIG.openVideo;
     }
@@ -569,7 +576,26 @@ function enterFinaleReveal() {
     finaleVideo.classList.add("show");
   }
 
-  if (openVideo) {
+  if (introVideo) {
+  introVideo.addEventListener("timeupdate", () => {
+    if (state !== "intro") return;
+    const loopEnd = Number(CONFIG.introLoopEnd) || 3.60;
+    const loopStart = Number(CONFIG.introLoopStart) || 1.45;
+    if (introVideo.currentTime >= loopEnd) {
+      try { introVideo.currentTime = loopStart; } catch (e) {}
+    }
+  });
+  introVideo.addEventListener("ended", () => {
+    if (state !== "intro") return;
+    const loopStart = Number(CONFIG.introLoopStart) || 1.45;
+    try {
+      introVideo.currentTime = loopStart;
+      introVideo.play().catch(() => {});
+    } catch (e) {}
+  });
+}
+
+if (openVideo) {
     addStateTimer(() => {
       if (state === "revealed") {
         openVideo.classList.remove("show");
@@ -593,6 +619,25 @@ function enterFinaleReveal() {
     share.classList.add("show");
     share.setAttribute("aria-hidden", "false");
   }, reduceMotion ? 350 : 800);
+}
+
+if (introVideo) {
+  introVideo.addEventListener("timeupdate", () => {
+    if (state !== "intro") return;
+    const loopEnd = Number(CONFIG.introLoopEnd) || 3.60;
+    const loopStart = Number(CONFIG.introLoopStart) || 1.45;
+    if (introVideo.currentTime >= loopEnd) {
+      try { introVideo.currentTime = loopStart; } catch (e) {}
+    }
+  });
+  introVideo.addEventListener("ended", () => {
+    if (state !== "intro") return;
+    const loopStart = Number(CONFIG.introLoopStart) || 1.45;
+    try {
+      introVideo.currentTime = loopStart;
+      introVideo.play().catch(() => {});
+    } catch (e) {}
+  });
 }
 
 if (openVideo) {
@@ -637,7 +682,26 @@ function resetExperienceToIntro() {
     try { introVideo.currentTime = 0; } catch (e) {}
     if (!isStudioMode) introVideo.play().catch(() => {});
   }
-  if (openVideo) {
+  if (introVideo) {
+  introVideo.addEventListener("timeupdate", () => {
+    if (state !== "intro") return;
+    const loopEnd = Number(CONFIG.introLoopEnd) || 3.60;
+    const loopStart = Number(CONFIG.introLoopStart) || 1.45;
+    if (introVideo.currentTime >= loopEnd) {
+      try { introVideo.currentTime = loopStart; } catch (e) {}
+    }
+  });
+  introVideo.addEventListener("ended", () => {
+    if (state !== "intro") return;
+    const loopStart = Number(CONFIG.introLoopStart) || 1.45;
+    try {
+      introVideo.currentTime = loopStart;
+      introVideo.play().catch(() => {});
+    } catch (e) {}
+  });
+}
+
+if (openVideo) {
     openVideo.classList.remove("show");
     try { openVideo.pause(); openVideo.currentTime = 0; } catch (e) {}
   }
@@ -1013,7 +1077,7 @@ $("stCopyBtn").addEventListener("click", async () => {
 /* ================= Boot ================= */
 async function boot() {
   try {
-    const res = await fetch("config.json?v=20261224c", { cache: "no-cache" });
+    const res = await fetch("config.json?v=20261224d", { cache: "no-cache" });
     if (res.ok) {
       const loaded = await res.json();
       CONFIG = { ...DEFAULT_CONFIG, ...loaded, palette: { ...DEFAULT_CONFIG.palette, ...(loaded.palette || {}) } };

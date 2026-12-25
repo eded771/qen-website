@@ -1,7 +1,10 @@
 {
   "occasion": "birthday",
   "route": "/birthday",
-  "introVideo": "assets/intro.mp4",
+  "introVideo": "assets/intro.mp4?v=20261224d",
+  "introPoster": "assets/intro_poster.jpg?v=20261224d",
+  "introLoopStart": 1.45,
+  "introLoopEnd": 3.60,
   "openVideo": "assets/open.mp4",
   "finaleVideo": "assets/finale.mp4",
   "openPauseAt": 3.2,
