@@ -1,9 +1,41 @@
 {
-  "updated": "2026-12-27T12:55:23Z",
+  "updated": "2026-12-28T15:59:58Z",
   "category": "news",
   "items": [
     {
       "rank": 1,
+      "name": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 2,
+      "name": "I’m ready to hand my inbox over to AI",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 3,
+      "name": "The year AI broke our faith in the written world",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 4,
+      "name": "The AI race to where?",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 5,
       "name": "Jensen Huang and the dark side of the founder myth",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
@@ -11,42 +43,10 @@
       "promoCode": ""
     },
     {
-      "rank": 2,
+      "rank": 6,
       "name": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 3,
-      "name": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 4,
-      "name": "The night sky is not your server farm",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 5,
-      "name": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 6,
-      "name": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
       "isAffiliate": false,
       "promoCode": ""
     }
