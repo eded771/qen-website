@@ -1,0 +1,506 @@
+{
+  "updated": "2026-12-28",
+  "categories": [
+    {
+      "id": "featured",
+      "name": "Featured Top 10 (Live)",
+      "live": true,
+      "items": [
+        { "name": "Hermes Agent", "stars": "★ 276K+", "desc": "Open-source AI agent that remembers your workflow and evolves · Free", "url": "https://github.com/NousResearch/hermes-agent", "amazon": "https://www.amazon.com/s?k=mini+pc+32gb+ram+ai+server&tag=sale4all0b20-20", "amazonLabel": "AI Mini PC (#ad)", "saas": "https://customgpt.ai/?fpr=edward-b34185", "saasLabel": "CustomGPT.ai (#ad)" },
+        { "name": "n8n", "stars": "★ 215K+", "desc": "Visual workflow automation with native AI nodes · Self-host free", "url": "https://github.com/n8n-io/n8n", "amazon": "https://www.amazon.com/s?k=beelink+mini+pc+home+server&tag=sale4all0b20-20", "amazonLabel": "Self-Host Mini PC (#ad)", "saas": "https://systeme.io/?sa=sa028919073041d7837e7da26668730d8c727eeb71&sc=45974053144e88efaab2ed6553ed56ee16cf77b92", "saasLabel": "Systeme.io (#ad)" },
+        { "name": "Open WebUI", "stars": "★ 162K+", "desc": "Private ChatGPT-style interface running locally with Ollama · Free", "url": "https://github.com/open-webui/open-webui", "amazon": "https://www.amazon.com/s?k=rtx+4090+5080+gpu+local+ai&tag=sale4all0b20-20", "amazonLabel": "Local AI GPU (#ad)", "saas": "https://try.elevenlabs.io/jrr934rcgkaz", "saasLabel": "ElevenLabs (#ad)" },
+        { "name": "React Native", "stars": "★ 127K+", "desc": "Build native iOS and Android apps from a single codebase · Free", "url": "https://github.com/react/react-native", "amazon": "https://www.amazon.com/s?k=apple+mac+mini+m4+developer&tag=sale4all0b20-20", "amazonLabel": "Mac mini M4 (#ad)", "saas": "https://opus.pro/?via=edward46", "saasLabel": "OpusClip (#ad)" },
+        { "name": "Orca", "stars": "★ 183K+", "soon": true, "desc": "Run a fleet of AI coding bots using your own subscriptions", "url": "https://github.com/stablyai/orca" },
+        { "name": "awesome-design-md", "stars": "★ 140K+", "soon": true, "desc": "Brand DESIGN.md systems so coding agents generate matching UIs", "url": "https://github.com/VoltAgent/awesome-design-md" },
+        { "name": "Strata", "stars": "★ 63K+", "soon": true, "desc": "One-click local inference engine for big AI models", "url": "https://github.com/Niko1221/Strata" },
+        { "name": "OpenUI", "stars": "★ 23K+", "soon": true, "desc": "The open standard for Generative UI components", "url": "https://github.com/thesysdev/openui" },
+        { "name": "Magnitude", "stars": "★ 19K+", "soon": true, "desc": "Inference engine spreading models across GPU, RAM, and SSD", "url": "https://github.com/magnitudedev/magnitude" },
+        { "name": "Ollama", "soon": true, "desc": "Run open-source LLMs locally on macOS, Linux, and Windows", "url": "https://github.com/ollama/ollama" }
+      ]
+    },
+    {
+      "id": "ai-agents",
+      "name": "AI Agents",
+      "live": true,
+      "items": [
+        { "name": "Hermes Agent", "stars": "★ 276K+", "desc": "Self-improving personal AI agent · Free open-source", "url": "https://github.com/NousResearch/hermes-agent", "amazon": "https://www.amazon.com/s?k=mini+pc+32gb+ram+ai+server&tag=sale4all0b20-20", "amazonLabel": "AI Mini PC (#ad)", "saas": "https://customgpt.ai/?fpr=edward-b34185", "saasLabel": "CustomGPT.ai (#ad)" },
+        { "name": "AutoGPT", "soon": true, "desc": "Autonomous AI agent platform for research, content, and ops", "url": "https://github.com/Significant-Gravitas/AutoGPT" },
+        { "name": "LangGraph", "soon": true, "desc": "Build resilient stateful multi-agent workflows", "url": "https://github.com/langchain-ai/langgraph" },
+        { "name": "CrewAI", "soon": true, "desc": "Orchestrate role-playing autonomous AI agents", "url": "https://github.com/crewAIInc/crewAI" },
+        { "name": "Microsoft AutoGen", "soon": true, "desc": "Multi-agent conversation framework for LLM apps", "url": "https://github.com/microsoft/autogen" },
+        { "name": "MetaGPT", "soon": true, "desc": "Multi-agent software company framework", "url": "https://github.com/geekan/MetaGPT" },
+        { "name": "OpenHands", "soon": true, "desc": "Open platform for AI software development agents", "url": "https://github.com/All-Hands-AI/OpenHands" },
+        { "name": "Browser Use", "soon": true, "desc": "Make websites accessible for AI agents", "url": "https://github.com/browser-use/browser-use" },
+        { "name": "Orca", "soon": true, "desc": "Run a fleet of AI coding bots across desktop and mobile", "url": "https://github.com/stablyai/orca" },
+        { "name": "openclaw", "soon": true, "desc": "The AI that really does things across any OS and platform", "url": "https://github.com/openclaw/openclaw" }
+      ]
+    },
+    {
+      "id": "workflow-automation",
+      "name": "Workflow Automation",
+      "live": true,
+      "items": [
+        { "name": "n8n", "stars": "★ 215K+", "desc": "Visual workflow automation with native AI nodes · Self-host free", "url": "https://github.com/n8n-io/n8n", "amazon": "https://www.amazon.com/s?k=beelink+mini+pc+home+server&tag=sale4all0b20-20", "amazonLabel": "Self-Host Mini PC (#ad)", "saas": "https://systeme.io/?sa=sa028919073041d7837e7da26668730d8c727eeb71&sc=45974053144e88efaab2ed6553ed56ee16cf77b92", "saasLabel": "Systeme.io (#ad)" },
+        { "name": "Activepieces", "soon": true, "desc": "Open-source no-code business automation alternative to Zapier", "url": "https://github.com/activepieces/activepieces" },
+        { "name": "Dify", "soon": true, "desc": "Open-source LLM app development and workflow platform", "url": "https://github.com/langgenius/dify" },
+        { "name": "Node-RED", "soon": true, "desc": "Low-code programming for event-driven applications", "url": "https://github.com/node-red/node-red" },
+        { "name": "Windmill", "soon": true, "desc": "Open-source developer platform for scripts and workflows", "url": "https://github.com/windmill-labs/windmill" },
+        { "name": "Temporal", "soon": true, "desc": "Durable execution platform for mission-critical workflows", "url": "https://github.com/temporalio/temporal" },
+        { "name": "Apache Airflow", "soon": true, "desc": "Programmatically author, schedule, and monitor workflows", "url": "https://github.com/apache/airflow" },
+        { "name": "Prefect", "soon": true, "desc": "Modern workflow orchestration framework for Python", "url": "https://github.com/PrefectHQ/prefect" },
+        { "name": "Huginn", "soon": true, "desc": "Create agents that monitor and act on your behalf", "url": "https://github.com/huginn/huginn" },
+        { "name": "Kestra", "soon": true, "desc": "Declarative event-driven orchestration platform", "url": "https://github.com/kestra-io/kestra" }
+      ]
+    },
+    {
+      "id": "ai-web-ui",
+      "name": "AI Web UI & Local LLM",
+      "live": true,
+      "items": [
+        { "name": "Open WebUI", "stars": "★ 162K+", "desc": "Private ChatGPT-style interface running locally with Ollama", "url": "https://github.com/open-webui/open-webui", "amazon": "https://www.amazon.com/s?k=rtx+4090+5080+gpu+local+ai&tag=sale4all0b20-20", "amazonLabel": "Local AI GPU (#ad)", "saas": "https://try.elevenlabs.io/jrr934rcgkaz", "saasLabel": "ElevenLabs (#ad)" },
+        { "name": "Ollama", "soon": true, "desc": "Run open-source LLMs locally on macOS, Linux, and Windows", "url": "https://github.com/ollama/ollama" },
+        { "name": "LobeChat", "soon": true, "desc": "Modern open-source AI/LLM UI & framework", "url": "https://github.com/lobehub/lobe-chat" },
+        { "name": "LibreChat", "soon": true, "desc": "Enhanced ChatGPT clone supporting multiple AI providers", "url": "https://github.com/danny-avila/LibreChat" },
+        { "name": "AnythingLLM", "soon": true, "desc": "All-in-one desktop & Docker AI app with built-in RAG", "url": "https://github.com/Mintplex-Labs/anything-llm" },
+        { "name": "Jan", "soon": true, "desc": "Offline-first open-source alternative to ChatGPT", "url": "https://github.com/janhq/jan" },
+        { "name": "GPT4All", "soon": true, "desc": "Run local LLMs on consumer CPUs and GPUs", "url": "https://github.com/nomic-ai/gpt4all" },
+        { "name": "text-generation-webui", "soon": true, "desc": "Gradio web UI for running Large Language Models", "url": "https://github.com/oobabooga/text-generation-webui" },
+        { "name": "Cherry Studio", "soon": true, "desc": "Desktop client supporting multiple LLM providers", "url": "https://github.com/CherryHQ/cherry-studio" },
+        { "name": "NextChat", "soon": true, "desc": "Cross-platform ChatGPT web UI with one-click deploy", "url": "https://github.com/ChatGPTNextWeb/NextChat" }
+      ]
+    },
+    {
+      "id": "mobile-apps",
+      "name": "Mobile App Frameworks",
+      "live": true,
+      "items": [
+        { "name": "React Native", "stars": "★ 127K+", "desc": "Native iOS and Android apps from a single codebase", "url": "https://github.com/react/react-native", "amazon": "https://www.amazon.com/s?k=apple+mac+mini+m4+developer&tag=sale4all0b20-20", "amazonLabel": "Mac mini M4 (#ad)", "saas": "https://opus.pro/?via=edward46", "saasLabel": "OpusClip (#ad)" },
+        { "name": "Flutter", "soon": true, "desc": "Google UI toolkit for mobile, web, and desktop", "url": "https://github.com/flutter/flutter" },
+        { "name": "Expo", "soon": true, "desc": "Open-source platform for universal React apps", "url": "https://github.com/expo/expo" },
+        { "name": "Ionic Framework", "soon": true, "desc": "Cross-platform mobile UI toolkit using web tech", "url": "https://github.com/ionic-team/ionic-framework" },
+        { "name": "Capacitor", "soon": true, "desc": "Build cross-platform native apps with web technologies", "url": "https://github.com/ionic-team/capacitor" },
+        { "name": "Tauri", "soon": true, "desc": "Lightweight Rust-based cross-platform app framework", "url": "https://github.com/tauri-apps/tauri" },
+        { "name": "Kotlin Multiplatform", "soon": true, "desc": "Share code across Android, iOS, web, and desktop", "url": "https://github.com/JetBrains/kotlin" },
+        { "name": ".NET MAUI", "soon": true, "desc": "Cross-platform native UI framework by Microsoft", "url": "https://github.com/dotnet/maui" },
+        { "name": "NativeScript", "soon": true, "desc": "Build native mobile apps with JavaScript/TypeScript", "url": "https://github.com/NativeScript/NativeScript" },
+        { "name": "Lynx", "soon": true, "desc": "Cross-platform framework for native experiences", "url": "https://github.com/lynx-family/lynx" }
+      ]
+    },
+    {
+      "id": "coding-skills",
+      "name": "Coding Assistants & Skills",
+      "items": [
+        { "name": "superpowers", "soon": true, "desc": "Agentic skills framework & software development methodology", "url": "https://github.com/obra/superpowers" },
+        { "name": "awesome-design-md", "soon": true, "desc": "DESIGN.md brand systems for AI coding agents", "url": "https://github.com/VoltAgent/awesome-design-md" },
+        { "name": "Aider", "soon": true, "desc": "AI pair programming in your terminal", "url": "https://github.com/Aider-AI/aider" },
+        { "name": "Continue", "soon": true, "desc": "Open-source AI code assistant for VS Code and JetBrains", "url": "https://github.com/continuedev/continue" },
+        { "name": "Cline", "soon": true, "desc": "Autonomous coding agent right in your IDE", "url": "https://github.com/cline/cline" },
+        { "name": "Roo Code", "soon": true, "desc": "AI dev team of agents inside your editor", "url": "https://github.com/RooCodeInc/Roo-Code" },
+        { "name": "Tabby", "soon": true, "desc": "Self-hosted AI coding assistant", "url": "https://github.com/TabbyML/tabby" },
+        { "name": "OpenCode", "soon": true, "desc": "Open-source AI coding agent for the terminal", "url": "https://github.com/anomalyco/opencode" },
+        { "name": "SWE-agent", "soon": true, "desc": "Turn LMs into software engineering agents", "url": "https://github.com/SWE-agent/SWE-agent" },
+        { "name": "bolt.diy", "soon": true, "desc": "Prompt, run, edit, and deploy full-stack web apps with AI", "url": "https://github.com/stackblitz-labs/bolt.diy" }
+      ]
+    },
+    {
+      "id": "llm-inference",
+      "name": "LLM Inference & Engines",
+      "items": [
+        { "name": "llama.cpp", "soon": true, "desc": "LLM inference in C/C++ with minimal setup", "url": "https://github.com/ggerganov/llama.cpp" },
+        { "name": "vLLM", "soon": true, "desc": "High-throughput and memory-efficient LLM serving engine", "url": "https://github.com/vllm-project/vllm" },
+        { "name": "Strata", "soon": true, "desc": "One-click local inference engine for big AI models", "url": "https://github.com/Niko1221/Strata" },
+        { "name": "Magnitude", "soon": true, "desc": "Spread AI models across GPU, RAM, and SSD", "url": "https://github.com/magnitudedev/magnitude" },
+        { "name": "SGLang", "soon": true, "desc": "Fast serving framework for LLMs and VLMs", "url": "https://github.com/sgl-project/sglang" },
+        { "name": "TensorRT-LLM", "soon": true, "desc": "NVIDIA library for optimized LLM inference", "url": "https://github.com/NVIDIA/TensorRT-LLM" },
+        { "name": "MLX", "soon": true, "desc": "Apple Silicon array framework for machine learning", "url": "https://github.com/ml-explore/mlx" },
+        { "name": "ExLlamaV2", "soon": true, "desc": "Fast inference library for quantized LLMs on GPUs", "url": "https://github.com/turboderp/exllamav2" },
+        { "name": "LocalAI", "soon": true, "desc": "OpenAI-compatible self-hosted local inference API", "url": "https://github.com/mudler/LocalAI" },
+        { "name": "KoboldCpp", "soon": true, "desc": "Easy-to-use AI text generation software for GGUF models", "url": "https://github.com/LostRuins/koboldcpp" }
+      ]
+    },
+    {
+      "id": "rag-vector",
+      "name": "RAG, Memory & Vector DB",
+      "items": [
+        { "name": "RAGFlow", "soon": true, "desc": "Open-source RAG engine based on deep document understanding", "url": "https://github.com/infiniflow/ragflow" },
+        { "name": "Chroma", "soon": true, "desc": "AI-native open-source embedding database", "url": "https://github.com/chroma-core/chroma" },
+        { "name": "Qdrant", "soon": true, "desc": "High-performance vector similarity search engine", "url": "https://github.com/qdrant/qdrant" },
+        { "name": "Milvus", "soon": true, "desc": "Cloud-native vector database built for scalable AI", "url": "https://github.com/milvus-io/milvus" },
+        { "name": "Weaviate", "soon": true, "desc": "Open-source vector database for AI applications", "url": "https://github.com/weaviate/weaviate" },
+        { "name": "Mem0", "soon": true, "desc": "Universal memory layer for personalized AI agents", "url": "https://github.com/mem0ai/mem0" },
+        { "name": "LlamaIndex", "soon": true, "desc": "Data framework for connecting custom data to LLMs", "url": "https://github.com/run-llama/llama_index" },
+        { "name": "LightRAG", "soon": true, "desc": "Simple and fast retrieval-augmented generation", "url": "https://github.com/HKUDS/LightRAG" },
+        { "name": "GraphRAG", "soon": true, "desc": "Modular graph-based RAG system by Microsoft", "url": "https://github.com/microsoft/graphrag" },
+        { "name": "pgvector", "soon": true, "desc": "Open-source vector similarity search for PostgreSQL", "url": "https://github.com/pgvector/pgvector" }
+      ]
+    },
+    {
+      "id": "gen-ui",
+      "name": "Generative UI & Design Systems",
+      "items": [
+        { "name": "shadcn/ui", "soon": true, "desc": "Accessible, customizable UI components for React", "url": "https://github.com/shadcn-ui/ui" },
+        { "name": "OpenUI", "soon": true, "desc": "The open standard for Generative UI", "url": "https://github.com/thesysdev/openui" },
+        { "name": "Tailwind CSS", "soon": true, "desc": "Utility-first CSS framework for rapid UI development", "url": "https://github.com/tailwindlabs/tailwindcss" },
+        { "name": "Radix UI", "soon": true, "desc": "Unstyled, accessible React UI primitives", "url": "https://github.com/radix-ui/primitives" },
+        { "name": "Storybook", "soon": true, "desc": "Frontend workshop for building UI components in isolation", "url": "https://github.com/storybookjs/storybook" },
+        { "name": "Mantine", "soon": true, "desc": "Fully featured React components library", "url": "https://github.com/mantinedev/mantine" },
+        { "name": "DaisyUI", "soon": true, "desc": "Component library plugin for Tailwind CSS", "url": "https://github.com/saadeghi/daisyui" },
+        { "name": "Framer Motion", "soon": true, "desc": "Production-ready motion library for React", "url": "https://github.com/framer/motion" },
+        { "name": "Lucide Icons", "soon": true, "desc": "Clean and consistent open-source icon library", "url": "https://github.com/lucide-icons/lucide" },
+        { "name": "Penpot", "soon": true, "desc": "Open-source design and prototyping platform", "url": "https://github.com/penpot/penpot" }
+      ]
+    },
+    {
+      "id": "computer-vision",
+      "name": "Computer Vision & Image AI",
+      "items": [
+        { "name": "ComfyUI", "soon": true, "desc": "Powerful modular diffusion model GUI and backend", "url": "https://github.com/comfyanonymous/ComfyUI" },
+        { "name": "Stable Diffusion WebUI", "soon": true, "desc": "Browser interface for Stable Diffusion", "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui" },
+        { "name": "Ultralytics YOLO", "soon": true, "desc": "State-of-the-art real-time object detection", "url": "https://github.com/ultralytics/ultralytics" },
+        { "name": "OpenCV", "soon": true, "desc": "Open source computer vision library", "url": "https://github.com/opencv/opencv" },
+        { "name": "Fooocus", "soon": true, "desc": "Focused image generation software", "url": "https://github.com/lllyasviel/Fooocus" },
+        { "name": "Segment Anything", "soon": true, "desc": "Foundation model for image segmentation", "url": "https://github.com/facebookresearch/segment-anything" },
+        { "name": "Diffusers", "soon": true, "desc": "Hugging Face state-of-the-art diffusion models", "url": "https://github.com/huggingface/diffusers" },
+        { "name": "Upscayl", "soon": true, "desc": "Free and open-source AI image upscaler", "url": "https://github.com/upscayl/upscayl" },
+        { "name": "IOPaint", "soon": true, "desc": "AI image inpainting and object removal tool", "url": "https://github.com/Sanster/IOPaint" },
+        { "name": "InsightFace", "soon": true, "desc": "2D and 3D face analysis library", "url": "https://github.com/deepinsight/insightface" }
+      ]
+    },
+    {
+      "id": "voice-tts",
+      "name": "Voice, Audio & TTS AI",
+      "items": [
+        { "name": "OpenAI Whisper", "soon": true, "desc": "Robust speech recognition via large-scale supervision", "url": "https://github.com/openai/whisper" },
+        { "name": "WhisperX", "soon": true, "desc": "Fast speech recognition with word-level timestamps", "url": "https://github.com/m-bain/whisperX" },
+        { "name": "Coqui TTS", "soon": true, "desc": "Deep learning toolkit for text-to-speech", "url": "https://github.com/coqui-ai/TTS" },
+        { "name": "GPT-SoVITS", "soon": true, "desc": "Few-shot voice cloning and text-to-speech", "url": "https://github.com/RVC-Boss/GPT-SoVITS" },
+        { "name": "ChatTTS", "soon": true, "desc": "Generative speech model for daily dialogue", "url": "https://github.com/2noise/ChatTTS" },
+        { "name": "Kokoro", "soon": true, "desc": "Lightweight open-weight TTS model", "url": "https://github.com/hexgrad/kokoro" },
+        { "name": "Bark", "soon": true, "desc": "Text-prompted generative audio model", "url": "https://github.com/suno-ai/bark" },
+        { "name": "AudioCraft", "soon": true, "desc": "Music and audio generation library by Meta", "url": "https://github.com/facebookresearch/audiocraft" },
+        { "name": "Piper", "soon": true, "desc": "Fast, local neural text-to-speech system", "url": "https://github.com/rhasspy/piper" },
+        { "name": "F5-TTS", "soon": true, "desc": "Diffusion transformer text-to-speech system", "url": "https://github.com/SWivid/F5-TTS" }
+      ]
+    },
+    {
+      "id": "video-ai",
+      "name": "Video Generation & Editing AI",
+      "items": [
+        { "name": "FFmpeg", "soon": true, "desc": "Universal multimedia processing framework", "url": "https://github.com/FFmpeg/FFmpeg" },
+        { "name": "Remotion", "soon": true, "desc": "Make videos programmatically with React", "url": "https://github.com/remotion-dev/remotion" },
+        { "name": "MoneyPrinterTurbo", "soon": true, "desc": "Generate short videos from a topic or keyword", "url": "https://github.com/harry0703/MoneyPrinterTurbo" },
+        { "name": "LivePortrait", "soon": true, "desc": "Efficient portrait animation with stitching", "url": "https://github.com/KwaiVGI/LivePortrait" },
+        { "name": "Wan2.1", "soon": true, "desc": "Open and advanced video generation models", "url": "https://github.com/Wan-Video/Wan2.1" },
+        { "name": "HunyuanVideo", "soon": true, "desc": "Open-source large video generation model", "url": "https://github.com/Tencent/HunyuanVideo" },
+        { "name": "Open-Sora", "soon": true, "desc": "Open-source video generation pipeline", "url": "https://github.com/hpcaitech/Open-Sora" },
+        { "name": "CogVideo", "soon": true, "desc": "Text-to-video generation models", "url": "https://github.com/THUDM/CogVideo" },
+        { "name": "MoviePy", "soon": true, "desc": "Video editing with Python", "url": "https://github.com/Zulko/moviepy" },
+        { "name": "LosslessCut", "soon": true, "desc": "Swiss army knife of lossless video/audio editing", "url": "https://github.com/mifi/lossless-cut" }
+      ]
+    },
+    {
+      "id": "data-scraping",
+      "name": "Data Scraping & Crawling",
+      "items": [
+        { "name": "firecrawl", "soon": true, "desc": "Turn entire websites into LLM-ready markdown", "url": "https://github.com/firecrawl/firecrawl" },
+        { "name": "Crawl4AI", "soon": true, "desc": "Open-source LLM-friendly web crawler and scraper", "url": "https://github.com/unclecode/crawl4ai" },
+        { "name": "Playwright", "soon": true, "desc": "Modern browser automation and testing", "url": "https://github.com/microsoft/playwright" },
+        { "name": "Puppeteer", "soon": true, "desc": "Headless Chrome Node.js API", "url": "https://github.com/puppeteer/puppeteer" },
+        { "name": "Scrapy", "soon": true, "desc": "Fast high-level web crawling framework for Python", "url": "https://github.com/scrapy/scrapy" },
+        { "name": "yt-dlp", "soon": true, "desc": "Feature-rich command-line audio/video downloader", "url": "https://github.com/yt-dlp/yt-dlp" },
+        { "name": "Crawlee", "soon": true, "desc": "Web scraping and browser automation library", "url": "https://github.com/apify/crawlee" },
+        { "name": "Selenium", "soon": true, "desc": "Browser automation framework", "url": "https://github.com/SeleniumHQ/selenium" },
+        { "name": "Cheerio", "soon": true, "desc": "Fast, flexible HTML parser for Node.js", "url": "https://github.com/cheeriojs/cheerio" },
+        { "name": "Colly", "soon": true, "desc": "Lightning fast scraper framework for Go", "url": "https://github.com/gocolly/colly" }
+      ]
+    },
+    {
+      "id": "web-frontend",
+      "name": "Web Frontend Frameworks",
+      "items": [
+        { "name": "React", "soon": true, "desc": "Library for web and native user interfaces", "url": "https://github.com/facebook/react" },
+        { "name": "Vue.js", "soon": true, "desc": "Progressive JavaScript framework", "url": "https://github.com/vuejs/core" },
+        { "name": "Svelte", "soon": true, "desc": "Web development for the rest of us", "url": "https://github.com/sveltejs/svelte" },
+        { "name": "Angular", "soon": true, "desc": "Modern web developer's platform by Google", "url": "https://github.com/angular/angular" },
+        { "name": "Astro", "soon": true, "desc": "Web framework for content-driven websites", "url": "https://github.com/withastro/astro" },
+        { "name": "SolidJS", "soon": true, "desc": "Declarative, efficient JavaScript UI library", "url": "https://github.com/solidjs/solid" },
+        { "name": "Vite", "soon": true, "desc": "Next generation frontend tooling", "url": "https://github.com/vitejs/vite" },
+        { "name": "htmx", "soon": true, "desc": "High power tools for HTML", "url": "https://github.com/bigskysoftware/htmx" },
+        { "name": "Alpine.js", "soon": true, "desc": "Lightweight JavaScript framework for markup", "url": "https://github.com/alpinejs/alpine" },
+        { "name": "Qwik", "soon": true, "desc": "Instant-loading web apps without effort", "url": "https://github.com/QwikDev/qwik" }
+      ]
+    },
+    {
+      "id": "backend-api",
+      "name": "Backend & API Frameworks",
+      "items": [
+        { "name": "FastAPI", "soon": true, "desc": "High-performance modern Python web framework", "url": "https://github.com/fastapi/fastapi" },
+        { "name": "Django", "soon": true, "desc": "The web framework for perfectionists with deadlines", "url": "https://github.com/django/django" },
+        { "name": "Express", "soon": true, "desc": "Fast, minimalist web framework for Node.js", "url": "https://github.com/expressjs/express" },
+        { "name": "NestJS", "soon": true, "desc": "Progressive Node.js framework for scalable apps", "url": "https://github.com/nestjs/nest" },
+        { "name": "Spring Boot", "soon": true, "desc": "Production-grade Java applications made easy", "url": "https://github.com/spring-projects/spring-boot" },
+        { "name": "Gin", "soon": true, "desc": "HTTP web framework written in Go", "url": "https://github.com/gin-gonic/gin" },
+        { "name": "Hono", "soon": true, "desc": "Ultrafast web framework for the edge", "url": "https://github.com/honojs/hono" },
+        { "name": "Flask", "soon": true, "desc": "Lightweight WSGI web application framework", "url": "https://github.com/pallets/flask" },
+        { "name": "Axum", "soon": true, "desc": "Ergonomic and modular Rust web framework", "url": "https://github.com/tokio-rs/axum" },
+        { "name": "Ruby on Rails", "soon": true, "desc": "Full-stack web application framework in Ruby", "url": "https://github.com/rails/rails" }
+      ]
+    },
+    {
+      "id": "full-stack",
+      "name": "Full-Stack Frameworks",
+      "items": [
+        { "name": "Next.js", "soon": true, "desc": "The React framework for the web", "url": "https://github.com/vercel/next.js" },
+        { "name": "Nuxt", "soon": true, "desc": "The intuitive Vue full-stack framework", "url": "https://github.com/nuxt/nuxt" },
+        { "name": "Remix", "soon": true, "desc": "Build better websites with web standards", "url": "https://github.com/remix-run/remix" },
+        { "name": "SvelteKit", "soon": true, "desc": "Web development streamlined with Svelte", "url": "https://github.com/sveltejs/kit" },
+        { "name": "Supabase", "soon": true, "desc": "Open-source Firebase alternative with Postgres", "url": "https://github.com/supabase/supabase" },
+        { "name": "Appwrite", "soon": true, "desc": "Open-source backend server for web and mobile", "url": "https://github.com/appwrite/appwrite" },
+        { "name": "PocketBase", "soon": true, "desc": "Open-source realtime backend in 1 file", "url": "https://github.com/pocketbase/pocketbase" },
+        { "name": "Payload CMS", "soon": true, "desc": "Headless CMS and application framework", "url": "https://github.com/payloadcms/payload" },
+        { "name": "Laravel", "soon": true, "desc": "The PHP framework for web artisans", "url": "https://github.com/laravel/laravel" },
+        { "name": "TanStack Start", "soon": true, "desc": "Type-safe full-stack React framework", "url": "https://github.com/TanStack/router" }
+      ]
+    },
+    {
+      "id": "databases",
+      "name": "Databases & Storage",
+      "items": [
+        { "name": "PostgreSQL", "soon": true, "desc": "Advanced open-source relational database", "url": "https://github.com/postgres/postgres" },
+        { "name": "Redis", "soon": true, "desc": "In-memory data structure store and cache", "url": "https://github.com/redis/redis" },
+        { "name": "SQLite", "soon": true, "desc": "C-language library implementing a SQL database engine", "url": "https://github.com/sqlite/sqlite" },
+        { "name": "ClickHouse", "soon": true, "desc": "Real-time analytical DBMS", "url": "https://github.com/ClickHouse/ClickHouse" },
+        { "name": "DuckDB", "soon": true, "desc": "In-process SQL OLAP database management system", "url": "https://github.com/duckdb/duckdb" },
+        { "name": "MongoDB", "soon": true, "desc": "Document-oriented NoSQL database", "url": "https://github.com/mongodb/mongo" },
+        { "name": "MinIO", "soon": true, "desc": "High-performance S3-compatible object storage", "url": "https://github.com/minio/minio" },
+        { "name": "SurrealDB", "soon": true, "desc": "Scalable multi-model database for modern apps", "url": "https://github.com/surrealdb/surrealdb" },
+        { "name": "Prisma", "soon": true, "desc": "Next-generation Node.js and TypeScript ORM", "url": "https://github.com/prisma/prisma" },
+        { "name": "Drizzle ORM", "soon": true, "desc": "Headless TypeScript ORM with zero overhead", "url": "https://github.com/drizzle-team/drizzle-orm" }
+      ]
+    },
+    {
+      "id": "cloud-k8s",
+      "name": "Cloud Native & Kubernetes",
+      "items": [
+        { "name": "Kubernetes", "soon": true, "desc": "Production-grade container orchestration", "url": "https://github.com/kubernetes/kubernetes" },
+        { "name": "Helm", "soon": true, "desc": "The package manager for Kubernetes", "url": "https://github.com/helm/helm" },
+        { "name": "Terraform", "soon": true, "desc": "Infrastructure as Code tool", "url": "https://github.com/hashicorp/terraform" },
+        { "name": "OpenTofu", "soon": true, "desc": "Open-source fork of Terraform", "url": "https://github.com/opentofu/opentofu" },
+        { "name": "Argo CD", "soon": true, "desc": "Declarative GitOps continuous delivery for Kubernetes", "url": "https://github.com/argoproj/argo-cd" },
+        { "name": "Prometheus", "soon": true, "desc": "Monitoring system and time series database", "url": "https://github.com/prometheus/prometheus" },
+        { "name": "Grafana", "soon": true, "desc": "Open-source observability and visualization", "url": "https://github.com/grafana/grafana" },
+        { "name": "Traefik", "soon": true, "desc": "Cloud native application proxy", "url": "https://github.com/traefik/traefik" },
+        { "name": "Envoy", "soon": true, "desc": "Cloud-native high-performance edge/middle proxy", "url": "https://github.com/envoyproxy/envoy" },
+        { "name": "k3s", "soon": true, "desc": "Lightweight Kubernetes distribution", "url": "https://github.com/k3s-io/k3s" }
+      ]
+    },
+    {
+      "id": "devops-cicd",
+      "name": "DevOps, CI/CD & Containers",
+      "items": [
+        { "name": "Moby (Docker)", "soon": true, "desc": "Collaborative container ecosystem project", "url": "https://github.com/moby/moby" },
+        { "name": "Coolify", "soon": true, "desc": "Open-source self-hostable Vercel/Netlify alternative", "url": "https://github.com/coollabsio/coolify" },
+        { "name": "Dokploy", "soon": true, "desc": "Open-source deployment platform powered by Docker", "url": "https://github.com/Dokploy/dokploy" },
+        { "name": "Ansible", "soon": true, "desc": "Radically simple IT automation platform", "url": "https://github.com/ansible/ansible" },
+        { "name": "Caddy", "soon": true, "desc": "Fast, cross-platform web server with automatic HTTPS", "url": "https://github.com/caddyserver/caddy" },
+        { "name": "Nginx Proxy Manager", "soon": true, "desc": "Docker container for managing Nginx proxy hosts", "url": "https://github.com/NginxProxyManager/nginx-proxy-manager" },
+        { "name": "Uptime Kuma", "soon": true, "desc": "Self-hosted monitoring tool", "url": "https://github.com/louislam/uptime-kuma" },
+        { "name": "Jenkins", "soon": true, "desc": "Open-source automation server for CI/CD", "url": "https://github.com/jenkinsci/jenkins" },
+        { "name": "Podman", "soon": true, "desc": "Daemonless container engine", "url": "https://github.com/containers/podman" },
+        { "name": "Act", "soon": true, "desc": "Run your GitHub Actions locally", "url": "https://github.com/nektos/act" }
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity & Pentesting",
+      "items": [
+        { "name": "Nuclei", "soon": true, "desc": "Fast, customizable vulnerability scanner", "url": "https://github.com/projectdiscovery/nuclei" },
+        { "name": "Nmap", "soon": true, "desc": "Network discovery and security auditing tool", "url": "https://github.com/nmap/nmap" },
+        { "name": "Metasploit", "soon": true, "desc": "Penetration testing framework", "url": "https://github.com/rapid7/metasploit-framework" },
+        { "name": "OWASP ZAP", "soon": true, "desc": "Web application security scanner", "url": "https://github.com/zaproxy/zaproxy" },
+        { "name": "Trivy", "soon": true, "desc": "Find vulnerabilities in containers and repos", "url": "https://github.com/aquasecurity/trivy" },
+        { "name": "Wazuh", "soon": true, "desc": "Open-source security platform (SIEM & XDR)", "url": "https://github.com/wazuh/wazuh" },
+        { "name": "Vaultwarden", "soon": true, "desc": "Unofficial Bitwarden compatible server in Rust", "url": "https://github.com/dani-garcia/vaultwarden" },
+        { "name": "sqlmap", "soon": true, "desc": "Automatic SQL injection and database takeover tool", "url": "https://github.com/sqlmapproject/sqlmap" },
+        { "name": "Semgrep", "soon": true, "desc": "Lightweight static analysis for security", "url": "https://github.com/semgrep/semgrep" },
+        { "name": "Fail2ban", "soon": true, "desc": "Ban hosts that cause multiple authentication errors", "url": "https://github.com/fail2ban/fail2ban" }
+      ]
+    },
+    {
+      "id": "reverse-eng",
+      "name": "Reverse Engineering & Binary",
+      "items": [
+        { "name": "rea", "soon": true, "desc": "Reverse engineer anything from app behavior to native binaries", "url": "https://github.com/morluto/rea" },
+        { "name": "Ghidra", "soon": true, "desc": "Software reverse engineering framework by NSA", "url": "https://github.com/NationalSecurityAgency/ghidra" },
+        { "name": "Radare2", "soon": true, "desc": "UNIX-like reverse engineering framework", "url": "https://github.com/radareorg/radare2" },
+        { "name": "Rizin", "soon": true, "desc": "Free and open-source reverse engineering framework", "url": "https://github.com/rizinorg/rizin" },
+        { "name": "Frida", "soon": true, "desc": "Dynamic instrumentation toolkit for developers", "url": "https://github.com/frida/frida" },
+        { "name": "x64dbg", "soon": true, "desc": "Open-source x64/x32 debugger for Windows", "url": "https://github.com/x64dbg/x64dbg" },
+        { "name": "dnSpy", "soon": true, "desc": ".NET debugger and assembly editor", "url": "https://github.com/dnSpyEx/dnSpy" },
+        { "name": "jadx", "soon": true, "desc": "Dex to Java decompiler", "url": "https://github.com/skylot/jadx" },
+        { "name": "mitmproxy", "soon": true, "desc": "Interactive TLS-capable intercepting HTTP proxy", "url": "https://github.com/mitmproxy/mitmproxy" },
+        { "name": "ImHex", "soon": true, "desc": "Hex editor for reverse engineers and programmers", "url": "https://github.com/WerWolv/ImHex" }
+      ]
+    },
+    {
+      "id": "cli-terminal",
+      "name": "Developer CLI & Terminal Tools",
+      "items": [
+        { "name": "ripgrep", "soon": true, "desc": "Recursively searches directories for a regex pattern", "url": "https://github.com/BurntSushi/ripgrep" },
+        { "name": "fzf", "soon": true, "desc": "General-purpose command-line fuzzy finder", "url": "https://github.com/junegunn/fzf" },
+        { "name": "Oh My Zsh", "soon": true, "desc": "Framework for managing your zsh configuration", "url": "https://github.com/ohmyzsh/ohmyzsh" },
+        { "name": "Starship", "soon": true, "desc": "Minimal, blazing-fast customizable shell prompt", "url": "https://github.com/starship/starship" },
+        { "name": "bat", "soon": true, "desc": "A cat clone with syntax highlighting and Git integration", "url": "https://github.com/sharkdp/bat" },
+        { "name": "fd", "soon": true, "desc": "Simple, fast alternative to find", "url": "https://github.com/sharkdp/fd" },
+        { "name": "Lazygit", "soon": true, "desc": "Simple terminal UI for git commands", "url": "https://github.com/jesseduffield/lazygit" },
+        { "name": "Neovim", "soon": true, "desc": "Hyperextensible Vim-based text editor", "url": "https://github.com/neovim/neovim" },
+        { "name": "tmux", "soon": true, "desc": "Terminal multiplexer", "url": "https://github.com/tmux/tmux" },
+        { "name": "jq", "soon": true, "desc": "Lightweight command-line JSON processor", "url": "https://github.com/jqlang/jq" }
+      ]
+    },
+    {
+      "id": "testing-qa",
+      "name": "Testing & QA Automation",
+      "items": [
+        { "name": "Playwright", "soon": true, "desc": "End-to-end testing for modern web apps", "url": "https://github.com/microsoft/playwright" },
+        { "name": "Cypress", "soon": true, "desc": "Fast, easy and reliable browser testing", "url": "https://github.com/cypress-io/cypress" },
+        { "name": "Vitest", "soon": true, "desc": "Next generation Vite-native testing framework", "url": "https://github.com/vitest-dev/vitest" },
+        { "name": "Jest", "soon": true, "desc": "Delightful JavaScript testing framework", "url": "https://github.com/jestjs/jest" },
+        { "name": "pytest", "soon": true, "desc": "Mature full-featured Python testing tool", "url": "https://github.com/pytest-dev/pytest" },
+        { "name": "k6", "soon": true, "desc": "Modern load testing tool using Go and JS", "url": "https://github.com/grafana/k6" },
+        { "name": "Locust", "soon": true, "desc": "Scalable user load testing tool in Python", "url": "https://github.com/locustio/locust" },
+        { "name": "Appium", "soon": true, "desc": "Cross-platform mobile app automation", "url": "https://github.com/appium/appium" },
+        { "name": "Storybook", "soon": true, "desc": "UI component testing and documentation", "url": "https://github.com/storybookjs/storybook" },
+        { "name": "Postman/Newman", "soon": true, "desc": "Command-line collection runner for API testing", "url": "https://github.com/postmanlabs/newman" }
+      ]
+    },
+    {
+      "id": "docs-kb",
+      "name": "Documentation & Knowledge Base",
+      "items": [
+        { "name": "Docusaurus", "soon": true, "desc": "Easy to maintain open-source documentation websites", "url": "https://github.com/facebook/docusaurus" },
+        { "name": "VitePress", "soon": true, "desc": "Vite & Vue powered static site generator", "url": "https://github.com/vuejs/vitepress" },
+        { "name": "MkDocs Material", "soon": true, "desc": "Documentation that simply works", "url": "https://github.com/squidfunk/mkdocs-material" },
+        { "name": "Outline", "soon": true, "desc": "Fast, collaborative team knowledge base", "url": "https://github.com/outline/outline" },
+        { "name": "AFFiNE", "soon": true, "desc": "Open-source Notion/Miro alternative", "url": "https://github.com/toeverything/AFFiNE" },
+        { "name": "AppFlowy", "soon": true, "desc": "Open-source collaborative workspace", "url": "https://github.com/AppFlowy-IO/AppFlowy" },
+        { "name": "Logseq", "soon": true, "desc": "Privacy-first local knowledge base", "url": "https://github.com/logseq/logseq" },
+        { "name": "SiYuan", "soon": true, "desc": "Privacy-first personal knowledge management system", "url": "https://github.com/siyuan-note/siyuan" },
+        { "name": "Wiki.js", "soon": true, "desc": "Modern and powerful wiki app on Node.js", "url": "https://github.com/requarks/wiki" },
+        { "name": "Mintlify", "soon": true, "desc": "Documentation starter kit", "url": "https://github.com/mintlify/starter" }
+      ]
+    },
+    {
+      "id": "analytics-bi",
+      "name": "Analytics, BI & Visualization",
+      "items": [
+        { "name": "Apache Superset", "soon": true, "desc": "Data visualization and exploration platform", "url": "https://github.com/apache/superset" },
+        { "name": "Metabase", "soon": true, "desc": "Simple open-source BI tool for everyone", "url": "https://github.com/metabase/metabase" },
+        { "name": "PostHog", "soon": true, "desc": "Open-source product analytics and session replay", "url": "https://github.com/PostHog/posthog" },
+        { "name": "Plausible Analytics", "soon": true, "desc": "Lightweight, privacy-friendly web analytics", "url": "https://github.com/plausible/analytics" },
+        { "name": "Umami", "soon": true, "desc": "Privacy-focused alternative to Google Analytics", "url": "https://github.com/umami-software/umami" },
+        { "name": "D3.js", "soon": true, "desc": "Bring data to life with SVG, Canvas, and HTML", "url": "https://github.com/d3/d3" },
+        { "name": "Apache ECharts", "soon": true, "desc": "Powerful interactive charting library", "url": "https://github.com/apache/echarts" },
+        { "name": "Chart.js", "soon": true, "desc": "Simple HTML5 charts for designers and developers", "url": "https://github.com/chartjs/Chart.js" },
+        { "name": "Streamlit", "soon": true, "desc": "Turn data scripts into shareable web apps", "url": "https://github.com/streamlit/streamlit" },
+        { "name": "Redash", "soon": true, "desc": "Connect and query data sources, build dashboards", "url": "https://github.com/getredash/redash" }
+      ]
+    },
+    {
+      "id": "browser-ext",
+      "name": "Browser Extensions & Automation",
+      "items": [
+        { "name": "uBlock Origin", "soon": true, "desc": "Efficient wide-spectrum content blocker", "url": "https://github.com/gorhill/uBlock" },
+        { "name": "Dark Reader", "soon": true, "desc": "Dark mode for every website", "url": "https://github.com/darkreader/darkreader" },
+        { "name": "Bitwarden Clients", "soon": true, "desc": "Open-source password manager clients", "url": "https://github.com/bitwarden/clients" },
+        { "name": "Plasmo", "soon": true, "desc": "Browser extension framework", "url": "https://github.com/PlasmoHQ/plasmo" },
+        { "name": "WXT", "soon": true, "desc": "Next-gen web extension framework", "url": "https://github.com/wxt-dev/wxt" },
+        { "name": "Refined GitHub", "soon": true, "desc": "Browser extension simplifying the GitHub UI", "url": "https://github.com/refined-github/refined-github" },
+        { "name": "Tampermonkey", "soon": true, "desc": "Userscript manager for modern browsers", "url": "https://github.com/Tampermonkey/tampermonkey" },
+        { "name": "SponsorBlock", "soon": true, "desc": "Skip sponsor segments on YouTube videos", "url": "https://github.com/ajayyy/SponsorBlock" },
+        { "name": "SingleFile", "soon": true, "desc": "Save a complete web page into a single HTML file", "url": "https://github.com/gildas-lormeau/SingleFile" },
+        { "name": "Vimium", "soon": true, "desc": "Keyboard shortcuts for web browsing", "url": "https://github.com/philc/vimium" }
+      ]
+    },
+    {
+      "id": "game-3d",
+      "name": "Game Engines & 3D Graphics",
+      "items": [
+        { "name": "Godot Engine", "soon": true, "desc": "Multi-platform 2D and 3D open-source game engine", "url": "https://github.com/godotengine/godot" },
+        { "name": "Three.js", "soon": true, "desc": "JavaScript 3D library for the web", "url": "https://github.com/mrdoob/three.js" },
+        { "name": "Blender", "soon": true, "desc": "Official mirror of Blender 3D creation suite", "url": "https://github.com/blender/blender" },
+        { "name": "Bevy", "soon": true, "desc": "Data-driven game engine built in Rust", "url": "https://github.com/bevyengine/bevy" },
+        { "name": "Babylon.js", "soon": true, "desc": "Web-based 3D rendering engine", "url": "https://github.com/BabylonJS/Babylon.js" },
+        { "name": "PixiJS", "soon": true, "desc": "Fast 2D HTML5 rendering engine", "url": "https://github.com/pixijs/pixijs" },
+        { "name": "Phaser", "soon": true, "desc": "Fun, free and fast 2D game framework", "url": "https://github.com/phaserjs/phaser" },
+        { "name": "Raylib", "soon": true, "desc": "Simple and easy-to-use library for game programming", "url": "https://github.com/raysan5/raylib" },
+        { "name": "Excalibur", "soon": true, "desc": "2D TypeScript game engine for the web", "url": "https://github.com/excaliburjs/Excalibur" },
+        { "name": "React Three Fiber", "soon": true, "desc": "React renderer for Three.js", "url": "https://github.com/pmndrs/react-three-fiber" }
+      ]
+    },
+    {
+      "id": "blockchain-web3",
+      "name": "Blockchain, Web3 & Crypto",
+      "items": [
+        { "name": "Bitcoin", "soon": true, "desc": "Bitcoin Core integration/staging tree", "url": "https://github.com/bitcoin/bitcoin" },
+        { "name": "Ethereum go-ethereum", "soon": true, "desc": "Official Go implementation of Ethereum", "url": "https://github.com/ethereum/go-ethereum" },
+        { "name": "Solana", "soon": true, "desc": "Web-scale blockchain for fast, secure dApps", "url": "https://github.com/solana-labs/solana" },
+        { "name": "Foundry", "soon": true, "desc": "Blazing fast Ethereum app development toolkit", "url": "https://github.com/foundry-rs/foundry" },
+        { "name": "Hardhat", "soon": true, "desc": "Ethereum development environment for professionals", "url": "https://github.com/NomicFoundation/hardhat" },
+        { "name": "OpenZeppelin Contracts", "soon": true, "desc": "Library for secure smart contract development", "url": "https://github.com/OpenZeppelin/openzeppelin-contracts" },
+        { "name": "ethers.js", "soon": true, "desc": "Complete Ethereum library and wallet implementation", "url": "https://github.com/ethers-io/ethers.js" },
+        { "name": "viem", "soon": true, "desc": "TypeScript interface for Ethereum", "url": "https://github.com/wevm/viem" },
+        { "name": "wagmi", "soon": true, "desc": "React hooks for Ethereum", "url": "https://github.com/wevm/wagmi" },
+        { "name": "IPFS Kubo", "soon": true, "desc": "Distributed file system implementation in Go", "url": "https://github.com/ipfs/kubo" }
+      ]
+    },
+    {
+      "id": "iot-robotics",
+      "name": "IoT, Robotics & Hardware",
+      "items": [
+        { "name": "Home Assistant", "soon": true, "desc": "Open-source home automation putting privacy first", "url": "https://github.com/home-assistant/core" },
+        { "name": "Arduino", "soon": true, "desc": "Open-source electronics platform", "url": "https://github.com/arduino/Arduino" },
+        { "name": "ESPHome", "soon": true, "desc": "Control ESP8266/ESP32 devices with YAML", "url": "https://github.com/esphome/esphome" },
+        { "name": "ROS 2", "soon": true, "desc": "Robot Operating System 2", "url": "https://github.com/ros2/ros2" },
+        { "name": "PlatformIO", "soon": true, "desc": "Professional collaborative platform for embedded dev", "url": "https://github.com/platformio/platformio-core" },
+        { "name": "MicroPython", "soon": true, "desc": "Lean Python implementation for microcontrollers", "url": "https://github.com/micropython/micropython" },
+        { "name": "Zigbee2MQTT", "soon": true, "desc": "Zigbee to MQTT bridge without vendor hubs", "url": "https://github.com/Koenkk/zigbee2mqtt" },
+        { "name": "Tasmota", "soon": true, "desc": "Alternative firmware for ESP devices", "url": "https://github.com/arendst/Tasmota" },
+        { "name": "Meshtastic", "soon": true, "desc": "Open-source off-grid mesh communication", "url": "https://github.com/meshtastic/firmware" },
+        { "name": "PX4 Autopilot", "soon": true, "desc": "Open-source flight control software for drones", "url": "https://github.com/PX4/PX4-Autopilot" }
+      ]
+    },
+    {
+      "id": "self-hosted",
+      "name": "Self-Hosted Apps & Homelab",
+      "items": [
+        { "name": "Nextcloud", "soon": true, "desc": "Safe home for all your data and collaboration", "url": "https://github.com/nextcloud/server" },
+        { "name": "Immich", "soon": true, "desc": "High-performance self-hosted photo and video backup", "url": "https://github.com/immich-app/immich" },
+        { "name": "Jellyfin", "soon": true, "desc": "Free software media system", "url": "https://github.com/jellyfin/jellyfin" },
+        { "name": "Paperless-ngx", "soon": true, "desc": "Community-supported document management system", "url": "https://github.com/paperless-ngx/paperless-ngx" },
+        { "name": "AdGuard Home", "soon": true, "desc": "Network-wide ads and trackers blocking DNS server", "url": "https://github.com/AdguardTeam/AdGuardHome" },
+        { "name": "Pi-hole", "soon": true, "desc": "Black hole for internet advertisements", "url": "https://github.com/pi-hole/pi-hole" },
+        { "name": "Syncthing", "soon": true, "desc": "Open continuous file synchronization", "url": "https://github.com/syncthing/syncthing" },
+        { "name": "Homepage", "soon": true, "desc": "Modern, customizable application dashboard", "url": "https://github.com/gethomepage/homepage" },
+        { "name": "Cal.com", "soon": true, "desc": "Scheduling infrastructure for everyone", "url": "https://github.com/calcom/cal.com" },
+        { "name": "Gitea", "soon": true, "desc": "Git with a cup of tea — painless self-hosted Git", "url": "https://github.com/go-gitea/gitea" }
+      ]
+    },
+    {
+      "id": "awesome-lists",
+      "name": "Awesome Lists & Learning",
+      "items": [
+        { "name": "awesome", "soon": true, "desc": "Awesome lists about all kinds of interesting topics", "url": "https://github.com/sindresorhus/awesome" },
+        { "name": "freeCodeCamp", "soon": true, "desc": "Learn to code for free", "url": "https://github.com/freeCodeCamp/freeCodeCamp" },
+        { "name": "build-your-own-x", "soon": true, "desc": "Master programming by recreating your favorite tech", "url": "https://github.com/codecrafters-io/build-your-own-x" },
+        { "name": "developer-roadmap", "soon": true, "desc": "Interactive roadmaps, guides and content for devs", "url": "https://github.com/kamranahmedse/developer-roadmap" },
+        { "name": "system-design-primer", "soon": true, "desc": "Learn how to design large-scale systems", "url": "https://github.com/donnemartin/system-design-primer" },
+        { "name": "public-apis", "soon": true, "desc": "Collective list of free APIs", "url": "https://github.com/public-apis/public-apis" },
+        { "name": "awesome-selfhosted", "soon": true, "desc": "List of Free Software network services and web apps", "url": "https://github.com/awesome-selfhosted/awesome-selfhosted" },
+        { "name": "free-programming-books", "soon": true, "desc": "Freely available programming books", "url": "https://github.com/EbookFoundation/free-programming-books" },
+        { "name": "coding-interview-university", "soon": true, "desc": "Complete computer science study plan", "url": "https://github.com/jwasham/coding-interview-university" },
+        { "name": "awesome-python", "soon": true, "desc": "Curated list of awesome Python frameworks and libraries", "url": "https://github.com/vinta/awesome-python" }
+      ]
+    }
+  ]
+}

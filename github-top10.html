@@ -361,19 +361,24 @@
       }).join("");
     }
 
-    categories.forEach(cat => {
-      const btn = document.createElement("button");
-      btn.className = "cat-btn";
-      btn.dataset.id = cat.id;
-      btn.innerHTML = `<span>${cat.name}</span>${cat.live ? '<span class="live-dot">Live</span>' : ''}`;
-      btn.addEventListener("click", () => {
-        renderCategory(cat);
-        document.getElementById("results-panel").scrollIntoView({ behavior: "smooth", block: "start" });
+    async function init() {
+      const res = await fetch("data/github-top10.json");
+      const data = await res.json();
+      const categories = data.categories || [];
+      categories.forEach(cat => {
+        const btn = document.createElement("button");
+        btn.className = "cat-btn";
+        btn.dataset.id = cat.id;
+        btn.innerHTML = `<span>${cat.name}</span>${cat.live ? '<span class="live-dot">Live</span>' : ''}`;
+        btn.addEventListener("click", () => {
+          renderCategory(cat);
+          document.getElementById("results-panel").scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+        grid.appendChild(btn);
       });
-      grid.appendChild(btn);
-    });
-
-    renderCategory(categories[0]);
+      if (categories.length) renderCategory(categories[0]);
+    }
+    init();
   </script>
 </body>
 </html>
