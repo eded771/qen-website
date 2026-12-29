@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Glossary (A–Z) — Every AI Term &amp; Top 10 Tools | qen.us</title>
+  <meta name="description" content="Complete A–Z AI glossary covering all 9 major AI categories. Search any AI term and jump directly to its curated Top 10 official tools on QEN.us." />
+  <style>
+    :root {
+      --bg: #05070b;
+      --surface: #0e121a;
+      --surface-hover: #161c28;
+      --border: #252d3d;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --blue: #2563eb;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      padding: 28px 16px 64px;
+    }
+    .wrap { max-width: 1020px; margin: 0 auto; }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: clamp(26px, 4.5vw, 38px);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+    .subtitle {
+      font-size: 14.5px;
+      color: #cbd5e1;
+      margin-bottom: 18px;
+    }
+    .search-box {
+      width: 100%;
+      padding: 12px 16px;
+      font-size: 15px;
+      border-radius: 10px;
+      border: 1px solid #334155;
+      background: var(--surface);
+      color: #fff;
+      margin-bottom: 14px;
+    }
+    .search-box:focus { outline: none; border-color: var(--accent); }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .pill {
+      appearance: none;
+      background: var(--surface);
+      color: #cbd5e1;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .pill:hover { border-color: #64748b; color: #fff; }
+    .pill.active { background: var(--blue); border-color: var(--blue); color: #fff; }
+    .stats {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    .az-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 10px;
+    }
+    .term-card {
+      display: block;
+      text-decoration: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+      color: var(--text);
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .term-card:hover {
+      background: var(--surface-hover);
+      border-color: var(--accent);
+    }
+    .term-word {
+      font-size: 15px;
+      font-weight: 800;
+      color: #fff;
+      text-transform: capitalize;
+      margin-bottom: 3px;
+    }
+    .term-cat {
+      font-size: 12px;
+      color: var(--accent);
+    }
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 32px;
+      font-size: 14px;
+    }
+    .nav-links a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .nav-links a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      margin-top: 14px;
+      font-size: 12px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">QEN.US · A–Z AI DIRECTORY</div>
+      <h1>AI Glossary (A–Z)</h1>
+      <p class="subtitle">Every major AI term mapped to the 9 Big Categories and curated Top 10 official tool lists.</p>
+      <input type="search" id="glossarySearch" class="search-box" placeholder="Search any AI term (e.g. RAG, TTS, MCP, n8n, LLM, Ollama)..." autocomplete="off" />
+      <nav class="filters" id="catFilters" aria-label="Filter by 9 AI categories"></nav>
+      <div class="stats" id="stats">Loading AI glossary...</div>
+    </header>
+
+    <section class="az-grid" id="azGrid"></section>
+
+    <div class="nav-links">
+      <a href="https://qen.us">← QEN.us Home</a>
+      <a href="github-top10.html">GitHub Top 10 (30 Categories) →</a>
+      <a href="https://qen.us/blog" target="_blank" rel="noopener">QEN Guide Blog ↗</a>
+    </div>
+    <footer>© 2026 qen.us · AI Taxonomy &amp; Glossary</footer>
+  </main>
+
+  <script>
+    (async function () {
+      const searchEl = document.getElementById("glossarySearch");
+      const filtersEl = document.getElementById("catFilters");
+      const gridEl = document.getElementById("azGrid");
+      const statsEl = document.getElementById("stats");
+
+      let categories = [];
+      let allTerms = [];
+      let activeCat = "all";
+
+      try {
+        const res = await fetch("data/ai-taxonomy-keywords.json");
+        const data = await res.json();
+        categories = data.categories || [];
+      } catch (e) {
+        statsEl.textContent = "Failed to load glossary data.";
+        return;
+      }
+
+      const seen = new Set();
+      categories.forEach(cat => {
+        (cat.keywords || []).forEach(kw => {
+          const key = kw.toLowerCase();
+          if (seen.has(key)) return;
+          seen.add(key);
+          let targetUrl = cat.url;
+          let targetLabel = cat.name;
+          for (const sub of (cat.subcategories || [])) {
+            if ((sub.keywords || []).some(sk => sk.toLowerCase() === key)) {
+              targetUrl = sub.url;
+              targetLabel = `${cat.name} · ${sub.name}`;
+              break;
+            }
+          }
+          allTerms.push({ word: kw, catId: cat.id, label: targetLabel, url: targetUrl });
+        });
+      });
+      allTerms.sort((a, b) => a.word.localeCompare(b.word));
+
+      const allBtn = document.createElement("button");
+      allBtn.className = "pill active";
+      allBtn.textContent = `All (${allTerms.length})`;
+      allBtn.addEventListener("click", () => { activeCat = "all"; updateActive(allBtn); render(); });
+      filtersEl.appendChild(allBtn);
+
+      categories.forEach(cat => {
+        const btn = document.createElement("button");
+        btn.className = "pill";
+        btn.textContent = cat.name;
+        btn.addEventListener("click", () => { activeCat = cat.id; updateActive(btn); render(); });
+        filtersEl.appendChild(btn);
+      });
+
+      function updateActive(activeBtn) {
+        filtersEl.querySelectorAll(".pill").forEach(p => p.classList.remove("active"));
+        activeBtn.classList.add("active");
+      }
+
+      function render() {
+        const q = searchEl.value.trim().toLowerCase();
+        const filtered = allTerms.filter(t => {
+          const catOk = activeCat === "all" || t.catId === activeCat;
+          const qOk = !q || t.word.toLowerCase().includes(q) || t.label.toLowerCase().includes(q);
+          return catOk && qOk;
+        });
+        statsEl.textContent = `Showing ${filtered.length} of ${allTerms.length} AI terms across ${categories.length} categories`;
+        gridEl.innerHTML = filtered.map(t =>
+          `<a class="term-card" href="${t.url}">
+            <div class="term-word">${t.word}</div>
+            <div class="term-cat">${t.label} →</div>
+          </a>`
+        ).join("");
+      }
+
+      searchEl.addEventListener("input", render);
+      render();
+    })();
+  </script>
+</body>
+</html>
