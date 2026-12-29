@@ -170,7 +170,8 @@
     <a class="big ten" id="btnTen" href="ten.html" target="_blank" rel="noopener noreferrer">QEN.us Top 10</a>
     <a class="post" href="ai.html">AI tools directory</a>
     <a class="hub-link" href="https://qen.us/blog" target="_blank" rel="noopener noreferrer">QEN Guide (Blog) ↗</a>
-    <form action="links.html" method="get"><input type="search" name="q" placeholder="search QEN.US"></form>
+    <form action="links.html" method="get" id="qenSearchForm"><input type="search" name="q" id="qenSearchInput" placeholder="search QEN.US" autocomplete="off"></form>
+    <div id="aiTaxResults" style="display:none;margin:6px 0 10px;border:1px solid #334155;border-radius:8px;background:#0f141f;padding:6px;text-align:left;font-size:12px;max-height:260px;overflow-y:auto;"></div>
     <table class="cal" id="cal"></table>
     <div class="adbox"><b>Advertise</b><br>Put your business here.<br><a href="info.html#ads">ad inquiries</a></div>
     <ul>
@@ -737,6 +738,63 @@
       box.innerHTML = loggedOut;
     }
   });
+</script>
+<script>
+(function(){
+  const input = document.getElementById("qenSearchInput");
+  const box = document.getElementById("aiTaxResults");
+  if (!input || !box) return;
+  let taxData = null;
+  let loading = false;
+
+  async function ensureTax() {
+    if (taxData || loading) return;
+    loading = true;
+    try {
+      const res = await fetch("data/ai-taxonomy-keywords.json");
+      if (res.ok) taxData = await res.json();
+    } catch (e) {}
+    loading = false;
+  }
+
+  function render() {
+    const q = input.value.trim().toLowerCase();
+    if (!q || !taxData || !taxData.categories) {
+      box.style.display = "none";
+      box.innerHTML = "";
+      return;
+    }
+    const hits = [];
+    for (const cat of taxData.categories) {
+      const subHits = (cat.subcategories || []).filter(s =>
+        s.name.toLowerCase().includes(q) || (s.keywords || []).some(k => k.toLowerCase().includes(q))
+      );
+      const catMatch = cat.name.toLowerCase().includes(q) || (cat.keywords || []).some(k => k.toLowerCase().includes(q));
+      if (subHits.length) {
+        subHits.forEach(s => hits.push({ label: s.name, parent: cat.name, url: s.url }));
+      } else if (catMatch) {
+        hits.push({ label: cat.name, parent: "Top 10 Category", url: cat.url });
+      }
+    }
+    if (!hits.length) {
+      box.style.display = "none";
+      box.innerHTML = "";
+      return;
+    }
+    box.innerHTML = hits.slice(0, 8).map(h =>
+      `<a href="${h.url}" style="display:block;padding:6px 8px;border-radius:6px;color:#f8fafc;text-decoration:none;border-bottom:1px solid #1e293b;">
+        <strong>${h.label}</strong><br><span style="color:#94a3b8;font-size:11px;">${h.parent} →</span>
+      </a>`
+    ).join("");
+    box.style.display = "block";
+  }
+
+  input.addEventListener("focus", ensureTax);
+  input.addEventListener("input", async () => { await ensureTax(); render(); });
+  document.addEventListener("click", (e) => {
+    if (!box.contains(e.target) && e.target !== input) box.style.display = "none";
+  });
+})();
 </script>
 <script src="chat-widget.js"></script>
 <script type="text/javascript" src="https://s.skimresources.com/js/314942X1803788.skimlinks.js"></script>

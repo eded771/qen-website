@@ -1,0 +1,167 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-28",
+  "categories": [
+    {
+      "id": "models-labs",
+      "name": "AI Models & Labs",
+      "url": "ai-rankings-top10.html",
+      "keywords": [
+        "llm", "large language model", "foundation model", "frontier model", "open weight",
+        "gpt", "gpt-5", "gpt-4o", "openai", "claude", "anthropic", "gemini", "google deepmind",
+        "llama", "meta ai", "grok", "xai", "deepseek", "qwen", "mistral", "cohere", "phi",
+        "reasoning", "chain of thought", "multimodal", "vision model", "benchmark", "leaderboard",
+        "arena", "lmsys", "mmlu", "eval", "alignment", "ai safety", "policy", "token", "context window",
+        "fine-tuning", "lora", "qlora", "distillation", "quantization", "moe", "transformer", "diffusion"
+      ],
+      "subcategories": [
+        { "name": "AI Rankings & Leaderboards", "url": "ai-rankings-top10.html", "keywords": ["benchmark", "leaderboard", "arena", "lmsys", "ranking", "mmlu", "eval"] },
+        { "name": "Models Marketplace", "url": "models-marketplace-top10.html", "keywords": ["open weight", "huggingface", "model hub", "weights", "download model"] },
+        { "name": "Claude Ecosystem", "url": "claude-top10.html", "keywords": ["claude", "anthropic", "sonnet", "opus", "haiku", "claude code"] }
+      ]
+    },
+    {
+      "id": "assistants-productivity",
+      "name": "AI Assistants & Productivity",
+      "url": "ai-tools-top10.html",
+      "keywords": [
+        "chatbot", "chat", "assistant", "copilot", "writing", "copywriting", "paraphrase",
+        "grammar", "translation", "translate", "summary", "summarizer", "research", "perplexity",
+        "ai search", "deep research", "citation", "meeting", "transcription", "notetaker", "notes",
+        "slides", "presentation", "deck", "powerpoint", "docs", "spreadsheet", "excel", "email",
+        "calendar", "scheduling", "productivity", "brainstorm", "mindmap", "pdf", "chatpdf", "notion ai"
+      ],
+      "subcategories": [
+        { "name": "Chatbots", "url": "ai-top10.html?cat=tools&sub=chatbots", "keywords": ["chatbot", "chat", "assistant", "chatgpt", "claude", "gemini", "grok"] },
+        { "name": "Writing", "url": "ai-top10.html?cat=tools&sub=writing", "keywords": ["writing", "copywriting", "blog", "grammar", "paraphrase", "email"] },
+        { "name": "Research & Search", "url": "ai-top10.html?cat=tools&sub=research", "keywords": ["research", "search", "perplexity", "citation", "deep research", "pdf"] },
+        { "name": "Meetings & Notes", "url": "ai-top10.html?cat=tools&sub=meetings", "keywords": ["meeting", "notes", "notetaker", "transcription", "summary"] },
+        { "name": "Design & Slides", "url": "ai-top10.html?cat=tools&sub=design", "keywords": ["slides", "presentation", "deck", "powerpoint", "design"] }
+      ]
+    },
+    {
+      "id": "media-generation",
+      "name": "AI Image, Video & Audio",
+      "url": "ai-top10.html?cat=tools&sub=video",
+      "keywords": [
+        "image", "image generator", "text to image", "midjourney", "flux", "stable diffusion",
+        "dalle", "upscale", "upscaler", "inpainting", "background remover", "photo editor",
+        "video", "video generator", "text to video", "image to video", "sora", "runway", "kling",
+        "veo", "pika", "hailuo", "luma", "shorts", "reels", "tiktok", "opusclip", "clip",
+        "captions", "subtitle", "avatar", "heygen", "synthesia", "lip sync", "dubbing",
+        "voice", "tts", "text to speech", "stt", "speech to text", "whisper", "whisperx",
+        "elevenlabs", "voice clone", "music", "suno", "udio", "sfx", "sound effect", "audio", "podcast",
+        "3d", "blender", "three.js", "nerf", "gaussian splatting"
+      ],
+      "subcategories": [
+        { "name": "Image AI", "url": "ai-top10.html?cat=tools&sub=image", "keywords": ["image", "photo", "midjourney", "flux", "stable diffusion", "upscale", "inpainting"] },
+        { "name": "Video AI", "url": "ai-top10.html?cat=tools&sub=video", "keywords": ["video", "sora", "runway", "kling", "veo", "shorts", "opusclip", "avatar", "heygen"] },
+        { "name": "Voice & Music", "url": "ai-top10.html?cat=tools&sub=voice-music", "keywords": ["voice", "tts", "stt", "whisper", "elevenlabs", "music", "suno", "audio", "sfx"] }
+      ]
+    },
+    {
+      "id": "coding-dev",
+      "name": "AI Coding & Dev Tools",
+      "url": "build-with-ai-top10.html",
+      "keywords": [
+        "coding", "code", "programming", "developer", "ide", "cursor", "windsurf", "vscode",
+        "copilot", "claude code", "codex", "aider", "cline", "roo code", "continue",
+        "vibe coding", "app builder", "no-code", "low-code", "v0", "bolt", "lovable", "replit",
+        "react", "react native", "nextjs", "typescript", "python", "rust", "go", "javascript",
+        "frontend", "backend", "api", "full-stack", "mobile app", "ios", "android", "flutter",
+        "testing", "qa", "playwright", "cypress", "debugging", "code review", "git", "github",
+        "ui", "design system", "tailwind", "shadcn", "generative ui", "superpowers"
+      ],
+      "subcategories": [
+        { "name": "Coding Tools", "url": "ai-top10.html?cat=tools&sub=coding", "keywords": ["coding", "code", "ide", "cursor", "windsurf", "copilot", "aider", "cline"] },
+        { "name": "Build with AI", "url": "build-with-ai-top10.html", "keywords": ["app builder", "v0", "bolt", "lovable", "replit", "vibe coding", "no-code"] },
+        { "name": "Mobile App Frameworks", "url": "github-top10.html", "keywords": ["react native", "flutter", "expo", "mobile app", "ios", "android"] }
+      ]
+    },
+    {
+      "id": "agents-automation",
+      "name": "AI Agents & Automation",
+      "url": "github-top10.html",
+      "keywords": [
+        "agent", "ai agent", "agents", "agentic", "multi-agent", "autonomous", "hermes", "hermes agent",
+        "autogpt", "langgraph", "crewai", "autogen", "metagpt", "openhands", "orca", "openclaw",
+        "automation", "workflow", "n8n", "zapier", "make", "activepieces", "dify", "node-red",
+        "browser use", "computer use", "rpa", "mcp", "model context protocol", "tool use",
+        "function calling", "webhook", "scheduler", "cron", "bot", "bots", "orchestration"
+      ],
+      "subcategories": [
+        { "name": "Automation", "url": "ai-top10.html?cat=tools&sub=automation", "keywords": ["automation", "workflow", "n8n", "zapier", "make", "activepieces", "webhook"] },
+        { "name": "AI Agents (GitHub Top 10)", "url": "github-top10.html", "keywords": ["agent", "ai agent", "hermes", "autogpt", "langgraph", "crewai", "mcp", "orca"] }
+      ]
+    },
+    {
+      "id": "opensource-local",
+      "name": "AI Open Source & Local",
+      "url": "github-top10.html",
+      "keywords": [
+        "github", "open source", "opensource", "repo", "repository", "stars", "trending",
+        "local ai", "local llm", "offline ai", "self-hosted", "self host", "homelab", "docker",
+        "ollama", "open webui", "lm studio", "jan", "gpt4all", "llama.cpp", "vllm", "sglang",
+        "strata", "magnitude", "mlx", "gguf", "comfyui", "webui", "lobechat", "librechat",
+        "anythingllm", "mini pc", "gpu", "rtx", "reverse engineering", "rea", "ghidra", "cli", "terminal",
+        "awesome", "awesome list", "linux", "raspberry pi"
+      ],
+      "subcategories": [
+        { "name": "All 30 GitHub Categories", "url": "github-top10.html", "keywords": ["github", "open source", "repo", "ollama", "open webui", "local llm", "self-hosted", "docker"] }
+      ]
+    },
+    {
+      "id": "data-rag-cloud",
+      "name": "AI Data, RAG & Cloud",
+      "url": "services-infra-top10.html",
+      "keywords": [
+        "data", "dataset", "rag", "retrieval", "vector", "vector db", "embedding", "embeddings",
+        "chroma", "qdrant", "milvus", "weaviate", "pinecone", "pgvector", "memory", "mem0",
+        "llamaindex", "langchain", "graphrag", "lightrag", "ragflow", "knowledge graph",
+        "scraping", "crawler", "crawling", "firecrawl", "crawl4ai", "playwright", "scrapy", "apify",
+        "database", "postgres", "postgresql", "supabase", "firebase", "sqlite", "duckdb", "redis",
+        "cloud", "gpu cloud", "serverless", "vps", "hosting", "kubernetes", "k8s", "terraform",
+        "mlops", "api", "router", "openrouter", "analytics", "bi", "dashboard", "cybersecurity", "security"
+      ],
+      "subcategories": [
+        { "name": "Services & Infra Top 10", "url": "services-infra-top10.html", "keywords": ["cloud", "gpu", "vps", "hosting", "api", "database", "supabase", "mlops"] },
+        { "name": "RAG, Vector DB & Scraping (GitHub)", "url": "github-top10.html", "keywords": ["rag", "vector", "chroma", "qdrant", "firecrawl", "scraping", "crawler"] }
+      ]
+    },
+    {
+      "id": "business-industries",
+      "name": "AI Business & Industries",
+      "url": "services-top10.html",
+      "keywords": [
+        "business", "saas", "startup", "marketing", "seo", "geo", "ads", "advertising", "social media",
+        "sales", "crm", "lead gen", "funnel", "systeme", "affiliate", "ecommerce", "e-commerce",
+        "amazon", "shopify", "dropshipping", "customer support", "helpdesk", "finance", "fintech",
+        "trading", "stock", "crypto", "web3", "blockchain", "accounting", "tax", "legal", "contract",
+        "healthcare", "medical", "therapy", "education", "tutor", "real estate", "travel", "insurance",
+        "hr", "recruiting", "enterprise", "consulting", "automation agency"
+      ],
+      "subcategories": [
+        { "name": "AI Automation Services", "url": "automation.html", "keywords": ["automation agency", "consulting", "website package", "setup service"] },
+        { "name": "Services Top 10", "url": "services-top10.html", "keywords": ["business", "marketing", "finance", "legal", "healthcare", "real estate", "travel"] },
+        { "name": "Hot Deals & Affiliate Picks", "url": "hot-deals-top10.html", "keywords": ["deal", "deals", "discount", "coupon", "amazon", "affiliate"] }
+      ]
+    },
+    {
+      "id": "news-jobs-learning",
+      "name": "AI News, Jobs & Learning",
+      "url": "learn-ai-top10.html",
+      "keywords": [
+        "news", "ai news", "newsletter", "blog", "report", "trend", "trends", "update",
+        "learn", "learning", "course", "courses", "tutorial", "guide", "roadmap", "bootcamp",
+        "certification", "certificate", "degree", "university", "prompt", "prompts", "prompt engineering",
+        "community", "discord", "reddit", "conference", "paper", "arxiv", "research paper",
+        "jobs", "job", "career", "hiring", "salary", "freelance", "remote", "ai engineer", "money", "side hustle"
+      ],
+      "subcategories": [
+        { "name": "Learn AI Top 10", "url": "learn-ai-top10.html", "keywords": ["learn", "course", "tutorial", "roadmap", "certification", "prompt engineering"] },
+        { "name": "AI Jobs Top 10", "url": "ai-jobs-top10.html", "keywords": ["jobs", "career", "hiring", "salary", "freelance", "remote", "ai engineer"] },
+        { "name": "News & Media Top 10", "url": "news-media-top10.html", "keywords": ["news", "newsletter", "paper", "arxiv", "trend", "report"] }
+      ]
+    }
+  ]
+}
