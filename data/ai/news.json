@@ -1,9 +1,41 @@
 {
-  "updated": "2026-12-29T14:48:20Z",
+  "updated": "2026-12-30T13:56:22Z",
   "category": "news",
   "items": [
     {
       "rank": 1,
+      "name": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 2,
+      "name": "The year AI hacked it all",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 3,
+      "name": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 4,
+      "name": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 5,
       "name": "PlayStation has been training AI on your personal data for months",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
@@ -11,42 +43,10 @@
       "promoCode": ""
     },
     {
-      "rank": 2,
+      "rank": 6,
       "name": "Claude’s office suite is a logical step toward workplace slopification",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 3,
-      "name": "A guide to Congress’ big plans for Big Tech",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 4,
-      "name": "Anthropic removes Claude feature that silently scanned your devices",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 5,
-      "name": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 6,
-      "name": "I’m ready to hand my inbox over to AI",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
       "isAffiliate": false,
       "promoCode": ""
     }
