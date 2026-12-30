@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The 2026 Creator AI Stack | Qen.us</title>
+  <meta name="description" content="Build, edit, voice, and monetize faceless videos faster with the 2026 Qen.us Creator AI Stack." />
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #141821;
+      --card-hover: #1a202c;
+      --border: #232a38;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --badge: #1e293b;
+      --gold: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .disclosure {
+      background: #111622;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12px;
+      text-align: center;
+      padding: 8px 14px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    .brand {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 18px;
+    }
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+    .chip {
+      text-decoration: none;
+      color: var(--text);
+      background: var(--badge);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .chip:hover { border-color: var(--accent); }
+    section { margin-top: 32px; }
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 560px) {
+      .grid-2 { grid-template-columns: 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .card:hover {
+      background: var(--card-hover);
+      border-color: #334155;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .card-title {
+      font-size: 16px;
+      font-weight: 700;
+    }
+    .tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold);
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.28);
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .card-desc {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 10px 14px;
+      border-radius: 10px;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .btn-ghost {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .btn-ghost:hover {
+      background: var(--badge);
+      border-color: var(--accent);
+    }
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .row {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .row-info { min-width: 0; }
+    .row-title { font-size: 14px; font-weight: 700; }
+    .row-desc { font-size: 12px; color: var(--muted); }
+    .row a {
+      flex-shrink: 0;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text);
+      background: var(--badge);
+      border: 1px solid var(--border);
+      padding: 7px 12px;
+      border-radius: 8px;
+    }
+    .row a:hover { border-color: var(--accent); }
+    footer {
+      margin-top: 44px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    footer a { color: var(--text); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="disclosure">
+    Affiliate Disclosure (#ad): Some links below are affiliate links. Qen may earn a commission at no extra cost to you.
+  </div>
+
+  <main class="container">
+    <header>
+      <div class="brand">QEN.US · CREATOR HUB</div>
+      <h1>The 2026 Creator AI Stack</h1>
+      <p class="subtitle">Build, edit, voice, and monetize faceless videos faster with our tested starter stack.</p>
+      <nav class="chips" aria-label="Sections">
+        <a class="chip" href="#core">Core 4-Tool Pack</a>
+        <a class="chip" href="#growth">Growth Add-Ons</a>
+        <a class="chip" href="#security">Privacy &amp; Gear</a>
+        <a class="chip" href="https://qen.us/github-top10.html">GitHub Top 10</a>
+      </nav>
+    </header>
+
+    <section id="core">
+      <h2>Core 4-Tool Starter Pack</h2>
+      <div class="grid grid-2">
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <div class="card-title">OpusClip</div>
+              <span class="tag">Video</span>
+            </div>
+            <p class="card-desc">Turn one long video into 10+ vertical Shorts with auto-reframing and viral hook scoring.</p>
+          </div>
+          <a class="btn" href="https://opus.pro/?via=edward46" target="_blank" rel="sponsored nofollow noopener">Try OpusClip ↗</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <div class="card-title">ElevenLabs</div>
+              <span class="tag">Voice</span>
+            </div>
+            <p class="card-desc">Ultra-natural AI voiceovers with human pacing and emotional delivery for Shorts and reels.</p>
+          </div>
+          <a class="btn" href="https://try.elevenlabs.io/jrr934rcgkaz" target="_blank" rel="sponsored nofollow noopener">Try ElevenLabs ↗</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <div class="card-title">Descript</div>
+              <span class="tag">Editing</span>
+            </div>
+            <p class="card-desc">Edit video like a document. Cut filler words and dead air simply by deleting text.</p>
+          </div>
+          <a class="btn" href="https://get.descript.com/y2y9awylg0c8" target="_blank" rel="sponsored nofollow noopener">Try Descript ↗</a>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="card-top">
+              <div class="card-title">Systeme.io</div>
+              <span class="tag">Funnel</span>
+            </div>
+            <p class="card-desc">All-in-one landing pages, funnels, and email automation to turn views into recurring revenue.</p>
+          </div>
+          <a class="btn" href="https://systeme.io/?sa=sa028919073041d7837e7da26668730d8c727eeb71&sc=45974053144e88efaab2ed6553ed56ee16cf77b92" target="_blank" rel="sponsored nofollow noopener">Start Free ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="growth">
+      <h2>Growth Add-Ons</h2>
+      <div class="list">
+        <div class="row">
+          <div class="row-info">
+            <div class="row-title">Fliki</div>
+            <div class="row-desc">Fast script-to-video drafts for vertical clips.</div>
+          </div>
+          <a href="https://fliki.ai?via=edward-jin" target="_blank" rel="sponsored nofollow noopener">Open ↗</a>
+        </div>
+        <div class="row">
+          <div class="row-info">
+            <div class="row-title">Murf AI</div>
+            <div class="row-desc">Studio-style voiceover alternative for brand channels.</div>
+          </div>
+          <a href="https://get.murf.ai/ahsh5lwk6fze" target="_blank" rel="sponsored nofollow noopener">Open ↗</a>
+        </div>
+        <div class="row">
+          <div class="row-info">
+            <div class="row-title">Mangools</div>
+            <div class="row-desc">Beginner-friendly SEO keyword research and rank tracking.</div>
+          </div>
+          <a href="https://mangools.com#a6b25d88e6aee08392a540eb8" target="_blank" rel="sponsored nofollow noopener">Open ↗</a>
+        </div>
+        <div class="row">
+          <div class="row-info">
+            <div class="row-title">Aragon AI</div>
+            <div class="row-desc">Studio-quality AI headshots — use code <strong>STJNVIXX</strong>.</div>
+          </div>
+          <a href="https://www.aragon.ai/?via=edward-jin" target="_blank" rel="sponsored nofollow noopener">Open ↗</a>
+        </div>
+        <div class="row">
+          <div class="row-info">
+            <div class="row-title">EmailOctopus</div>
+            <div class="row-desc">Simple, low-cost newsletter tool for creators.</div>
+          </div>
+          <a href="https://emailoctopus.com/?ref=edward" target="_blank" rel="sponsored nofollow noopener">Open ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="security">
+      <h2>Privacy &amp; Creator Gear</h2>
+      <div class="list">
+        <div class="row">
+          <div class="row-info">
+            <div class="row-title">NordVPN</div>
+            <div class="row-desc">Secure public Wi-Fi and remote creator workflows.</div>
+          </div>
+          <a href="https://go.nordvpn.net/aff_c?offer_id=15&aff_id=164015&url_id=902" target="_blank" rel="sponsored nofollow noopener">Open ↗</a>
+        </div>
+        <div class="row">
+          <div class="row-info">
+            <div class="row-title">NordPass</div>
+            <div class="row-desc">Password manager for multi-channel team accounts.</div>
+          </div>
+          <a href="https://go.nordpass.io/aff_c?offer_id=488&aff_id=164015&url_id=9356" target="_blank" rel="sponsored nofollow noopener">Open ↗</a>
+        </div>
+        <div class="row">
+          <div class="row-info">
+            <div class="row-title">Amazon Creator Gear (#ad)</div>
+            <div class="row-desc">Budget mics, LED lights, and desk tripods.</div>
+          </div>
+          <a href="https://www.amazon.com/s?k=youtube+creator+microphone+light+kit&tag=sale4all0b20-20" target="_blank" rel="sponsored nofollow noopener">Shop ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p><a href="https://qen.us">Qen.us</a> · <a href="https://qen.us/github-top10.html">GitHub Top 10</a> · <a href="https://qen.us/blog/">Blog</a></p>
+    </footer>
+  </main>
+</body>
+</html>
