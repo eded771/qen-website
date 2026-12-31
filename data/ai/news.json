@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-30T13:56:22Z",
+  "updated": "2026-12-31T14:10:43Z",
   "category": "news",
   "items": [
     {
       "rank": 1,
+      "name": "2026’s biggest power play",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 2,
+      "name": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 3,
       "name": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
@@ -11,7 +27,7 @@
       "promoCode": ""
     },
     {
-      "rank": 2,
+      "rank": 4,
       "name": "The year AI hacked it all",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
@@ -19,7 +35,7 @@
       "promoCode": ""
     },
     {
-      "rank": 3,
+      "rank": 5,
       "name": "Google pulls yet another Pixel AI feature that it hyped at launch",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
@@ -27,26 +43,10 @@
       "promoCode": ""
     },
     {
-      "rank": 4,
+      "rank": 6,
       "name": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 5,
-      "name": "PlayStation has been training AI on your personal data for months",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 6,
-      "name": "Claude’s office suite is a logical step toward workplace slopification",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
       "isAffiliate": false,
       "promoCode": ""
     }
