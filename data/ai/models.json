@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31T14:10:43Z",
+  "updated": "2027-01-01T14:46:48Z",
   "category": "models",
   "items": [
     {
       "rank": 1,
       "name": "Qwen/Qwen3.8-27B",
-      "desc": "image-text-to-text · 21,729 likes on Hugging Face.",
+      "desc": "image-text-to-text · 21,738 likes on Hugging Face.",
       "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
       "isAffiliate": false,
       "promoCode": ""
@@ -13,7 +13,7 @@
     {
       "rank": 2,
       "name": "Lightricks/LTX-2.5",
-      "desc": "image-to-video · 18,235 likes on Hugging Face.",
+      "desc": "image-to-video · 18,364 likes on Hugging Face.",
       "url": "https://huggingface.co/Lightricks/LTX-2.5",
       "isAffiliate": false,
       "promoCode": ""
@@ -21,7 +21,7 @@
     {
       "rank": 3,
       "name": "black-forest-labs/FLUX.1-dev",
-      "desc": "text-to-image · 16,495 likes on Hugging Face.",
+      "desc": "text-to-image · 16,506 likes on Hugging Face.",
       "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
       "isAffiliate": false,
       "promoCode": ""
@@ -29,7 +29,7 @@
     {
       "rank": 4,
       "name": "deepseek-ai/DeepSeek-R1",
-      "desc": "text-generation · 13,770 likes on Hugging Face.",
+      "desc": "text-generation · 13,773 likes on Hugging Face.",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
       "isAffiliate": false,
       "promoCode": ""
@@ -37,7 +37,7 @@
     {
       "rank": 5,
       "name": "Qwen/Qwen4-35B-A3B",
-      "desc": "image-text-to-text · 12,608 likes on Hugging Face.",
+      "desc": "image-text-to-text · 12,759 likes on Hugging Face.",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "isAffiliate": false,
       "promoCode": ""
@@ -45,7 +45,7 @@
     {
       "rank": 6,
       "name": "moonshotai/Kimi-K3",
-      "desc": "image-text-to-text · 11,922 likes on Hugging Face.",
+      "desc": "image-text-to-text · 11,920 likes on Hugging Face.",
       "url": "https://huggingface.co/moonshotai/Kimi-K3",
       "isAffiliate": false,
       "promoCode": ""
@@ -53,31 +53,31 @@
     {
       "rank": 7,
       "name": "facebook/sam3",
-      "desc": "mask-generation · 9,930 likes on Hugging Face.",
+      "desc": "mask-generation · 9,967 likes on Hugging Face.",
       "url": "https://huggingface.co/facebook/sam3",
       "isAffiliate": false,
       "promoCode": ""
     },
     {
       "rank": 8,
-      "name": "meta-llama/Llama-3.1-8B-Instruct",
-      "desc": "text-generation · 8,602 likes on Hugging Face.",
-      "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
+      "name": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "desc": "text-generation · 8,637 likes on Hugging Face.",
+      "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
       "isAffiliate": false,
       "promoCode": ""
     },
     {
       "rank": 9,
-      "name": "meta-llama/Meta-Llama-3-8B-Instruct",
-      "desc": "text-generation · 8,585 likes on Hugging Face.",
-      "url": "https://huggingface.co/meta-llama/Meta-Llama-3-8B-Instruct",
+      "name": "meta-llama/Llama-3.1-8B-Instruct",
+      "desc": "text-generation · 8,609 likes on Hugging Face.",
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct",
       "isAffiliate": false,
       "promoCode": ""
     },
     {
       "rank": 10,
       "name": "stabilityai/stable-diffusion-xl-base-1.0",
-      "desc": "text-to-image · 8,535 likes on Hugging Face.",
+      "desc": "text-to-image · 8,540 likes on Hugging Face.",
       "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0",
       "isAffiliate": false,
       "promoCode": ""
