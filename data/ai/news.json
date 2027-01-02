@@ -1,9 +1,25 @@
 {
-  "updated": "2027-01-01T14:46:48Z",
+  "updated": "2027-01-02T13:20:39Z",
   "category": "news",
   "items": [
     {
       "rank": 1,
+      "name": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 2,
+      "name": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "desc": "Latest AI news via The Verge AI.",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "isAffiliate": false,
+      "promoCode": ""
+    },
+    {
+      "rank": 3,
       "name": "Meet the new tech laws of 2027",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
@@ -11,7 +27,7 @@
       "promoCode": ""
     },
     {
-      "rank": 2,
+      "rank": 4,
       "name": "2026’s biggest power play",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
@@ -19,7 +35,7 @@
       "promoCode": ""
     },
     {
-      "rank": 3,
+      "rank": 5,
       "name": "Google’s Gemini AI code breach is being investigated by the FBI",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
@@ -27,26 +43,10 @@
       "promoCode": ""
     },
     {
-      "rank": 4,
+      "rank": 6,
       "name": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "desc": "Latest AI news via The Verge AI.",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 5,
-      "name": "The year AI hacked it all",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "isAffiliate": false,
-      "promoCode": ""
-    },
-    {
-      "rank": 6,
-      "name": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "desc": "Latest AI news via The Verge AI.",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
       "isAffiliate": false,
       "promoCode": ""
     }
