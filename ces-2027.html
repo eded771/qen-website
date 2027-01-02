@@ -333,6 +333,25 @@
         setTimeout(function() { btn.textContent = orig; }, 1800);
       });
     }
+    // Standardized GA4 affiliate_click tracking (single send_to to prevent double counting)
+    (function initAffiliateTracking() {
+      var links = document.querySelectorAll('a.tap-btn[rel*="sponsored"]');
+      links.forEach(function(link, idx) {
+        link.addEventListener("click", function() {
+          var main = link.querySelector(".tap-main");
+          var partner = main ? main.textContent.trim().toLowerCase().replace(/[^a-z0-9]+/g, "_") : "unknown";
+          var group = link.getAttribute("data-position") || ("bottom_slot_" + (idx + 1));
+          if (typeof gtag === "function") {
+            gtag("event", "affiliate_click", {
+              send_to: "G-VDWD86R36J",
+              partner: partner,
+              position: group,
+              debug_mode: window.location.search.indexOf("ga_debug=1") !== -1
+            });
+          }
+        });
+      });
+    })();
     function shareSheet() {
       if (navigator.share) {
         navigator.share({
