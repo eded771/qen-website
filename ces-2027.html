@@ -40,6 +40,23 @@
     .trap-card { background:var(--card2); border:1px solid var(--border); border-left:4px solid var(--gold); border-radius:12px; padding:12px 14px; margin-bottom:10px; font-size:13.5px; }
     .trap-card strong { display:block; color:#fff; margin-bottom:3px; font-size:14px; }
     .trap-card.warn { border-left-color:var(--red); }
+    .calc-card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:14px; margin-bottom:14px; }
+    .calc-grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:12px; }
+    .calc-field label { display:block; font-size:11.5px; color:var(--muted); margin-bottom:4px; font-weight:600; }
+    .calc-field input { width:100%; background:#0f141e; border:1px solid var(--border); border-radius:9px; color:#fff; padding:9px 10px; font-size:14px; }
+    .calc-field input:focus { outline:none; border-color:var(--accent); }
+    .calc-out { background:#0f141e; border:1px solid rgba(16,185,129,0.4); border-radius:10px; padding:11px 12px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+    .calc-out .lbl { font-size:12px; color:var(--muted); }
+    .calc-out .big { font-size:20px; font-weight:800; color:var(--green); }
+    .calc-breakdown { font-size:12px; color:var(--muted); margin-top:8px; line-height:1.5; }
+    .check-list { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:8px 14px; margin-bottom:14px; }
+    .check-item { display:flex; align-items:flex-start; gap:10px; padding:10px 0; border-bottom:1px solid var(--border); font-size:13.5px; cursor:pointer; }
+    .check-item:last-child { border-bottom:none; }
+    .check-item input { margin-top:3px; width:17px; height:17px; accent-color:var(--green); flex-shrink:0; }
+    .check-item.done span { color:var(--muted); text-decoration:line-through; }
+    .tip-list { display:grid; grid-template-columns:1fr; gap:8px; margin-bottom:14px; }
+    .tip-box { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:11px 14px; font-size:13.5px; }
+    .tip-box strong { display:block; color:#fff; margin-bottom:2px; }
     .cost-grid { display:grid; grid-template-columns:1fr; gap:8px; margin-bottom:14px; }
     .cost-box { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:12px 14px; display:flex; justify-content:space-between; align-items:center; gap:12px; }
     .cost-box .label { font-size:14px; font-weight:700; }
@@ -140,6 +157,79 @@
       Pick up your badge early (airport/preview day if eligible), pack snacks &amp; comfortable sneakers (15k–25k steps/day), and skip oversized rolling bags.
     </div>
 
+    <div class="section-tag">4. Real Hotel Cost Calculator (Resort Fee + Tax)</div>
+    <div class="calc-card">
+      <div class="calc-grid">
+        <div class="calc-field">
+          <label for="cRate">Room Rate ($ / night)</label>
+          <input id="cRate" type="number" min="0" value="220" oninput="calcHotel()" />
+        </div>
+        <div class="calc-field">
+          <label for="cFee">Resort Fee ($ / night)</label>
+          <input id="cFee" type="number" min="0" value="49" oninput="calcHotel()" />
+        </div>
+        <div class="calc-field">
+          <label for="cNights">Nights</label>
+          <input id="cNights" type="number" min="1" max="14" value="4" oninput="calcHotel()" />
+        </div>
+        <div class="calc-field">
+          <label for="cTax">Room Tax (%)</label>
+          <input id="cTax" type="number" min="0" max="30" step="0.1" value="13.4" oninput="calcHotel()" />
+        </div>
+      </div>
+      <div class="calc-out">
+        <div>
+          <div class="lbl">Estimated True Total</div>
+          <div class="lbl" id="cPerNight">≈ $305 / night all-in</div>
+        </div>
+        <div class="big" id="cTotal">$1,220</div>
+      </div>
+      <div class="calc-breakdown" id="cBreakdown">Room + tax + resort fee + tax on resort fee. Remember parking ($18–$35/day) is usually extra.</div>
+    </div>
+
+    <div class="section-tag">5. Food &amp; Lunch Strategy (Skip the 45-Min Lines)</div>
+    <div class="tip-list">
+      <div class="tip-box">
+        <strong>Skip LVCC Food Courts 11:30 AM – 1:30 PM</strong>
+        Prices run high and lines regularly hit 30–45 minutes. Eat a solid breakfast before heading out and pack protein bars + refillable water bottle.
+      </div>
+      <div class="tip-box">
+        <strong>Use Nearby Hotel Food Halls</strong>
+        For a real sit-down break, step over to Resorts World, Fontainebleau, Westgate, or Venetian/Palazzo food halls instead of eating on the concrete floor.
+      </div>
+      <div class="tip-box">
+        <strong>Book Dinners Early</strong>
+        Strip restaurants fill up fast with team dinners and brand events. Lock reservations before Tuesday—or pick spots off-Strip (Chinatown / Arts District) for faster seating and better value.
+      </div>
+    </div>
+
+    <div class="section-tag">6. Driving, Parking &amp; Airport Guide</div>
+    <div class="tip-list">
+      <div class="tip-box">
+        <strong>If You Are Driving In (Strip &amp; Paradise Rd)</strong>
+        Expect heavy slowdowns along Paradise Rd, Desert Inn Rd, and I-15 exits from 7:30–10:00 AM and 4:30–7:00 PM. Leave an extra 35–45 minutes for any meeting across town.
+      </div>
+      <div class="tip-box">
+        <strong>Parking Reality Check</strong>
+        LVCC lots fill early in the morning and charge daily rates with no in-and-out privileges. Many Strip resorts also charge paid self-parking/valet—park once at a Monorail hotel and leave the car there.
+      </div>
+      <div class="tip-box">
+        <strong>LAS Airport Arrival Tip</strong>
+        Compare taxi flat-rate zones vs rideshare surge right after landing. During peak CES arrival waves, pre-booked airport pickup or taxis at the curb often beat long garage rideshare waits.
+      </div>
+    </div>
+
+    <div class="section-tag">7. Mobile Survival Checklist (Saves Automatically)</div>
+    <div class="check-list" id="cesChecklist">
+      <label class="check-item"><input type="checkbox" data-k="badge" /><span>Pick up CES badge early (airport / preview day if eligible)</span></label>
+      <label class="check-item"><input type="checkbox" data-k="shoes" /><span>Broken-in sneakers packed (15,000–25,000 steps/day)</span></label>
+      <label class="check-item"><input type="checkbox" data-k="bag" /><span>Daypack within bag-check rules (no oversized rolling luggage)</span></label>
+      <label class="check-item"><input type="checkbox" data-k="power" /><span>10,000–20,000mAh power bank + short cable</span></label>
+      <label class="check-item"><input type="checkbox" data-k="snacks" /><span>Protein bars, electrolytes &amp; refillable water bottle</span></label>
+      <label class="check-item"><input type="checkbox" data-k="resort" /><span>Hotel total checked with resort fee + ~13.4% tax + parking</span></label>
+      <label class="check-item"><input type="checkbox" data-k="offline" /><span>Screenshot this cheat sheet + offline Vegas map saved</span></label>
+    </div>
+
     <div class="share-bar">
       <button class="share-btn" type="button" onclick="copySheetLink(this)">Copy Cheat Sheet Link</button>
       <button class="share-btn" type="button" onclick="shareSheet()">Share with Coworker</button>
@@ -199,6 +289,43 @@
     </footer>
   </main>
   <script>
+    function calcHotel() {
+      var rate = Math.max(0, parseFloat(document.getElementById("cRate").value) || 0);
+      var fee = Math.max(0, parseFloat(document.getElementById("cFee").value) || 0);
+      var nights = Math.max(1, parseInt(document.getElementById("cNights").value, 10) || 1);
+      var taxPct = Math.max(0, parseFloat(document.getElementById("cTax").value) || 0) / 100;
+      var roomSub = rate * nights;
+      var feeSub = fee * nights;
+      var taxTotal = (roomSub + feeSub) * taxPct;
+      var total = roomSub + feeSub + taxTotal;
+      var perNight = total / nights;
+      document.getElementById("cTotal").textContent = "$" + Math.round(total).toLocaleString("en-US");
+      document.getElementById("cPerNight").textContent = "≈ $" + Math.round(perNight).toLocaleString("en-US") + " / night all-in";
+      document.getElementById("cBreakdown").textContent =
+        "Room $" + Math.round(roomSub).toLocaleString("en-US") +
+        " + Resort fees $" + Math.round(feeSub).toLocaleString("en-US") +
+        " + Tax $" + Math.round(taxTotal).toLocaleString("en-US") +
+        " (parking extra).";
+    }
+    (function initChecklist() {
+      var KEY = "qen_ces2027_checks_v1";
+      var saved = {};
+      try { saved = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+      var inputs = document.querySelectorAll("#cesChecklist input[data-k]");
+      inputs.forEach(function(inp) {
+        var k = inp.getAttribute("data-k");
+        if (saved[k]) {
+          inp.checked = true;
+          inp.parentElement.classList.add("done");
+        }
+        inp.addEventListener("change", function() {
+          saved[k] = inp.checked;
+          inp.parentElement.classList.toggle("done", inp.checked);
+          try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+        });
+      });
+      calcHotel();
+    })();
     function copySheetLink(btn) {
       navigator.clipboard.writeText(window.location.href).then(function() {
         var orig = btn.textContent;
